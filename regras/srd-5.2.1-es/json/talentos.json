@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "fonte": "SRD 5.2.1 en español (Wizards of the Coast), CC-BY-4.0",
+  "licenca": "CC-BY-4.0",
+  "atribuicao": "Este trabajo incluye material del Documento de referencia del sistema 5.2.1 (\"SRD 5.2.1\") de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd. El SRD 5.2.1 tiene licencia Creative Commons Attribution 4.0 International, disponible en https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "idioma": "es",
+  "regras": "2024"
+ },
+ "itens": [
+  {
+   "id": "alerta",
+   "nome": "Alerta",
+   "categoria": "Dote de origen",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Competencia en iniciativa.*** Cuando tires iniciativa, puedes sumar tu bonificador por competencia a la tirada.\n\n***Intercambio de iniciativa.*** Justo después de tirar iniciativa, puedes cambiar tu iniciativa con la de un aliado que esté dispuesto a hacerlo en el mismo combate. No puedes hacer este intercambio si el aliado o tú tenéis el estado de incapacitado.",
+   "pagina": 94
+  },
+  {
+   "id": "atacante-salvaje",
+   "nome": "Atacante salvaje",
+   "categoria": "Dote de origen",
+   "prerequisito": "",
+   "texto": "Te has preparado para asestar golpes especialmente dañinos. Una vez por turno, cuando aciertes a un objetivo con un arma, podrás tirar dos veces los dados de daño del arma y usar el resultado que prefieras contra el objetivo.",
+   "pagina": 94
+  },
+  {
+   "id": "habilidoso",
+   "nome": "Habilidoso",
+   "categoria": "Dote de origen",
+   "prerequisito": "",
+   "texto": "Ganas competencia en cualquier combinación de tres habilidades o herramientas que elijas.\n\n***Repetible.*** Puedes elegir esta dote más de una vez.",
+   "pagina": 94
+  },
+  {
+   "id": "iniciado-en-la-magia",
+   "nome": "Iniciado en la magia",
+   "categoria": "Dote de origen",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Dos trucos.*** Aprendes dos trucos de tu elección escogidos de entre los de la lista de conjuros de clérigo, druida o mago. Tu aptitud mágica para los conjuros de esta dote es la Inteligencia, la Sabiduría o el Carisma (elígela cuando selecciones esta dote).\n\n***Conjuro de nivel 1.*** Elige un conjuro de nivel 1 de la misma lista que seleccionaste para los trucos de esta dote. Siempre tienes ese conjuro preparado. Puedes lanzarlo una vez sin gastar un espacio de conjuro y recuperas la capacidad de hacerlo de esta forma tras finalizar un descanso largo. También puedes lanzar el conjuro usando cualquier espacio de conjuro que tengas.\n\n***Cambiar conjuro.*** Cada vez que subas un nivel, puedes reemplazar uno de los conjuros que elijas con esta dote por un conjuro distinto del mismo nivel de la lista de conjuros seleccionada.\n\n***Repetible.*** Puedes elegir esta dote más de una vez, pero debes elegir una lista de conjuros distinta cada vez.",
+   "pagina": 94
+  },
+  {
+   "id": "apresador",
+   "nome": "Apresador",
+   "categoria": "Dote general",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta tu puntuación de Fuerza o Destreza en 1, hasta un máximo de 20.\n\n***Golpear y agarrar.*** Cuando aciertes a una criatura con un ataque sin armas como parte de la acción de atacar en tu turno, puedes utilizar las opciones de daño y agarre. Solo puedes usar este beneficio una vez por turno.\n\n***Ventaja al atacar.*** Tienes ventaja en las tiradas de ataque contra una criatura a la que estés agarrando.\n\n***Luchador rápido.*** No tienes que invertir movimiento adicional para mover a una criatura a la que estés agarrando si la criatura es de tu tamaño o más pequeña.",
+   "pagina": 94
+  },
+  {
+   "id": "mejora-de-caracteristica",
+   "nome": "Mejora de característica",
+   "categoria": "Dote general",
+   "prerequisito": "",
+   "texto": "Aumenta en 2 una puntuación de característica que elijas o aumenta dos en 1 cada una. Esta dote no puede aumentar una puntuación de característica por encima de 20.\n\n***Repetible.*** Puedes elegir esta dote más de una vez.",
+   "pagina": 94
+  },
+  {
+   "id": "combate-con-armas-a-dos-manos",
+   "nome": "Combate con armas a dos manos",
+   "categoria": "Dote de estilo de combate",
+   "prerequisito": "",
+   "texto": "Cuando tires el daño para un ataque hecho con un arma cuerpo a cuerpo que empuñas con ambas manos, puedes tratar cualquier 1 o 2 en los dados de daño como un 3. Para obtener este beneficio, el arma debe poseer la propiedad “a dos manos” o “versátil”.",
+   "pagina": 95
+  },
+  {
+   "id": "combate-con-dos-armas",
+   "nome": "Combate con dos armas",
+   "categoria": "Dote de estilo de combate",
+   "prerequisito": "",
+   "texto": "Cuando haces un ataque extra como resultado de utilizar un arma con la propiedad “ligera”, puedes sumar tu modificador por característica al daño de ese ataque si no lo estás sumando ya al daño.",
+   "pagina": 95
+  },
+  {
+   "id": "defensa",
+   "nome": "Defensa",
+   "categoria": "Dote de estilo de combate",
+   "prerequisito": "",
+   "texto": "Mientras lleves puesta una armadura ligera, media o pesada, recibes un bonificador de +1 a la clase de armadura.",
+   "pagina": 95
+  },
+  {
+   "id": "tiro-con-arco",
+   "nome": "Tiro con arco",
+   "categoria": "Dote de estilo de combate",
+   "prerequisito": "",
+   "texto": "Recibes un bonificador de +2 a las tiradas de ataque con armas a distancia.",
+   "pagina": 95
+  },
+  {
+   "id": "don-de-la-pericia-en-combate",
+   "nome": "Don de la pericia en combate",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 30.\n\n***Precisión sin igual.*** Cuando falles con una tirada de ataque, puedes acertarla. Cuando uses este beneficio, no podrás volver a hacerlo hasta el principio de tu siguiente turno.",
+   "pagina": 95
+  },
+  {
+   "id": "don-de-la-vision-verdadera",
+   "nome": "Don de la visión verdadera",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 30.\n\n***Visión verdadera.*** Tienes visión verdadera hasta 18 m.",
+   "pagina": 95
+  },
+  {
+   "id": "don-del-ataque-imparable",
+   "nome": "Don del ataque imparable",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta tu puntuación de Fuerza o Destreza en 1, hasta un máximo de 30.\n\n***Superar las defensas.*** El daño contundente, cortante y perforante que causas siempre ignora la resistencia.\n\n***Golpe arrollador.*** Cuando saques un 20 en el d20 en una tirada de ataque, puedes infligir una cantidad de daño adicional al objetivo igual a la puntuación de característica aumentada con esta dote. El daño adicional es del mismo tipo que el del ataque.",
+   "pagina": 95
+  },
+  {
+   "id": "don-del-destino",
+   "nome": "Don del destino",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 30.\n\n***Mejorar el destino.*** Cuando tú u otra criatura que esté a 18 m o menos de ti superéis o falléis una prueba con d20, puedes tirar 2d4 y aplicar el resultado total como bonificador o penalizador a la tirada del d20. Cuando uses este beneficio, no podrás volver a hacerlo hasta que tires iniciativa o finalices un descanso corto o largo.",
+   "pagina": 95
+  },
+  {
+   "id": "don-del-espiritu-de-la-noche",
+   "nome": "Don del espíritu de la noche",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 30.\n\n***Fusionarse con las sombras.*** Cuando estés en una zona de luz tenue u oscuridad, puedes otorgarte el estado de invisible como acción adicional. El estado finaliza inmediatamente después de que realices una acción, una acción adicional o una reacción.\n\n***Forma sombría.*** Cuando estés en una zona de luz tenue u oscuridad, tienes resistencia a todo el daño excepto al psíquico y al radiante.",
+   "pagina": 95
+  },
+  {
+   "id": "don-del-recuerdo-de-conjuros",
+   "nome": "Don del recuerdo de conjuros",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta tu puntuación de Inteligencia, Sabiduría o Carisma en 1, hasta un máximo de 30.\n\n***Lanzamiento gratuito.*** Cada vez que lances un conjuro con un espacio de conjuro de nivel 1 a 4, tira 1d4. Si el número que sacas es el mismo que el nivel del espacio, este no se gasta.",
+   "pagina": 95
+  },
+  {
+   "id": "don-del-viaje-dimensional",
+   "nome": "Don del viaje dimensional",
+   "categoria": "Dote de don épico",
+   "prerequisito": "",
+   "texto": "Obtienes los siguientes beneficios:\n\n***Mejora de característica.*** Aumenta una puntuación de característica de tu elección en 1, hasta un máximo de 30.\n\n***Pasos desplazadores.*** Inmediatamente después de que realices la acción de atacar o la de magia, puedes teletransportarte hasta 9 m a un espacio sin ocupar que puedas ver.",
+   "pagina": 96
+  }
+ ]
+}

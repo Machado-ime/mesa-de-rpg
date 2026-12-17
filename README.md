@@ -1,0 +1,37 @@
+# Mesa de RPG
+
+Mesa de D&D 5e em português, feita em uma única página HTML: fichas de personagem com criação guiada e subida de nível (regras 2014 e 2024, níveis 1 a 20), modo de edição e modo de uso na mesa, rolador de dados, condições, magias, itens, talentos, campanhas com modo mestre, mapa de batalha e catálogo de livros.
+
+O personagem de exemplo é o Ragnar, um Golias Paladino da Vingança.
+
+## Estrutura
+
+```
+site/              a Mesa de RPG como está publicada
+  index.html       a página (tudo embutido: HTML, CSS e JS)
+  regras/          dados que a página carrega (magias, classes, espécies, itens, talentos)
+                   e motor-classes.js, fonte do motor de classes embutido na página
+fichas/            versões anteriores e a ficha original do Ragnar
+regras/            regras extraídas dos PDFs, um livro por pasta (json/ + md/); veja regras/LEIA-ME.md
+scripts/           scripts Python que extraíram os PDFs (PyMuPDF)
+notas/             anotações de pesquisa
+```
+
+## Como usar
+
+Abra `site/index.html` no navegador. Para as telas de regras carregarem os arquivos de `site/regras/`, sirva a pasta por HTTP em vez de abrir o arquivo direto:
+
+```
+cd site
+python -m http.server 8000
+```
+
+e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("Entrar neste aparelho") e guarda as fichas no `localStorage` do navegador. Login por conta, banco compartilhado das campanhas e geração de PDF dependem do ambiente de Artifacts do Claude.
+
+## Scripts de extração
+
+Precisam de Python 3 e `pip install pymupdf`. Os PDFs não estão no repositório: baixe-os das fontes oficiais (SRD em https://www.dndbeyond.com/srd, Black Flag em koboldpress.com) e passe o caminho como argumento. Ordem usada: `tomd.py` (PDF → seções), depois `build52.py` / `build51.py` / `buildgen.py` para gerar `json/` e `md/`; `classtab.py`, `equip52.py`, `tab2014.py` e `addequip.py` ajudam com tabelas. Os scripts que geraram `site/regras/*.json` a partir de `regras/` não foram guardados.
+
+## Licenças
+
+Veja [LICENSE-CONTEUDO.md](LICENSE-CONTEUDO.md). O texto do SRD e do Black Flag é CC-BY-4.0 e exige a atribuição que está lá. O Basic Rules 2018 e os livros comerciais não estão aqui: só resumos próprios com o número da página.

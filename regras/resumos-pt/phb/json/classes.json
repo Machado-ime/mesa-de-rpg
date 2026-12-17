@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "fonte": "Livro do Jogador (D&D 5e, 2014) em português",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2014",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Bárbaro",
+   "nome_en": "Barbarian",
+   "pagina": 46,
+   "resumo": "Guerreiro movido pela fúria: ganha dano extra e resistência enquanto em Fúria, aguenta muito dano (d12) e ataca de forma imprudente."
+  },
+  {
+   "nome": "Bardo",
+   "nome_en": "Bard",
+   "pagina": 51,
+   "resumo": "Conjurador de Carisma que inspira aliados com dados de Inspiração Bárdica, entende de tudo um pouco e aprende segredos mágicos de outras classes."
+  },
+  {
+   "nome": "Bruxo",
+   "nome_en": "Warlock",
+   "pagina": 56,
+   "resumo": "Conjurador por pacto com um patrono; poucos espaços de magia que voltam em descanso curto, Rajada Mística e Invocações Místicas."
+  },
+  {
+   "nome": "Clérigo",
+   "nome_en": "Cleric",
+   "pagina": 63,
+   "resumo": "Conjurador divino de Sabedoria; cura, protege e canaliza o poder do seu deus. O Domínio escolhido define o estilo."
+  },
+  {
+   "nome": "Druida",
+   "nome_en": "Druid",
+   "pagina": 71,
+   "resumo": "Conjurador da natureza (Sabedoria) que assume formas de animais com Forma Selvagem; o Círculo define o foco."
+  },
+  {
+   "nome": "Feiticeiro",
+   "nome_en": "Sorcerer",
+   "pagina": 77,
+   "resumo": "Conjurador de Carisma com magia inata; usa Pontos de Feitiçaria e Metamagia para moldar suas magias."
+  },
+  {
+   "nome": "Guerreiro",
+   "nome_en": "Fighter",
+   "pagina": 83,
+   "resumo": "Mestre das armas: estilos de luta, Retomar o Fôlego, Surto de Ação e mais ataques que qualquer outra classe."
+  },
+  {
+   "nome": "Ladino",
+   "nome_en": "Rogue",
+   "pagina": 89,
+   "resumo": "Especialista furtivo: Ataque Furtivo, Ação Ardilosa, Especialização em perícias e esquiva de efeitos em área."
+  },
+  {
+   "nome": "Mago",
+   "nome_en": "Wizard",
+   "pagina": 94,
+   "resumo": "Conjurador de Inteligência com grimório; a maior lista de magias e uma Tradição Arcana (escola) de especialização."
+  },
+  {
+   "nome": "Monge",
+   "nome_en": "Monk",
+   "pagina": 102,
+   "resumo": "Artista marcial que usa Ki para golpes rápidos, esquivas e movimentos sobre-humanos; luta bem sem armadura."
+  },
+  {
+   "nome": "Paladino",
+   "nome_en": "Paladin",
+   "pagina": 108,
+   "resumo": "Guerreiro sagrado de Força e Carisma: Destruição Divina, Cura pelas Mãos, auras de proteção e um Juramento Sagrado."
+  },
+  {
+   "nome": "Patrulheiro",
+   "nome_en": "Ranger",
+   "pagina": 115,
+   "resumo": "Caçador das terras selvagens: inimigo favorito, explorador nato, magia da natureza e um Arquétipo de patrulheiro."
+  }
+ ]
+}

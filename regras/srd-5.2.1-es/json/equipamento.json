@@ -1,0 +1,2057 @@
+{
+ "meta": {
+  "fonte": "SRD 5.2.1 en español (Wizards of the Coast), CC-BY-4.0",
+  "licenca": "CC-BY-4.0",
+  "atribuicao": "Este trabajo incluye material del Documento de referencia del sistema 5.2.1 (\"SRD 5.2.1\") de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd. El SRD 5.2.1 tiene licencia Creative Commons Attribution 4.0 International, disponible en https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "idioma": "es",
+  "regras": "2024"
+ },
+ "itens": {
+  "armas": [],
+  "armaduras": [],
+  "outros": [
+   {
+    "nome": "Pieza de cobre (pc)",
+    "linha": "Pieza de cobre (pc) 1/100",
+    "categoria": null,
+    "pagina": 97
+   },
+   {
+    "nome": "Pieza de plaza (pp) 1/10",
+    "linha": "Pieza de plaza (pp) 1/10",
+    "categoria": null,
+    "pagina": 97
+   },
+   {
+    "nome": "Pieza de electro (pe)",
+    "linha": "Pieza de electro (pe) 1/2",
+    "categoria": null,
+    "pagina": 97
+   },
+   {
+    "nome": "Pieza de oro (po) 1",
+    "linha": "Pieza de oro (po) 1",
+    "categoria": null,
+    "pagina": 97
+   },
+   {
+    "nome": "Pieza de platino (ppt)",
+    "linha": "Pieza de platino (ppt) 10",
+    "categoria": null,
+    "pagina": 97
+   },
+   {
+    "nome": "Bastón 1d6 contundente Versátil (1d8) Derribar 2 kg 2 pp",
+    "linha": "Bastón 1d6 contundente Versátil (1d8) Derribar 2 kg 2 pp",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Daga",
+    "linha": "Daga 1d4 perforante Arrojadiza (alcance 6/18), ligera, sutil Mellar 0,5 kg 2 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Garrote 1d4 contundente Ligero Ralentizar 1 kg 1 pp",
+    "linha": "Garrote 1d4 contundente Ligero Ralentizar 1 kg 1 pp",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Garrote grande",
+    "linha": "Garrote grande 1d8 contundente A dos manos Empujar 5 kg 2 pp",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Hacha de mano 1d6 cortante Arrojadiza (alcance 6/18), ligera Molestar 1 kg 5 po",
+    "linha": "Hacha de mano 1d6 cortante Arrojadiza (alcance 6/18), ligera Molestar 1 kg 5 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Hoz",
+    "linha": "Hoz 1d4 cortante Ligera Mellar 1 kg 1 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Jabalina 1d6 perforante Arrojadiza (alcance 9/36) Ralentizar 1 kg 5 pp",
+    "linha": "Jabalina 1d6 perforante Arrojadiza (alcance 9/36) Ralentizar 1 kg 5 pp",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Lanza",
+    "linha": "Lanza 1d6 perforante Arrojadiza (alcance 6/18), versátil (1d8) Debilitar 1,5 kg 1 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Martillo ligero 1d4 contundente Arrojadizo (alcance 6/18), ligero Mellar 1 kg 2 po",
+    "linha": "Martillo ligero 1d4 contundente Arrojadizo (alcance 6/18), ligero Mellar 1 kg 2 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Maza",
+    "linha": "Maza 1d6 contundente — Debilitar 2 kg 5 po",
+    "categoria": "Armas cuerpo a cuerpo sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Arco corto",
+    "linha": "Arco corto 1d6 perforante A dos manos, munición (alcance 24/96; flecha) Molestar 1 kg 25 po",
+    "categoria": "Armas a distancia sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Ballesta ligera 1d8 perforante A dos manos, munición (alcance 24/96; virote), Ralentizar 2,5 kg 25 po recarga",
+    "linha": "Ballesta ligera 1d8 perforante A dos manos, munición (alcance 24/96; virote), Ralentizar 2,5 kg 25 po recarga",
+    "categoria": "Armas a distancia sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Dardo",
+    "linha": "Dardo 1d4 perforante Arrojadizo (alcance 6/18), sutil Molestar 125 g 5 pc",
+    "categoria": "Armas a distancia sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Honda 1d4 contundente Munición (alcance 9/36; proyectil) Ralentizar — 1 pp",
+    "linha": "Honda 1d4 contundente Munición (alcance 9/36; proyectil) Ralentizar — 1 pp",
+    "categoria": "Armas a distancia sencillas",
+    "pagina": 99
+   },
+   {
+    "nome": "Alabarda 1d10 cortante A dos manos, gran alcance, pesada Hender 3 kg 20 po",
+    "linha": "Alabarda 1d10 cortante A dos manos, gran alcance, pesada Hender 3 kg 20 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Cimitarra",
+    "linha": "Cimitarra 1d6 cortante Ligera, sutil Mellar 1,5 kg 25 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Espada corta 1d6 perforante Ligera, sutil Molestar 1 kg 10 po",
+    "linha": "Espada corta 1d6 perforante Ligera, sutil Molestar 1 kg 10 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Espada larga",
+    "linha": "Espada larga 1d8 cortante Versátil (1d10) Debilitar 1,5 kg 15 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Espadón 2d6 cortante A dos manos, pesado Rozar 3 kg 50 po",
+    "linha": "Espadón 2d6 cortante A dos manos, pesado Rozar 3 kg 50 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Estoque",
+    "linha": "Estoque 1d8 perforante Sutil Molestar 1 kg 25 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Guja 1d10 cortante A dos manos, gran alcance, pesada Rozar 3 kg 20 po",
+    "linha": "Guja 1d10 cortante A dos manos, gran alcance, pesada Rozar 3 kg 20 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Hacha a dos manos",
+    "linha": "Hacha a dos manos 1d12 cortante A dos manos, pesada Hender 3,5 kg 30 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Hacha de guerra 1d8 cortante Versátil (1d10) Derribar 2 kg 10 po",
+    "linha": "Hacha de guerra 1d8 cortante Versátil (1d10) Derribar 2 kg 10 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Lanza de caballería",
+    "linha": "Lanza de caballería 1d10 perforante A dos manos (salvo montado), gran alcance, pesada Derribar 3 kg 10 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Látigo 1d4 cortante Gran alcance, sutil Ralentizar 1,5 kg 2 po",
+    "linha": "Látigo 1d4 cortante Gran alcance, sutil Ralentizar 1,5 kg 2 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Lucero del alba",
+    "linha": "Lucero del alba 1d8 perforante — Debilitar 2 kg 15 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Mangual 1d8 contundente — Debilitar 1 kg 10 po",
+    "linha": "Mangual 1d8 contundente — Debilitar 1 kg 10 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Martillo de guerra",
+    "linha": "Martillo de guerra 1d8 contundente Versátil (1d10) Empujar 2,5 kg 15 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Maza a dos manos 2d6 contundente A dos manos, pesada Derribar 5 kg 10 po",
+    "linha": "Maza a dos manos 2d6 contundente A dos manos, pesada Derribar 5 kg 10 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Pica",
+    "linha": "Pica 1d10 perforante A dos manos, gran alcance, pesada Empujar 9 kg 5 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Pico de guerra 1d8 perforante Versátil (1d10) Debilitar 1 kg 5 po",
+    "linha": "Pico de guerra 1d8 perforante Versátil (1d10) Debilitar 1 kg 5 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Tridente",
+    "linha": "Tridente 1d8 perforante Arrojadizo (alcance 6/18), versátil (1d10) Derribar 2 kg 5 po",
+    "categoria": "Armas cuerpo a cuerpo marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Arco largo",
+    "linha": "Arco largo 1d8 perforante A dos manos, munición (alcance 45/180; flecha), pesado Ralentizar 1 kg 50 po",
+    "categoria": "Armas a distancia marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Ballesta de mano 1d6 perforante Ligera, munición (alcance 9/36; virote), recarga Molestar 1,5 kg 75 po",
+    "linha": "Ballesta de mano 1d6 perforante Ligera, munición (alcance 9/36; virote), recarga Molestar 1,5 kg 75 po",
+    "categoria": "Armas a distancia marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Ballesta pesada",
+    "linha": "Ballesta pesada 1d10 perforante A dos manos, munición (alcance 30/120; virote), pe­ sada, recarga Empujar 9 kg 50 po",
+    "categoria": "Armas a distancia marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Cerbatana 1 perforante Munición (alcance 7,5/30; dardo), recarga Molestar 0,5 kg 10 po",
+    "linha": "Cerbatana 1 perforante Munición (alcance 7,5/30; dardo), recarga Molestar 0,5 kg 10 po",
+    "categoria": "Armas a distancia marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Mosquete",
+    "linha": "Mosquete 1d12 perforante A dos manos, munición (alcance 12/36; bala), recarga Ralentizar 5 kg 500 po",
+    "categoria": "Armas a distancia marciales",
+    "pagina": 99
+   },
+   {
+    "nome": "Armaduras ligeras (1 minuto para ponérselas o quitárselas)",
+    "linha": "Armaduras ligeras (1 minuto para ponérselas o quitárselas)",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura acolchada 11 + modificador por Des — Desventaja 4 kg 5 po",
+    "linha": "Armadura acolchada 11 + modificador por Des — Desventaja 4 kg 5 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura de cuero",
+    "linha": "Armadura de cuero 11 + modificador por Des — — 5 kg 10 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura de cuero 12 + modificador por Des — — 6,5 kg 45 po tachonado",
+    "linha": "Armadura de cuero 12 + modificador por Des — — 6,5 kg 45 po tachonado",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armaduras medias (5 minutos para ponérselas y 1 minuto para quitárselas)",
+    "linha": "Armaduras medias (5 minutos para ponérselas y 1 minuto para quitárselas)",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura de pieles 12 + modificador por Des (máx. 2) — — 6 kg 10 po",
+    "linha": "Armadura de pieles 12 + modificador por Des (máx. 2) — — 6 kg 10 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Camisa de malla",
+    "linha": "Camisa de malla 13 + modificador por Des (máx. 2) — — 10 kg 50 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Cota de escamas 14 + modificador por Des (máx. 2) — Desventaja 22,5 kg 50 po",
+    "linha": "Cota de escamas 14 + modificador por Des (máx. 2) — Desventaja 22,5 kg 50 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Coraza",
+    "linha": "Coraza 14 + modificador por Des (máx. 2) — — 10 kg 400 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Media armadura 15 + modificador por Des (máx. 2) — Desventaja 20 kg 750 po",
+    "linha": "Media armadura 15 + modificador por Des (máx. 2) — Desventaja 20 kg 750 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armaduras pesadas (10 minutos para ponérselas y 5 minutos para quitárselas)",
+    "linha": "Armaduras pesadas (10 minutos para ponérselas y 5 minutos para quitárselas)",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Cota guarnecida 14 — Desventaja 20 kg 30 po",
+    "linha": "Cota guarnecida 14 — Desventaja 20 kg 30 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Cota de malla",
+    "linha": "Cota de malla 16 Fue 13 Desventaja 27,5 kg 75 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura de bandas 17 Fue 15 Desventaja 30 kg 200 po",
+    "linha": "Armadura de bandas 17 Fue 15 Desventaja 30 kg 200 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Armadura de placas",
+    "linha": "Armadura de placas 18 Fue 15 Desventaja 32,5 kg 1500 po",
+    "categoria": null,
+    "pagina": 100
+   },
+   {
+    "nome": "Escudo",
+    "linha": "Escudo +2 — — 3 kg 10 po",
+    "categoria": "Escudos (acción de utilizar para ponérselos o quitárselos)",
+    "pagina": 100
+   },
+   {
+    "nome": "qu po e aven ureros",
+    "linha": "qu po e aven ureros Objeto Peso Precio",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Objeto",
+    "linha": "Objeto Peso Precio Mochila 2,5 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Abrojos",
+    "linha": "Abrojos 1 kg 1 po Munición Variable Variable",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Aceite",
+    "linha": "Aceite 0,5 kg 1 pp Olla de hierro 5 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Ácido",
+    "linha": "Ácido 0,5 kg 25 po Pala 2,5 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Agua bendita",
+    "linha": "Agua bendita 0,5 kg 25 po Palanqueta 2,5 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Aljaba",
+    "linha": "Aljaba 0,5 kg 1 po Papel — 2 pp",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Antitoxina",
+    "linha": "Antitoxina — 50 po Paquete de artista 29,25 kg 40 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Antorcha",
+    "linha": "Antorcha 0,5 kg 1 pc Paquete de diplomático 19,5 kg 39 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Ariete portátil",
+    "linha": "Ariete portátil 17,5 kg 4 po Paquete de erudito 11 kg 40 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Barril",
+    "linha": "Barril 35 kg 2 po Paquete de explorador 27,5 kg 10 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Bolas de metal",
+    "linha": "Bolas de metal 1 kg 1 po Paquete de explorador de 27,5 kg 12 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Bolsa",
+    "linha": "Bolsa 0,5 kg 5 pp mazmorras",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Botella de cristal",
+    "linha": "Botella de cristal 1 kg 2 po Paquete de ladrón 21 kg 16 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cadena",
+    "linha": "Cadena 5 kg 5 po Paquete de sacerdote 14,5 kg 33 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Campana",
+    "linha": "Campana — 1 po Perfume — 5 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Canalizador arcano",
+    "linha": "Canalizador arcano Variable Variable Pergamino — 1 pp",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Canalizador druídico",
+    "linha": "Canalizador druídico Variable Variable Pergamino de conjuro (truco) — 30 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cantimplora",
+    "linha": "Cantimplora 2,5 kg 2 pp Pergamino de conjuro (nivel 1) — 50 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "(llena)",
+    "linha": "(llena) Petate 3,5 kg 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Catalejo",
+    "linha": "Catalejo 0,5 kg 1000 po Pluma — 2 pc",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cerradura",
+    "linha": "Cerradura 0,5 kg 10 po Poción de curación 250 g 50 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cesta",
+    "linha": "Cesta 1 kg 4 pp Polipasto 2,5 kg 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cofre",
+    "linha": "Cofre 12,5 kg 5 po Puntas de hierro 2,5 kg 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cordel",
+    "linha": "Cordel — 1 pp Raciones 1 kg 5 pp",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cubo",
+    "linha": "Cubo 1 kg 5 pc Red 1,5 kg 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Cuerda",
+    "linha": "Cuerda 2,5 kg 1 po Ropas de calidad 3 kg 15 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Disfraz",
+    "linha": "Disfraz 2 kg 5 po Ropas de viaje 2 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Escalera",
+    "linha": "Escalera 12,5 kg 1 pp Saco 250 g 1 pc",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Espejo",
+    "linha": "Espejo 250 g 5 po Saquito de componentes 1 kg 25 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Esposas",
+    "linha": "Esposas 3 kg 2 po Silbato de supervivencia — 5 pc",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Estuche para mapas o pergaminos",
+    "linha": "Estuche para mapas o pergaminos 0,5 kg 1 po Símbolo sagrado Variable Variable",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Estuche para virotes de ballesta",
+    "linha": "Estuche para virotes de ballesta 0,5 kg 1 po Tienda 10 kg 2 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Frasco",
+    "linha": "Frasco 0,5 kg 2 pc Tinta — 10 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Fuego de alquimista",
+    "linha": "Fuego de alquimista 0,5 kg 50 po Trampa para cazar 12,5 kg 5 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Garfio de escalada",
+    "linha": "Garfio de escalada 2 kg 2 po Túnica 2 kg 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Jarro",
+    "linha": "Jarro 2 kg 2 pc Útiles de escalada 6 kg 25 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Lámpara",
+    "linha": "Lámpara 0,5 kg 5 pp Útiles de sanador 1,5 kg 5 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Libro",
+    "linha": "Libro 2,5 kg 25 po Vara 3,5 kg 5 pc",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Linterna de ojo de buey",
+    "linha": "Linterna de ojo de buey 1 kg 10 po Vela — 1 pc",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Linterna sorda",
+    "linha": "Linterna sorda 1 kg 5 po Veneno básico — 100 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Lupa",
+    "linha": "Lupa — 100 po Vial — 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Manta",
+    "linha": "Manta 1,5 kg 5 pp Yesquero 0,5 kg 5 pp",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Mapa",
+    "linha": "Mapa — 1 po",
+    "categoria": null,
+    "pagina": 103
+   },
+   {
+    "nome": "Bastón",
+    "linha": "Bastón 2 kg 5 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Cristal 0,5 kg 10 po",
+    "linha": "Cristal 0,5 kg 10 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Orbe",
+    "linha": "Orbe 1,5 kg 20 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Vara 1 kg 10 po",
+    "linha": "Vara 1 kg 10 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Varita",
+    "linha": "Varita 0,5 kg 10 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Bastón de madera (también bastón)",
+    "linha": "Bastón de madera (también bastón) 2 kg 5 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Rama de muérdago — 1 po",
+    "linha": "Rama de muérdago — 1 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Varita de tejo",
+    "linha": "Varita de tejo 0,5 kg 10 po",
+    "categoria": null,
+    "pagina": 105
+   },
+   {
+    "nome": "Balas de arma de fuego",
+    "linha": "Balas de arma de fuego 10 Bolsa 1 kg 3 po",
+    "categoria": null,
+    "pagina": 106
+   },
+   {
+    "nome": "Dardos 50 Bolsa 0,5 kg 1 po",
+    "linha": "Dardos 50 Bolsa 0,5 kg 1 po",
+    "categoria": null,
+    "pagina": 106
+   },
+   {
+    "nome": "Flechas",
+    "linha": "Flechas 20 Aljaba 0,5 kg 1 po",
+    "categoria": null,
+    "pagina": 106
+   },
+   {
+    "nome": "Proyectiles 20 Bolsa 0,75 kg 4 pc de honda",
+    "linha": "Proyectiles 20 Bolsa 0,75 kg 4 pc de honda",
+    "categoria": null,
+    "pagina": 106
+   },
+   {
+    "nome": "Virotes",
+    "linha": "Virotes 20 Estuche 0,75 kg 1 po",
+    "categoria": null,
+    "pagina": 106
+   },
+   {
+    "nome": "Amuleto (puesto o sostenido)",
+    "linha": "Amuleto (puesto o sostenido) 0,5 kg 5 po",
+    "categoria": null,
+    "pagina": 108
+   },
+   {
+    "nome": "Emblema (en tela o en escudo) — 5 po",
+    "linha": "Emblema (en tela o en escudo) — 5 po",
+    "categoria": null,
+    "pagina": 108
+   },
+   {
+    "nome": "Relicario (sostenido)",
+    "linha": "Relicario (sostenido) 1 kg 5 po",
+    "categoria": null,
+    "pagina": 108
+   },
+   {
+    "nome": "Carruaje",
+    "linha": "Carruaje 300 kg 100 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Estabulado por día — 5 pp",
+    "linha": "Estabulado por día — 5 pp",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "De monta 12,5 kg 10 po",
+    "linha": "De monta 12,5 kg 10 po",
+    "categoria": "Silla",
+    "pagina": 109
+   },
+   {
+    "nome": "Exótica",
+    "linha": "Exótica 20 kg 60 po",
+    "categoria": "Silla",
+    "pagina": 109
+   },
+   {
+    "nome": "Militar 15 kg 20 po",
+    "linha": "Militar 15 kg 20 po",
+    "categoria": "Silla",
+    "pagina": 109
+   },
+   {
+    "nome": "Trineo",
+    "linha": "Trineo 150 kg 20 po",
+    "categoria": "Silla",
+    "pagina": 109
+   },
+   {
+    "nome": "Caballo de guerra",
+    "linha": "Caballo de guerra 270 kg 400 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Caballo de monta 240 kg 75 po",
+    "linha": "Caballo de monta 240 kg 75 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Caballo de tiro",
+    "linha": "Caballo de tiro 270 kg 50 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Camello 225 kg 50 po",
+    "linha": "Camello 225 kg 50 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Elefante",
+    "linha": "Elefante 660 kg 200 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Mastín 97,5 kg 25 po",
+    "linha": "Mastín 97,5 kg 25 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Mula",
+    "linha": "Mula 210 kg 8 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Alimento por día",
+    "linha": "Alimento por día 5 kg 5 pc",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Carreta 100 kg 15 po",
+    "linha": "Carreta 100 kg 15 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Carro",
+    "linha": "Carro 200 kg 35 po",
+    "categoria": null,
+    "pagina": 109
+   },
+   {
+    "nome": "Aeronave",
+    "linha": "Aeronave 12 km/h 10 20 1 13 300 — 40 000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Barcaza 1,5 km/h 1 6 1/2 15 100 10 3000 po",
+    "linha": "Barcaza 1,5 km/h 1 6 1/2 15 100 10 3000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Bote de remos",
+    "linha": "Bote de remos 2,4 km/h 1 3 — 11 50 — 50 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Drakkar 4,5 km/h 40 150 10 15 300 15 10 000 po",
+    "linha": "Drakkar 4,5 km/h 40 150 10 15 300 15 10 000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Galera",
+    "linha": "Galera 6 km/h 80 — 150 15 500 20 30 000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Navío de guerra 4 km/h 60 60 200 15 500 20 25 000 po",
+    "linha": "Navío de guerra 4 km/h 60 60 200 15 500 20 25 000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Velero",
+    "linha": "Velero 3 km/h 20 20 100 15 300 15 10 000 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Elemento",
+    "linha": "Elemento Precio Elemento Precio",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Cerveza (jarra)",
+    "linha": "Cerveza (jarra) 4 pc Pobre 1 pp",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Comida",
+    "linha": "Comida Modesta 5 pp",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Miserable",
+    "linha": "Miserable 1 pc Cómoda 8 pp",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Pobre",
+    "linha": "Pobre 2 pc Lujosa 2 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Modesta",
+    "linha": "Modesta 1 pp Aristocrática 4 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Copiosa",
+    "linha": "Copiosa 2 pp Pan (hogaza) 2 pc",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Lujosa",
+    "linha": "Lujosa 3 po Queso (cuña) 1 pp",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Aristocrática",
+    "linha": "Aristocrática 6 pp Vino (botella)",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Estancia en posada",
+    "linha": "Estancia en posada por día Común 2 pp",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Miserable",
+    "linha": "Miserable 7 pc De calidad 10 po",
+    "categoria": null,
+    "pagina": 110
+   },
+   {
+    "nome": "Asalariado cualificado",
+    "linha": "Asalariado cualificado 2 po al día",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "Asalariado no cualificado 2 pp al día",
+    "linha": "Asalariado no cualificado 2 pp al día",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "Mensajero",
+    "linha": "Mensajero 1 o 2 pc por kilómetro",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "Truco",
+    "linha": "Truco Aldea, pueblo o ciudad 30 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "1 Aldea, pueblo o ciudad 50 po",
+    "linha": "1 Aldea, pueblo o ciudad 50 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "2",
+    "linha": "2 Aldea, pueblo o ciudad 200 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "3 Solo pueblo o ciudad 300 po",
+    "linha": "3 Solo pueblo o ciudad 300 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "4–5",
+    "linha": "4–5 Solo pueblo o ciudad 2000 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "6–8 Solo ciudad 20 000 po",
+    "linha": "6–8 Solo ciudad 20 000 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "9",
+    "linha": "9 Solo ciudad 100 000 po",
+    "categoria": null,
+    "pagina": 111
+   },
+   {
+    "nome": "Truco",
+    "linha": "Truco 1 día 15 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "1 1 día 25 po",
+    "linha": "1 1 día 25 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "2",
+    "linha": "2 3 días 100 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "3 5 días 150 po",
+    "linha": "3 5 días 150 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "4",
+    "linha": "4 10 días 1000 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "5 25 días 1500 po",
+    "linha": "5 25 días 1500 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "6",
+    "linha": "6 40 días 10 000 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "7 50 días 12 500 po",
+    "linha": "7 50 días 12 500 po",
+    "categoria": null,
+    "pagina": 113
+   },
+   {
+    "nome": "8",
+    "linha": "8 60 días 15 000 po",
+    "categoria": null,
+    "pagina": 113
+   }
+  ],
+  "descricoes": [
+   {
+    "nome": "Valores de monedas",
+    "texto": "MonedaValor en po\n\nPieza de cobre (pc) 1/100\n\nPieza de plaza (pp) 1/10\n\nPieza de electro (pe) 1/2\n\nPieza de oro (po) 1\n\nPieza de platino (ppt) 10",
+    "pagina": 97,
+    "secao": "Monedas"
+   },
+   {
+    "nome": "Competencia con armas",
+    "texto": "Todo el mundo puede blandir un arma, pero debes ser competente con ella para poder sumar el bonificador por competencia a cualquier tirada de ataque que hagas con ella. Los rasgos de un personaje pueden proporcionar competencias con armas. Un monstruo es competente con cualquier arma que aparezca en su perfil.",
+    "pagina": 97,
+    "secao": "Armas"
+   },
+   {
+    "nome": "Propiedades",
+    "texto": "Aquí se definen las propiedades que aparecen en la columna “Propiedades” de la tabla “Armas”.",
+    "pagina": 97,
+    "secao": "Armas"
+   },
+   {
+    "nome": "A dos manos",
+    "texto": "Estas armas requieren el uso de las dos manos.",
+    "pagina": 97,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Alcance",
+    "texto": "El alcance de un arma a distancia aparece entre paréntesis después de las propiedades “arrojadiza” o “munición”. El alcance muestra dos números: el primero es el alcance normal y el segundo es el alcance largo, ambos indicados en metros. Cuando ataques a un objetivo que esté más allá del alcance normal, tendrás desventaja en la tirada de ataque, y no podrás atacar a un objetivo que esté más allá del alcance largo.",
+    "pagina": 97,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Arrojadiza",
+    "texto": "Si un arma tiene esta propiedad, puedes lanzarla para realizar un ataque a distancia y puedes desenvainar esa arma como parte del ataque. Si se trata de un arma cuerpo a cuerpo, las tiradas de ataque y de daño usan el mismo modificador por característica que usas para hacer ataques cuerpo a cuerpo con esa arma.",
+    "pagina": 97,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Gran alcance",
+    "texto": "Cuando empleas un arma con esta propiedad, tu alcance aumenta en 1,5 m tanto al atacar como a efectos de determinar tu alcance en los ataques de oportunidad que hagas con ella.",
+    "pagina": 97,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Ligera",
+    "texto": "Cuando lleves a cabo la acción de atacar en tu turno y ataques con un arma ligera, podrás hacer un ataque extra como acción adicional más adelante en el mismo turno. Ese ataque extra debe hacerse con otra arma ligera y no sumarás tu modificador por característica al daño del ataque extra salvo que el modificador sea negativo. Por ejemplo, puedes atacar con una espada corta en una mano y una daga en la otra usando la acción de atacar y una acción adicional, pero no sumarás tu modificador por\n\n<!-- p. 98 -->\n\nFuerza o Destreza a la tirada de daño de la acción adicional salvo que el modificador sea negativo.",
+    "pagina": 97,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Munición",
+    "texto": "Solo puedes realizar un ataque a distancia usando un arma con esta propiedad si tienes munición para ella. El tipo de munición necesaria se especifica junto con el alcance del arma. Cada ataque gasta una unidad de munición. Extraer la munición forma parte del ataque (necesitas una mano libre para cargar un arma de una mano). Tras un combate, puedes dedicar 1 minuto a recuperar la mitad de la munición (redondeada hacia abajo) que hayas usado en él.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Pesada",
+    "texto": "Tendrás desventaja en las tiradas de ataque con un arma pesada si es un arma cuerpo a cuerpo y tu puntuación de Fuerza no llega a 13 o si es un arma a distancia y tu puntuación de Destreza no llega a 13.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Recarga",
+    "texto": "Cuando utilices una acción, una acción adicional o una reacción para atacar con un arma con recarga, solo podrás disparar una unidad de munición, incluso aunque normalmente pudieras hacer más de un ataque.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Sutil",
+    "texto": "Cuando ataques con un arma sutil, podrás elegir realizar las tiradas de ataque y de daño con el modificador por Fuerza o con el modificador por Destreza. Eso sí, deberás usar el mismo modificador para ambas tiradas.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Versátil",
+    "texto": "Estas armas pueden utilizarse con una o dos manos. Tras esta propiedad aparece entre paréntesis un valor de daño. El arma causa ese daño cuando se usa a dos manos para hacer un ataque cuerpo a cuerpo.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades"
+   },
+   {
+    "nome": "Propiedades de maestría",
+    "texto": "Todas las armas tienen una propiedad de maestría que solo pueden utilizar los personajes que tengan un rasgo que les permita usar la propiedad, como Maestría con armas. A continuación se definen estas propiedades.\n\nArmasimprovisadas\n\nSi utilizas un objeto como una pata de una mesa, una sartén o una botella como arma provisional, consulta “Armas improvisadas” en el capítulo “Glosario de reglas”. Consulta esas reglas también si usas un arma de una forma atípica, como utilizar un arma a distancia para hacer un ataque cuerpo a cuerpo.",
+    "pagina": 98,
+    "secao": "Armas"
+   },
+   {
+    "nome": "Debilitar",
+    "texto": "Si aciertas a una criatura con esta arma, tendrá desventaja en su próxima tirada de ataque antes del principio de tu siguiente turno.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Derribar",
+    "texto": "Si aciertas a una criatura con esta arma, puedes obligarla a hacer una tirada de salvación de Constitución (CD 8 más el modificador por característica usado en la tirada de ataque y tu bonificador por competencia). Si la falla, tendrá el estado de derribada.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Empujar",
+    "texto": "Si aciertas a una criatura con esta arma, puedes empujarla hasta 3 m respecto a ti en línea recta si es Grande o más pequeña.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Hender",
+    "texto": "Si aciertas a una criatura con una tirada de ataque cuerpo a cuerpo con esta arma, puedes hacer una tirada de ataque cuerpo a cuerpo con el arma contra una segunda criatura que se encuentre a 1,5 m o menos de la primera y que también esté a tu alcance. Si aciertas, la segunda criatura sufrirá el daño del arma, pero no sumarás tu modificador por característica a ese daño salvo que el modificador sea negativo. Solo puedes hacer este ataque extra una vez por turno.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Mellar",
+    "texto": "Cuando hagas el ataque extra de la propiedad “ligera”, puedes hacerlo como parte de la acción de atacar en vez de como acción adicional. Solo puedes hacer este ataque extra una vez por turno.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Molestar",
+    "texto": "Si aciertas a una criatura con esta arma y le causas daño, tendrás ventaja en tu siguiente tirada de ataque contra esa criatura antes del final de tu siguiente turno.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Ralentizar",
+    "texto": "Si aciertas a una criatura con esta arma y le causas daño, puedes reducir su velocidad en 3 m hasta el principio de tu siguiente turno. Si la criatura sufre más de un ataque con armas que tengan esta propiedad, la reducción de su velocidad no superará los 3 m.",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Rozar",
+    "texto": "Si tu tirada de ataque con esta arma no acierta a una criatura, puedes causarle una cantidad de daño igual al modificador por característica que hayas usado para hacer la tirada de ataque. Este daño es del mismo tipo que inflija el arma y solo se puede incrementar si aumentas el modificador por característica.\n\n<!-- p. 99 -->\n\nNombreDañoPropiedadesMaestríaPesoPrecio\n\n*Armas cuerpo a cuerpo sencillas*\n\nBastón 1d6 contundente Versátil (1d8) Derribar 2 kg 2 pp\n\nDaga 1d4 perforante Arrojadiza (alcance 6/18), ligera, sutil Mellar 0,5 kg 2 po\n\nGarrote 1d4 contundente Ligero Ralentizar 1 kg 1 pp\n\nGarrote grande 1d8 contundente A dos manos Empujar 5 kg 2 pp\n\nHacha de mano 1d6 cortante Arrojadiza (alcance 6/18), ligera Molestar 1 kg 5 po\n\nHoz 1d4 cortante Ligera Mellar 1 kg 1 po\n\nJabalina 1d6 perforante Arrojadiza (alcance 9/36) Ralentizar 1 kg 5 pp\n\nLanza 1d6 perforante Arrojadiza (alcance 6/18), versátil (1d8) Debilitar 1,5 kg 1 po\n\nMartillo ligero 1d4 contundente Arrojadizo (alcance 6/18), ligero Mellar 1 kg 2 po\n\nMaza 1d6 contundente — Debilitar 2 kg 5 po\n\n*Armas a distancia sencillas*\n\nArco corto 1d6 perforante A dos manos, munición (alcance 24/96; flecha) Molestar 1 kg 25 po\n\nBallesta ligera 1d8 perforante A dos manos, munición (alcance 24/96; virote), recarga\n\nDardo 1d4 perforante Arrojadizo (alcance 6/18), sutil Molestar 125 g 5 pc\n\nHonda 1d4 contundente Munición (alcance 9/36; proyectil) Ralentizar — 1 pp\n\n*Armas cuerpo a cuerpo marciales*\n\nAlabarda 1d10 cortante A dos manos, gran alcance, pesada Hender 3 kg 20 po\n\nCimitarra 1d6 cortante Ligera, sutil Mellar 1,5 kg 25 po\n\nEspada corta 1d6 perforante Ligera, sutil Molestar 1 kg 10 po\n\nEspada larga 1d8 cortante Versátil (1d10) Debilitar 1,5 kg 15 po\n\nEspadón 2d6 cortante A dos manos, pesado Rozar 3 kg 50 po\n\nEstoque 1d8 perforante Sutil Molestar 1 kg 25 po\n\nGuja 1d10 cortante A dos manos, gran alcance, pesada Rozar 3 kg 20 po\n\nHacha a dos manos 1d12 cortante A dos manos, pesada Hender 3,5 kg 30 po\n\nHacha de guerra 1d8 cortante Versátil (1d10) Derribar 2 kg 10 po\n\nLanza de caballería 1d10 perforante A dos manos (salvo montado), gran alcance, pesada Derribar 3 kg 10 po\n\nLátigo 1d4 cortante Gran alcance, sutil Ralentizar 1,5 kg 2 po\n\nLucero del alba 1d8 perforante — Debilitar 2 kg 15 po\n\nMangual 1d8 contundente — Debilitar 1 kg 10 po\n\nMartillo de guerra 1d8 contundente Versátil (1d10) Empujar 2,5 kg 15 po\n\nMaza a dos manos 2d6 contundente A dos manos, pesada Derribar 5 kg 10 po\n\nPica 1d10 perforante A dos manos, gran alcance, pesada Empujar 9 kg 5 po\n\nPico de guerra 1d8 perforante Versátil (1d10) Debilitar 1 kg 5 po\n\nTridente 1d8 perforante Arrojadizo (alcance 6/18), versátil (1d10) Derribar 2 kg 5 po\n\n*Armas a distancia marciales*\n\nArco largo 1d8 perforante A dos manos, munición (alcance 45/180; flecha), pesado\n\nBallesta de mano 1d6 perforante Ligera, munición (alcance 9/36; virote), recarga Molestar 1,5 kg 75 po\n\nBallesta pesada 1d10 perforante A dos manos, munición (alcance 30/120; virote), pesada, recarga\n\nCerbatana 1 perforante Munición (alcance 7,5/30; dardo), recarga Molestar 0,5 kg 10 po\n\nMosquete 1d12 perforante A dos manos, munición (alcance 12/36; bala), recarga Ralentizar 5 kg 500 po\n\nPistola 1d10 perforante Munición (alcance 9/27; bala), recarga Molestar 1,5 kg 250 po\n\nRalentizar 2,5 kg 25 po\n\nRalentizar 1 kg 50 po\n\nEmpujar 9 kg 50 po",
+    "pagina": 98,
+    "secao": "Armas > Propiedades de maestría"
+   },
+   {
+    "nome": "Armaduras",
+    "texto": "ArmaduraClase de armadura (CA)FuerzaSigiloPesoPrecio\n\n*Armaduras ligeras (1 minuto para ponérselas o quitárselas)*\n\nArmadura acolchada 11 + modificador por Des — Desventaja 4 kg 5 po\n\nArmadura de cuero 11 + modificador por Des — — 5 kg 10 po\n\nArmadura de cuero tachonado\n\n12 + modificador por Des — — 6,5 kg 45 po\n\n*Armaduras medias (5 minutos para ponérselas y 1 minuto para quitárselas)*\n\nArmadura de pieles 12 + modificador por Des (máx. 2) — — 6 kg 10 po\n\nCamisa de malla 13 + modificador por Des (máx. 2) — — 10 kg 50 po\n\nCota de escamas 14 + modificador por Des (máx. 2) — Desventaja 22,5 kg 50 po\n\nCoraza 14 + modificador por Des (máx. 2) — — 10 kg 400 po\n\nMedia armadura 15 + modificador por Des (máx. 2) — Desventaja 20 kg 750 po\n\n*Armaduras pesadas (10 minutos para ponérselas y 5 minutos para quitárselas)*\n\nCota guarnecida 14 — Desventaja 20 kg 30 po\n\nCota de malla 16 Fue 13 Desventaja 27,5 kg 75 po\n\nArmadura de bandas 17 Fue 15 Desventaja 30 kg 200 po\n\nArmadura de placas 18 Fue 15 Desventaja 32,5 kg 1500 po\n\n*Escudos (acción de utilizar para ponérselos o quitárselos)*\n\nEscudo +2 — — 3 kg 10 po\n\nCualquiera puede ponerse una armadura o embrazar un escudo, pero solo quienes se hayan entrenado podrán usarlos de forma efectiva, como se explica a continuación. La clase de personaje y otros rasgos determinan el entrenamiento con armaduras del personaje. Los monstruos tienen entrenamiento con cualquier armadura que aparezca en su perfil.",
+    "pagina": 100,
+    "secao": "Armaduras"
+   },
+   {
+    "nome": "Armaduras ligeras, medias o pesadas",
+    "texto": "Si llevas una armadura ligera, media o pesada, pero no te has entrenado con ella, tendrás desventaja en cualquier prueba con d20 que implique la Fuerza o la Destreza y no podrás lanzar conjuros.",
+    "pagina": 100,
+    "secao": "Armaduras > Entrenamiento con armaduras"
+   },
+   {
+    "nome": "Escudos",
+    "texto": "Solo obtienes el bonificador a la clase de armadura si tienes entrenamiento con escudos.",
+    "pagina": 100,
+    "secao": "Armaduras > Entrenamiento con armaduras"
+   },
+   {
+    "nome": "Solo un tipo",
+    "texto": "Una criatura no puede llevar puesta más de una armadura ni embrazar más de un escudo a la vez.",
+    "pagina": 100,
+    "secao": "Armaduras"
+   },
+   {
+    "nome": "Competencia con herramientas",
+    "texto": "Si eres competente con una herramienta, suma tu bonificador por competencia a cualquier prueba de característica que hagas que emplee esa herramienta. Además, si eres competente en una habilidad que se utilice en esa prueba, también tendrás ventaja al hacerla.\n\nTus rasgos podrían otorgarte competencia con una herramienta. Un monstruo es competente con cualquier herramienta que aparezca en su perfil.",
+    "pagina": 101,
+    "secao": "Herramientas"
+   },
+   {
+    "nome": "Herramientas de artesano",
+    "texto": "Las herramientas de artesano se centran en la fabricación de objetos y en el ejercicio de un oficio. Cada una de estas herramientas requiere su propia competencia.",
+    "pagina": 101,
+    "secao": "Herramientas"
+   },
+   {
+    "nome": "Herramientas de albañil (10 po)",
+    "texto": "Característica: Fuerza Peso: 4 kg Utilizar: esculpir un símbolo o un agujero en la piedra\n\n(CD 10) Fabricar: polipasto",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de alfarero (10 po)",
+    "texto": "Característica: Inteligencia Peso: 1,5 kg Utilizar: distinguir lo que ha contenido un objeto de ce\n\nrámica durante las últimas 24 horas (CD 15) Fabricar: jarro, lámpara",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de carpintero (8 po)",
+    "texto": "Característica: Fuerza Peso: 3 kg Utilizar: sellar o forzar una puerta o un recipiente\n\n(CD 20) Fabricar: bastón, garrote, garrote grande, antorcha,\n\nariete portátil, barril, cofre, escalera, vara",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de cartógrafo (15 po)",
+    "texto": "Característica: Sabiduría Peso: 3 kg Utilizar: dibujar un mapa de una zona pequeña (CD 15) Fabricar: mapa",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de curtidor (5 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: añadir un diseño a un objeto de cuero (CD 10) Fabricar: honda, látigo, armadura de cuero, armadura\n\nde cuero tachonado, armadura de pieles, aljaba, bolsa, cantimplora, estuche para mapas o pergaminos, estuche para virotes de ballesta, mochila, pergamino",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de ebanista (1 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: tallar un dibujo en madera (CD 10) Fabricar: bastón, garrote, garrote grande, armas a dis\n\ntancia (salvo honda, mosquete y pistola), canalizador arcano, canalizador druídico, dardos, flechas, pluma, virotes",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de herrero (20 po)",
+    "texto": "Característica: Fuerza Peso: 4 kg Utilizar: forzar una puerta o un recipiente (CD 20) Fabricar: cualquier arma cuerpo a cuerpo (salvo bastón,\n\ngarrote, garrote grande y látigo), armaduras medias (salvo de pieles), armaduras pesadas, abrojos, balas de arma de fuego, bolas de metal, cadena, cubo, garfio de escalada, olla de hierro, palanqueta, proyectiles de honda, puntas de hierro",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de joyero (25 po)",
+    "texto": "Característica: Inteligencia Peso: 1 kg Utilizar: discernir el valor de una gema (CD 15) Fabricar: canalizador arcano, símbolo sagrado",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de manitas (50 po)",
+    "texto": "Característica: Destreza Peso: 5 kg Utilizar: montar un objeto Diminuto compuesto de cha\n\ntarra, que se desarmará tras 1 minuto (CD 20) Fabricar: mosquete, pistola, campana, cerradura, espejo,\n\nesposas, frasco, linterna de ojo de buey, linterna sorda, pala, silbato de supervivencia, trampa para cazar, yesquero",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de soplador de vidrio (30 po)",
+    "texto": "Característica: Inteligencia Peso: 2,5 kg Utilizar: distinguir lo que ha contenido un objeto de\n\nvidrio durante las últimas 24 horas (CD 15) Fabricar: botella de cristal, catalejo, lupa, vial",
+    "pagina": 101,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de tejedor (1 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: remendar un roto en una prenda (CD 10)\n\no coser un diseño Diminuto (CD 10) Fabricar: armadura acolchada, cesta, cordel, cuerda,\n\nmanta, petate, red, ropas de calidad, ropas de viaje, saco, tienda, túnica",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de zapatero (5 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: modificar calzado para dar ventaja a la siguiente\n\nprueba de Destreza (Acrobacias) de quien lo lleve (CD 10) Fabricar: útiles de escalada",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Suministros de alquimista (50 po)",
+    "texto": "Característica: Inteligencia Peso: 4 kg Utilizar: identificar una sustancia (CD 15) o encender\n\nun fuego (CD 15) Fabricar: aceite, ácido, fuego de alquimista, papel, per\n\nfume, saquito de componentes",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Suministros de calígrafo (10 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: escribir texto lleno de florituras que no se\n\npueda falsificar (CD 15) Fabricar: *pergamino de conjuro*, tinta",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Suministros de cervecero (20 po)",
+    "texto": "Característica: Inteligencia Peso: 4,5 kg Utilizar: detectar bebida envenenada (CD 15) o identifi\n\ncar alcohol (CD 10) Fabricar: antitoxina",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Suministros de pintor (10 po)",
+    "texto": "Característica: Sabiduría Peso: 2,5 kg Utilizar: pintar una imagen reconocible de algo que hayas\n\nvisto (CD 10) Fabricar: canalizador druídico, símbolo sagrado",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Útiles de cocinero (1 po)",
+    "texto": "Característica: Sabiduría Peso: 4 kg Utilizar: mejorar el sabor de la comida (CD 10) o detec\n\ntar alimentos podridos o envenenados (CD 15) Fabricar: raciones",
+    "pagina": 102,
+    "secao": "Herramientas > Herramientas de artesano"
+   },
+   {
+    "nome": "Herramientas de ladrón (25 po)",
+    "texto": "Característica: Destreza Peso: 0,5 kg Utilizar: forzar una cerradura (CD 15) o desarmar\n\nuna trampa (CD 15)",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Herramientas de navegante (25 po)",
+    "texto": "Característica: Sabiduría Peso: 1 kg Utilizar: trazar un rumbo (CD 10) o determinar la posi\n\nción contemplando las estrellas (CD 15)",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Instrumento musical (variable)",
+    "texto": "Característica: Carisma Peso: variable Utilizar: tocar una melodía conocida (CD 10) o improvi\n\nsar una canción (CD 15) Variantes: chirimía (2 po, 0,5 kg), cuerno (3 po, 1 kg),\n\ndulcémele (25 po, 5 kg), flauta (2 po, 0,5 kg), flauta de pan (12 po, 1 kg), gaita (30 po, 3 kg), laúd (35 po, 1 kg), lira (30 po, 1 kg), tambor (6 po, 1,5 kg), viola (30 po, 0,5 kg)",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Juego (variable)",
+    "texto": "Característica: Sabiduría Peso: — Utilizar: distinguir si alguien hace trampas (CD 10) o\n\nganar la partida (CD 20) Variantes: ajedrez dragón (1 po), apuesta de los tres\n\ndragones (1 po), dados (1 pp), naipes (5 pp)",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Útiles de envenenador (50 po)",
+    "texto": "Característica: Inteligencia Peso: 1 kg Utilizar: detectar un objeto envenenado (CD 10) Fabricar: veneno básico",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Útiles de herborista (5 po)",
+    "texto": "Característica: Inteligencia Peso: 1,5 kg Utilizar: identificar una planta (CD 10) Fabricar: antitoxina, *poción de curación*, útiles de sanador,\n\nvela",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Útiles para disfrazarse (25 po)",
+    "texto": "Característica: Carisma Peso: 1,5 kg Utilizar: maquillar (CD 10) Fabricar: disfraz",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Útiles para falsificar (15 po)",
+    "texto": "Característica: Destreza Peso: 2,5 kg Utilizar: escribir 10 o menos palabras imitando la letra\n\nde otra persona (CD 15) o duplicar un sello de cera (CD 20)",
+    "pagina": 102,
+    "secao": "Herramientas > Otras herramientas"
+   },
+   {
+    "nome": "Abrojos (1 po)",
+    "texto": "Como acción de utilizar, puedes esparcir los abrojos de tu bolsa para cubrir una zona cuadrada de 1,5 m de lado a 1,5 m o menos de ti. Las criaturas que entren en esta zona por primera vez en un turno deberán superar una tirada de salvación de Destreza con CD 15 o sufrirán 1 de daño perforante y su velocidad se reducirá a 0 hasta el principio de su siguiente turno. Se tarda 10 minutos en recuperar los abrojos.",
+    "pagina": 102,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Equipo de aventureros",
+    "texto": "ObjetoPesoPrecio\n\nAbrojos 1 kg 1 po\n\nAceite 0,5 kg 1 pp\n\nÁcido 0,5 kg 25 po\n\nAgua bendita 0,5 kg 25 po\n\nAljaba 0,5 kg 1 po\n\nAntitoxina — 50 po\n\nAntorcha 0,5 kg 1 pc\n\nAriete portátil 17,5 kg 4 po\n\nBarril 35 kg 2 po\n\nBolas de metal 1 kg 1 po\n\nBolsa 0,5 kg 5 pp\n\nBotella de cristal 1 kg 2 po\n\nCadena 5 kg 5 po\n\nCampana — 1 po\n\nCanalizador arcano Variable Variable\n\nCanalizador druídico Variable Variable\n\nCantimplora 2,5 kg (llena)\n\n2 pp\n\nCatalejo 0,5 kg 1000 po\n\nCerradura 0,5 kg 10 po\n\nCesta 1 kg 4 pp\n\nCofre 12,5 kg 5 po\n\nCordel — 1 pp\n\nCubo 1 kg 5 pc\n\nCuerda 2,5 kg 1 po\n\nDisfraz 2 kg 5 po\n\nEscalera 12,5 kg 1 pp\n\nEspejo 250 g 5 po\n\nEsposas 3 kg 2 po\n\nEstuche para mapas o pergaminos 0,5 kg 1 po\n\nEstuche para virotes de ballesta 0,5 kg 1 po\n\nFrasco 0,5 kg 2 pc\n\nFuego de alquimista 0,5 kg 50 po\n\nGarfio de escalada 2 kg 2 po\n\nJarro 2 kg 2 pc\n\nLámpara 0,5 kg 5 pp\n\nLibro 2,5 kg 25 po\n\nLinterna de ojo de buey 1 kg 10 po\n\nLinterna sorda 1 kg 5 po\n\nLupa — 100 po\n\nManta 1,5 kg 5 pp\n\nMapa — 1 po\n\nObjetoPesoPrecio\n\nMochila 2,5 kg 2 po\n\nMunición Variable Variable\n\nOlla de hierro 5 kg 2 po\n\nPala 2,5 kg 2 po\n\nPalanqueta 2,5 kg 2 po\n\nPapel — 2 pp\n\nPaquete de artista 29,25 kg 40 po\n\nPaquete de diplomático 19,5 kg 39 po\n\nPaquete de erudito 11 kg 40 po\n\nPaquete de explorador 27,5 kg 10 po\n\nPaquete de explorador de mazmorras\n\n27,5 kg 12 po\n\nPaquete de ladrón 21 kg 16 po\n\nPaquete de sacerdote 14,5 kg 33 po\n\nPerfume — 5 po\n\nPergamino — 1 pp\n\n*Pergamino de conjuro* (truco) — 30 po\n\n*Pergamino de conjuro* (nivel 1) — 50 po\n\nPetate 3,5 kg 1 po\n\nPluma — 2 pc\n\n*Poción de curación* 250 g 50 po\n\nPolipasto 2,5 kg 1 po\n\nPuntas de hierro 2,5 kg 1 po\n\nRaciones 1 kg 5 pp\n\nRed 1,5 kg 1 po\n\nRopas de calidad 3 kg 15 po\n\nRopas de viaje 2 kg 2 po\n\nSaco 250 g 1 pc\n\nSaquito de componentes 1 kg 25 po\n\nSilbato de supervivencia — 5 pc\n\nSímbolo sagrado Variable Variable\n\nTienda 10 kg 2 po\n\nTinta — 10 po\n\nTrampa para cazar 12,5 kg 5 po\n\nTúnica 2 kg 1 po\n\nÚtiles de escalada 6 kg 25 po\n\nÚtiles de sanador 1,5 kg 5 po\n\nVara 3,5 kg 5 pc\n\nVela — 1 pc\n\nVeneno básico — 100 po\n\nVial — 1 po\n\nYesquero 0,5 kg 5 pp",
+    "pagina": 103,
+    "secao": "Equipo de aventureros > Abrojos (1 po)"
+   },
+   {
+    "nome": "Aceite (1 pp)",
+    "texto": "Puedes empapar de aceite a una criatura, un objeto o un espacio o utilizarlo como combustible, como se detalla a continuación.\n\n***Empapar a una criatura o un objeto.*** Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de aceite. Haz objetivo a una criatura u objeto a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o quedará cubierto de aceite. Si el objetivo sufre daño de fuego antes de que el aceite se seque (tras 1 minuto), recibirá 5 de daño de fuego adicional debido a que el aceite arderá.\n\n***Empapar un espacio.*** Puedes llevar a cabo la acción de utilizar para verter un frasco de aceite sobre un suelo plano para cubrir una zona cuadrada de 1,5 m de lado a 1,5 m o menos de ti. Si se prende, el aceite arderá durante 2 asaltos desde que se prendió (o 12 segundos) hasta el final de ese turno y hará 5 de daño de fuego a cualquier criatura que entre en la zona o termine su turno en ella. Una criatura solo puede sufrir este daño una vez por turno.\n\n***Combustible.*** El aceite sirve de combustible para lámparas y linternas. Un frasco de aceite prendido arde durante 6 horas en una lámpara o linterna. Esa duración no tiene que ser consecutiva; puedes apagar el aceite ardiendo (como acción de utilizar) y volver a encenderlo hasta que haya ardido durante un total de 6 horas.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Ácido (25 po)",
+    "texto": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un vial de ácido. Haz objetivo a una criatura u objeto que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 2d6 de daño de ácido.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Agua bendita (25 po)",
+    "texto": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de agua bendita. Haz objetivo a una criatura que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 2d8 de daño radiante si es un infernal o un muerto viviente.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Antitoxina (50 po)",
+    "texto": "Como acción adicional, puedes beber un vial de antitoxina para obtener ventaja en las tiradas de salva",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Antorcha (1 pc)",
+    "texto": "Una antorcha arde durante 1 hora y emite luz brillante en un radio de 6 m y luz tenue 6 m más allá. Cuando llevas a cabo la acción de atacar, puedes hacerlo con la antorcha como si fuera un arma cuerpo a cuerpo sencilla. Si acierta, el objetivo sufre 1 de daño de fuego.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Ariete portátil (4 po)",
+    "texto": "Puedes usar un ariete portátil para derribar puertas. Cuando lo hagas, obtendrás un bonificador de +4 a la prueba de Fuerza. Si otro personaje te ayuda a usar el ariete, tendrás ventaja en esta prueba.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Barril (2 po)",
+    "texto": "En un barril caben 160 l de líquido o un volumen de 120 l de mercancías secas.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Bolas de metal (1 po)",
+    "texto": "Como acción de utilizar, puedes verter las bolas de metal de su bolsa. Se esparcirán para cubrir una zona cuadrada y plana de 3 m de lado a 3 m o menos de ti. Las criaturas que entren en esta zona por primera vez en un turno deberán superar una tirada de salvación de Destreza con CD 10 o tendrán el estado de derribadas. Se tarda 10 minutos en recuperar las bolas de metal.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Bolsa (5 pp)",
+    "texto": "Una bolsa soporta hasta 3 kg en un volumen de 6 l.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Botella de cristal (2 po)",
+    "texto": "En una botella de cristal caben hasta 0,75 l de líquido.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cadena (5 po)",
+    "texto": "Como acción de utilizar, puedes atar con una cadena a una criatura no voluntaria a 1,5 m o menos de ti que tenga el estado de agarrada, apresada o incapacitada si superas una prueba de Fuerza (Atletismo) con CD 13. Si la criatura tiene las piernas atadas, tendrá el estado de apresada hasta que se libere. Para liberarse de la cadena, deberá superar una prueba de Destreza (Acrobacias) con CD 18 como acción. Romper la cadena requiere superar una prueba de Fuerza (Atletismo) con CD 20 como acción.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Campana (1 po)",
+    "texto": "Al tañer una campana como acción de utilizar, producirá un sonido audible a 18 m de distancia.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Canalizador arcano (variable)",
+    "texto": "Un canalizador arcano puede ser uno de los objetos de la tabla “Canalizadores arcanos” y está ornamentado o tallado para canalizar la magia arcana. Los\n\n<!-- p. 105 -->\n\nbrujos, hechiceros o magos pueden utilizar estos objetos como canalizadores mágicos.",
+    "pagina": 104,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Canalizadores arcanos",
+    "texto": "CanalizadorPesoPrecio\n\nBastón 2 kg 5 po\n\nCristal 0,5 kg 10 po\n\nOrbe 1,5 kg 20 po\n\nVara 1 kg 10 po\n\nVarita 0,5 kg 10 po",
+    "pagina": 105,
+    "secao": "Equipo de aventureros > Canalizador arcano (variable)"
+   },
+   {
+    "nome": "Canalizador druídico (variable)",
+    "texto": "Un canalizador druídico puede ser uno de los objetos de la tabla “Canalizadores druídicos” y está tallado, atado con un lazo o pintado para canalizar la magia primigenia. Los druidas o exploradores pueden utilizar estos objetos como canalizadores mágicos.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Canalizadores druídicos",
+    "texto": "CanalizadorPesoPrecio\n\nBastón de madera (también bastón) 2 kg 5 po\n\nRama de muérdago — 1 po\n\nVarita de tejo 0,5 kg 10 po",
+    "pagina": 105,
+    "secao": "Equipo de aventureros > Canalizador druídico (variable)"
+   },
+   {
+    "nome": "Cantimplora (2 pp)",
+    "texto": "En una cantimplora caben hasta 2 l de líquido. Si no bebes suficiente agua, te arriesgas a sufrir deshidratación (consulta el capítulo “Glosario de reglas”).",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Catalejo (1000 po)",
+    "texto": "Los objetos que se observan a través de un catalejo se ven al doble de su tamaño real.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cerradura (10 po)",
+    "texto": "Una cerradura viene con una llave. Sin la llave, una criatura puede usar herramientas de ladrón para forzar la cerradura si supera una prueba de Destreza (Juego de manos) con CD 15.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cesta (4 pp)",
+    "texto": "Una cesta soporta hasta 20 kg en un volumen de 60 l.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cofre (5 po)",
+    "texto": "En un cofre cabe un volumen de hasta 360 l de contenido.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cordel (1 pp)",
+    "texto": "Un cordel mide 3 m de longitud. Puedes atar un nudo con él como acción de utilizar.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cubo (5 pc)",
+    "texto": "En un cubo cabe un volumen de 15 l de contenido.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Cuerda (1 po)",
+    "texto": "Como acción de utilizar, puedes hacer un nudo con una cuerda si superas una prueba de Destreza (Juego de manos) con CD 10. Para romper la cuerda, se debe superar una prueba de Fuerza (Atletismo) con CD 20.\n\nPuedes atar a una criatura no voluntaria con la cuerda solo si tiene el estado de agarrada, apresada o incapacitada. Si la criatura tiene las piernas atadas, tendrá el estado de apresada hasta que se libere. Para liberarse de la cuerda, deberá superar una prueba de Destreza (Acrobacias) con CD 15 como acción.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Disfraz (5 po)",
+    "texto": "Mientras lleves puesto un disfraz, tienes ventaja en cualquier prueba de característica que hagas para hacerte pasar por la persona o tipo de persona que representa.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Escalera (1 pp)",
+    "texto": "Una escalera mide 3 m de altura. Debes trepar para subir o bajar por ella.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Espejo (5 po)",
+    "texto": "Un espejito de acero portátil resulta útil para arreglarse, pero también para mirar por las esquinas y reflejar la luz a modo de señal.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Esposas (2 po)",
+    "texto": "Como acción de utilizar, puedes esposar a una criatura Pequeña o Mediana no voluntaria que esté a 1,5 m o menos de ti que tenga el estado de agarrada, apresada o incapacitada si superas una prueba de Destreza (Juego de manos) con CD 13. Mientras esté esposada, la criatura tendrá desventaja en las tiradas de ataque y estará apresada si las esposas están sujetas a una cadena o garfio fijados en el sitio. Para liberarse de las esposas, deberá superar una prueba de Destreza (Juego de manos) con CD 20 como acción. Para romperlas, deberá superar una prueba de Fuerza (Atletismo) con CD 25 como acción.\n\nCada juego de esposas viene con una llave. Sin la llave, una criatura puede usar herramientas de ladrón para forzar la cerradura de las esposas si supera una prueba de Destreza (Juego de manos) con CD 15.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Estuche para mapas o pergaminos (1 po)",
+    "texto": "En un estuche para mapas o pergaminos caben hasta 10 hojas de papel o 5 hojas de pergamino.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Estuche para virotes de ballesta (1 po)",
+    "texto": "En un estuche para virotes de ballesta caben hasta 20 virotes.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Frasco (2 pc)",
+    "texto": "En un frasco caben hasta 0,5 l de líquido.",
+    "pagina": 105,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Fuego de alquimista (50 po)",
+    "texto": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar un frasco de fuego de alquimista. Haz objetivo a una criatura u objeto que puedas ver a 6 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o sufrirá 1d4 de daño de fuego y comenzará a arder (consulta el capítulo “Glosario de reglas”).",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Garfio de escalada (2 po)",
+    "texto": "Como acción de utilizar, puedes lanzar un garfio de escalada a una barandilla, cornisa u otro saliente a 15 m o menos de ti, y el garfio se enganchará si superas una prueba de Destreza (Acrobacias) con CD 13. Si el garfio tiene una cuerda atada, podrás escalar.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Lámpara (5 pp)",
+    "texto": "Una lámpara quema aceite como combustible para emitir luz brillante en un radio de 4,5 m y luz tenue 9 m más allá.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Libro (25 po)",
+    "texto": "Un libro contiene ficción o no ficción. Si consultas un libro veraz de no ficción para saber algo sobre su materia, ganarás un bonificador de +5 a las pruebas de Inteligencia (Conocimiento arcano, Historia, Naturaleza o Religión) que hagas sobre esa materia.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Linterna de ojo de buey (10 po)",
+    "texto": "Una linterna de ojo de buey quema aceite como combustible para emitir luz brillante en un cono de 18 m y luz tenue 18 m más allá.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Linterna sorda (5 po)",
+    "texto": "Una linterna sorda quema aceite como combustible para emitir luz brillante en un radio de 9 m y luz tenue 9 m más allá. Como acción adicional, puedes cubrir la abertura con la tapa y hacer que solo emita luz tenue en un radio de 1,5 m, o abrirla de nuevo.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Lupa (100 po)",
+    "texto": "Una lupa te da ventaja en las pruebas de característica que hagas para tasar o inspeccionar un objeto muy detallado. Para encender un fuego con una lupa, se necesita una luz tan brillante como la del sol para enfocar, yesca para prender y unos 5 minutos para que se encienda el fuego.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Manta (5 pp)",
+    "texto": "Mientras te envuelvas en una manta, tendrás ventaja en las tiradas de salvación contra el frío extremo (consulta el capítulo “Herramientas del juego”).",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Mapa (1 po)",
+    "texto": "Si consultas un mapa preciso, recibes un bonificador de +5 a las pruebas de Sabiduría (Supervivencia) que hagas para orientarte en el lugar representado en él.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Mochila (2 po)",
+    "texto": "Una mochila soporta hasta 15 kg en un volumen de 30 l. También puede servir de alforja.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Munición (variable)",
+    "texto": "Las armas que tienen la propiedad de munición requieren munición. La descripción del arma especifica el tipo de munición que utiliza. La tabla “Munición” indica los diferentes tipos y la cantidad que obtienes cuando los compras. También incluye el objeto que se usa normalmente para almacenar cada tipo, que debe comprarse por separado.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Munición",
+    "texto": "TipoCantidadRecipientePesoPrecio\n\nBalas de arma de fuego\n\n10 Bolsa 1 kg 3 po\n\nDardos 50 Bolsa 0,5 kg 1 po\n\nFlechas 20 Aljaba 0,5 kg 1 po\n\nProyectiles de honda\n\n20 Bolsa 0,75 kg 4 pc\n\nVirotes 20 Estuche 0,75 kg 1 po",
+    "pagina": 106,
+    "secao": "Equipo de aventureros > Munición (variable)"
+   },
+   {
+    "nome": "Pala (2 po)",
+    "texto": "Con 1 hora de trabajo, puedes usar una pala para cavar un agujero cúbico de 1,5 m de lado en la tierra o en un material similar.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Palanqueta (2 po)",
+    "texto": "Una palanqueta te da ventaja en las pruebas de Fuerza en las que se pueda hacer palanca.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Papel (2 pp)",
+    "texto": "En una hoja de papel caben unas 250 palabras escritas a mano.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de artista (40 po)",
+    "texto": "Un paquete de artista contiene los siguientes objetos: campana, cantimplora, 3 disfraces, espejo, 8 frascos de aceite, linterna de ojo de buey, mochila, petate, raciones para 9 días y yesquero.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de diplomático (39 po)",
+    "texto": "Un paquete de diplomático contiene los siguientes objetos: cofre, 2 estuches para mapas o pergaminos, 4 frascos de aceite, 5 hojas de papel, 5 hojas de pergamino, lámpara, perfume, 5 plumas, ropas de calidad, tinta y yesquero.",
+    "pagina": 106,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de erudito (40 po)",
+    "texto": "Un paquete de erudito contiene los siguientes objetos: 10 frascos de aceite, 10 hojas de pergamino, lámpara, libro, mochila, pluma, tinta y yesquero.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de explorador (10 po)",
+    "texto": "Un paquete de explorador contiene los siguientes objetos: 10 antorchas, cantimplora, cuerda, 2 frascos de aceite, mochila, petate, raciones para 10 días y yesquero.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de explorador de mazmorras (12 po)",
+    "texto": "Un paquete de explorador de mazmorras contiene los siguientes objetos: abrojos, 10 antorchas, cantimplora, cuerda, 2 frascos de aceite, mochila, palanqueta, raciones para 10 días y yesquero.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de ladrón (16 po)",
+    "texto": "Un paquete de ladrón contiene los siguientes objetos: bolas de metal, campana, cantimplora, cuerda, 7 frascos de aceite, linterna sorda, mochila, palanqueta, raciones para 5 días, 10 velas y yesquero.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Paquete de sacerdote (33 po)",
+    "texto": "Un paquete de sacerdote contiene los siguientes objetos: agua bendita, lámpara, manta, mochila, raciones para 7 días, túnica y yesquero.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Perfume (5 po)",
+    "texto": "El perfume viene en un vial de 120 ml. Después de ponerte el perfume, durante 1 hora tendrás ventaja en las pruebas de Carisma (Persuasión) que hagas para influir en un humanoide indiferente situado a 1,5 m o menos de ti.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Pergamino (1 pp)",
+    "texto": "En una hoja de pergamino caben unas 250 palabras escritas a mano.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Pergamino de conjuro (truco, 30 po; nivel 1, 50 po)",
+    "texto": "Un *pergamino de conjuro* (truco) o un *pergamino deconjuro* (nivel 1) es un objeto mágico que contiene las palabras de un truco o de un conjuro de nivel 1, respectivamente, según lo determine el creador del pergamino. Si el conjuro está en la lista de conjuros de tu clase, puedes leer el pergamino y lanzar el conjuro con su tiempo de lanzamiento normal y sin necesidad de componentes materiales.\n\nSi el conjuro requiere una tirada de salvación o una tirada de ataque, la CD de salvación de conjuros será 13 y el bonificador de ataque será de +5. El pergamino se desintegra cuando se completa el lanzamiento.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Petate (1 po)",
+    "texto": "En un petate puede dormir una criatura Pequeña o Mediana. Mientras estés en un petate, superarás automáticamente las tiradas de salvación contra",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Pluma (2 pc)",
+    "texto": "Una pluma sirve para escribir o dibujar con tinta.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Poción de curación (50 po)",
+    "texto": "Esta poción es un objeto mágico. Como acción adicional, puedes beberla o administrarla a otra criatura que se encuentre a 1,5 m o menos de ti. La criatura que beba el fluido mágico de color rojo de este vial recuperará 2d4 + 2 puntos de golpe.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Polipasto (1 po)",
+    "texto": "Un polipasto te permite levantar hasta cuatro veces el peso que normalmente puedes levantar.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Puntas de hierro (1 po)",
+    "texto": "Las puntas de hierro vienen en lotes de diez. Como acción de utilizar, puedes usar un objeto romo, como un martillo ligero, para clavar una punta en una superficie de madera, tierra u otra materia similar. Puedes hacerlo para atrancar una puerta o para después atar una cuerda o cadena a la punta.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Raciones (5 pp)",
+    "texto": "Las raciones se componen de alimentos propicios para viajar, como cecina, fruta deshidratada, galletas y frutos secos. Consulta “Desnutrición” en el capítulo “Glosario de reglas” para saber los riesgos que implica no comer.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Red (1 po)",
+    "texto": "Cuando lleves a cabo la acción de atacar, puedes sustituir uno de tus ataques por lanzar una red. Haz objetivo a una criatura que puedas ver a 4,5 m o menos de ti. El objetivo deberá superar una tirada de salvación de Destreza (CD 8 más tu modificador por Destreza y tu bonificador por competencia) o tendrá el estado de apresado hasta que se libere. El objetivo la superará automáticamente si es Enorme o más grande.\n\nPara liberarse, el objetivo o una criatura que esté a 1,5 m o menos de él deberá usar una acción para hacer una prueba de Fuerza (Atletismo) con CD 10; si la supera, la criatura apresada se liberará. Si se destruye la red (CA 10, 5 pg; inmunidad al daño contundente, psíquico y de veneno), también se libera al objetivo y se pone fin al efecto.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Ropas de calidad (15 po)",
+    "texto": "Las ropas de calidad están confeccionadas con telas caras y ornamentadas con detalles elaborados por manos expertas. Algunos eventos y lugares admiten solo a gente que lleve esta indumentaria.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Ropas de viaje (2 po)",
+    "texto": "Las ropas de viaje son prendas resistentes y diseñadas para viajar por diversos entornos.",
+    "pagina": 107,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Saquito de componentes (25 po)",
+    "texto": "Un saquito de componentes es una bolsa hermética y llena de compartimentos que contienen todos los componentes materiales gratuitos para tus conjuros.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Silbato de supervivencia (5 pc)",
+    "texto": "Cuando se sopla como acción de utilizar, un silbato de supervivencia produce un sonido que se puede oír a 180 m de distancia.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Símbolo sagrado (variable)",
+    "texto": "Un símbolo sagrado puede ser uno de los objetos de la tabla “Símbolos sagrados” y está ornamentado o pintado para canalizar la magia divina. Los clérigos o paladines pueden utilizar un símbolo sagrado como canalizador mágico.\n\nLa tabla indica si un símbolo sagrado se debe sostener, llevar puesto o mostrar en tela (como un tabardo o un estandarte) o en un escudo.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Símbolos sagrados",
+    "texto": "SímboloPesoPrecio\n\nAmuleto (puesto o sostenido) 0,5 kg 5 po\n\nEmblema (en tela o en escudo) — 5 po\n\nRelicario (sostenido) 1 kg 5 po",
+    "pagina": 108,
+    "secao": "Equipo de aventureros > Símbolo sagrado (variable)"
+   },
+   {
+    "nome": "Tienda (2 po)",
+    "texto": "En una tienda pueden dormir hasta dos criaturas Pequeñas o Medianas.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Tinta (10 po)",
+    "texto": "La tinta viene en un frasco de 30 ml que basta para escribir unas 500 páginas.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Trampa para cazar (5 po)",
+    "texto": "Como acción de utilizar, puedes poner una trampa para cazar, que consiste en una anilla dentada de acero que se cierra cuando una criatura pisa una placa de presión situada en su centro. La trampa se fija mediante una pesada cadena a cualquier objeto inmóvil, como un árbol o una estaca clavada en el suelo. Si una criatura pisa la placa, deberá superar una tirada de salvación de Destreza con CD 13 o sufrirá 1d4 de daño perforante y su velocidad se reducirá a 0 hasta el principio de su siguiente turno. A partir de ese momento y hasta que la criatura se libere de la trampa, su movimiento se verá limitado por la longitud de la cadena (normalmente 90 cm). Una criatura puede emplear su acción para hacer una prueba de Fuerza (Atletismo) con CD 13 para liberarse a sí misma o a otra criatura que esté a su alcance si la supera. Cada prueba fallida causa 1 de daño perforante a la criatura atrapada.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Túnica (1 po)",
+    "texto": "Una túnica tiene un significado vocacional y ceremonial. Algunos eventos y lugares admiten solo a gente que vista una túnica con determinados colores o símbolos.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Útiles de escalada (25 po)",
+    "texto": "Los útiles de escalada incluyen arnés, guantes, pitones y puntas para las botas. Como acción de utilizar, puedes emplear los útiles de escalada para anclarte; cuando lo hagas, no podrás caer más de 7,5 m desde el punto de anclaje ni podrás alejarte más de 7,5 m de ahí si no quitas la sujeción como acción adicional.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Útiles de sanador (5 po)",
+    "texto": "Los útiles de sanador tienen diez usos. Como acción de utilizar, puedes gastar uno de ellos para estabilizar a una criatura inconsciente que tenga 0 puntos de golpe sin necesidad de hacer una prueba de Sabiduría (Medicina).",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Vara (5 pc)",
+    "texto": "Una vara mide 3 m de longitud. Puedes usarla para tocar algo que esté a hasta 3 m de distancia. Si tienes que hacer una prueba de Fuerza (Atletismo) como parte de un salto de altura o longitud, puedes impulsarte con la vara, lo que te dará ventaja en la prueba.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Vela (1 pc)",
+    "texto": "Durante 1 hora, una vela encendida emite luz brillante en un radio de 1,5 m y luz tenue 1,5 m más allá.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Veneno básico (100 po)",
+    "texto": "Como acción adicional, puedes usar un vial de veneno básico para impregnar un arma o hasta tres unidades de munición. Las criaturas que sufran daño cortante o perforante por el arma o munición envenenadas recibirán 1d4 de daño de veneno adicional. Una vez aplicado, el veneno mantiene su efectividad durante 1 minuto o hasta que inflija su daño, lo que ocurra primero.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Yesquero (5 pp)",
+    "texto": "Un yesquero es un pequeño recipiente que contiene un pedernal, un chispero y yescas (normalmente, tela seca untada en aceite) y se utiliza para encender un fuego. Se necesita una acción adicional para prender con él una antorcha, lámpara, linterna o vela (o cualquier otra cosa con combustible expuesto). Encender cualquier otro tipo de fuego lleva 1 minuto.",
+    "pagina": 108,
+    "secao": "Equipo de aventureros"
+   },
+   {
+    "nome": "Monturas y cargamento",
+    "texto": "Un animal enganchado a una carreta, carro, carro de guerra, carruaje o trineo puede tirar de hasta cinco veces su capacidad de carga base, incluido el peso del vehículo. Si varios animales tiran del mismo vehículo, suma sus capacidades de carga.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos"
+   },
+   {
+    "nome": "Barda",
+    "texto": "La barda es una armadura diseñada para una montura. Cualquier tipo de armadura de la tabla “Armaduras” del capítulo “Equipo” puede comprarse en forma de barda. El precio es el cuádruple del normal y pesa el doble.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos"
+   },
+   {
+    "nome": "Sillas",
+    "texto": "Una silla viene con un bocado, bridas, riendas y cualquier otro elemento que se necesite para usarla. Una silla militar proporciona ventaja en cualquier prueba de característica que hagas para permanecer montado. Se necesita una silla exótica para montar en una montura acuática o voladora.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos"
+   },
+   {
+    "nome": "Monturas y otros animales",
+    "texto": "AnimalCapacidad de cargaPrecio\n\nCaballo de guerra 270 kg 400 po\n\nCaballo de monta 240 kg 75 po\n\nCaballo de tiro 270 kg 50 po\n\nCamello 225 kg 50 po\n\nElefante 660 kg 200 po\n\nMastín 97,5 kg 25 po\n\nMula 210 kg 8 po\n\nPoni 112,5 kg 30 po",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Sillas"
+   },
+   {
+    "nome": "Arreos, arneses y vehículos tirados por animales",
+    "texto": "AnimalPesoPrecio\n\nAlimento por día 5 kg 5 pc\n\nCarreta 100 kg 15 po\n\nCarro 200 kg 35 po\n\nCarro de guerra 50 kg 250 po\n\nAnimalPesoPrecio\n\nCarruaje 300 kg 100 po\n\nEstabulado por día — 5 pp\n\n*Silla*\n\nDe monta 12,5 kg 10 po\n\nExótica 20 kg 60 po\n\nMilitar 15 kg 20 po\n\nTrineo 150 kg 20 po\n\nLa tabla “Vehículos acuáticos y aéreos” proporciona el perfil de distintos tipos de vehículos grandes. Se aplican las siguientes notas.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Sillas"
+   },
+   {
+    "nome": "Velocidad",
+    "texto": "Una embarcación que navega contra un viento fuerte se desplaza a mitad de su velocidad. Con calma chicha (sin viento), ninguna embarcación podrá desplazarse con las velas, sino que deberá recurrir a los remos. Los botes de remos y las barcazas se utilizan en lagos y ríos. Si se desplazan siguiendo la corriente, suma la velocidad de esta (normalmente 4,5 km/h) a la del vehículo. Sin embargo, estos vehículos no pueden remar a contracorriente si esta es significativa, aunque podrían ser arrastrados río arriba por animales de tiro desde la orilla. Se puede cargar con un bote de remos, que pesa 50 kg.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Vehículos grandes"
+   },
+   {
+    "nome": "Tripulación",
+    "texto": "Los vehículos más grandes que una barcaza o un bote de remos necesitan una tripulación de asalariados cualificados (consulta la sección “Asalariados” más adelante en el capítulo “Equipo”) para manejarlos. La cantidad mínima de asalariados cualificados necesarios para tripular un vehículo depende del tipo de vehículo, como se muestra en la tabla.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Vehículos grandes"
+   },
+   {
+    "nome": "Pasajeros",
+    "texto": "La tabla indica la cantidad de pasajeros Pequeños y Medianos que el vehículo puede alojar en hamacas. Un vehículo equipado con camarotes privados puede transportar una quinta parte de ese número de pasajeros. Un pasajero suele pagar 5 pp al día por una hamaca, pero los precios pueden variar de un vehículo a otro. Un camarote privado pequeño suele costar 2 po al día.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Vehículos grandes"
+   },
+   {
+    "nome": "Umbral de daño",
+    "texto": "Si un vehículo tiene un umbral de daño (consulta el capítulo “Glosario de reglas”), aparecerá en la tabla.",
+    "pagina": 109,
+    "secao": "Monturas y vehículos > Vehículos grandes"
+   },
+   {
+    "nome": "Vehículos acuáticos y aéreos",
+    "texto": "VehículoVelocidadTripulaciónPasajeros\n\nAeronave 12 km/h 10 20 1 13 300 — 40 000 po\n\nBarcaza 1,5 km/h 1 6 1/2 15 100 10 3000 po\n\nBote de remos 2,4 km/h 1 3 — 11 50 — 50 po\n\nDrakkar 4,5 km/h 40 150 10 15 300 15 10 000 po\n\nGalera 6 km/h 80 — 150 15 500 20 30 000 po\n\nNavío de guerra 4 km/h 60 60 200 15 500 20 25 000 po\n\nVelero 3 km/h 20 20 100 15 300 15 10 000 po",
+    "pagina": 110,
+    "secao": "Monturas y vehículos > Vehículos grandes > Umbral de daño"
+   },
+   {
+    "nome": "Reparación de vehículos",
+    "texto": "Se pueden hacer reparaciones a un vehículo dañado mientras esté atracado. Reparar 1 punto de golpe de daño requiere dedicar 1 día e invertir 20 po por los materiales y la mano de obra. Si las reparaciones se llevan a cabo en un lugar donde haya suficientes suministros y personal cualificado, como el astillero de una ciudad, el tiempo y precio de las reparaciones se reducen a la mitad.",
+    "pagina": 110,
+    "secao": "Monturas y vehículos > Vehículos grandes"
+   },
+   {
+    "nome": "Deplorable (gratis)",
+    "texto": "Vives de la caridad y de las oportunidades. Por lo general, te expones a peligros naturales como consecuencia de dormir en el exterior.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Miserable (1 pp al día)",
+    "texto": "Gastas lo mínimo para cubrir tus necesidades. Podrías exponerte a condiciones insalubres y a delincuentes oportunistas.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Pobre (2 pp al día)",
+    "texto": "Gastas con mesura para cubrir tus necesidades.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Modesto (1 po al día)",
+    "texto": "Tienes un nivel medio de vida.\n\nCargamento\n\n(toneladas)CAPGUmbral de dañoPrecio\n\nInviertes modestamente en tus necesidades y disfrutas de ciertos lujos.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Lujoso (4 po al día) Cómodo (2 po al día)",
+    "texto": "Acostumbras a disfrutar de los placeres de la vida y podrías tener sirvientes.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Aristocrático (10 po al día)",
+    "texto": "Pagas por lo mejor de lo mejor y podrías tener empleados para asistirte con tu estilo de vida. Otros se percatan de tu riqueza y podrían alentarte a compartirla, ya sea de forma legal o no.",
+    "pagina": 110,
+    "secao": "Gastos relativos al nivel de vida"
+   },
+   {
+    "nome": "Comida, bebida y alojamiento",
+    "texto": "ElementoPrecio\n\nElementoPrecio\n\nCerveza (jarra) 4 pc\n\nPobre 1 pp\n\nModesta 5 pp\n\n*Comida*\n\nMiserable 1 pc\n\nCómoda 8 pp\n\nPobre 2 pc\n\nLujosa 2 po\n\nModesta 1 pp\n\nAristocrática 4 po\n\nCopiosa 2 pp\n\nPan (hogaza) 2 pc\n\nLujosa 3 po\n\nQueso (cuña) 1 pp\n\nAristocrática 6 pp\n\n*Vino (botella)*\n\nComún 2 pp\n\n*Estancia en posada por día*\n\nMiserable 7 pc\n\nDe calidad 10 po",
+    "pagina": 110,
+    "secao": "Comida, bebida y alojamiento"
+   },
+   {
+    "nome": "Asalariados",
+    "texto": "ServicioRemuneración\n\nAsalariado cualificado 2 po al día\n\nAsalariado no cualificado 2 pp al día\n\nMensajero 1 o 2 pc por kilómetro",
+    "pagina": 111,
+    "secao": "Asalariados"
+   },
+   {
+    "nome": "Servicios de lanzamiento de conjuros",
+    "texto": "Nivel del\n\nconjuroDisponibilidadRemuneración\n\nTruco Aldea, pueblo o ciudad 30 po\n\n1 Aldea, pueblo o ciudad 50 po\n\n2 Aldea, pueblo o ciudad 200 po\n\n3 Solo pueblo o ciudad 300 po\n\n4–5 Solo pueblo o ciudad 2000 po\n\n6–8 Solo ciudad 20 000 po\n\n9 Solo ciudad 100 000 po",
+    "pagina": 111,
+    "secao": "Lanzamiento de conjuros"
+   },
+   {
+    "nome": "Identificar un objeto mágico",
+    "texto": "Algunos objetos mágicos no se pueden distinguir de sus homólogos no mágicos, mientras que otros saltan a la vista. Con solo manipular un objeto mágico, percibirás que tiene algo extraordinario,\n\nEl conjuro *identificar* es el modo más rápido de revelar las propiedades de un objeto. De manera alternativa, puedes concentrarte en un objeto mágico durante un descanso corto mientras estás en contacto físico con él. Al final del descanso, conocerás sus propiedades y cómo usarlas (pero no si pesa sobre él alguna maldición).\n\nA veces, los objetos mágicos te dan pistas sobre sus propiedades. Por ejemplo, la palabra de activación de un anillo podría estar grabada en su interior o un diseño con plumas podría insinuar que se trata de un *anillo de caída de pluma*.\n\nTambién se pueden descubrir las propiedades de un objeto si te lo pones o si experimentas con él. En el caso de las pociones, basta con probar un poco para saber lo que hacen. Otros objetos podrían requerir una mayor experimentación. Por ejemplo, si tu personaje se pone un *anillo de natación*, tu GM podría decir: “Tus movimientos parecen extrañamente fluidos”. Eso podría darte la idea de sumergirte en un río para ver lo que ocurre. Entonces, tu GM desvelaría que nadas inesperadamente bien.",
+    "pagina": 111,
+    "secao": "Objetos mágicos"
+   },
+   {
+    "nome": "Sintonización",
+    "texto": "Algunos objetos mágicos requieren que una criatura forme un vínculo llamado sintonización antes de usar sus propiedades mágicas. Si no te sintonizas con un objeto que requiera sintonización, solo obtendrás sus beneficios no mágicos, salvo que la descripción del objeto indique algo diferente. Por ejemplo, un escudo mágico que requiera sintonización te proporcionará los beneficios de un escudo normal si no te sintonizas con él, pero no te otorgará ninguna de sus propiedades mágicas.",
+    "pagina": 111,
+    "secao": "Objetos mágicos"
+   },
+   {
+    "nome": "Sintonización durante un descanso corto",
+    "texto": "Para sintonizarte con un objeto mágico, tendrás que pasar un descanso corto concentrándote solo en ese objeto mientras estás en contacto físico con él (no puede ser el mismo descanso corto que uses para conocer las propiedades del objeto). Esta concentración puede ser en forma de práctica con un arma (para un arma), meditación (para una varita) u otro tipo de actividad adecuada a la naturaleza del objeto. Si se interrumpe el descanso corto, el intento de sintonización fallará. De lo contrario, al final del descanso corto, te sintonizarás con el objeto mágico y podrás acceder a todas sus propiedades mágicas.",
+    "pagina": 111,
+    "secao": "Objetos mágicos > Sintonización"
+   },
+   {
+    "nome": "No más de tres objetos",
+    "texto": "No puedes sintonizarte con más de tres objetos mágicos a la vez. Cualquier intento de sintonización con un cuarto objeto resultará infructuoso: antes, deberás poner fin a la sintonización con uno de los otros objetos. Además, no podrás sintonizarte con\n\n<!-- p. 112 -->\n\nmás de una copia del mismo objeto. Por ejemplo, no podrás sintonizarte con más de un *anillo de protección* a la vez.",
+    "pagina": 111,
+    "secao": "Objetos mágicos > Sintonización"
+   },
+   {
+    "nome": "Terminar la sintonización",
+    "texto": "Tu sintonización con un objeto termina si dejas de cumplir con los requisitos para ella, si el objeto pasa 24 horas a más de 30 m de distancia de ti, si mueres o si otra criatura se sintoniza con el objeto. También puedes poner fin voluntariamente a la sintonización si dedicas otro descanso corto a concentrarte en el objeto, salvo que este esté maldito.",
+    "pagina": 112,
+    "secao": "Objetos mágicos > Sintonización"
+   },
+   {
+    "nome": "Vestir y empuñar objetos",
+    "texto": "Utilizar las propiedades de un objeto mágico puede implicar vestirlo o empuñarlo. Un objeto mágico diseñado para vestirlo deberá llevarse puesto de la forma adecuada: las botas se ponen en los pies; los guantes, en las manos; los sombreros y cascos, en la cabeza, y los anillos, en los dedos. Las armaduras mágicas deben ponerse en el cuerpo, los escudos hay que embrazarlos y las capas deben abrocharse por encima de los hombros. Las armas deben empuñarse.\n\nNormalmente, un objeto mágico diseñado para vestirse le valdrá a cualquier criatura independientemente de su tamaño o complexión. Las prendas mágicas se crean para que resulten fáciles de ajustar o incluso se ajustan mágicamente por sí solas a su portador.",
+    "pagina": 112,
+    "secao": "Objetos mágicos"
+   },
+   {
+    "nome": "Varios objetos del mismo tipo",
+    "texto": "En el caso de determinados objetos mágicos, no puedes llevar más de uno del mismo tipo. Normalmente, no puedes llevar más de un par de zapatos, un par de guantes o guanteletes, un par de brazales, una armadura, un objeto que cubra la cabeza o una capa. Tu GM podría hacer excepciones.",
+    "pagina": 112,
+    "secao": "Objetos mágicos > Vestir y empuñar objetos"
+   },
+   {
+    "nome": "Objetos emparejados",
+    "texto": "Los objetos que vienen en pares, como las botas, los brazales, guanteletes y guantes, solo proporcionan sus beneficios si se visten los dos miembros del mismo par. Por ejemplo, un personaje que lleve una *bota de zancada y brincos* en un pie y una *bota élfica* en el otro no obtendrá ningún beneficio de ninguna de ellas.",
+    "pagina": 112,
+    "secao": "Objetos mágicos > Vestir y empuñar objetos"
+   },
+   {
+    "nome": "Herramientas",
+    "texto": "Debes utilizar la herramienta necesaria para crear un objeto y ser competente con esa herramienta. Además, cualquiera que te ayude debe ser competente con ella también.",
+    "pagina": 112,
+    "secao": "Fabricar objetos no mágicos"
+   },
+   {
+    "nome": "Materias primas",
+    "texto": "Para crear un objeto se necesitan materias primas que valgan la mitad de su precio de compra (redondeando hacia abajo). Por ejemplo, necesitas 750 po de materias primas para hacer una armadura de placas, que se vende por 1500 po. Tu GM determinará si las materias primas adecuadas están disponibles.",
+    "pagina": 112,
+    "secao": "Fabricar objetos no mágicos"
+   },
+   {
+    "nome": "Tiempo",
+    "texto": "Para determinar cuántos días se necesitan para crear un objeto (dedicando 8 horas al día), divide su precio de compra en piezas de oro entre 10 (redondeando las fracciones hacia arriba como un día entero). Por ejemplo, necesitas 5 días para crear una ballesta pesada, que se vende por 50 po.\n\nSi se tardan varios días en crear un objeto, no tienen por qué ser consecutivos.\n\nLos personajes pueden aunar esfuerzos para reducir el tiempo de fabricación. Divide el tiempo necesario para crear un objeto entre el número de personajes que trabajan en él. Normalmente, solo puede ayudarte otro personaje, pero tu GM podría permitir más ayudantes.",
+    "pagina": 112,
+    "secao": "Fabricar objetos no mágicos"
+   },
+   {
+    "nome": "Tiempo y coste",
+    "texto": "Preparar un pergamino requiere cierto tiempo y dinero en función del nivel del conjuro, como se muestra en la tabla “Costes de pergaminos de conjuro”. Por cada día de inscripción, debes trabajar 8 horas.\n\n<!-- p. 113 -->\n\nSi un pergamino requiere varios días de trabajo, no tienen por qué ser consecutivos.",
+    "pagina": 112,
+    "secao": "Elaborar pergaminos de conjuro"
+   },
+   {
+    "nome": "Requisitos para inscribir",
+    "texto": "Para elaborar un pergamino, debes ser competente en la habilidad Conocimiento arcano o con los suministros de calígrafo y tener el conjuro preparado cada día de trabajo. También debes tener a mano cualquier componente material que necesite el conjuro. Si el conjuro consume sus componentes materiales, se consumirán solo cuando hayas acabado el pergamino. El conjuro usará tu CD de salvación de conjuros y tu bonificador de ataque de conjuros.",
+    "pagina": 113,
+    "secao": "Elaborar pergaminos de conjuro"
+   },
+   {
+    "nome": "Trucos",
+    "texto": "Si el conjuro inscrito es un truco, la versión del pergamino funciona como si el lanzador tuviera tu nivel.",
+    "pagina": 113,
+    "secao": "Elaborar pergaminos de conjuro"
+   },
+   {
+    "nome": "Costes de pergaminos de conjuro",
+    "texto": "Nivel del\n\nconjuroTiempoCoste\n\nTruco 1 día 15 po\n\n1 1 día 25 po\n\n2 3 días 100 po\n\n3 5 días 150 po\n\n4 10 días 1000 po\n\n5 25 días 1500 po\n\n6 40 días 10 000 po\n\n7 50 días 12 500 po\n\n8 60 días 15 000 po\n\n9 120 días 50 000 po",
+    "pagina": 113,
+    "secao": "Elaborar pergaminos de conjuro > Trucos"
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "fonte": "Resumos nossos para magias do SRD 5.2.1 que não existem no PHB 2014",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2024",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Confusão Mental",
+   "nome_en": "Befuddlement",
+   "resumo": "Ataque psíquico que causa dano e pode deixar a mente do alvo incapaz de agir direito (antiga Enfraquecer Intelecto).",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Enfeitiçar Monstro",
+   "nome_en": "Charm Monster",
+   "resumo": "Qualquer criatura fica enfeitiçada e amigável com você.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Destruição Divina",
+   "nome_en": "Divine Smite",
+   "resumo": "Ao acertar com arma, causa dano radiante extra (mais contra corruptores e mortos-vivos).",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Sopro do Dragão",
+   "nome_en": "Dragon’s Breath",
+   "resumo": "O alvo ganha um sopro de dragão de um elemento, usado com uma ação.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Elementalismo",
+   "nome_en": "Elementalism",
+   "resumo": "Pequenos efeitos dos quatro elementos: brisa, poeira, chama, névoa, terra.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Faca de Gelo",
+   "nome_en": "Ice Knife",
+   "resumo": "Lança de gelo que acerta um alvo e explode em frio ao redor.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Espinho Mental",
+   "nome_en": "Mind Spike",
+   "resumo": "Dano psíquico e você sabe onde o alvo está enquanto durar.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Destruição Reluzente",
+   "nome_en": "Shining Smite",
+   "resumo": "Próximo acerto causa dano radiante e faz o alvo brilhar, sem poder ficar invisível.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Explosão Feiticeira",
+   "nome_en": "Sorcerous Burst",
+   "resumo": "Raio de energia de um tipo à sua escolha; dados máximos explodem em dano extra.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Lampejo Estelar",
+   "nome_en": "Starry Wisp",
+   "resumo": "Partícula de luz que causa dano radiante e impede o alvo de ficar invisível.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Invocar Dragão",
+   "nome_en": "Summon Dragon",
+   "resumo": "Invoca um espírito dracônico que luta ao seu lado.",
+   "nota": "nome em português provisório (tradução nossa)"
+  },
+  {
+   "nome": "Esfera Vitriólica",
+   "nome_en": "Vitriolic Sphere",
+   "resumo": "Esfera de ácido que explode e continua corroendo no turno seguinte.",
+   "nota": "nome em português provisório (tradução nossa)"
+  }
+ ]
+}

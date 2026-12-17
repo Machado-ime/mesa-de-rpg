@@ -1,0 +1,4015 @@
+<!-- Este trabajo incluye material del Documento de referencia del sistema 5.1 ("SRD 5.1") de Wizards of the Coast LLC, disponible en https://dnd.wizards.com/resources/systems-reference-document. El SRD 5.1 tiene licencia Creative Commons Attribution 4.0 International, disponible en https://creativecommons.org/licenses/by/4.0/legalcode. -->
+
+# Lanzamiento de conjuros
+
+*Página 106*
+
+La magia impregna los mundos de los juegos de fantasía y su manifestación más habitual son los conjuros. En esta sección encontrarás las reglas necesarias para lanzarlos. Distintas clases de personaje poseen formas diferentes de aprender y preparar sus conjuros y los monstruos los emplean de maneras únicas. Sea cual sea su fuente, los conjuros siguen estas reglas.
+
+## ¿Qué es un conjuro?  <!-- p. 106 -->
+
+Un conjuro es un efecto mágico concreto, una manifestación específica y limitada de las energías sobrenaturales que permean el multiverso. Al lanzar un conjuro, un personaje tira con cuidado de los hilos invisibles de magia pura que impregnan el mundo, los dispone en un patrón concreto, los hace vibrar de una forma particular y luego les da rienda suelta para lograr el efecto deseado. Y todo esto en tan solo unos segundos. Los conjuros pueden ser herramientas versátiles, armas o protecciones. Pueden causar daño o evitarlo, imponer o eliminar estados (consulta el apéndice MJ-A), robar energía vital y devolver la vida a los muertos. Durante la historia del multiverso se han creado infinidad de conjuros y muchos de ellos hace tiempo que se han olvidado. Algunos tal vez sigan ocultos entre las páginas resquebrajadas de libros de conjuros perdidos en antiguas ruinas o atrapados en las mentes de dioses ya muertos. O un personaje que haya acumulado suficiente poder y sabiduría podría volver a inventarlos.
+
+### Nivel del conjuro  <!-- p. 106 -->
+
+Todos los conjuros tienen un nivel que va de 0 a 9. Este nivel indica en términos generales lo poderoso que es el conjuro: desde el humilde (pero no por ello menos impresionante) *proyectil mágico* de nivel 1 hasta el casi todopoderoso *deseo* de nivel 9. Además, existen los trucos, unos conjuros sencillos pero poderosos que los personajes pueden lanzar casi de forma rutinaria y que son de nivel 0. Cuanto más alto sea el nivel de un conjuro, mayor nivel deberá tener el lanzador para poder usarlo.
+
+No existe una correspondencia directa entre el nivel de un conjuro y el nivel del personaje. Por ejemplo, lo habitual es que un personaje tenga que alcanzar el nivel 17 (y no el 9) para poder lanzar un conjuro de nivel 9.
+
+### Conjuros conocidos y preparados  <!-- p. 106 -->
+
+Para poder lanzar un conjuro, primero el lanzador debe tenerlo completamente grabado en la mente o debe tener acceso a él a través de un objeto mágico. Los miembros de ciertas clases, como bardos y hechiceros, tienen una lista limitada de conjuros que conocen y que siempre tienen en mente. Lo mismo se aplica a muchos monstruos que utilizan la magia. Otros lanzadores de conjuros, como los clérigos y los magos, deben pasar por un proceso de preparación de conjuros. Este proceso varía según la clase, tal y como se detalla en sus descripciones. En todos los casos, el número de conjuros que un personaje puede tener memorizados en cualquier momento depende de su nivel.
+
+### Espacios de conjuro  <!-- p. 106 -->
+
+Independientemente de cuántos conjuros conozca o prepare el lanzador, solo puede lanzar un número limitado de los mismos antes de tener que descansar. Manipular el tejido de la magia y canalizar su energía, incluso en el conjuro más sencillo, es una tarea agotadora tanto física como mentalmente, y más aún en el caso de los conjuros de nivel superior. Por tanto, la descripción de cada clase que haga uso de la magia (excepto el brujo) incluye una tabla que muestra cuántos espacios de conjuro de cada nivel se pueden utilizar en cada nivel de personaje. Por ejemplo, la maga de nivel 3 Umara tiene cuatro espacios de conjuro de nivel 1 y dos de nivel 2. Cuando un personaje lanza un conjuro, gasta un espacio del mismo nivel del conjuro o superior y, de esta forma, “llena” dicho espacio con el conjuro. Puedes imaginar que un espacio de conjuro es una especie de hueco de cierto tamaño: pequeño para un espacio de nivel 1 y más grande si el conjuro es de nivel superior. Un conjuro de nivel 1 cabe en un espacio de cualquier tamaño, pero uno de nivel 9 solo lo hace en un espacio de nivel 9. De este modo, si Umara lanza *proyectil mágico*, un conjuro de nivel 1, gastará un espacio de nivel 1 y le quedarán otros tres de este nivel. Los espacios de conjuro utilizados se recuperan tras finalizar un descanso largo.
+
+<!- p. 107 ->
+
+Algunos personajes y monstruos tienen capacidades especiales que les permiten lanzar conjuros sin usar espacios de conjuro. Por ejemplo, un monje que siga el Camino de los Cuatro Elementos, una bruja que elija ciertas invocaciones sobrenaturales y un diablo de la sima de los Nueve Infiernos pueden lanzar conjuros de ese modo.
+
+#### Lanzar un conjuro a un nivel superior  <!-- p. 107 -->
+
+Si un lanzador de conjuros utiliza un espacio de mayor nivel que el conjuro que lanza, dicho conjuro pasa a ser del nivel del espacio a efectos de ese lanzamiento. Por ejemplo, si Umara lanza *proyectilmágico* usando un espacio de nivel 2, ese *proyectilmágico* será de nivel 2. A todos los efectos, el conjuro se expande para llenar el hueco. Algunos conjuros, como *proyectil mágico* y *curarheridas*, se vuelven más poderosos al lanzarlos a un nivel superior, tal y como se explica en sus descripciones.
+
+Lanzar conjuros con armadura
+
+Como lanzar conjuros exige mucha concentración y gestos precisos, el personaje deberá ser competente con la armadura que lleve para usar conjuros vistiéndola. De lo contrario estaría demasiado distraído y lastrado por la armadura como para lanzar conjuros.
+
+### Trucos  <!-- p. 107 -->
+
+Un truco es un conjuro que se puede lanzar a voluntad, sin tener que prepararlo ni usar un espacio de conjuro. El lanzador ha grabado en su mente el conjuro gracias a la práctica constante y ha obtenido el poder mágico necesario para reproducir el efecto una y otra vez. Un truco se considera un conjuro de nivel 0.
+
+### Rituales  <!-- p. 107 -->
+
+Algunos conjuros están etiquetados con la palabra “ritual”, lo que permite lanzarlos utilizando las reglas habituales o de forma ritual. Lanzar un conjuro de forma ritual requiere 10 minutos más del tiempo normal, pero, a cambio, no se gasta ningún espacio de conjuro. Por tanto, no se puede lanzar la versión ritual de un conjuro a un nivel superior al de este. Para usar un conjuro de forma ritual, el lanzador debe tener algún rasgo que se lo permita, como es el caso de clérigos y druidas, por ejemplo. Además, el lanzador deberá haber preparado el conjuro o tenerlo en su lista de conjuros conocidos, salvo si el rasgo que otorga esta capacidad especifica lo contrario (como ocurre con el mago).
+
+## Lanzar un conjuro  <!-- p. 107 -->
+
+Cada vez que un personaje lance un conjuro, se utilizarán las mismas reglas básicas, independientemente de la clase del personaje o los efectos del conjuro. La descripción de cada conjuro empieza con el bloque de información del conjuro, que indica su nombre, nivel, escuela mágica, tiempo de lanzamiento, alcance, componentes y duración. El resto de la descripción detalla sus efectos.
+
+### Tiempo de lanzamiento  <!-- p. 107 -->
+
+La mayoría de los conjuros precisan de una acción para lanzarlos, pero algunos requieren una acción adicional, una reacción o mucho más tiempo.
+
+#### Acción adicional  <!-- p. 107 -->
+
+Un conjuro lanzado con una acción adicional es especialmente rápido. Para lanzar este tipo de conjuros, deberás emplear una acción adicional, siempre que no la hayas usado ya en ese turno. Además, no podrás lanzar ningún otro conjuro en el mismo turno, excepto si se trata de un truco cuyo tiempo de lanzamiento sea de 1 acción.
+
+#### Reacciones  <!-- p. 107 -->
+
+Algunos conjuros pueden lanzarse como reacciones. Estos conjuros solo necesitan una fracción de segundo para descargar su poder y se lanzan en respuesta a algún suceso. Si un conjuro se puede lanzar como una reacción, su descripción te indicará las condiciones exactas.
+
+#### Tiempos de lanzamiento más largos  <!-- p. 107 -->
+
+Ciertos conjuros (incluyendo los que se lanzan como rituales) requieren más tiempo para lanzarlos, ya sean varios minutos o incluso horas. Cuando lances un conjuro cuyo tiempo de lanzamiento sea superior a una acción o reacción, deberás gastar tu acción de cada turno en lanzar el conjuro y mantener la concentración (consulta “Concentración” más adelante). Si la concentración se rompe, el conjuro fallará, pero no gastarás el espacio de conjuro. Si quieres volver a intentar lanzar el conjuro, deberás empezar desde el principio.
+
+### Alcance  <!-- p. 107 -->
+
+El objetivo de un conjuro debe estar dentro del alcance de este. Para algunos, como *proyectil mágico*, el objetivo es una criatura, mientras que, para otros,
+
+<!- p. 108 ->
+
+como *bola de fuego*, el objetivo es un punto en el espacio, en este caso donde se produce la explosión. El alcance de la mayoría de los conjuros se expresa en metros. Algunos solo tienen como objetivo a una criatura (que puedes ser tú) a la que toques. Otros conjuros, como *escudo*, solo te afectan a ti y tienen como alcance “lanzador”. Los conjuros cuyos efectos creen conos o líneas que tengan su origen en el lanzador también tendrán como alcance “lanzador”, pues el punto de origen del efecto será obligatoriamente dicho personaje o monstruo (consulta el apartado “Áreas de efecto”). Una vez lanzado, los efectos de un conjuro no se verán limitados por su alcance, salvo que la descripción indique lo contrario.
+
+### Componentes  <!-- p. 108 -->
+
+Los componentes de un conjuro son los requisitos físicos que debes cumplir para poder lanzarlo. La descripción de cada conjuro indica si este precisa de componente verbal (V), somático (S) o material (M). Si no dispones de alguno de los componentes del conjuro, no podrás lanzarlo.
+
+#### Verbal (V)  <!-- p. 108 -->
+
+La mayoría de conjuros exigen la pronunciación de palabras místicas. Aunque el mensaje en sí no es el origen del poder del conjuro, la combinación concreta de ciertos sonidos con una cadencia y un tono específicos pone en movimiento las hebras de la magia. Así, un personaje amordazado o en una zona de silencio, como la creada por el conjuro *silencio*, no podrá lanzar conjuros con componente verbal.
+
+#### Somático (S)  <!-- p. 108 -->
+
+El lanzamiento de un conjuro puede incluir la ejecución de gestos enérgicos e intrincados. Por ello, el lanzador deberá tener al menos una mano libre para poder utilizar un conjuro que precise de componente somático.
+
+#### Material (M)  <!-- p. 108 -->
+
+Para lanzar algunos conjuros se requieren ciertos objetos, que se indican entre paréntesis en el apartado de componentes de su descripción. Los personajes pueden utilizar un saquito decomponentes o un canalizador mágico (consulta el apartado “Equipo”) en lugar de los componentes indicados en el conjuro, con una excepción: si se indica el coste de algún componente, el personaje debe tenerlo para poder lanzar el conjuro en cuestión.
+
+Si el conjuro especifica que cierto componente material se consume, el lanzador deberá conseguirlo de nuevo cada vez que quiera lanzar el conjuro. Por último, el lanzador deberá tener una mano libre para poder acceder a los componentes materiales del conjuro (o sujetar un canalizador mágico), aunque puede ser la misma que usa para ejecutar el componente somático.
+
+### Duración  <!-- p. 108 -->
+
+La duración de un conjuro es el tiempo que este permanece activo. Puede estar expresada en asaltos, minutos, horas o incluso años. Algunos conjuros indican que sus efectos permanecen hasta que el conjuro es disipado o destruido.
+
+#### Instantáneo  <!-- p. 108 -->
+
+Muchos conjuros son instantáneos: dañan, curan, crean o alteran a una criatura o un objeto, así que no pueden ser disipados, ya que su magia solo se manifiesta durante un instante.
+
+#### Concentración  <!-- p. 108 -->
+
+Algunos conjuros exigen mantener la concentración si se quiere que su magia permanezca activa. Los conjuros de este tipo terminan si el personaje pierde la concentración. En el apartado “Duración” de los conjuros se indica si estos exigen concentración o no, así como el tiempo que se puede pasar concentrado. Puedes dejar de concentrarte en cualquier momento (no requiere acción). La actividad habitual de un combate, como moverse o atacar, no interfiere en la concentración, pero los siguientes sucesos sí que pueden romperla:
+
+• Lanzar otro conjuro que necesite concentra-ción. Dejarás de tener concentración en un conjuro si lanzas otro que también la requiera. Por tanto, no puedes concentrarte en dos conjuros a la vez. • Recibir daño. Cada vez que sufras daño mientras te concentras en un conjuro, tendrás que hacer una tirada de salvación de Constitución para mantener la concentración. La CD será de 10 o la mitad del daño sufrido, lo que sea mayor. Si recibes daño de varias fuentes, como una flecha y el aliento de un dragón, deberás hacer una tirada de salvación distinta para cada fuente de daño. • Quedar incapacitado o morir. Perderás la concentración si te incapacitan o mueres. Además, tu GM podría decidir que ciertas circunstancias, como recibir el golpe de una
+
+<!- p. 109 ->
+
+ola mientras estás en un navío agitado por una tempestad, también te obliguen a superar una tirada de salvación de Constitución con CD 10 para mantener la concentración.
+
+### Objetivos  <!-- p. 109 -->
+
+Lo más normal es que un conjuro te obligue a elegir uno o más objetivos. Su descripción te indicará si el conjuro tiene como objetivo a criaturas, objetos o un punto que servirá de origen para un área de efecto, como se describe más adelante. Salvo que un conjuro tenga un efecto perceptible, el objetivo no tendría por qué saber que se está lanzando un conjuro sobre él. Así, será obvio que efectos muy llamativos, como un relámpago, provienen de un conjuro, mientras que otros más sutiles, como el intento de leer la mente de una criatura, suelen pasar desapercibidos, salvo que el conjuro especifique lo contrario.
+
+#### Un camino despejado hasta el objetivo  <!-- p. 109 -->
+
+Para poder elegir un objetivo, deberás tener una ruta clara hasta él, por lo que no podrá estar tras cobertura completa. Si sitúas un área de efecto en un punto que no puedas ver y una obstrucción (como un muro) está entre dicho punto y tú, el punto de origen se moverá hasta el lado de la obstrucción más cercano a ti.
+
+#### Elegirte como objetivo  <!-- p. 109 -->
+
+Si un conjuro tiene como objetivo a una criatura de tu elección, podrás designarte a ti como tal, siempre y cuando no se indique que la criatura debe ser hostil o, explícitamente, que tú no puedes ser el objetivo. Por otro lado, si te encuentras dentro del área de efecto de un conjuro que lances, también podrás escogerte como objetivo.
+
+### Áreas de efecto  <!-- p. 109 -->
+
+Los conjuros como *manos ardientes* y *cono de frío* cubren un área, por lo que pueden afectar a varias criaturas al mismo tiempo. La descripción de cada conjuro indica su área de efecto, que normalmente tendrá una de las siguientes cinco formas: cilindro, cono, cubo, esfera o línea. Todas las áreas de efecto poseen un puntode origen, una ubicación desde la que surge la energía del conjuro. Las reglas de cada forma especifican cuál es el punto de origen. Lo normal es que este último sea un punto en el espacio, pero algunos conjuros cubren una zona cuyo origen es una criatura o un objeto.
+
+El efecto de un conjuro se extiende en líneas rectas desde el punto de origen, por lo que, si no existe una línea recta sin bloquear desde el punto de origen hasta una ubicación dentro del área de efecto, dicha ubicación no se considerará parte del área de efecto del conjuro. Para poder bloquear estas líneas imaginarias, la obstrucción deberá proporcionar cobertura completa.
+
+#### Cilindro  <!-- p. 109 -->
+
+El punto de origen de un cilindro es el centro de un círculo del radio especificado en la descripción del conjuro. Este círculo debe estar en el suelo o a la altura del efecto del conjuro. La energía se expande en líneas rectas desde el origen hasta el perímetro del círculo, formando así la base del cilindro. Es entonces cuando se activa el efecto del conjuro, surgiendo desde la base hacia arriba o al revés, desde arriba hacia abajo, una distancia igual a la altura del cilindro. El punto de origen de un cilindro está incluido en el área de efecto.
+
+#### Cono  <!-- p. 109 -->
+
+Un cono se extiende en la dirección que escojas desde el punto de origen. El ancho del cono en un punto cualquiera a lo largo de su extensión es igual a la distancia entre dicho punto y el origen. El área de efecto del cono indica su longitud máxima. El punto de origen de un cono, salvo que decidas lo contrario, no está incluido en el área de efecto.
+
+#### Cubo  <!-- p. 109 -->
+
+El origen de un cubo se encuentra en cualquier punto de una de sus caras, el que elijas. El tamaño del cubo se expresa como la longitud de cada arista. El punto de origen de un cubo, salvo que decidas lo contrario, no está incluido en el área de efecto.
+
+#### Esfera  <!-- p. 109 -->
+
+La esfera se extiende hacia afuera a partir del punto de origen que elijas, que será su centro. El tamaño de la esfera se expresa como el radio en metros a partir del punto de origen. El punto de origen de una esfera está incluido en su área de efecto.
+
+#### Línea  <!-- p. 109 -->
+
+Una línea se extiende de forma recta desde su punto de origen y cubre un área delimitada por su ancho. El punto de origen de una línea, salvo que decidas lo contrario, no está incluido en el área de efecto.
+
+### Tiradas de salvación  <!-- p. 110 -->
+
+Muchos conjuros especifican que un objetivo puede hacer una tirada de salvación para evitar parte de sus efectos o todos ellos. Cada conjuro indica la característica que el objetivo debe usar para la tirada y qué ocurre en caso de éxito o fallo. La CD para resistir uno de tus conjuros es igual a 8 + tu modificador por aptitud mágica + tu bonificador por competencia + los posibles modificadores especiales.
+
+### Tiradas de ataque  <!-- p. 110 -->
+
+Algunos conjuros necesitan que el lanzador haga una tirada de ataque para determinar si el efecto acierta al objetivo deseado. Tu bonificador de ataque con un ataque de conjuro es igual a tu modificador por aptitud mágica + tu bonificador por competencia. La mayoría de los conjuros que requieren tiradas de ataque implican ataques a distancia. Recuerda que tendrás desventaja en cualquier tirada de ataque a distancia si estás a 1,5 m o menos de una criatura hostil que pueda verte y no esté incapacitada.
+
+Las escuelas mágicas
+
+Las academias de magia clasifican los conjuros en ocho categorías llamadas “escuelas mágicas”. Los eruditos, en especial los magos, aplican estas categorías a todos los conjuros, ya que creen que toda la magia funciona básicamente igual, tanto si procede del estudio riguroso como si es un don de una divinidad. Las escuelas de magia ayudan a describir los conjuros y no tienen ninguna regla asociada. No obstante, otras reglas hacen referencia a estas escuelas. Los conjuros de abjuración son de naturaleza protectora, aunque algunos de ellos se pueden usar para agredir. Crean barreras mágicas, niegan efectos dañinos, hieren a los intrusos o destierran criaturas a otros planos de existencia. Los conjuros de adivinación revelan información, que puede ser secretos largo tiempo olvidados, atisbos del futuro, la ubicación de objetos escondidos, la verdad tras alguna ilusión o visiones de pueblos y lugares remotos. Los conjuros de conjuración implican el transporte de objetos o criaturas de un lugar a otro. Algunos de ellos invocan criaturas u objetos que acuden al lanzador, mientras que otros permiten que este se teletransporte a otro lugar. Algunos conjuros de conjuración crean objetos o efectos de la nada. Los conjuros de encantamiento afectan a las mentes de los demás para controlar o influir en su comportamiento. Estos conjuros pueden hacer que los enemigos vean a quien los lanza como un amigo, obligar a alguien a realizar una acción o incluso controlar a otra criatura como si fuera una marioneta.
+
+Los conjuros de evocación manipulan la energía mágica para producir el efecto deseado. Algunos provocan ráfagas de fuego o relámpagos, mientras que otros canalizan la energía positiva para curar heridas. Los conjuros de ilusionismo engañan a los sentidos o a la mente de los demás. Hacen que la gente vea cosas que no están ahí, que no perciban otras que sí lo están, que escuchen ruidos fantasmales o que recuerden cosas que nunca sucedieron. Algunas ilusiones crean imágenes fantasmales que todo el mundo puede ver, pero las más traicioneras plantan una imagen directamente en la imagen de una criatura. Los conjuros de nigromancia manipulan las energías de la vida y la muerte. Estos conjuros pueden conceder una reserva extra de fuerza vital, extraer la energía de otra criatura, crear muertos vivientes o incluso resucitar a los muertos. Crear muertos vivientes mediante el uso de conjuros de nigromancia como *animar a los muertos* no es un acto bondadoso y solo los lanzadores de conjuros malvados los usan con frecuencia. Los conjuros de transmutación cambian las propiedades de una criatura, un objeto o un entorno. Podrían convertir a un enemigo en una criatura inofensiva, aumentar la fuerza de un aliado, hacer que un objeto se mueva cuando el lanzador lo ordene o mejorar las capacidades de curación innatas de alguien para ayudar a que se recupere rápidamente de una lesión.
+
+### Acumular efectos mágicos  <!-- p. 110 -->
+
+Los efectos de varios conjuros se suman si sus duraciones se solapan. Sin embargo, los efectos del mismo conjuro lanzado varias veces no se combinan. En vez de eso, se aplica el efecto más potente (como el bonificador más alto) de los lanzamientos mientras se solapen sus duraciones. Por ejemplo, si dos clérigos lanzan *bendición* al mismo objetivo, ese personaje obtendrá el beneficio del conjuro una sola vez y no recibirá dos dados adicionales.
+
+## Listas de conjuros  <!-- p. 111 -->
+
+### Conjuros de bardo  <!-- p. 111 -->
+
+#### Trucos (nivel 0)  <!-- p. 111 -->
+
+Burla dañina Ilusión menor Impacto certero Luces danzantes Luz Mano de mago Mensaje Prestidigitación Reparar
+
+#### Nivel 1  <!-- p. 111 -->
+
+Caída de pluma Curar heridas Detectar magia Disfrazarse Dormir Encantar animal Entender idiomas Fuego feérico Hablar con los animales Hechizar persona Heroísmo Identificar Imagen silenciosa Ola atronadora Palabra de curación Perdición Risa horrible Sirviente invisible Texto ilusorio Zancada prodigiosa
+
+#### Nivel 2  <!-- p. 111 -->
+
+Abrir Boca mágica Calentar metal Calmar emociones Detectar pensamientos Embelesar Hacer añicos Inmovilizar persona Invisibilidad Localizar animales o plantas Localizar objeto Mensajero animal Potenciar característica Restablecimiento menor
+
+Silencio Sordera/ceguera Sugestión Ver invisibilidad Zona de la verdad
+
+#### Nivel 3  <!-- p. 111 -->
+
+Clarividencia Crecimiento vegetal Disipar magia Don de lenguas Glifo custodio Hablar con las plantas Hablar con los muertos Imagen mayor Imponer maldición Indetectable Nube apestosa Patrón hipnótico Pequeña choza Recado Terror
+
+#### Nivel 4  <!-- p. 111 -->
+
+Compulsión Confusión Invisibilidad mejorada Libertad de movimiento Localizar criatura Polimorfar Puerta dimensional Terreno alucinatorio
+
+#### Nivel 5  <!-- p. 111 -->
+
+Alterar los recuerdos Alzar a los muertos Animar objetos Apariencia Atadura planar Círculo de teletransportación Conocer las leyendas Curar heridas en masa Despertar Dominar persona Engañar Ensueño Escudriñar Geas Inmovilizar monstruo Restablecimiento mayor
+
+#### Nivel 6  <!-- p. 112 -->
+
+Baile irresistible Encontrar el camino Guardas y guardias Ilusión programada Mal de ojo Sugestión en masa Visión veraz
+
+#### Nivel 7  <!-- p. 112 -->
+
+Espada arcana Espejismo arcano Excursión etérea Jaula de fuerza Mansión magnífica Proyectar imagen Regenerar Resurrección Símbolo Teletransporte
+
+#### Nivel 8  <!-- p. 112 -->
+
+Dominar monstruo Labia Mente en blanco Palabra de poder: aturdir Romper la mente
+
+#### Nivel 9  <!-- p. 112 -->
+
+Palabra de poder: matar Polimorfar verdadero Presagio
+
+### Conjuros de brujo  <!-- p. 112 -->
+
+#### Trucos (nivel 0)  <!-- p. 112 -->
+
+Descarga sobrenatural Ilusión menor Impacto certero Mano de mago Prestidigitación Rociada venenosa Toque helado
+
+#### Nivel 1  <!-- p. 112 -->
+
+Entender idiomas Hechizar persona Protección contra el bien y el mal Reprensión infernal Retirada expeditiva Sirviente invisible Texto ilusorio
+
+#### Nivel 2  <!-- p. 112 -->
+
+Embelesar Hacer añicos Imagen múltiple Inmovilizar persona Invisibilidad Oscuridad Paso brumoso Rayo debilitador Sugestión Trepar cual arácnido
+
+#### Nivel 3  <!-- p. 112 -->
+
+Círculo mágico Contrahechizo Disipar magia Don de lenguas Forma gaseosa Imagen mayor Levantar maldición Patrón hipnótico Terror Toque vampírico Volar
+
+#### Nivel 4  <!-- p. 112 -->
+
+Destierro Marchitar Puerta dimensional Terreno alucinatorio
+
+#### Nivel 5  <!-- p. 112 -->
+
+Contactar con otro plano Ensueño Escudriñar Inmovilizar monstruo
+
+#### Nivel 6  <!-- p. 112 -->
+
+Círculo de muerte Conjurar feérico Crear muerto viviente De la carne a la piedra Mal de ojo Sugestión en masa Visión veraz
+
+#### Nivel 7  <!-- p. 112 -->
+
+Dedo de la muerte Desplazamiento entre planos Excursión etérea Jaula de fuerza
+
+#### Nivel 8  <!-- p. 113 -->
+
+Dominar monstruo Labia Palabra de poder: aturdir Romper la mente Semiplano
+
+#### Nivel 9  <!-- p. 113 -->
+
+Cautiverio Palabra de poder: matar Polimorfar verdadero Presagio Proyección astral
+
+### Conjuros de clérigo  <!-- p. 113 -->
+
+#### Trucos (nivel 0)  <!-- p. 113 -->
+
+Guía Llama sagrada Luz Piedad con los moribundos Reparar Resistencia Taumaturgia
+
+#### Nivel 1  <!-- p. 113 -->
+
+Bendición Crear o destruir agua Curar heridas Detectar el bien y el mal Detectar magia Detectar venenos y enfermedades Escudo de fe Infligir heridas Orden imperiosa Palabra de curación Perdición Protección contra el bien y el mal Purificar comida y bebida Saeta guía Santuario
+
+#### Nivel 2  <!-- p. 113 -->
+
+Arma espiritual Augurio Auxilio Calmar emociones Detectar trampas Dulce descanso Inmovilizar persona Llama permanente Localizar objeto Plegaria de curación
+
+Potenciar característica Protección contra veneno Restablecimiento menor Silencio Sordera/ceguera Vínculo protector Zona de la verdad
+
+#### Nivel 3  <!-- p. 113 -->
+
+Animar a los muertos Caminar sobre el agua Círculo mágico Clarividencia Crear comida y agua Disipar magia Don de lenguas Espíritus guardianes Fundirse con la piedra Glifo custodio Hablar con los muertos Imponer maldición Levantar maldición Luz del día Palabra de curación en masa Protección contra energía Recado Revivir Señal de esperanza
+
+#### Nivel 4  <!-- p. 113 -->
+
+Adivinación Controlar agua Destierro Guarda contra la muerte Guardián de la fe Libertad de movimiento Localizar criatura Moldear la piedra
+
+#### Nivel 5  <!-- p. 113 -->
+
+Alzar a los muertos Atadura planar Comunión Conocer las leyendas Consagrar Contagio Curar heridas en masa Disipar el bien y el mal Escudriñar Geas Golpe flamígero Plaga de insectos Restablecimiento mayor
+
+#### Nivel 6  <!-- p. 114 -->
+
+Aliado planar Barrera de cuchillas Crear muerto viviente Curar Dañar Encontrar el camino Festín de héroes Palabra de regreso Prohibición Visión veraz
+
+#### Nivel 7  <!-- p. 114 -->
+
+Conjurar celestial Desplazamiento entre planos Excursión etérea Palabra divina Regenerar Resurrección Símbolo Tormenta de fuego
+
+#### Nivel 8  <!-- p. 114 -->
+
+Aura sagrada Campo antimagia Controlar el clima Terremoto
+
+#### Nivel 9  <!-- p. 114 -->
+
+Curar en masa Portal Proyección astral Resurrección verdadera
+
+### Conjuros de druida  <!-- p. 114 -->
+
+#### Trucos (nivel 0)  <!-- p. 114 -->
+
+Crear llama Guía Reparar Resistencia Rociada venenosa Saber druídico Shillelagh
+
+#### Nivel 1  <!-- p. 114 -->
+
+Buenas bayas Crear o destruir agua Curar heridas Detectar magia Detectar venenos y enfermedades Encantar animal Enmarañar
+
+Fuego feérico Hablar con los animales Hechizar persona Nube de oscurecimiento Ola atronadora Palabra de curación Purificar comida y bebida Salto Zancada prodigiosa
+
+#### Nivel 2  <!-- p. 114 -->
+
+Calentar metal Crecimiento espinoso Detectar trampas Esfera de llamas Hoja de fuego Inmovilizar persona Localizar animales o plantas Localizar objeto Mensajero animal Pasar sin rastro Piel robliza Potenciar característica Protección contra veneno Ráfaga de viento Rayo de luna Restablecimiento menor Visión en la oscuridad
+
+#### Nivel 3  <!-- p. 114 -->
+
+Caminar sobre el agua Conjurar animales Crecimiento vegetal Disipar magia Fundirse con la piedra Hablar con las plantas Llamar al relámpago Luz del día Muro de viento Protección contra energía Respirar bajo el agua Tormenta de aguanieve
+
+#### Nivel 4  <!-- p. 114 -->
+
+Confusión Conjurar elementales menores Conjurar seres del bosque Controlar agua Dominar bestia Insecto gigante Libertad de movimiento Localizar criatura Marchitar
+
+<!- p. 115 ->
+
+Moldear la piedra Muro de fuego Piel pétrea Polimorfar Terreno alucinatorio Tormenta de hielo
+
+#### Nivel 5  <!-- p. 115 -->
+
+Atadura planar Caparazón antivida Comunión con la naturaleza Conjurar elemental Contagio Curar heridas en masa Despertar Escudriñar Geas Muro de piedra Paso arbóreo Plaga de insectos Reencarnar Restablecimiento mayor
+
+#### Nivel 6  <!-- p. 115 -->
+
+Conjurar feérico Curar Encontrar el camino Festín de héroes Mover la tierra Muro de espinas Rayo solar Viajar con el viento Viajar mediante plantas
+
+#### Nivel 7  <!-- p. 115 -->
+
+Desplazamiento entre planos Espejismo arcano Invertir la gravedad Regenerar Tormenta de fuego
+
+#### Nivel 8  <!-- p. 115 -->
+
+Antipatía/simpatía Aspectos animales Controlar el clima Explosión solar Romper la mente Terremoto
+
+#### Nivel 9  <!-- p. 115 -->
+
+Cambiar de forma Presagio Resurrección verdadera Tormenta de la venganza
+
+### Conjuros de explorador  <!-- p. 115 -->
+
+#### Nivel 1  <!-- p. 115 -->
+
+Alarma Buenas bayas Curar heridas Detectar magia Detectar venenos y enfermedades Encantar animal Hablar con los animales Marca del cazador Nube de oscurecimiento Salto Zancada prodigiosa
+
+#### Nivel 2  <!-- p. 115 -->
+
+Crecimiento espinoso Detectar trampas Localizar animales o plantas Localizar objeto Mensajero animal Pasar sin rastro Piel robliza Protección contra veneno Restablecimiento menor Silencio Visión en la oscuridad
+
+#### Nivel 3  <!-- p. 115 -->
+
+Caminar sobre el agua Conjurar animales Crecimiento vegetal Hablar con las plantas Indetectable Luz del día Muro de viento Protección contra energía Respirar bajo el agua
+
+#### Nivel 4  <!-- p. 115 -->
+
+Conjurar seres del bosque Libertad de movimiento Localizar criatura Piel pétrea
+
+#### Nivel 5  <!-- p. 116 -->
+
+Comunión con la naturaleza Paso arbóreo
+
+### Conjuros de hechicero  <!-- p. 116 -->
+
+#### Trucos (nivel 0)  <!-- p. 116 -->
+
+Agarre electrizante Descarga de fuego Ilusión menor Impacto certero Luces danzantes Luz Mano de mago Mensaje Prestidigitación Rayo de escarcha Reparar Rociada venenosa Salpicadura ácida Toque helado
+
+#### Nivel 1  <!-- p. 116 -->
+
+Armadura de mago Caída de pluma Detectar magia Disfrazarse Dormir Entender idiomas Escudo Falsa vida Hechizar persona Imagen silenciosa Manos ardientes Nube de oscurecimiento Ola atronadora Proyectil mágico Retirada expeditiva Rociada de color Salto
+
+#### Nivel 2  <!-- p. 116 -->
+
+Abrir Agrandar/reducir Alterar el propio aspecto Contorno borroso Detectar pensamientos Hacer añicos Imagen múltiple Inmovilizar persona Invisibilidad Levitar Oscuridad
+
+Paso brumoso Potenciar característica Ráfaga de viento Rayo abrasador Sordera/ceguera Sugestión Telaraña Trepar cual arácnido Ver invisibilidad Visión en la oscuridad
+
+#### Nivel 3  <!-- p. 116 -->
+
+Acelerar Bola de fuego Caminar sobre el agua Clarividencia Contrahechizo Desplazamiento Disipar magia Don de lenguas Forma gaseosa Imagen mayor Luz del día Nube apestosa Patrón hipnótico Protección contra energía Ralentizar Relámpago Respirar bajo el agua Terror Tormenta de aguanieve Volar
+
+#### Nivel 4  <!-- p. 116 -->
+
+Confusión Destierro Dominar bestia Invisibilidad mejorada Marchitar Muro de fuego Piel pétrea Polimorfar Puerta dimensional Tormenta de hielo
+
+#### Nivel 5  <!-- p. 116 -->
+
+Animar objetos Apariencia Círculo de teletransportación Cono de frío Creación Dominar persona Inmovilizar monstruo
+
+<!- p. 117 ->
+
+Muro de piedra Nube aniquiladora Plaga de insectos Telequinesis
+
+#### Nivel 6  <!-- p. 117 -->
+
+Círculo de muerte Desintegrar Globo de invulnerabilidad Mal de ojo Mover la tierra Rayo solar Relámpago en cadena Sugestión en masa Visión veraz
+
+#### Nivel 7  <!-- p. 117 -->
+
+Bola de fuego de explosión retardada Dedo de la muerte Desplazamiento entre planos Excursión etérea Invertir la gravedad Rociada prismática Teletransporte Tormenta de fuego
+
+#### Nivel 8  <!-- p. 117 -->
+
+Dominar monstruo Explosión solar Nube incendiaria Palabra de poder: aturdir Terremoto
+
+#### Nivel 9  <!-- p. 117 -->
+
+Deseo Palabra de poder: matar Parar el tiempo Portal Tormenta de meteoritos
+
+### Conjuros de mago  <!-- p. 117 -->
+
+#### Trucos (nivel 0)  <!-- p. 117 -->
+
+Agarre electrizante Descarga de fuego Ilusión menor Impacto certero Luces danzantes Luz Mano de mago Mensaje Prestidigitación Rayo de escarcha
+
+Reparar Rociada venenosa Salpicadura ácida Toque helado
+
+#### Nivel 1  <!-- p. 117 -->
+
+Alarma Armadura de mago Caída de pluma Detectar magia Disco flotante Disfrazarse Dormir Encontrar familiar Entender idiomas Escudo Falsa vida Grasa Hechizar persona Identificar Imagen silenciosa Manos ardientes Nube de oscurecimiento Ola atronadora Protección contra el bien y el mal Proyectil mágico Retirada expeditiva Risa horrible Rociada de color Salto Sirviente invisible Texto ilusorio Zancada prodigiosa
+
+#### Nivel 2  <!-- p. 117 -->
+
+Abrir Agrandar/reducir Alterar el propio aspecto Arma mágica Aura mágica de arcanista Boca mágica Cerradura arcana Contorno borroso Detectar pensamientos Dulce descanso Esfera de llamas Flecha ácida Hacer añicos Imagen múltiple Inmovilizar persona Invisibilidad Levitar Llama permanente
+
+<!- p. 118 ->
+
+Localizar objeto Oscuridad Paso brumoso Ráfaga de viento Rayo abrasador Rayo debilitador Sordera/ceguera Sugestión Telaraña Trepar cual arácnido Truco de la cuerda Ver invisibilidad Visión en la oscuridad
+
+#### Nivel 3  <!-- p. 118 -->
+
+Acelerar Animar a los muertos Bola de fuego Círculo mágico Clarividencia Contrahechizo Corcel fantasma Desplazamiento Disipar magia Don de lenguas Forma gaseosa Glifo custodio Imagen mayor Imponer maldición Indetectable Levantar maldición Nube apestosa Patrón hipnótico Pequeña choza Protección contra energía Ralentizar Recado Relámpago Respirar bajo el agua Terror Toque vampírico Tormenta de aguanieve Volar
+
+#### Nivel 4  <!-- p. 118 -->
+
+Asesino fantasmal Cofre oculto Confusión Conjurar elementales menores Controlar agua Destierro Escudo de fuego Esfera elástica
+
+Fabricar Invisibilidad mejorada Localizar criatura Marchitar Mastín fiel Moldear la piedra Muro de fuego Ojo arcano Piel pétrea Polimorfar Puerta dimensional Sanctasanctórum privado Tentáculos negros Terreno alucinatorio Tormenta de hielo
+
+#### Nivel 5  <!-- p. 118 -->
+
+Alterar los recuerdos Animar objetos Apariencia Atadura planar Círculo de teletransportación Conjurar elemental Cono de frío Conocer las leyendas Contactar con otro plano Creación Dominar persona Engañar Enlace telepático Ensueño Escudriñar Geas Inmovilizar monstruo Mano arcana Muro de fuerza Muro de piedra Nube aniquiladora Pasamuros Telequinesis
+
+#### Nivel 6  <!-- p. 118 -->
+
+Baile irresistible Círculo de muerte Contingencia Crear muerto viviente De la carne a la piedra Desintegrar Esfera congelante Globo de invulnerabilidad Guardas y guardias Ilusión programada Invocación instantánea
+
+<!- p. 119 ->
+
+Mal de ojo Mover la tierra Muro de hielo Rayo solar Relámpago en cadena Sugestión en masa Urna mágica Visión veraz
+
+#### Nivel 7  <!-- p. 119 -->
+
+Bola de fuego de explosión retardada Dedo de la muerte Desplazamiento entre planos Espada arcana Espejismo arcano Excursión etérea Invertir la gravedad Jaula de fuerza Mansión magnífica Proyectar imagen Recluir Rociada prismática Símbolo Simulacro Teletransporte
+
+#### Nivel 8  <!-- p. 119 -->
+
+Antipatía/simpatía Campo antimagia Clon Controlar el clima Dominar monstruo Explosión solar Laberinto Mente en blanco Nube incendiaria Palabra de poder: aturdir Romper la mente Semiplano
+
+#### Nivel 9  <!-- p. 119 -->
+
+Cambiar de forma Cautiverio Deseo Muro prismático Palabra de poder: matar Parar el tiempo Polimorfar verdadero Portal Presagio Proyección astral Terror abyecto Tormenta de meteoritos
+
+### Conjuros de paladín  <!-- p. 119 -->
+
+#### Nivel 1  <!-- p. 119 -->
+
+Bendición Curar heridas Detectar el bien y el mal Detectar magia Detectar venenos y enfermedades Escudo de fe Favor divino Heroísmo Orden imperiosa Protección contra el bien y el mal Purificar comida y bebida
+
+#### Nivel 2  <!-- p. 119 -->
+
+Arma mágica Auxilio Castigo marcador Hallar corcel Localizar objeto Protección contra veneno Restablecimiento menor Zona de la verdad
+
+#### Nivel 3  <!-- p. 119 -->
+
+Círculo mágico Crear comida y agua Disipar magia Levantar maldición Luz del día Revivir
+
+#### Nivel 4  <!-- p. 119 -->
+
+Destierro Guarda contra la muerte Localizar criatura
+
+#### Nivel 5  <!-- p. 119 -->
+
+Alzar a los muertos Disipar el bien y el mal Geas
+
+## Descripciones de conjuros  <!-- p. 120 -->
+
+#### Abrir  <!-- p. 120 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Elige un objeto que puedas ver dentro del alcance. Puede ser una puerta, una caja, un cofre, unas esposas, un candado o cualquier otro objeto que posea alguna manera mágica o mundana de impedir el acceso. Un objetivo que esté cerrado mediante una cerradura normal o que esté atascado o atrancado se abre, desatasca o desatranca. Si el objeto tiene varios cerrojos, solo se desbloquea uno de ellos. Si eliges un objetivo que esté cerrado mediante *cerradura arcana*, ese conjuro quedará anulado durante 10 minutos y durante ese tiempo el objeto se podrá abrir y cerrar con normalidad. Cuando lanzas este conjuro, se escucha un fuerte golpe surgir del objeto, que es audible a una distancia de 90 m.
+
+#### Acelerar  <!-- p. 120 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una viruta de raíz de regaliz) Duración: Concentración, hasta 1 minuto
+
+Elige a una criatura voluntaria que puedas ver dentro del alcance. Hasta que el conjuro termine, la velocidad del objetivo se duplica, gana un bonificador de +2 a su CA, tiene ventaja en tiradas de salvación de Destreza y consigue una segunda acción en cada uno de sus turnos. Solo puede utilizar esta acción para atacar (solo un ataque con arma), correr, destrabarse, esconderse o usar un objeto. Cuando el conjuro termine, el objetivo no podrá moverse o realizar acciones hasta después de su siguiente turno, debido a una ola de somnolencia que lo afecta.
+
+#### Adivinación  <!-- p. 120 -->
+
+*Adivinación nivel 4 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (incienso y una ofrenda ritual
+
+apropiada a tu religión, que valgan al menos 25 po en conjunto y que se consumen como parte del conjuro) Duración: Instantáneo
+
+Tu magia y la ofrenda que haces te ponen en contacto con un dios o con los sirvientes de una deidad. Puedes hacer una sola pregunta referente a un objetivo, un suceso o una actividad específicos que ocurrirán en los próximos 7 días. Tu GM de dará una respuesta verdadera, que puede ser una frase corta, una rima críptica o un presagio. Este conjuro no tiene en cuenta ninguna circunstancia que pueda alterar los resultados, como el lanzamiento de otros conjuros o la pérdida o el encuentro de un compañero. Si lanzas el conjuro dos o más veces antes de finalizar tu siguiente descanso largo, hay una posibilidad acumulativa del 25 % por cada lanzamiento después del primero de que recibas un presagio aleatorio. Tu GM realizará esta tirada en secreto.
+
+#### Agarre electrizante  <!-- p. 120 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+De tu mano surge un relámpago que da una descarga eléctrica a la criatura que intentes tocar. Haz un ataque de conjuro cuerpo a cuerpo contra el objetivo. Tienes ventaja en la tirada de ataque si el objetivo lleva una armadura de metal. Si impacta, el objetivo recibirá 1d8 de daño de relámpago y no podrá llevar a cabo reacciones hasta el principio de su siguiente turno. El daño del conjuro aumenta en 1d8 cuando alcanzas el nivel 5 (2d8), el nivel 11 (3d8) y el nivel 17 (4d8).
+
+#### Agrandar/reducir  <!-- p. 121 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una pizca hierro en polvo) Duración: Concentración, hasta 1 minuto
+
+Puedes hacer que una criatura o un objeto que puedas ver dentro del alcance aumente su tamaño o lo reduzca hasta que termine el conjuro. Elige una criatura o un objeto que no lleve ni vista nadie. Si no es un objetivo voluntario, puede hacer una tirada de salvación de Constitución. Si la supera, el conjuro no tiene efecto. Si el objetivo es una criatura, todo lo que lleve y vista cambiará de tamaño a la vez que ella. Cualquier objeto que suelte una criatura afectada recobrará su tamaño normal de inmediato. ***Agrandar.*** El tamaño del objetivo se dobla en todas las dimensiones y su peso se multiplica por ocho. Este crecimiento aumenta su tamaño en una categoría; por ejemplo, de Mediano a Grande. Si no hay suficiente espacio para que el objetivo doble su tamaño, la criatura o el objeto alcanzarán el máximo tamaño posible en el espacio disponible. Hasta que el conjuro termine, el objetivo también tendrá ventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza. Las armas del objetivo crecerán igualmente para corresponderse con su nuevo tamaño. Mientras estas armas estén agrandadas, los ataques del objetivo con ellas causarán 1d4 de daño adicional. ***Reducir.*** El tamaño del objetivo se reduce a la mitad en todas las dimensiones y su peso se divide a un octavo de su peso normal. Esta reducción disminuye su tamaño en una categoría; por ejemplo, de Mediano a Pequeño. Hasta que el conjuro termine, el objetivo también tendrá desventaja en las pruebas de Fuerza y en las tiradas de salvación de Fuerza. Las armas del objetivo se encogerán igualmente para corresponderse con su nuevo tamaño. Mientras estas armas estén reducidas, los ataques del objetivo con ellas causarán 1d4 menos de daño (esto no puede reducir el daño a menos de 1).
+
+#### Alarma  <!-- p. 121 -->
+
+*Abjuración nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S, M (una campana diminuta
+
+y un hilo de plata fina) Duración: 8 horas
+
+Preparas una alarma contra los intrusos. Elige una puerta, una ventana o una zona dentro del alcance que no sea mayor que un cubo de 6 m de lado. Hasta que el conjuro termine, una alarma te alertará siempre que una criatura de tamaño Diminuto o más grande toque la zona vigilada o entre en ella. Al lanzar el conjuro, puedes designar qué criaturas no activarán la alarma y también elegir si quieres que sea mental o sonora. Una alarma mental te avisará con un sonido en tu mente si estás a 1,5 km o menos de la zona vigilada y te despertará si estás durmiendo. Una alarma sonora producirá el sonido de una campanilla durante 10 segundos, que será audible a 18 m o menos.
+
+#### Aliado planar  <!-- p. 121 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Suplicas la ayuda de una entidad de otro mundo, la cual debe resultarte conocida: un dios, un primordial, un príncipe demonio u otro ser con poder cósmico. Esa entidad enviará a un celestial, un elemental o un infernal que le sea leal para ayudarte, criatura que aparecerá en un espacio sin ocupar dentro del alcance. Si sabes el nombre de una criatura específica, puedes pronunciarlo cuando lances el hechizo para solicitar a esa criatura, aunque igualmente podría aparecer otra (a elección de tu GM). Cuando la criatura aparece, no se siente forzada a comportarse de ningún modo concreto. Puedes pedir a la criatura que realice un servicio a cambio de un pago, pero no está obligada a hacerlo. La tarea solicitada podría ser muy sencilla (“ayúdanos a cruzar esta sima volando” o “échanos una mano en la batalla”) o algo más complicado (“espía a nuestros enemigos” o “protégenos mientras exploramos la mazmorra”). Para negociar por los servicios de la criatura, debes poder comunicarte con ella. El pago puede adoptar una gran variedad de formas. Un celestial podría solicitar una importante donación de oro u objetos mágicos a un templo aliado, mientras que un infernal podría exigir el sacrificio de un ser vivo o un regalo de un tesoro. Algunas criaturas podrían solicitar que lleves a cabo alguna misión a cambio de sus servicios.
+
+<!- p. 122 ->
+
+Como regla básica, una tarea que pueda medirse en minutos requiere un pago equivalente a 100 po por minuto. Una tarea que se mida en horas requiere 1000 po por hora. Y una tarea que se mida en días (hasta 10 días) requiere 10 000 po por día. Tu GM puede adaptar los pagos en función de las circunstancias en las que lances el conjuro. Si la tarea está en sintonía con los valores de la criatura, el pago podría reducirse a la mitad o incluso no ser necesario. Las tareas que no implican peligro suelen exigir solo la mitad del pago sugerido, mientras que las que son especialmente peligrosas podrían requerir una donación aún mayor. Raramente una criatura aceptará una tarea que parezca suicida. Una vez que la criatura complete su tarea o cuando finalice el tiempo de servicio acordado, volverá a su plano natal tras informarte de ello (si corresponde a la tarea y es posible). Si no eres capaz de llegar a un acuerdo sobre el precio del servicio de la criatura, esta regresará a su plano natal de inmediato. Una criatura reclutada para incorporarse a tu grupo cuenta como uno de sus miembros y recibirá su parte completa de los puntos de experiencia obtenidos.
+
+#### Alterar el propio aspecto  <!-- p. 122 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Asumes un aspecto distinto. Cuando lances el conjuro, elige una de las opciones que aparecen a continuación, cuyos efectos durarán hasta que termine el conjuro. Mientras dure el conjuro, como acción, podrás poner fin a una opción para obtener los beneficios de otra. ***Adaptación acuática.*** Adaptas tu cuerpo a un entorno acuático: te salen branquias y te crecen membranas entre los dedos. Puedes respirar bajo el agua y obtienes una velocidad nadando igual a tu velocidad caminando. ***Armas naturales.*** Te crecen garras, colmillos, púas, cuernos u otra arma natural que elijas. Tus ataques sin armas infligen 1d6 de daño contundente, cortante o perforante, según el arma natural que hayas elegido, y eres competente con tus ataques sin armas. Por último, el arma natural es mágica y tienes un bonificador de +1 a las tiradas de ataque y de daño que hagas con ella.
+
+***Cambiar de aspecto.*** Transformas tu aspecto. Decide qué apariencia tendrás, incluyendo tu altura, tu peso, tus rasgos faciales, el sonido de tu voz, la longitud del pelo, el tono de piel y cualquier característica distintiva (si quieres alguna). Puedes presentarte como un miembro de otra raza, aunque esto no modificará tu perfil de juego. Tampoco puedes adoptar el aspecto de una criatura de un tamaño distinto al tuyo y conservarás tu forma básica: si eres una criatura bípeda, no podrás usar este conjuro para ser un cuadrúpedo, por ejemplo. En cualquier momento hasta que termine el conjuro, podrás usar tu acción para volver a cambiar tu aspecto.
+
+#### Alterar los recuerdos  <!-- p. 122 -->
+
+*Encantamiento nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Intentas modificar los recuerdos de otra criatura. Una criatura que puedas ver dentro del alcance debe hacer una tirada de salvación de Sabiduría. Si estás luchando contra ella, tendrá ventaja en la tirada de salvación. Si la falla, quedará hechizada por ti hasta que termine el conjuro. El objetivo hechizado estará incapacitado y no será consciente de su entorno, aunque sí que podrá oírte. Si recibe cualquier daño o es el objetivo de otro conjuro, este conjuro termina y no se modifica ninguno de sus recuerdos. Mientras dure este sortilegio, puedes afectar al recuerdo de un suceso que haya vivido el objetivo durante las últimas 24 horas y que no haya durado más de 10 minutos. Puedes eliminar permanentemente todo recuerdo del suceso, permitir que lo recuerde con claridad perfecta y en todo detalle, cambiar cómo recuerda los detalles o crear un recuerdo de otro suceso. Debes hablarle al objetivo para describir cómo se ven afectados sus recuerdos y este debe poder comprender tu idioma para que los recuerdos modificados se asienten. Su mente llenará cualquier hueco que falte en los detalles de tu descripción. Si el conjuro termina antes de que hayas finalizado de describir los recuerdos modificados, la memoria de la criatura no se verá afectada. De lo contrario, los recuerdos modificados ocuparán el lugar de los reales en cuanto el conjuro termine. Un recuerdo modificado no tiene por qué afectar al comportamiento de una criatura, en especial si contradice sus inclinaciones naturales, su
+
+<!- p. 123 ->
+
+alineamiento o sus creencias. Un recuerdo modificado que no sea lógico, como cuánto disfrutó bañándose en ácido, se difumina y puede que solo lo considere un mal sueño. Tu GM podría considerar que un recuerdo modificado carece de sentido como para afectar a una criatura de ninguna manera importante. Un conjuro *levantar maldición* o *restablecimientomayor* lanzado sobre el objetivo restaurará los recuerdos auténticos de la criatura. ***A niveles superiores.*** Si lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, puedes alterar los recuerdos del objetivo de un suceso que ocurrió hasta 7 días antes (nivel 6), 30 días antes (nivel 7), 1 año antes (nivel 8) o en cualquier momento del pasado (nivel 9).
+
+#### Alzar a los muertos  <!-- p. 123 -->
+
+*Nigromancia nivel 5*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (un diamante que valga
+
+al menos 500 po y que se consume como parte del conjuro) Duración: Instantáneo
+
+Devuelves a la vida a una criatura muerta a la que toques, siempre y cuando no lleve muerta más de 10 días. Si el alma de la criatura desea y puede volver a unirse a su cuerpo, vuelve a la vida con 1 punto de golpe. Este conjuro también neutraliza cualquier veneno y cura las enfermedades no mágicas que afectaran a la criatura en el momento de su muerte. Sin embargo, este conjuro no acaba con las enfermedades mágicas, las maldiciones o efectos similares; si estos no se eliminan antes de lanzar el conjuro, vuelven a afectar a la criatura en cuanto regresa a la vida. El conjuro no puede devolver a la vida a un muerto viviente. Este conjuro cierra todas las heridas mortales, pero no devuelve las partes del cuerpo que faltan. Si a la criatura le faltan partes del cuerpo u órganos fundamentales para que sobreviva (por ejemplo, la cabeza), el conjuro falla automáticamente. Regresar de entre los muertos es una experiencia complicada. El objetivo sufre un penalizador de −4 en todas las tiradas de ataque, las tiradas de salvación y las pruebas de característica. Cada vez que finalice un descanso largo, el penalizador se reduce en 1 hasta desaparecer.
+
+#### Animar a los muertos  <!-- p. 123 -->
+
+*Nigromancia nivel 3*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 3 m Componentes: V, S, M (una gota de sangre,
+
+un pedazo de carne y una pizca de polvo de hueso) Duración: Instantáneo
+
+Este conjuro crea un siervo muerto viviente. Elige un montón de huesos o un cadáver de un humanoide Mediano o Pequeño dentro del alcance. El conjuro insufla en el objetivo una infame imitación de vida y este se alza como un muerto viviente. Si has elegido unos huesos, el objetivo se convierte en un esqueleto y, si has elegido un cadáver, en un zombi (tu GM tiene el perfil de la criatura). En cada uno de tus turnos, puedes usar una acción adicional para dar órdenes mentalmente a cada criatura que hayas creado con el conjuro que esté a 18 m o menos de ti (si controlas a varias criaturas, puedes dar órdenes a cualquiera de ellas o a todas a la vez transmitiéndole la misma orden a cada una). Tú decides qué acción llevará a cabo la criatura y adónde se moverá durante su siguiente turno, o puedes dar una orden general, como proteger una cámara o un pasadizo en concreto. Si no le das ninguna orden, la criatura solo se defenderá a sí misma de las criaturas hostiles. En cuanto se le dé una orden, la criatura la cumplirá hasta completar su tarea. La criatura estará bajo tu control durante 24 horas, tras las cuales dejará de obedecer cualquier orden que le hayas dado. Para mantener el control sobre ella otras 24 horas, deberás volver a lanzarle este conjuro antes de que acabe el periodo actual de 24 horas. Este uso del conjuro refuerza tu control sobre hasta cuatro criaturas que hayas animado con él, no anima una nueva criatura. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, animas o refuerzas el control sobre dos criaturas muertas vivientes adicionales por cada nivel por encima de 3 que tenga el espacio que hayas empleado. Cada una de las criaturas debe proceder de un cadáver o un montón de huesos distinto.
+
+#### Animar objetos  <!-- p. 123 -->
+
+*Transmutación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+<!- p. 124 ->
+
+Los objetos cobran vida bajo tus órdenes. Elige hasta diez objetos no mágicos dentro del alcance que no vista ni lleve nadie. Los objetivos Medianos cuentan como dos objetos, los Grandes, como cuatro, y los Enormes, como ocho. No puedes animar ningún objeto mayor que Enorme. Cada objetivo se animará y se convertirá en una criatura bajo tu control hasta que el conjuro termine o sus puntos de golpe se reduzcan a 0. Como acción adicional, puedes dar órdenes mentalmente a cada criatura que hayas creado con el conjuro que esté a 150 m o menos de ti (si controlas a varias criaturas, puedes dar órdenes a cualquiera de ellas o a todas a la vez transmitiéndole la misma orden a cada una). Tú decides qué acción llevará a cabo la criatura y adónde se moverá durante su siguiente turno, o puedes dar una orden general, como proteger una cámara o un pasadizo en concreto. Si no le das ninguna orden, la criatura solo se defenderá a sí misma de las criaturas hostiles. En cuanto se le dé una orden, la criatura la cumplirá hasta completar su tarea.
+
+#### Perfil de un objeto animado  <!-- p. 124 -->
+
+TamañoPGCAAtaqueFueDes Diminuto 20 18 +8 a impactar, 1d4 + 4 de daño 4 18
+
+Pequeño 25 16 +6 a impactar, 1d8 + 2 de daño 6 14
+
+Mediano 40 13 +5 a impactar, 2d6 + 1 de daño 10 12
+
+Grande 50 10 +6 a impactar, 2d10 + 2 de daño 14 10
+
+Enorme 80 10 +8 a impactar, 2d12 + 4 de daño 18 6
+
+Un objeto animado es un autómata cuyo tamaño determina su CA, sus puntos de golpe, sus ataques, su Fuerza y su Destreza. Tiene una Constitución de 10, una Inteligencia y una Sabiduría de 3 y un Carisma de 1. Su velocidad es de 9 m; si no tiene piernas u otros apéndices que pueda usar para desplazarse, en su lugar tendrá una velocidad volando de 9 m y podrá levitar. Si el objeto está firmemente asegurado a una superficie o a un objeto de mayor tamaño, como una cadena fijada en una pared, su velocidad será 0. Tiene visión ciega en un radio de 9 m y es ciego más allá. Cuando los puntos de golpe del objeto animado se reduzcan a 0, recuperará su forma de objeto original y cualquier daño sobrante se aplicará a esa forma original. Si ordenas a un objeto que ataque, podrá realizar un único ataque cuerpo a cuerpo contra una criatura
+
+que se encuentre a 1,5 m o menos de él. Realizará un ataque con su golpe, cuyo bonificador de ataque y el daño contundente que inflige los determina su tamaño. Tu GM podría decidir que, por su forma, un objeto específico cause daño cortante o perforante. ***A niveles superiores.*** Si lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, puedes animar dos objetos adicionales por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Antipatía/simpatía  <!-- p. 124 -->
+
+*Encantamiento nivel 8*
+
+Tiempo de lanzamiento: 1 hora Alcance: 18 m Componentes: V, S, M (un pedazo de alumbre
+
+empapado en vinagre para el efecto de *antipatía* o una gota de miel para el efecto de *simpatía*) Duración: 10 días
+
+Este conjuro atrae o repele a las criaturas que elijas. Haz objetivo a algo dentro del alcance, bien un objeto Enorme o menor o bien una criatura o una zona que no sean mayores que un cubo de 60 m de lado. A continuación, selecciona un tipo de criatura inteligente, como dragones rojos, goblins o vampiros. Hasta que termine el conjuro, infundes al objetivo un aura que atrae o repele a las criaturas especificadas, en función de si eliges simpatía o antipatía respectivamente como efecto del aura. ***Antipatía.*** El encantamiento hace que las criaturas del tipo que hayas elegido sientan una urgente necesidad de abandonar la zona y evitar al objetivo. Cuando una de estas criaturas pueda ver al objetivo o esté a 18 m o menos de él, deberá superar una tirada de salvación de Sabiduría o quedará asustada y permanecerá asustada mientras pueda verlo o esté a 18 m o menos de él. Mientras esté asustada del objetivo, la criatura deberá usar su movimiento para dirigirse al lugar seguro más cercano desde el que no pueda verlo. Si la criatura se mueve a más de 18 m del objetivo y no lo puede ver, dejará de estar asustada, pero lo volverá a estar si ve al objetivo otra vez o se acerca a 18 m o menos de él. ***Simpatía.*** El encantamiento hace que las criaturas elegidas sientan una urgente necesidad de acercarse al objetivo mientras estén a 18 m o menos de él o puedan verlo. Cuando una de estas criaturas pueda ver al objetivo o esté a 18 m o menos de él, deberá superar una tirada de salvación de Sabiduría o usará su movimiento en cada uno de sus turnos para entrar en la zona o acercarse al alcance del objetivo.
+
+<!- p. 125 ->
+
+Cuando lo haya hecho, la criatura no podrá alejarse del objetivo voluntariamente. Si el objetivo hace daño o perjudica de cualquier forma a una criatura afectada, esta podrá realizar una tirada de salvación de Sabiduría para poner fin al efecto como se explica a continuación. ***Poner fin al efecto.*** Si una criatura afectada termina su turno y no está a 18 m o menos del objetivo o no puede verlo, dicha criatura hará una tirada de salvación de Sabiduría. Si la supera, ya no estará afectada por el objetivo y se dará cuenta de que el sentimiento de repugnancia o atracción es de origen mágico. Además, cualquier criatura afectada por el conjuro podrá hacer otra tirada de salvación de Sabiduría cada 24 horas mientras el conjuro persista. Las criaturas que superen la tirada de salvación contra este efecto serán inmunes a él durante 1 minuto y después podrán verse afectadas otra vez.
+
+#### Apariencia  <!-- p. 125 -->
+
+*Ilusionismo nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: 8 horas
+
+Este conjuro te permite cambiar el aspecto de cualquier cantidad de criaturas voluntarias que puedas ver dentro del alcance. Das a cada objetivo que elijas una nueva apariencia ilusoria. Un objetivo no voluntario puede hacer una tirada de salvación de Carisma y, si la supera, el conjuro no le afectará. El conjuro disfraza el aspecto físico y también la ropa, la armadura, las armas y el equipo. Puedes hacer que cada criatura parezca 30 cm más alta o más baja y de complexión delgada, gorda o intermedia. No puedes cambiar su tipo de cuerpo, de modo que debes elegir una forma que tenga la misma configuración de miembros. Por lo demás, la ilusión puede modificar todo lo que quieras de su aspecto. Permanecerá así hasta que termine el conjuro, a menos que utilices una acción para disiparlo antes. Los cambios realizados por este conjuro pueden descubrirse mediante una inspección física. Por ejemplo, si usas este conjuro para añadir un sombrero a la vestimenta de una criatura, los objetos atravesarán el sombrero y cualquiera que lo toque no sentirá nada o simplemente notará su cabeza y su pelo. Si utilizas este conjuro para parecer más delgado, la mano de cualquiera que intente tocarte
+
+se chocará contigo, aunque parezca estar en medio de la nada. Una criatura puede emplear su acción para inspeccionar un objetivo y hacer una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la supera, sabrá que el objetivo está disfrazado.
+
+#### Arma espiritual  <!-- p. 125 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 18 m Componentes: V, S Duración: 1 minuto
+
+Creas un arma espectral flotante dentro del alcance que dura hasta que el conjuro termine o vuelvas a lanzarlo. Al lanzar este conjuro, puedes realizar un ataque de conjuro cuerpo a cuerpo contra una criatura que se encuentre a 1,5 m o menos del arma. Si impacta, el objetivo recibe una cantidad de daño de fuerza igual a 1d8 + tu modificador por aptitud mágica. Como acción adicional durante tu turno, puedes mover el arma hasta 6 m y repetir el ataque contra una criatura que se encuentre a 1,5 m o menos de ella. El arma puede adoptar la forma que elijas. Los clérigos cuyas deidades se asocien con un arma en concreto (como San Cuthbert, conocido por su maza, o Thor, famoso por su martillo) utilizan dicha arma como aspecto visual del conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño aumenta en 1d8 por cada dos niveles por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Arma mágica  <!-- p. 125 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Tocas un arma no mágica. Hasta que el conjuro termine, esa arma se convierte en un arma mágica con un bonificador de +1 a las tiradas de ataque y de daño. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el bonificador aumenta a +2. Cuando usas un espacio de conjuro de nivel 6 o superior, el bonificador aumenta a +3.
+
+#### Armadura de mago  <!-- p. 126 -->
+
+*Abjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un trozo de piel curtida) Duración: 8 horas
+
+Tocas a una criatura voluntaria que no lleve armadura y una fuerza mágica protectora la rodeará hasta que el conjuro termine. La CA del objetivo pasa a ser 13 + su modificador por Destreza. El conjuro termina si el objetivo se pone una armadura o si utilizas una acción para finalizarlo.
+
+#### Asesino fantasmal  <!-- p. 126 -->
+
+*Ilusionismo nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Accedes a las pesadillas de una criatura a la que puedas ver dentro del alcance y creas una manifestación ilusoria de sus miedos más profundos que solo ella puede ver. El objetivo deberá hacer una tirada de salvación de Sabiduría. Si la falla, quedará asustado de ti hasta que termine el conjuro. Al final de cada uno de sus turnos antes de que termine el conjuro, el objetivo deberá superar una tirada de salvación de Sabiduría o sufrirá 4d10 de daño psíquico. Si la supera, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, el daño aumenta en 1d10 por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Aspectos animales  <!-- p. 126 -->
+
+*Transmutación nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Concentración, hasta 24 horas
+
+Tu magia convierte a otros en bestias. Elige cualquier cantidad de criaturas voluntarias que puedas ver dentro del alcance. Transformas a cada objetivo en una bestia Grande o más pequeña con un valor de desafío de 4 o menos. En turnos posteriores, puedes emplear tu acción para volver a cambiar el aspecto de las criaturas afectadas. Esta transformación dura hasta que termine el conjuro o hasta que los puntos de golpe del objetivo se reduzcan a 0 o este muera. Puedes elegir una
+
+forma distinta para cada objetivo. El perfil del objetivo se sustituye por el de la bestia elegida, pero conserva su alineamiento y sus puntuaciones de Inteligencia, Sabiduría y Carisma. El objetivo asume los puntos de golpe de su nuevo aspecto y, cuando recupera su forma normal, también recupera los puntos de golpe que tenía antes de la transformación. Si recupera su aspecto porque sus puntos de golpe se reducen a 0, cualquier daño sobrante se aplica a su forma normal. Mientras este daño sobrante no reduzca los puntos de golpe de su forma normal a 0, no quedará inconsciente. Las acciones que puede realizar la criatura están limitadas por la naturaleza de su nueva forma y no podrá hablar ni lanzar conjuros. El equipo del objetivo se funde con su nueva forma y este no puede activar, empuñar ni beneficiarse de ninguno de sus objetos.
+
+#### Atadura planar  <!-- p. 126 -->
+
+*Abjuración nivel 5*
+
+Tiempo de lanzamiento: 1 hora Alcance: 18 m Componentes: V, S, M (una joya que valga al menos
+
+1000 po y que se consume como parte del conjuro) Duración: 24 horas
+
+Con este conjuro, intentas obligar a que un celestial, un elemental, un feérico o un infernal te sirva. La criatura debe estar dentro del alcance durante todo el tiempo de lanzamiento del conjuro. (Por lo general, primero se invoca a la criatura en el centro de un *círculo mágico* invertido para mantenerla atrapada dentro mientras se lanza el conjuro). Tras finalizar el lanzamiento, el objetivo deberá hacer una tirada de salvación de Carisma. Si la falla, estará obligada a servirte hasta que termine el conjuro. Si la criatura se ha invocado o creado mediante otro conjuro, la duración de dicho conjuro se amplía hasta ser igual que la de este. Una criatura atada deberá seguir tus instrucciones lo mejor que pueda. Puedes ordenarle que te acompañe en una aventura, que proteja un lugar o que entregue un mensaje. La criatura obedecerá tus instrucciones de manera literal, pero si es hostil hacia ti, hará todo lo posible para retorcer su significado con el fin de lograr sus propios objetivos. Si la criatura lleva a cabo tus instrucciones en su totalidad antes de que termine el conjuro, viajará hasta ti para comunicártelo si estáis en el mismo plano de existencia. Si estás en un plano de existencia distinto, regresará al lugar en el que
+
+<!- p. 127 ->
+
+la ataste y permanecerá allí hasta que el conjuro termine. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de mayor nivel, la duración aumenta hasta 10 días con un espacio de conjuro de nivel 6, hasta 30 días con uno de nivel 7, hasta 180 días con uno de nivel 8 y hasta 1 año y 1 día con uno de nivel 9.
+
+#### Augurio  <!-- p. 127 -->
+
+*Adivinación nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V, S, M (palitos, huesos o abalorios
+
+marcados de forma especial que valgan al menos 25 po) Duración: Instantáneo
+
+Lanzando palitos con gemas incrustadas, tirando huesos de dragón, echando las cartas o mediante otra herramienta de adivinación, consigues que una entidad de otro mundo te otorgue un presagio sobre los resultados de un curso de acción concreto que planees llevar a cabo en los próximos 30 minutos. Tu GM elige de entre los siguientes presagios posibles:
+
+• *Fortuna*, para resultados buenos. • *Desdicha*, para resultados malos. • *Fortuna y desdicha*, para resultados a la vez buenos y malos. • *Nada*, para resultados que no son particularmente buenos ni malos. Este conjuro no tiene en cuenta ninguna circunstancia que pueda alterar los resultados, como el lanzamiento de otros conjuros o la pérdida o el encuentro de un compañero. Si lanzas el conjuro dos o más veces antes de finalizar tu siguiente descanso largo, hay una posibilidad acumulativa del 25 % por cada lanzamiento después del primero de que recibas un presagio aleatorio. Tu GM realizará esta tirada en secreto.
+
+#### Aura mágica de arcanista  <!-- p. 127 -->
+
+*Ilusionismo nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un pequeño cuadrado
+
+de seda) Duración: 24 horas
+
+Colocas una ilusión en una criatura o un objeto que toques para que los conjuros de adivinación den información falsa sobre el objetivo. Este puede ser una criatura voluntaria o un objeto que no lleve consigo ni vista otra criatura. Cuando lances el conjuro, elige uno o ambos de los efectos detallados más adelante. El efecto durará hasta que termine el conjuro. Si lanzas este conjuro sobre la misma criatura o el mismo objeto cada día durante 30 días con el mismo efecto cada vez, la ilusión durará hasta que sea disipada. ***Aura falsa.*** Cambias la forma en la que el objetivo se revela ante conjuros y efectos mágicos que detectan las auras mágicas, como el de *detectarmagia*. Puedes hacer que un objeto no mágico parezca mágico, que un objeto mágico parezca no mágico o cambiar el aura mágica de un objeto para que parezca pertenecer a una escuela mágica específica de tu elección. Cuando uses este efecto en un objeto, podrás hacer que cualquier criatura que lo sostenga y lo manipule se dé cuenta de que esta magia es falsa. ***Enmascarar.*** Cambias la forma en la que el objetivo se revela ante conjuros y efectos mágicos que detectan los tipos de criatura y los alineamientos, como los Sentidos Divinos de un paladín o el disparador de un conjuro *símbolo*. Eliges un tipo de criatura y los demás conjuros y efectos mágicos tratan al objetivo como si fuera una criatura de ese tipo o ese alineamiento.
+
+#### Aura sagrada  <!-- p. 127 -->
+
+*Abjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (un pequeño relicario que
+
+valga al menos 1000 po y que contenga una reliquia sagrada, como un jirón de ropa de la túnica de un santo o un pedazo de pergamino de un texto religioso) Duración: Concentración, hasta 1 minuto
+
+Una luz divina emana de ti y se convierte en un suave resplandor en un radio de 9 m a tu alrededor. Las criaturas de tu elección situadas en ese radio cuando lances este conjuro emitirán luz tenue en un radio de 1,5 m y tendrán ventaja en todas las tiradas de salvación, y las demás criaturas tendrán desventaja en las tiradas de ataque contra ellas hasta que el conjuro termine. Además, si un infernal o un muerto viviente impacta a una criatura afectada con un ataque cuerpo a cuerpo, el aura emitirá un fogonazo de luz brillante. El atacante deberá superar
+
+<!- p. 128 ->
+
+una tirada de salvación de Constitución o quedará cegado hasta que el conjuro termine.
+
+#### Auxilio  <!-- p. 128 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una pequeña tira de tela
+
+blanca) Duración: 8 horas
+
+Este conjuro refuerza la resistencia y la decisión de tus aliados. Elige hasta tres criaturas dentro del alcance: los puntos de golpe máximos y actuales de cada objetivo aumentan en 5 hasta que termine el conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, los puntos de golpe de los objetivos aumentan en 5 más por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Baile irresistible  <!-- p. 128 -->
+
+*Encantamiento nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V Duración: Concentración, hasta 1 minuto
+
+Elige a una criatura que puedas ver dentro del alcance. El objetivo comenzará a realizar un baile cómico allí donde esté, arrastrando los pies, taconeando y haciendo cabriolas hasta que termine el conjuro. Las criaturas que no pueden ser hechizadas son inmunes a este conjuro. Una criatura que esté bailando deberá gastar todo su movimiento para danzar sin dejar su espacio y tendrá desventaja en las tiradas de salvación de Destreza y en las tiradas de ataque. Mientras el objetivo esté afectado por este conjuro, las demás criaturas tendrán ventaja en las tiradas de ataque contra él. Como acción, una criatura que esté bailando puede hacer una tirada de salvación de Sabiduría para recuperar el control de sí misma. Si la supera, el conjuro termina.
+
+#### Barrera de cuchillas  <!-- p. 128 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Creas un muro vertical de afiladas cuchillas giratorias hechas de energía mágica, que aparecerá dentro del alcance y durará hasta que termine el conjuro. Puedes crear un muro recto de hasta 30 m de longitud, 6 m de altura y 1,5 m de grosor o un muro circular de hasta 18 m de diámetro, 6 m de altura y 1,5 m de grosor. El muro proporciona cobertura tres cuartos a las criaturas que estén detrás de él y su espacio es terreno difícil. Cuando una criatura entre en la zona del muro por primera vez en un turno o comience su turno allí, deberá hacer una tirada de salvación de Destreza. Si la falla, recibirá 6d10 de daño cortante. Si la supera, recibirá la mitad de daño.
+
+#### Bendición  <!-- p. 128 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (unas gotas de agua bendita) Duración: Concentración, hasta 1 minuto
+
+Bendices a hasta tres criaturas de tu elección dentro del alcance. Hasta que el conjuro termine, siempre que un objetivo haga una tirada de ataque o una tirada de salvación, podrá tirar 1d4 y sumar el resultado a esas tiradas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Boca mágica  <!-- p. 128 -->
+
+*Ilusionismo nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S, M (un trocito de panal y polvo
+
+de jade que valga al menos 10 po, que se consumen como parte del conjuro) Duración: Hasta que sea disipado
+
+Implantas un mensaje en un objeto dentro del alcance que se pronunciará en voz alta cuando se cumpla la condición de activación. Elige un objeto que puedas ver y que no lleve ni vista nadie. Luego, di el mensaje, que debe tener 25 palabras o menos, aunque puede transmitirse durante hasta 10 minutos. Por último, determina la circunstancia que activará el conjuro para que transmita tu mensaje. Cuando se produzca esa circunstancia, en el objeto aparecerá una boca mágica que recitará el mensaje
+
+<!- p. 129 ->
+
+con tu voz y al mismo volumen en el que lo dijiste tú. Si el objeto elegido tiene boca o algo que se le parezca (por ejemplo, la boca de una estatua), la boca mágica se formará allí y las palabras parecerán salir de ella. Cuando lanzas este conjuro, puedes hacer que el efecto termine después de que transmita el mensaje o que permanezca y repita dicho mensaje siempre que se produzca la condición de activación. La circunstancia de activación puede ser tan genérica o detallada como quieras, aunque debe basarse en condiciones visuales o audibles que se produzcan a 9 m o menos del objeto. Por ejemplo, podrías indicar que la boca hable cuando cualquier criatura se acerque a 9 m o menos del objeto o cuando una campana de plata suene a 9 m o menos de él.
+
+#### Bola de fuego  <!-- p. 129 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (una pelotita de guano
+
+de murciélago y azufre) Duración: Instantáneo
+
+Una ráfaga brillante surge de tu dedo hacia un punto de tu elección dentro del alcance y luego estalla con un rugido sordo en una explosión de llamas. Todas las criaturas situadas en una esfera de 6 m de radio centrada en ese punto deberán hacer una tirada de salvación de Destreza. Cada objetivo sufrirá 8d6 de daño de fuego si la falla o la mitad del daño si la supera. El fuego se propaga más allá de las esquinas y prenderá todos los objetos inflamables que se encuentren en el área y que no lleve o vista alguien. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d6 por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Bola de fuego de explosión retardada  <!-- p. 129 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (una pelotita de guano
+
+de murciélago y azufre) Duración: Concentración, hasta 1 minuto
+
+Un rayo de luz amarilla surge de tu dedo índice, se condensa y espera en un punto elegido dentro del alcance en forma de una cuenta brillante hasta que
+
+termine el conjuro. Cuando el conjuro termine, bien porque pierdas la concentración o bien porque decidas ponerle fin, la cuenta estalla con un rugido sordo en una explosión de llamas que se extiende más allá de las esquinas. Todas las criaturas situadas en una esfera de 6 m de radio centrada en ese punto deberán hacer una tirada de salvación de Destreza. Sufrirán una cantidad de daño de fuego igual al daño total acumulado si fallan la tirada o la mitad del daño si la superan. El daño base del conjuro es 12d6. Si al final de tu turno la cuenta aún no ha detonado, el daño aumenta en 1d6. Si una criatura toca esta cuenta luminosa antes de que acabe el intervalo, deberá realizar una tirada de salvación de Destreza. Si la falla, el conjuro terminará de inmediato y la cuenta estallará. Si la supera, podrá lanzar la cuenta a una distancia de 12 m o menos. Cuando golpee a una criatura o un objeto sólido, el conjuro terminará y la cuenta explotará. El fuego dañará los objetos de la zona y hará que ardan los objetos inflamables que no lleve o vista alguien. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 8 o superior, el daño base aumenta en 1d6 por cada nivel por encima de 7 que tenga el espacio que hayas empleado.
+
+#### Buenas bayas  <!-- p. 129 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una rama de muérdago) Duración: Instantáneo
+
+En tu mano aparecen hasta 10 bayas, que están impregnadas de magia hasta que termine el conjuro. Una criatura puede utilizar su acción para comerse una de ellas, lo que le permite recuperar 1 punto de golpe. Además, la baya proporciona alimento suficiente como para mantener a una criatura durante 1 día. Las bayas pierden su potencia si no se consumen en un plazo de 24 horas desde que se lanza el conjuro.
+
+#### Burla dañina  <!-- p. 130 -->
+
+*Encantamiento (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Profieres una sarta de improperios mezclados con encantamientos sutiles hacia una criatura que puedas ver dentro del alcance. Si el objetivo puede oírte (aunque no es necesario que te entienda), deberá superar una tirada de salvación de Sabiduría o recibirá 1d4 de daño psíquico y tendrá desventaja en la siguiente tirada de ataque que realice antes de que acabe su siguiente turno. El daño de este conjuro aumenta en 1d4 cuando alcanzas el nivel 5 (2d4), el nivel 11 (3d4) y el nivel 17 (4d4).
+
+#### Caída de pluma  <!-- p. 130 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 reacción, que llevas
+
+a cabo cuando tú o una criatura a 18 m o menos de ti caiga Alcance: 18 m Componentes: V, M (una pluma pequeña o un poco
+
+de plumón) Duración: 1 minuto
+
+Elige hasta cinco criaturas dentro del alcance que estén cayendo. La velocidad de descenso de cada objetivo se reduce a 18 m por asalto hasta que el conjuro termine. Si alguna criatura llega al suelo antes de que esto suceda, no recibe daño por caída, sino que puede caer de pie y el conjuro acaba para ese objetivo.
+
+#### Calentar metal  <!-- p. 130 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un trozo de hierro y una
+
+llama) Duración: Concentración, hasta 1 minuto
+
+Elige un objeto metálico fabricado que puedas ver dentro del alcance, como un arma de metal o una armadura metálica media o pesada. Haces que el objeto se ponga al rojo vivo. Cualquier criatura que esté en contacto físico con el objeto recibirá 2d8 de daño de fuego cuando lances el conjuro. Hasta que el conjuro termine, podrás usar una acción adicional en
+
+cada uno de tus turnos posteriores para volver a causar este daño. Si una criatura sostiene o lleva puesto el objeto y recibe el daño de este, deberá superar una tirada de salvación de Constitución o dejará caer el objeto si puede. Si no lo deja caer, tendrá desventaja en las tiradas de ataque y las pruebas de característica hasta el principio de tu siguiente turno. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño aumenta en 1d8 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Calmar emociones  <!-- p. 130 -->
+
+*Encantamiento nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Intentas suprimir algún tipo de emoción intensa en un grupo de gente. Cada humanoide que esté en una esfera con un radio de 6 m centrada en un punto que elijas dentro del alcance deberá realizar una tirada de salvación de Carisma; si lo desea, una criatura puede elegir fallar esta tirada. Si una criatura falla esta tirada de salvación, eliges uno de los dos efectos siguientes. Puedes suprimir cualquier efecto que haga que un objetivo esté asustado o hechizado. Cuando el conjuro termine, cualquier efecto suprimido se reanudará, siempre que entre tanto no haya finalizado. Como alternativa, puedes hacer que un objetivo sea indiferente hacia las criaturas que elijas hacia las que sea hostil. Esta indiferencia terminará si el objetivo es víctima de un ataque o del daño de un conjuro o si observa cómo alguno de sus amigos resulta dañado. Cuando el conjuro termine, la criatura volverá a ser hostil, a menos que tu GM decida algo distinto.
+
+#### Cambiar de forma  <!-- p. 130 -->
+
+*Transmutación nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una diadema de jade que
+
+valga al menos 1500 po y que debes ponerte en la cabeza antes de lanzar el conjuro) Duración: Concentración, hasta 1 hora
+
+Hasta que termine el conjuro, asumes la forma de una criatura distinta. Esta nueva forma puede ser
+
+<!- p. 131 ->
+
+de cualquier criatura con un valor de desafío igual a tu nivel o inferior. La criatura no puede ser un autómata ni un muerto viviente y debes haber visto alguna de ese tipo al menos una vez. Te transformas en un ejemplar típico de esa criatura, sin niveles de clase ni el atributo Lanzamiento de Conjuros. Tu perfil se sustituye por el de la criatura elegida, aunque conservas tu alineamiento y tus puntuaciones de Inteligencia, Sabiduría y Carisma. También conservas todas tus competencias en habilidades y tiradas de salvación, además de ganar las que tenga la criatura. Si tiene las mismas competencias que tú y el bonificador que aparece en su perfil es mayor que el tuyo, utiliza el de la criatura. No puedes usar las acciones legendarias ni las acciones en guarida de la nueva forma. Pasas a tener los puntos de golpe y los Dados de Golpe de la nueva forma. Cuando recuperas tu forma normal, vuelves a tener los puntos de golpe que tenías antes de la transformación. Si recuperas tu aspecto porque tus puntos de golpe se reducen a 0, cualquier daño sobrante se aplica a tu forma normal. Mientras este daño sobrante no reduzca los puntos de golpe de tu forma normal a 0, no quedarás inconsciente. Mantienes los beneficios de cualquier rasgo de tu clase, raza u otra fuente y podrás usarlos siempre y cuando tu nueva forma sea físicamente capaz de ello. No podrás utilizar ningún sentido especial que tengas (por ejemplo, visión en la oscuridad), a menos que tu nueva forma también lo posea. Solo podrás hablar si la criatura lo hace normalmente. Cuando te transformas, eliges si tu equipo cae al suelo, se funde con la nueva forma o lo sigues llevando puesto. El equipo que lleves puesto funcionará con normalidad, pero tu GM determinará si es factible que la nueva forma pueda llevar un objeto de equipo concreto, en función de la forma y tamaño de la criatura. Tu equipo no cambia de forma o tamaño para adaptarse a la nueva forma y cualquier objeto que esta no pueda llevar puesto deberá caer al suelo o fundirse con la nueva forma. El equipo que se funda no tendrá ningún efecto en ese estado. Mientras dure este conjuro, puedes usar tu acción para asumir una forma distinta con las mismas restricciones y reglas que para la forma original, salvo por una excepción: si tu nueva forma tiene más puntos de golpe que la actual, tus puntos de golpe conservarán el valor actual.
+
+#### Caminar sobre el agua  <!-- p. 131 -->
+
+*Transmutación nivel 3 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (un trozo de corcho) Duración: 1 hora
+
+Este conjuro concede la capacidad de moverse por encima de cualquier superficie líquida, como agua, ácido, barro, nieve, arenas movedizas o lava, como si se tratara de un suelo sólido inofensivo (aunque las criaturas que crucen lava derretida pueden seguir sufriendo daño por el calor). Hasta diez criaturas voluntarias que puedas ver dentro del alcance obtienen esta capacidad hasta que termine el conjuro. Si haces objetivo a una criatura sumergida en un líquido, el conjuro la trasporta a la superficie de este líquido a una velocidad de 18 m por asalto.
+
+#### Campo antimagia  <!-- p. 131 -->
+
+*Abjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (esfera de 3 m de radio) Componentes: V, S, M (una pizca hierro en polvo
+
+o virutas de hierro) Duración: Concentración, hasta 1 hora
+
+Te rodea una esfera invisible de antimagia de 3 m de radio, creando una zona que estará aislada de la energía mágica que impregna el multiverso. Dentro de la esfera no se pueden lanzar conjuros, las criaturas invocadas desaparecen e incluso los objetos mágicos pasan a ser mundanos. Hasta que el conjuro termine, la esfera se moverá contigo y permanecerá centrada en ti. Los conjuros y otros efectos mágicos, excepto los creados por un artefacto o una deidad, se suprimen en la esfera y no pueden penetrar en ella. Los espacios de conjuro usados para lanzar un conjuro que se suprime se gastan igualmente. Mientras un efecto está suprimido, no funciona, pero el tiempo que pasa suprimido cuenta para su duración. ***Efectos que hacen objetivo.*** Los conjuros y otros efectos mágicos, como *proyectil mágico* y *hechizarpersona*, que hagan objetivo a una criatura o un objeto que esté en la esfera no tendrán ningún efecto sobre ese objetivo. ***Áreas de efectos mágicos.*** El área de otro conjuro o efecto mágico, como *bola de fuego*, no alcanza al interior de la esfera. Si la esfera se solapa con el área de un efecto mágico, la parte cubierta por dicha esfera se suprime. Por ejemplo, las llamas creadas
+
+<!- p. 132 ->
+
+por un conjuro *muro de fuego* se suprimen dentro de la esfera y se crea un hueco en el muro si el solapamiento tiene el tamaño suficiente. ***Conjuros.*** Cualquier conjuro activo u otro efecto mágico que afecte a una criatura o un objeto que esté en la esfera se suprime mientras la criatura o el objeto siga dentro de ella. ***Objetos mágicos.*** Las propiedades y los poderes de los objetos mágicos se suprimen dentro de la esfera. Por ejemplo, una *espada larga +1* funciona como una espada larga no mágica dentro de la esfera. Las propiedades y los poderes de un arma mágica se suprimen si se usan contra un objetivo que esté dentro de la esfera o si la blande un atacante situado en su interior. Si un arma mágica o una unidad de munición mágica salen completamente de la esfera (por ejemplo, si disparas una flecha mágica o arrojas una lanza mágica contra un objetivo que esté fuera de la esfera), la magia del objeto dejará de estar suprimida en cuanto salga del campo antimagia. ***Viajes mágicos.*** El teletransporte y el viaje interplanar no funcionan dentro de la esfera, tanto si esta es el destino como si es el punto de partida de ese viaje mágico. Igualmente, un portal a otro lugar, mundo o plano de existencia, así como una abertura a un espacio extradimensional (como la que crea el conjuro *truco de la cuerda*), se cierra temporalmente mientras está dentro de la esfera. ***Criaturas y objetos.*** Una criatura o un objeto que se hayan invocado o creado mágicamente desaparecen de la existencia temporalmente si se encuentran en la esfera y reaparecerán al instante en cuanto el espacio que ocupaban deje de estar dentro del campo antimagia. ***Disipar magia.*** Los conjuros y los efectos mágicos como los de *disipar magia* no afectan a la esfera, mientras que distintas esferas creadas por conjuros *campo antimagia* diferentes no se anulan entre sí.
+
+#### Caparazón antivida  <!-- p. 132 -->
+
+*Abjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (radio de 3 m) Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Una barrera refulgente se extiende desde ti en un radio de 3 m y se mueve cuando tú lo haces, permaneciendo centrada en ti y manteniendo a raya a todas las criaturas que no sean muertos vivientes o autómatas. La barrera durará hasta que termine el conjuro.
+
+Esta barrera impide a cualquier criatura afectada penetrar total o parcialmente en ella, pero sí que puede lanzar conjuros o realizar ataques con armas a distancia o de gran alcance a través de la barrera. Si tu movimiento obliga a que una criatura afectada atraviese la barrera, el conjuro termina.
+
+#### Castigo marcador  <!-- p. 132 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Lanzador Componentes: V Duración: Concentración, hasta 1 minuto
+
+La siguiente vez que impactes a una criatura con un ataque con arma antes de que este conjuro termine, el arma emitirá un brillo astral mientras golpeas. El ataque infligirá 2d6 de daño radiante adicional al objetivo, que se volverá visible si es invisible, emitirá luz tenue en un radio de 1,5 m y no podrá volverse invisible hasta que el conjuro termine. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño adicional aumenta en 1d6 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Cautiverio  <!-- p. 132 -->
+
+*Abjuración nivel 9*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S, M (una representación del
+
+objetivo en forma de una estatuilla tallada o de un dibujo en vitela, y un componente especial según la versión escogida del conjuro que valga al menos 500 po por cada Dado de Golpe de dicho objetivo) Duración: Hasta que sea disipado
+
+Creas una restricción mágica para apresar a una criatura que puedas ver dentro del alcance. El objetivo deberá superar una tirada de salvación de Sabiduría o quedará atado por el conjuro; si la supera, será inmune a este conjuro si lo vuelves a lanzar. Mientras esté afectada por este conjuro, la criatura no necesita respirar, comer ni beber, y tampoco envejece. Los conjuros de adivinación no pueden localizar ni percibir al objetivo. Cuando lances el conjuro, elige una de las siguientes formas de cautiverio. ***Contención mínima.*** El objetivo se reduce a una altura de 2,5 cm y queda aprisionado en el interior de una piedra preciosa o un objeto similar. La luz puede atravesar la piedra preciosa de forma normal
+
+<!- p. 133 ->
+
+(permitiendo que el objetivo vea lo que hay fuera y las demás criaturas vean lo que hay dentro), pero nada más puede atravesarlo, ni siquiera mediante teletransporte o viaje interplanar. Mientras el conjuro está activo, la piedra preciosa no se puede cortar ni romper. El componente especial para esta versión del conjuro es una piedra preciosa transparente de gran tamaño, como un corindón, un diamante o un rubí. ***Encadenamiento.*** Unas pesadas cadenas firmemente ancladas al suelo retienen al objetivo. El objetivo estará apresado hasta que el conjuro termine y no podrá moverse ni ser movido de ninguna forma hasta entonces. El componente especial para esta versión del conjuro es una cadena fina de un metal precioso. ***Entierro.*** El objetivo queda enterrado en las profundidades de la tierra en una esfera de fuerza mágica con un tamaño justo como para contenerlo. Nada puede atravesar dicha esfera y ninguna criatura puede teletransportarse o usar el viaje interplanar para entrar o salir de ella. El componente especial para esta versión del conjuro es un orbe de mithral pequeño. ***Presidio cercado.*** El conjuro transporta al objetivo a un semiplano diminuto que está protegido contra el teletransporte y el viaje interplanar. Este semiplano puede ser un laberinto, una jaula, una torre o cualquier estructura o zona confinada similar de tu elección. El componente especial para esta versión del conjuro es una representación en miniatura de la prisión hecha de jade. ***Sueño.*** El objetivo se queda dormido y no se le puede despertar. El componente especial para esta versión del conjuro consiste en hierbas somníferas raras. ***Poner fin al conjuro.*** Durante el lanzamiento del conjuro en cualquiera de sus versiones, puedes especificar una condición que hará que el conjuro termine y el objetivo se libere. La condición puede ser tan específica o complicada como quieras, pero tu GM debe aceptar que sea razonable y haya posibilidades de que suceda. Las condiciones se pueden basar en el nombre, la identidad o la deidad de la criatura, pero por lo demás deben basarse en acciones o cualidades observables y no en aspectos intangibles, como su nivel, su clase o sus puntos de golpe. Un conjuro *disipar magia* puede poner fin al conjuro solamente si se lanza como un conjuro de nivel 9 y hace objetivo a la prisión o al componente especial usado para crearla.
+
+Solo puedes usar un componente especial para crear una prisión al mismo tiempo. Si vuelves a lanzar el conjuro con el mismo componente, el objetivo del primer conjuro se liberará inmediatamente de su atadura.
+
+#### Cerradura arcana  <!-- p. 133 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (polvo de oro que valga
+
+al menos 25 po, que se consume como parte del conjuro) Duración: Hasta que sea disipado
+
+Tocas una puerta, una ventana, un portón, un cofre o una entrada con cerradura. El objetivo quedará cerrado completamente hasta que termine el conjuro. Tanto tú como las criaturas que designes al lanzarlo podréis abrir el objeto con normalidad. También puedes elegir una contraseña que, dicha en voz alta a 1,5 m o menos del objeto, suprimirá el conjuro durante 1 minuto. En cualquier otro caso, el objeto no se puede abrir salvo si se destruye, o si se suprime o disipa el conjuro. Lanzar *abrir* sobre el objeto suprime *cerradura arcana* durante 10 minutos. Mientras permanezca afectado por este conjuro, el objeto es más difícil de romper o forzar; la CD para romperlo o forzar la cerradura aumenta en 10.
+
+#### Círculo de muerte  <!-- p. 133 -->
+
+*Nigromancia nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (una perla negra pulverizada
+
+que valga al menos 500 po) Duración: Instantáneo
+
+Una esfera de energía negativa se propaga en un radio de 18 m desde un punto dentro del alcance. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Constitución. Cada objetivo sufrirá 8d6 de daño necrótico si la falla o la mitad del daño si la supera. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, el daño aumenta en 2d6 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Círculo de teletransportación  <!-- p. 134 -->
+
+*Conjuración nivel 5*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 3 m Componentes: V, M (tizas y tintas raras,
+
+impregnadas de gemas preciosas que valgan al menos 50 po y que se consumen como parte del conjuro) Duración: 1 asalto
+
+Mientras lanzas el conjuro, trazas en el suelo un círculo de 3 m de diámetro en el cual inscribes sellos que vinculan tu ubicación con un círculo de teletransportación permanente de tu elección cuya secuencia de sellos conozcas y que esté en el mismo plano de existencia que tú. En el círculo dibujado aparecerá un portal brillante que permanecerá abierto hasta el final de tu siguiente turno. Cualquier criatura que entre en el portal aparecerá instantáneamente a 1,5 m o menos del círculo de destino o en el espacio sin ocupar más cercano si ese está ocupado. Muchos grandes templos y gremios, así como otros lugares importantes, cuentan con círculos de teletransportación permanentes inscritos en algún lugar dentro de sus confines. Cada uno de ellos incluye una secuencia de sellos única, una serie de runas mágicas dispuestas con un patrón concreto. La primera vez que obtienes la capacidad de lanzar este conjuro, aprendes las secuencias de sellos de dos destinos en el Plano Material a elección de tu GM. Durante tus aventuras, puedes aprender más secuencias de sellos. Puedes memorizar una nueva secuencia de sellos si la estudias durante 1 minuto. Si lanzas este conjuro en el mismo lugar cada día durante todo un año, puedes crear un círculo de teletransportación permanente. Cuando lanzas el conjuro de esta forma, no tienes que usar el círculo para teletransportarte.
+
+#### Círculo mágico  <!-- p. 134 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 3 m Componentes: V, S, M (agua bendita o plata y hierro
+
+en polvo que valgan al menos 100 po y que se consumen como parte del conjuro) Duración: 1 hora
+
+Creas un cilindro de energía mágica de 3 m de radio y 6 m de altura centrado en un punto del suelo que puedas ver dentro del alcance. En los puntos de
+
+intersección entre el cilindro y el suelo o cualquier otra superficie aparecerán unas runas brillantes. Elige uno o más de los siguientes tipos de criaturas: celestiales, elementales, feéricos, infernales o muertos vivientes. El círculo afecta a una criatura del tipo elegido de las siguientes formas:
+
+• La criatura no puede entrar voluntariamente en el cilindro por medios no mágicos. Si la criatura intenta usar el teletransporte o el viaje interplanar para hacerlo, antes deberá superar una tirada de salvación de Carisma. • La criatura tiene desventaja en las tiradas de ataque contra objetivos que estén dentro del cilindro. • Los objetivos dentro del cilindro no pueden ser asustados, hechizados o poseídos por la criatura. Cuando lances este conjuro, puedes elegir que su magia funcione en sentido inverso para impedir que una criatura del tipo especificado salga del cilindro y proteger así a los objetivos que estén fuera de él. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, la duración aumenta en 1 hora por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Clarividencia  <!-- p. 134 -->
+
+*Adivinación nivel 3*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 1,5 km Componentes: V, S, M (un canalizador que valga
+
+al menos 100 po; puede ser una trompetilla enjoyada o un ojo de cristal) Duración: Concentración, hasta 10 minutos
+
+Creas un sensor invisible dentro del alcance en un lugar que conozcas (que hayas visitado o visto antes) o en un lugar obvio, aunque no lo conozcas (por ejemplo, tras una puerta, al girar una esquina o en una arboleda). Este sensor permanecerá allí hasta que termine el conjuro, no se le puede atacar y no se puede interaccionar con él de ningún otro modo. Cuando lances el conjuro, elige la vista o el oído. Podrás usar el sentido elegido como si estuvieras en su espacio. Como acción, puedes cambiar entre la vista y el oído. Cualquier criatura que pueda percibir el sensor (por ejemplo, que se esté beneficiando del conjuro *ver invisibilidad* o que tenga visión verdadera) verá un orbe luminoso e intangible del tamaño aproximado de tu puño.
+
+#### Clon  <!-- p. 135 -->
+
+*Nigromancia nivel 8*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (un diamante que valga al
+
+menos 1000 po y al menos un cubo de carne de 2,5 cm de la criatura que se desea clonar, que se consumen como parte del conjuro, y un recipiente que valga al menos 2000 po, que tenga una tapa sellable y con un tamaño suficiente como para alojar a una criatura Mediana, como una gran urna, un féretro, una zanja llena de barro en el suelo o un contenedor de cristal lleno de agua salada) Duración: Instantáneo
+
+Este conjuro crea un duplicado inerte de una criatura viva como salvaguarda contra la muerte. El clon se forma dentro de un recipiente sellado y crece hasta adquirir su tamaño completo y alcanzar la madurez en 120 días; también puedes elegir que el clon sea una versión más joven de la misma criatura. Permanecerá inerte y durará indefinidamente, siempre que su recipiente se mantenga intacto. En cualquier momento después de que el clon alcance la madurez, si la criatura original muere, su alma se transferirá al clon, siempre que esa alma sea libre y desee regresar. El clon es físicamente idéntico al original, al igual que su personalidad, sus recuerdos y sus capacidades, pero no posee nada de su equipo original. Los restos físicos de la criatura original, si aún existen, se vuelven inertes y no se les puede devolver la vida posteriormente, ya que el alma de ese ser está en otro lugar.
+
+#### Cofre oculto  <!-- p. 135 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un cofre de manufactura
+
+exquisita con unas dimensiones de 90 cm por 60 cm por 60 cm, construido de materiales raros que valgan al menos 5000 po, así como una réplica Diminuta hecha de los mismos materiales y que valga al menos 50 po) Duración: Instantáneo
+
+Ocultas un cofre y todo su contenido en el Plano Etéreo. Debes tocar el cofre y la réplica en miniatura que sirve como componente material del conjuro. El cofre puede contener hasta 0,34 m3 de material inerte (90 cm por 60 cm por 60 cm).
+
+Mientras el cofre permanezca en el Plano Etéreo, puedes usar una acción y tocar la réplica para recuperar dicho cofre, que aparecerá en un espacio sin ocupar en el suelo a 1,5 m de ti. Puedes enviar el cofre de regreso al Plano Etéreo usando una acción y tocando dicho cofre y la réplica a la vez. Después de 60 días, hay una posibilidad acumulativa del 5 % de que el efecto del conjuro termine. Este efecto termina si vuelves a lanzar este conjuro, si la réplica se destruye o si decides poner fin al conjuro como acción. Si el conjuro termina y el cofre más grande está en el Plano Etéreo, se pierde irremediablemente.
+
+#### Compulsión  <!-- p. 135 -->
+
+*Encantamiento nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Una o más criaturas de tu elección a las que puedas ver dentro del alcance y que puedan oírte deberán hacer una tirada de salvación de Sabiduría. Un objetivo superará automáticamente esta tirada si no puede ser hechizado. Si la falla, el objetivo se verá afectado por este conjuro. Hasta que el conjuro termine, podrás usar una acción adicional en cada uno de tus turnos para designar una dirección horizontal respecto a ti. Todos los objetivos afectados deberán usar toda la cantidad de su movimiento como puedan para desplazarse en esa dirección en su siguiente turno. Antes de moverse, podrán utilizar su acción. Tras moverse de este modo, podrán hacer otra tirada de salvación de Sabiduría para intentar poner fin al efecto. Ningún objetivo se verá obligado a entrar en un peligro mortal y evidente, como un fuego o un pozo, pero provocará ataques de oportunidad al moverse en la dirección designada.
+
+#### Comunión  <!-- p. 135 -->
+
+*Adivinación nivel 5 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V, S, M (incienso y un vial de agua
+
+sagrada o impía) Duración: 1 minuto
+
+Te pones en contacto con tu deidad o con un representante divino y le haces hasta tres preguntas que se puedan responder con sí o no. Tienes que realizar las preguntas antes de que el conjuro
+
+<!- p. 136 ->
+
+termine y recibirás una respuesta correcta a cada una de ellas. Los seres divinos no tienen por qué ser omniscientes, por lo que si la deidad no tiene información sobre lo que le preguntas, puede responderte “ambiguo”. En caso de que una respuesta de una sola palabra pudiera inducir a error o ser contraria a los intereses de la deidad, tu GM podría ofrecer en su lugar una frase corta. Si lanzas el conjuro dos o más veces antes de finalizar tu siguiente descanso largo, hay una posibilidad acumulativa del 25 % por cada lanzamiento después del primero de que no recibas ninguna respuesta. Tu GM realizará esta tirada en secreto.
+
+#### Comunión con la naturaleza  <!-- p. 136 -->
+
+*Adivinación nivel 5 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V, S Duración: Instantáneo
+
+Entras en comunión con la naturaleza brevemente, lo que te permite obtener cierto conocimiento del territorio circundante. Si estás al aire libre, el conjuro te dará información sobre todo el terreno que esté a 4,5 km o menos de ti. En cavernas y otros entornos naturales subterráneos, el radio se ve limitado a 90 m. El conjuro no funciona en lugares en los que la naturaleza ha sido sustituida por construcciones, como mazmorras y ciudades. Conoces al instante hasta tres hechos de tu elección sobre cualquiera de los temas siguientes relacionados con la zona:
+
+• Terreno y masas de agua. • Plantas, minerales, animales o gentes más comunes. • Celestiales, feéricos, elementales, infernales o muertos vivientes poderosos. • Influencia de otros planos de existencia. • Edificaciones. Por ejemplo, podrías conocer la ubicación de muertos vivientes poderosos en la zona, dónde hay grandes fuentes de agua potable o la ubicación de cualquier localidad cercana.
+
+#### Confusión  <!-- p. 136 -->
+
+*Encantamiento nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S, M (tres cáscaras de nuez) Duración: Concentración, hasta 1 minuto
+
+Este conjuro asalta y confunde las mentes de las criaturas, generando delirios y provocando acciones descontroladas. Todas las criaturas situadas en una esfera de 3 m de radio centrada en un punto de tu elección dentro del alcance deberán superar una tirada de salvación de Sabiduría cuando lances este conjuro o se verán afectadas por él. Un objetivo afectado no podrá llevar a cabo reacciones y deberá tirar 1d10 al principio de cada uno de sus turnos para determinar su comportamiento en ese turno.
+
+d10Comportamiento 1 La criatura emplea todo su movimiento para moverse en una dirección aleatoria. Para determinar la dirección, tira 1d8 y asigna una dirección a cada cara del dado. La criatura no realizará ninguna acción este turno. 2–6 La criatura no se mueve ni realiza ninguna acción este turno. 7–8 La criatura usa su acción para realizar un ataque cuerpo a cuerpo contra otra criatura al azar que esté a su alcance. Si no hay otra ninguna criatura a su alcance, no hará nada durante este turno. 9–10 La criatura puede actuar y moverse con normalidad. Al final de cada uno de sus turnos, un objetivo afectado puede realizar una tirada de salvación de Sabiduría. Si la supera, el efecto finalizará para ese objetivo. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, el radio de la esfera aumenta en 1,5 m por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Conjurar animales  <!-- p. 136 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Invocas espíritus feéricos que adoptan la forma de bestias y aparecen en espacios sin ocupar que
+
+<!- p. 137 ->
+
+puedas ver dentro del alcance. Elige una de las siguientes opciones para lo que aparece:
+
+• Una bestia con un valor de desafío de 2 o menos. • Dos bestias con un valor de desafío de 1 o menos. • Cuatro bestias con un valor de desafío de 1/2 o menos. • Ocho bestias con un valor de desafío de 1/4 o menos. Cada bestia se considera feérica también y desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. Las criaturas invocadas son amistosas contigo y tus compañeros. Tira iniciativa por las criaturas invocadas como grupo, que tiene sus propios turnos. Obedecen las órdenes verbales que les des (no requiere acción). Si no les das ninguna orden, se defienden de las criaturas hostiles, pero, por lo demás, no realizan ninguna acción. Tu GM tiene los perfiles de las criaturas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante espacios de conjuro de ciertos niveles superiores, eliges una de las opciones de invocación anteriores y aparecen más criaturas: el doble con un espacio de nivel 5, el triple con un espacio de nivel 7 y el cuádruple con un espacio de nivel 9.
+
+#### Conjurar celestial  <!-- p. 137 -->
+
+*Conjuración nivel 7*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 27 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Invocas un celestial con un valor de desafío de 4 o menos, que aparece en un espacio sin ocupar que puedas ver dentro del alcance. El celestial desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. El celestial es amistoso contigo y tus compañeros hasta que termina el conjuro. Tira iniciativa por el celestial, que tiene sus propios turnos. Obedece las órdenes verbales que le des (no requiere acción), siempre que no sean contrarias a su alineamiento. Si no le das ninguna orden al celestial, se defiende de las criaturas hostiles, pero, por lo demás, no realiza ninguna acción. Tu GM tiene el perfil del celestial. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 9, invocas un celestial con un valor de desafío de 5 o menos.
+
+#### Conjurar elemental  <!-- p. 137 -->
+
+*Conjuración nivel 5*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 27 m Componentes: V, S, M (incienso para aire, arcilla
+
+blanda para tierra, azufre y fósforo para fuego o arena y agua para agua) Duración: Concentración, hasta 1 hora
+
+Invocas un sirviente elemental. Elige una zona de aire, tierra, fuego o agua que ocupe un cubo de 3 m de lado dentro del alcance. Aparecerá un elemental con un valor de desafío de 5 o menos apropiado para la zona que elijas en un espacio sin ocupar a 3 m o menos de ella. Por ejemplo, de una hoguera saldrá un elemental de fuego, mientras que del suelo saldrá un elemental de tierra. El elemental desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. El elemental es amistoso contigo y tus compañeros hasta que termina el conjuro. Tira iniciativa por el elemental, que tiene sus propios turnos. Obedece las órdenes verbales que le des (no requiere acción). Si no le das ninguna orden al elemental, se defiende de las criaturas hostiles, pero, por lo demás, no realiza ninguna acción. Si pierdes la concentración, el elemental no desaparece, sino que dejas de controlarlo, se vuelve hostil hacia ti y tus compañeros y podría atacaros. No podrás hacer desaparecer un elemental descontrolado, el cual desaparecerá 1 hora después de que lo hayas invocado. Tu GM tiene el perfil del elemental. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el valor de desafío aumenta en 1 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Conjurar elementales menores  <!-- p. 137 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 27 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Invocas elementales que aparecen en espacios sin ocupar que puedas ver dentro del alcance. Elige una de las siguientes opciones para lo que aparece:
+
+• Un elemental con un valor de desafío de 2 o menos. • Dos elementales con un valor de desafío de 1 o menos.
+
+<!- p. 138 ->
+
+• Cuatro elementales con un valor de desafío de 1/2 o menos. • Ocho elementales con un valor de desafío de 1/4 o menos. Un elemental invocado por este conjuro desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. Las criaturas invocadas son amistosas contigo y tus compañeros. Tira iniciativa por las criaturas invocadas como grupo, que tiene sus propios turnos. Obedecen las órdenes verbales que les des (no requiere acción). Si no les das ninguna orden, se defienden de las criaturas hostiles, pero, por lo demás, no realizan ninguna acción. Tu GM tiene los perfiles de las criaturas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante espacios de conjuro de ciertos niveles superiores, eliges una de las opciones de invocación anteriores y aparecen más criaturas: el doble con un espacio de nivel 6 y el triple con un espacio de nivel 8.
+
+#### Conjurar feérico  <!-- p. 138 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 27 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Invocas una criatura feérica con un valor de desafío de 6 o menos o un espíritu feérico que adopta la forma de una bestia con un valor de desafío de 6 o menos. La criatura o el espíritu aparece en un espacio sin ocupar que puedas ver dentro del alcance. La criatura feérica desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. La criatura feérica es amistosa contigo y tus compañeros hasta que termina el conjuro. Tira iniciativa por la criatura, que tiene sus propios turnos. Obedece las órdenes verbales que le des (no requiere acción), siempre que no sean contrarias a su alineamiento. Si no le das ninguna orden a la criatura feérica, se defiende de las criaturas hostiles, pero, por lo demás, no realiza ninguna acción. Si pierdes la concentración, la criatura feérica no desaparece, sino que dejas de controlarla, se vuelve hostil hacia ti y tus compañeros y podría atacaros. No podrás hacer desaparecer una criatura feérica descontrolada, la cual desaparecerá 1 hora después de que la hayas invocado. Tu GM tiene el perfil de la criatura feérica.
+
+***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, el valor de desafío aumenta en 1 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Conjurar seres del bosque  <!-- p. 138 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (una baya de acebo por cada
+
+criatura convocada) Duración: Concentración, hasta 1 hora
+
+Invocas criaturas feéricas que aparecen en espacios sin ocupar que puedas ver dentro del alcance. Elige una de las siguientes opciones para lo que aparece:
+
+• Una criatura feérica con un valor de desafío de 2 o menos. • Dos criaturas feéricas con un valor de desafío de 1 o menos. • Cuatro criaturas feéricas con un valor de desafío de 1/2 o menos. • Ocho criaturas feéricas con un valor de desafío de 1/4 o menos. Una criatura invocada desaparecerá si sus puntos de golpe se reducen a 0 o si el conjuro termina. Las criaturas invocadas son amistosas contigo y tus compañeros. Tira iniciativa por las criaturas invocadas como grupo, que tiene sus propios turnos. Obedecen las órdenes verbales que les des (no requiere acción). Si no les das ninguna orden, se defienden de las criaturas hostiles, pero, por lo demás, no realizan ninguna acción. Tu GM tiene los perfiles de las criaturas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante espacios de conjuro de ciertos niveles superiores, eliges una de las opciones de invocación anteriores y aparecen más criaturas: el doble con un espacio de nivel 6 y el triple con un espacio de nivel 8.
+
+#### Cono de frío  <!-- p. 138 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cono de 18 m) Componentes: V, S, M (un cono pequeño de cristal
+
+o vidrio) Duración: Instantáneo
+
+De tus manos surge una ráfaga de aire frío. Todas las criaturas situadas en un cono de 18 m deberán hacer
+
+<!- p. 139 ->
+
+una tirada de salvación de Constitución. Sufrirán 8d8 de daño de frío si la fallan o la mitad del daño si la superan. Si una criatura muere a causa de este conjuro, se convertirá en una estatua congelada hasta que se descongele. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el daño aumenta en 1d8 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Conocer las leyendas  <!-- p. 139 -->
+
+*Adivinación nivel 5*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Lanzador Componentes: V, S, M (incienso que valga al menos
+
+250 po y que se consume como parte del conjuro, y cuatro tiras de marfil que valgan al menos 50 po) Duración: Instantáneo
+
+Nombra o describe a una persona, un lugar o un objeto. El conjuro traerá a tu mente un breve resumen de la información más importante sobre la cosa nombrada. Esta información pueden ser historias actuales, relatos olvidados o incluso conocimiento secreto que no es de dominio público. Si la cosa que nombras no tiene una importancia legendaria, no consigues ninguna información. Cuanta más información tengas ya sobre esa cosa, más precisa y detallada será la que consigas. La información que obtienes es precisa, pero podría transmitirse en lenguaje figurativo. Por ejemplo, si tienes un hacha mágica misteriosa en la mano, el conjuro podría darte esta información: “Cuidado los impuros de corazón que toquen el hacha, ya que hasta su empuñadura cortará la mano de los malvados. Solo un verdadero Hijo de la Piedra, devoto de Moradin y querido por él, podrá despertar los auténticos poderes del hacha y solo si pronuncian sus labios la palabra sagrada *Rudnogg*”.
+
+#### Consagrar  <!-- p. 139 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 24 horas Alcance: Toque Componentes: V, S, M (incienso, hierbas y aceites
+
+que valgan al menos 1000 po y que se consumen como parte del conjuro) Duración: Hasta que sea disipado
+
+Tocas un punto e impregnas una zona a su alrededor con poder sagrado (o impío). El área puede tener un radio de hasta 18 m y el conjuro falla si el radio
+
+incluye cualquier zona que ya esté bajo el efecto de un conjuro *consagrar*. La zona afectada queda sujeta a los siguientes efectos. En primer lugar, celestiales, elementales, feéricos, infernales y muertos vivientes no pueden entrar en el área y esas criaturas tampoco pueden asustar, hechizar o poseer a otras criaturas que estén en ella. Cualquier criatura asustada, hechizada o poseída por una criatura de los tipos anteriores dejará de estar asustada, hechizada o poseída al entrar en la zona. Puedes excluir del efecto a uno o más de estos tipos de criaturas. En segundo lugar, puedes vincular un efecto extra a la zona. Elige un efecto de la lista de debajo o uno que te ofrezca tu GM. Algunos de estos efectos se aplican a criaturas en el área del conjuro; puedes designar si el efecto se aplica a todas las criaturas, a criaturas que sigan a alguna deidad o algún líder en concreto, o a criaturas de un tipo específico, como orcos o trolls. Cuando una criatura que fuera a verse afectada entre en la zona del conjuro por primera vez en un turno o comience su turno allí, puede hacer una tirada de salvación de Carisma. Si la supera, la criatura ignora el efecto adicional hasta que sale de la zona. ***Coraje.*** Las criaturas afectadas no pueden ser asustadas mientras están en la zona. ***Descanso eterno.*** Los cadáveres enterrados en la zona no se pueden convertir en muertos vivientes. ***Don de lenguas.*** Las criaturas afectadas se pueden comunicar con cualquier otra criatura en la zona, aunque no compartan ningún idioma común. ***Intromisión extradimensional.*** Las criaturas afectadas no se pueden mover ni viajar usando teletransporte ni por medios extradimensionales o interplanares. ***Luz del día.*** La zona se llena de luz brillante. Esta luz no la puede apagar ningún tipo de oscuridad mágica creada por conjuros de un nivel inferior al del espacio de conjuro que hayas usado para lanzar este conjuro. ***Oscuridad.*** La zona se llena de oscuridad. El área no puede ser iluminada ni por luz normal ni por luz mágica creada por conjuros de un nivel inferior al del espacio de conjuro que hayas usado para lanzar este conjuro. ***Protección contra energía.*** Las criaturas afectadas en la zona tienen resistencia a un tipo de daño de tu elección, excepto contundente, cortante y perforante. ***Silencio.*** Ningún sonido puede salir de la zona ni penetrar en ella.
+
+<!- p. 140 ->
+
+***Terror.*** Las criaturas afectadas están asustadas mientras se encuentran en la zona. ***Vulnerabilidad a la energía.*** Las criaturas afectadas en la zona tienen vulnerabilidad a un tipo de daño de tu elección, excepto contundente, cortante y perforante.
+
+#### Contactar con otro plano  <!-- p. 140 -->
+
+*Adivinación nivel 5 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V Duración: 1 minuto
+
+Contactas mentalmente con un semidiós, el espíritu de un erudito muerto hace tiempo o cualquier otra entidad misteriosa de otro plano. Comunicarte con esta inteligencia extraplanar puede suponer una gran tensión para tu mente e incluso llegar a hacerla añicos. Cuando lances este hechizo, haz una tirada de salvación de Inteligencia con CD 15. Si la fallas, sufrirás 6d6 de daño psíquico y enloquecerás hasta que finalices un descanso largo. Mientras estés enloqueciendo, no podrás realizar acciones, no podrás entender lo que dicen otras criaturas, no podrás leer y solo dirás cosas sin sentido. Si te lanzan un conjuro *restablecimiento mayor*, el efecto acabará. Si superas la tirada, puedes hacerle a la entidad hasta cinco preguntas, que debes realizar antes de que el conjuro termine. Tu GM responderá a cada pregunta con una sola palabra, como “sí”, “no”, “puede”, “nunca”, “irrelevante” o “ambiguo” (si la entidad no conoce la respuesta a la pregunta). Si una respuesta de una sola palabra pudiera inducir a error, tu GM podría ofrecer en su lugar una frase corta.
+
+#### Contagio  <!-- p. 140 -->
+
+*Nigromancia nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: 7 días
+
+Tu toque provoca enfermedades. Haz un ataque de conjuro cuerpo a cuerpo contra una criatura que esté dentro de tu alcance. Si impacta, le infliges una enfermedad de tu elección de entre las descritas más adelante. Al final de cada uno de sus turnos, el objetivo debe realizar una tirada de salvación de Constitución. Si falla tres, los efectos de la enfermedad durarán
+
+hasta que termine el conjuro y la criatura no hará más tiradas de salvación. Si supera tres, la criatura se recuperará de la enfermedad y el conjuro terminará. Como este conjuro provoca una enfermedad natural en el objetivo, se le puede aplicar cualquier efecto que cure una enfermedad o alivie sus efectos de cualquier otra forma. ***Convulsiones.*** La criatura no puede dejar de temblar y tendrá desventaja en las pruebas de Destreza, en las tiradas de salvación de Destreza y en las tiradas de ataque que usen la Destreza. ***Enfermedad cegadora.*** El dolor atenaza la mente de la criatura y sus ojos se vuelven de color blanco lechoso. La criatura tendrá desventaja en las pruebas de Sabiduría y en las tiradas de salvación de Sabiduría, y estará cegada. ***Fiebre inmunda.*** Una intensa fiebre inunda el cuerpo de la criatura, que tendrá desventaja en las pruebas de Fuerza, en las tiradas de salvación de Fuerza y en las tiradas de ataque que usen la Fuerza. ***Mente en llamas.*** La mente de la criatura se vuelve febril y tendrá desventaja en las pruebas de Inteligencia y las tiradas de salvación de Inteligencia. Además, durante el combate, la criatura se comportará como si estuviera bajo los efectos del conjuro *confusión*. ***Muerte viscosa.*** La criatura comienza a sangrar de manera incontrolable y tendrá desventaja en las pruebas de Constitución y en las tiradas de salvación de Constitución. Además, siempre que reciba daño, quedará aturdida hasta el final de su siguiente turno. ***Putrefacción de la carne.*** La carne de la criatura se descompone y tendrá desventaja en las pruebas de Carisma y será vulnerable a todo el daño.
+
+#### Contingencia  <!-- p. 140 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Lanzador Componentes: V, S, M (una estatuilla de ti tallada
+
+en marfil y decorada con gemas que valga al menos 1500 po) Duración: 10 días
+
+Elige un conjuro de nivel 5 o inferior que puedas lanzar, que tenga un tiempo de lanzamiento de 1 acción y que te permita elegirte como objetivo. Lanzas el conjuro (llamado “conjuro contingente”) como parte del lanzamiento de *contingencia* y gastas los espacios de conjuro de ambos, pero el conjuro contingente no tiene efecto en ese momento, sino que se activa cuando se produce una circunstancia
+
+<!- p. 141 ->
+
+determinada. Describes esa circunstancia cuando lanzas los dos conjuros. Por ejemplo, si lanzas *contingencia* junto a *respirar bajo el agua*, podrías decir que *respirar bajo el agua* tenga efecto cuando te sumerjas en agua o en un líquido similar. El conjuro contingente tiene efecto inmediatamente después de que se produzca la circunstancia por primera vez, tanto si quieres como si no, y después termina el conjuro *contingencia*. El conjuro contingente solo tiene efecto sobre ti, aunque normalmente pudieras elegir como objetivo a otros. Solo puedes tener un conjuro *contingencia* activo al mismo tiempo. Si vuelves a lanzarlo, terminará el efecto de cualquier otro conjuro *contingencia* que tengas. Asimismo, *contingencia* termina si dejas de tener contigo su componente material.
+
+#### Contorno borroso  <!-- p. 141 -->
+
+*Ilusionismo nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V Duración: Concentración, hasta 1 minuto
+
+El contorno de tu cuerpo se vuelve borroso, cambiando y oscilando a la vista de todos. Hasta que termine el conjuro, todas las criaturas tendrán desventaja en las tiradas de ataque contra ti. El atacante es inmune a este efecto si no necesita ver (por ejemplo, si tiene visión ciega) o si ve a través de las ilusiones (como sucede con visión verdadera).
+
+#### Contrahechizo  <!-- p. 141 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 reacción, que llevas
+
+a cabo cuando una criatura que puedas ver a 18 m o menos de ti lance un conjuro Alcance: 18 m Componentes: S Duración: Instantáneo
+
+Intentas interrumpir a una criatura que esté lanzando un conjuro. Si la criatura está lanzando un conjuro de nivel 3 o inferior, el conjuro falla y no tiene efecto. Si está lanzando un conjuro de nivel 4 o superior, haz una prueba de característica usando tu aptitud mágica. La CD es de 10 + el nivel del conjuro. Si la superas, el conjuro de la criatura falla y no tiene efecto. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior,
+
+el conjuro interrumpido no tiene efecto si su nivel es menor o igual al nivel del espacio de conjuro que hayas empleado.
+
+#### Controlar agua  <!-- p. 141 -->
+
+*Transmutación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 90 m Componentes: V, S, M (una gota de agua y una pizca
+
+de polvo) Duración: Concentración, hasta 10 minutos
+
+Hasta que el conjuro termine, controlas cualquier masa de agua independiente que esté en un área de tu elección y con forma de cubo de hasta 30 m de lado. Cuando lances este conjuro, puedes elegir cualquiera de los efectos que se indican debajo. Como acción durante tu turno, puedes repetir el mismo efecto o elegir uno distinto. ***Abrir las aguas.*** Haces que las aguas de la zona se separen y creen un canal, que se extiende a lo largo de toda el área del conjuro, con las aguas separadas formando un muro a ambos lados. El canal se mantendrá hasta que el conjuro termine o hasta que elijas un efecto distinto. Posteriormente, el agua irá llenando el canal lentamente durante el siguiente asalto hasta recuperar su nivel normal. ***Inundación.*** Haces que el nivel del agua estancada de la zona aumente hasta 6 m. Si esa zona incluye una orilla, el agua inunda la tierra seca. Si eliges una zona en una masa de agua grande, en vez de eso, creas una ola de 6 m de altura que se desplaza de un lado de esa zona a la otra y luego rompe. Cualquier vehículo Enorme o más pequeño que esté en el recorrido de la ola será transportado hasta el otro lado y también tendrá un 25 % de probabilidades de volcar. El nivel del agua permanecerá elevado hasta que el conjuro termine o hasta que elijas un efecto distinto. Si este efecto ha producido una ola, esta se repetirá al principio de tu siguiente turno mientras dure el efecto de la inundación. ***Redirigir caudal.*** Haces que un caudal de agua en la zona se mueva en la dirección que elijas, incluso si tiene que fluir por encima de obstáculos, subir muros o tomar otros rumbos extraños. El agua de la zona se moverá según tus instrucciones, pero una vez salga del área del conjuro, volverá a fluir de forma normal en función de las condiciones del terreno. El agua seguirá moviéndose en la dirección que hayas elegido hasta que el conjuro termine o hasta que elijas un efecto distinto.
+
+<!- p. 142 ->
+
+***Remolino.*** Este efecto requiere una masa de agua en la que se pueda formar un cuadrado de al menos 15 m de lado y 7,5 m de profundidad. Provocas que se forme un remolino en el centro del área. El remolino forma un vórtice de 1,5 m de ancho en su base y de hasta 15 m en la parte superior, con una altura de 7,5 m. Cualquier criatura u objeto que esté en el agua a 7,5 m o menos del vórtice será atraída 3 m hacia él. Una criatura puede alejarse nadando del vórtice si supera una prueba de Fuerza (Atletismo) contra tu CD de salvación de conjuros. Cuando una criatura entre en el vórtice por primera vez en un turno o comience su turno allí, deberá hacer una tirada de salvación de Fuerza. Si la falla, recibirá 2d8 de daño contundente y quedará atrapada en el vórtice hasta que el conjuro termine. Si la supera, sufrirá la mitad del daño y no quedará atrapada en el vórtice. Una criatura atrapada en el vórtice puede usar su acción para intentar alejarse nadando de él como se describe anteriormente, pero tendrá desventaja en la prueba de Fuerza (Atletismo) para lograrlo. La primera vez cada turno que un objeto entre en el vórtice, recibirá 2d8 de daño contundente, que seguirá recibiendo cada asalto que permanezca en él.
+
+#### Controlar el clima  <!-- p. 142 -->
+
+*Transmutación nivel 8*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Lanzador (radio de 7,5 km) Componentes: V, S, M (incienso y pedacitos
+
+de tierra y madera mezclados en agua) Duración: Concentración, hasta 8 horas
+
+Hasta que termine el conjuro, asumes el control del clima a 7,5 km o menos de ti. Para lanzar este conjuro, tienes que estar al aire libre. Si te mueves a un sitio en el que no tengas una ruta despejada hasta el cielo, el conjuro terminará anticipadamente. Cuando lanzas el conjuro, cambias las condiciones climatológicas actuales, que determinará tu GM en función del clima general de la zona y la estación. Puedes cambiar las precipitaciones, la temperatura y el viento. Se tardan 1d4 × 10 minutos en que las nuevas condiciones surtan efecto. En cuanto lo hagan, puedes volver a cambiarlas. Cuando el conjuro termine, el clima volverá poco a poco a su estado normal. Cuando cambies las condiciones meteorológicas, busca un estado en las tablas siguientes y modifica su nivel en uno, arriba o abajo. Si cambias el viento, también puedes cambiar su dirección.
+
+#### Precipitaciones  <!-- p. 142 -->
+
+NivelEstado 1 Despejado 2 Nubes escasas 3 Cielo cubierto o niebla de superficie 4 Lluvia, granizo o nieve 5 Lluvia torrencial, tormenta de granizo o ventisca
+
+#### Temperatura  <!-- p. 142 -->
+
+NivelEstado 1 Calor insoportable 2 Caliente 3 Templado 4 Fresco 5 Frío 6 Frío polar
+
+#### Viento  <!-- p. 142 -->
+
+NivelEstado 1 Calmo 2 Viento moderado 3 Viento fuerte 4 Galerna 5 Tempestad
+
+#### Corcel fantasma  <!-- p. 142 -->
+
+*Ilusionismo nivel 3 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S Duración: 1 hora
+
+Una criatura equina cuasi real de tamaño Grande aparece en un espacio sin ocupar de tu elección dentro del alcance. Tú decides su aspecto, pero estará equipada con una silla, bocado y bridas. Cualquier equipo creado por el conjuro se desvanecerá en una bocanada de humo si se lleva a más de 3 m de la montura. Hasta que termine el conjuro, tú o una criatura de tu elección podéis montar el corcel. La criatura usa el perfil de un caballo de monta, excepto que tiene una velocidad de 30 m y puede desplazarse a 15 km/h, o a 19,5 km/h a ritmo rápido. Cuando el conjuro termina, el corcel se desvanece gradualmente, lo que da al jinete 1 minuto para desmontar. El conjuro termina si usas una acción para que desaparezca o si el corcel sufre cualquier daño.
+
+#### Creación  <!-- p. 143 -->
+
+*Ilusionismo nivel 5*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S, M (un trocito del mismo
+
+material del que está hecho el objeto que planeas crear) Duración: Especial
+
+Tomas hebras de sombra del Páramo Sombrío para crear un objeto inerte de materia vegetal dentro del alcance: tela, cuerda, madera o algo similar. También puedes usar este conjuro para crear objetos minerales; por ejemplo, de piedra, cristal o metal. El objeto creado no puede ser mayor que un cubo de 1,5 m de lado y debe tener una forma y un material que hayas visto antes. La duración dependerá del material del objeto. Si el objeto está compuesto de varios materiales, su duración será la menor.
+
+MaterialDuración Materia vegetal 1 día Piedra o cristal 12 horas Metales preciosos 1 hora Gemas 10 minutos Adamantina o mithral 1 minuto Si se usa cualquier material creado con este conjuro como componente material de otro conjuro, este último fallará. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el cubo aumenta en 1,5 m por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Crear comida y agua  <!-- p. 143 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Instantáneo
+
+Creas 22,5 kg de comida y 120 l de agua en el suelo o en recipientes dentro del alcance, lo suficiente para sustentar a hasta 15 humanoides o 5 monturas durante 24 horas. La comida es sosa pero nutritiva y se estropea si no se consume en 24 horas. El agua está limpia y no se pone mala.
+
+#### Crear llama  <!-- p. 143 -->
+
+*Conjuración (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: 10 minutos
+
+En tu mano aparece una llama titilante que permanece allí hasta que termine el conjuro y que no os daña ni al equipo que lleves ni a ti. La llama emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. El conjuro termina si utilizas una acción para finalizarlo o si lo vuelves a lanzar. También puedes atacar con la llama, aunque eso pone fin al conjuro. Cuando lanzas este conjuro, o como acción en un turno posterior, puedes lanzarle la llama a una criatura a 9 m o menos de ti. Haz un ataque de conjuro a distancia. Si impacta, el objetivo recibe 1d8 de daño de fuego. El daño del conjuro aumenta en 1d8 cuando alcanzas el nivel 5 (2d8), el nivel 11 (3d8) y el nivel 17 (4d8).
+
+#### Crear muerto viviente  <!-- p. 143 -->
+
+*Nigromancia nivel 6*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 3 m Componentes: V, S, M (una maceta de arcilla llena
+
+de tierra de una tumba, una maceta de arcilla llena de agua salobre y un ónice negro de 150 po por cada cadáver) Duración: Instantáneo
+
+Solo puedes lanzar este conjuro por la noche. Elige hasta tres cadáveres de humanoides de tamaño Mediano o Pequeño dentro del alcance. Cada cadáver se convertirá en un gul bajo tu control (tu GM tiene el perfil de estas criaturas). Como acción adicional en cada uno de tus turnos, puedes dar órdenes mentalmente a cada criatura que hayas animado con el conjuro que esté a 36 m o menos de ti (si controlas a varias criaturas, puedes dar órdenes a cualquiera de ellas o a todas a la vez transmitiéndole la misma orden a cada una). Tú decides qué acción llevará a cabo la criatura y adónde se moverá durante su siguiente turno, o puedes dar una orden general, como proteger una cámara o un pasadizo en concreto. Si no le das ninguna orden, la criatura solo se defenderá a sí misma de las criaturas hostiles. En cuanto se le dé una orden, la criatura la cumplirá hasta completar su tarea.
+
+<!- p. 144 ->
+
+La criatura estará bajo tu control durante 24 horas, tras las cuales dejará de obedecer cualquier orden que le hayas dado. Para mantener el control sobre ella otras 24 horas, deberás lanzarle este conjuro otra vez antes de que acabe el periodo actual de 24 horas. Este uso del conjuro refuerza tu control sobre hasta tres criaturas que hayas animado con él, no anima nuevas criaturas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7, puedes animar o reforzar el control sobre hasta cuatro gules. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 8, puedes animar o reforzar el control sobre cinco gules o dos ghasts o tumularios. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 9, puedes animar o reforzar el control sobre seis gules, tres ghasts o tumularios o dos momias.
+
+#### Crear o destruir agua  <!-- p. 144 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una gota de agua para crear
+
+agua o unos granos de arena para destruirla) Duración: Instantáneo
+
+Creas o destruyes agua. ***Crear agua.*** Creas hasta 40 l de agua limpia dentro del alcance en un recipiente abierto. Como alternativa, el agua cae en forma de lluvia en un cubo de 9 m de lado dentro del alcance y apaga las llamas abiertas de la zona. ***Destruir agua.*** Destruyes hasta 40 l de agua dentro del alcance en un recipiente abierto. Como alternativa, puedes destruir niebla en un cubo de 9 m de lado dentro del alcance. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, creas o destruyes 40 l más de agua o el tamaño del cubo aumenta en 1,5 m por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Crecimiento espinoso  <!-- p. 144 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (siete espinas puntiagudas
+
+o siete ramitas afiladas hasta tener punta) Duración: Concentración, hasta 10 minutos
+
+El suelo en un radio de 6 m centrado en un punto dentro del alcance se retuerce y de él comienzan
+
+a brotar espinas y pinchos. La zona se vuelve terreno difícil hasta que termine el conjuro. Cuando una criatura entra en la zona o se desplaza por ella, recibe 2d4 de daño perforante por cada 1,5 m que avanza. La transformación del suelo se camufla, de forma que parece natural. Cualquier criatura que no pueda ver la zona en el momento del lanzamiento del conjuro deberá hacer una prueba de Sabiduría (Percepción) contra tu CD de salvación de conjuros para reconocer que el terreno es peligroso antes de adentrarse en él.
+
+#### Crecimiento vegetal  <!-- p. 144 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción u 8 horas Alcance: 45 m Componentes: V, S Duración: Instantáneo
+
+Este conjuro infunde vitalidad en las plantas de una zona específica. Se puede usar de dos formas distintas para concederles beneficios inmediatos o a largo plazo. Si lanzas este conjuro usando 1 acción, elige un punto dentro del alcance. Todas las plantas en un radio de 30 m centrado en ese punto se volverán gruesas y frondosas. Una criatura que atraviese esa área deberá gastar 4 m de movimiento por cada metro que se mueva. Puedes excluir una o más zonas de cualquier tamaño dentro del área del conjuro para que no se vean afectadas. Si lanzas este conjuro durante 8 horas, fertilizas la tierra. Todas las plantas en un radio de 0,75 km centrado en un punto dentro del alcance estarán fertilizadas durante 1 año y producirán el doble de comida al recolectarlas.
+
+#### Curar  <!-- p. 144 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Elige a una criatura que puedas ver dentro del alcance. Una oleada de energía positiva la recubre y hace que recupere 70 puntos de golpe. Este conjuro también pone fin a la ceguera, a la sordera y a cualquier enfermedad que afecte al objetivo. Este conjuro no afecta ni a autómatas ni a muertos vivientes.
+
+<!- p. 145 ->
+
+***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, la cantidad de curación aumenta en 10 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Curar en masa  <!-- p. 145 -->
+
+*Evocación nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+De ti brota una oleada de energía curativa que envuelve a las criaturas heridas que te rodean. Haces recuperar hasta 700 puntos de golpe, repartidos como tú escojas entre una cantidad de criaturas de tu elección que puedas ver dentro del alcance. Las criaturas sanadas con este conjuro también se curan de todas las enfermedades y de cualquier efecto que haga que estén cegadas o ensordecidas. Este conjuro no afecta ni a autómatas ni a muertos vivientes.
+
+#### Curar heridas  <!-- p. 145 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+Una criatura a la que toques recupera una cantidad de puntos de golpe igual a 1d8 + tu modificador por aptitud mágica. Este conjuro no afecta ni a autómatas ni a muertos vivientes. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, la curación aumenta en 1d8 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Curar heridas en masa  <!-- p. 145 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Una ola de energía curativa brota de un punto de tu elección dentro del alcance. Elige a hasta seis criaturas en una esfera de 9 m de radio centrada en ese punto. Cada objetivo recupera una cantidad de puntos de golpe igual a 3d8 + tu modificador por
+
+aptitud mágica. Este conjuro no afecta ni a autómatas ni a muertos vivientes. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, la curación aumenta en 1d8 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Dañar  <!-- p. 145 -->
+
+*Nigromancia nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Desatas una enfermedad virulenta sobre una criatura que puedas ver dentro del alcance. El objetivo deberá hacer una tirada de salvación de Constitución. Sufrirá 14d6 de daño necrótico si la falla o la mitad del daño si la supera. El daño no puede reducir los puntos de golpe del objetivo a menos de 1. Si falla la tirada de salvación, los puntos de golpe máximos del objetivo se reducen durante 1 hora en una cantidad igual al daño necrótico recibido. Cualquier efecto que cure una enfermedad permite que los puntos de golpe máximos de una criatura vuelvan a su cantidad normal antes de que transcurra ese tiempo.
+
+#### De la carne a la piedra  <!-- p. 145 -->
+
+*Transmutación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (una piza de cal, agua
+
+y tierra) Duración: Concentración, hasta 1 minuto
+
+Intentas convertir en piedra a una criatura que puedas ver dentro del alcance. Si el cuerpo del objetivo está hecho de carne, deberá hacer una tirada de salvación de Constitución. Si la falla, quedará apresado mientras su carne empieza a endurecerse. Si la supera, la criatura no se verá afectada. Una criatura apresada por este conjuro debe realizar una tirada de salvación de Constitución al final de cada uno de sus turnos. Si la supera tres veces, el conjuro termina. Si la falla tres veces, se convierte en piedra y sufre el estado de petrificada hasta que termine el conjuro. Los éxitos y los fallos no tienen por qué ser consecutivos: lleva la cuenta de ambos hasta que el objetivo tenga tres de un mismo tipo.
+
+<!- p. 146 ->
+
+Si la criatura es víctima de alguna rotura física mientras está petrificada, sufrirá deformaciones similares al recuperar su estado original. Si mantienes tu concentración en este conjuro durante toda su duración posible, la criatura quedará convertida en piedra hasta que se elimine el efecto.
+
+#### Dedo de la muerte  <!-- p. 146 -->
+
+*Nigromancia nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Lanzas energía negativa a una criatura que puedas ver dentro del alcance, que la atraviesa y le provoca un daño abrasador. El objetivo deberá hacer una tirada de salvación de Constitución. Recibirá 7d8 + 30 de daño necrótico si la falla o la mitad del daño si la supera. Si un humanoide muere a causa de este conjuro, se alzará al principio de tu siguiente turno como un zombi que estará permanentemente bajo tu control y seguirá tus órdenes verbales lo mejor que pueda.
+
+#### Descarga de fuego  <!-- p. 146 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Arrojas una mota de fuego a una criatura u objeto dentro del alcance. Haz un ataque de conjuro a distancia contra el objetivo. Si impacta, el objetivo recibe 1d10 de daño de fuego. Los objetos inflamables a los que impacte el conjuro arderán si nadie los lleva o viste. El daño del conjuro aumenta en 1d10 cuando alcanzas el nivel 5 (2d10), el nivel 11 (3d10) y el nivel 17 (4d10).
+
+#### Descarga sobrenatural  <!-- p. 146 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Lanzas un rayo de energía crepitante hacia una criatura dentro del alcance. Haz un ataque
+
+de conjuro a distancia contra el objetivo. Si impacta, el objetivo recibe 1d10 de daño de fuerza. El conjuro crea más de un rayo cuando alcanzas niveles superiores: dos rayos en el nivel 5, tres rayos en el nivel 11 y cuatro rayos en el nivel 17. Puedes dirigir los rayos al mismo objetivo o a objetivos distintos. Realiza una tirada de ataque por separado para cada rayo.
+
+#### Deseo  <!-- p. 146 -->
+
+*Conjuración nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V Duración: Instantáneo
+
+*Deseo* es el conjuro más poderoso que puede lanzar una criatura mortal. Solo con decirlo en voz alta, puedes alterar los cimientos de la realidad de acuerdo con tus deseos. El uso básico de este conjuro es duplicar cualquier otro conjuro de nivel 8 o inferior. No necesitas cumplir ningún requisito de dicho conjuro, incluido cualquier componente costoso. El conjuro simplemente surte efecto. Como alternativa, puedes crear uno de los siguientes efectos a tu elección:
+
+• Creas un objeto con un valor de hasta 25 000 po que no sea un objeto mágico. El objeto no puede medir más de 90 m en cualquier dimensión y aparecerá en un espacio sin ocupar que puedas ver sobre el suelo. • Permites que hasta veinte criaturas que puedas ver recuperen todos sus puntos de golpe y pones fin a todos los efectos que sufran descritos en el conjuro *restablecimiento mayor*. • Concedes resistencia a un tipo de daño de tu elección a hasta diez criaturas que puedas ver. • Concedes inmunidad a un único conjuro u otro efecto mágico durante 8 horas a hasta diez criaturas que puedas ver. Por ejemplo, podrías hacer que todos tus compañeros y tú fuerais inmunes al ataque de consumir vida de un liche. • Deshaces un solo suceso reciente obligando a repetir cualquier tirada realizada durante el último asalto (incluido tu último turno). La realidad se reconforma para amoldarse al nuevo resultado. Por ejemplo, un conjuro *deseo* podría deshacer una tirada de salvación que haya superado un enemigo, un crítico causado por un oponente o la tirada de salvación que un amigo no ha superado. Puedes obligar a que la tirada se
+
+<!- p. 147 ->
+
+repita con ventaja o desventaja y puedes elegir si usar el nuevo resultado o el resultado original. Podrías incluso lograr algo más allá del ámbito de los ejemplos anteriores. Explícale tu deseo de la forma más precisa posible a tu GM, quien tiene una amplia capacidad para decidir lo que ocurre en estos casos: cuanto mayor sea el deseo, más posible es que algo vaya mal. El conjuro simplemente podría fallar, el efecto que deseas podría conseguirse tan solo parcialmente o podrías sufrir alguna consecuencia imprevisible debido a cómo has expresado tu deseo. Por ejemplo, desear que un villano estuviera muerto podría propulsarte hacia delante en el tiempo hasta un periodo en el que dicho villano ya no esté vivo, lo que te excluiría del juego. De forma similar, desear un objeto mágico legendario o un artefacto podría transportarte de inmediato ante el actual propietario de dicho objeto. La tensión de lanzar este conjuro para producir cualquier efecto que no sea duplicar otro conjuro te debilita. Tras soportar dicha tensión, cada vez que lances un conjuro hasta que finalices un descanso largo, recibirás 1d10 de daño necrótico por cada nivel de ese conjuro. Este daño no se puede reducir ni prevenir de ningún modo. Además, tu Fuerza se reduce a 3, si no es ya 3 o menos, durante 2d4 días. Por cada uno de esos días que pases descansando y haciendo únicamente actividades ligeras, tu tiempo de recuperación restante se reduce en 2 días. Por último, hay un 33 % de probabilidad de que no puedas volver a lanzar nunca *deseo* si sufres esta tensión.
+
+#### Desintegrar  <!-- p. 147 -->
+
+*Transmutación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un imán natural y una pizca
+
+de polvo) Duración: Instantáneo
+
+Un fino rayo de color verde surge de tu dedo índice hacia un objetivo que puedas ver dentro del alcance. El objetivo puede ser una criatura, un objeto o una creación de fuerza mágica, como una pared creada por *muro de fuerza*. Una criatura que sea objetivo de este conjuro deberá hacer una tirada de salvación de Destreza. Si la falla, recibirá 10d6 + 40 de daño de fuerza. Si este daño reduce los puntos de golpe del objetivo a 0, este se desintegra. Una criatura desintegrada y todo lo que vista o lleve consigo, excepto los objetos mágicos, se ven
+
+reducidos a una pila de fino polvo gris. Esta criatura solo puede volver a la vida mediante un conjuro *deseo* o *resurrección verdadera*. Este conjuro desintegra automáticamente cualquier objeto no mágico de tamaño Grande o más pequeño o cualquier creación de fuerza mágica. Si el objetivo es un objeto o una creación de fuerza de tamaño Enorme o mayor, el conjuro desintegrará una parte de él con forma de cubo de 3 m de lado. Los objetos mágicos no se ven afectados por este conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, el daño aumenta en 3d6 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Despertar  <!-- p. 147 -->
+
+*Transmutación nivel 5*
+
+Tiempo de lanzamiento: 8 horas Alcance: Toque Componentes: V, S, M (un ágata que valga al menos
+
+1000 po y que se consume como parte del conjuro) Duración: Instantáneo
+
+Tras pasar el tiempo de lanzamiento trazando caminos mágicos dentro de una piedra preciosa, tocas una bestia o una planta de tamaño Enorme o menor. El objetivo debe carecer de una puntuación de Inteligencia o tener una Inteligencia de 3 o menos. El objetivo obtiene una Inteligencia de 10 y también la habilidad de hablar un idioma que conozcas. Si el objetivo es una planta, obtiene la capacidad de mover sus miembros, raíces, ramas, enredaderas, etc., así como unos sentidos similares a los de una persona. Tu GM elegirá el perfil adecuado para la planta despertada, por ejemplo el del arbusto despertado o el del árbol despertado. La bestia o la planta despertada quedará hechizada por ti durante 30 días o hasta que tú o uno de tus compañeros la dañéis de alguna manera. Cuando deje de estar hechizada, la criatura despertada elegirá si seguir siendo amistosa hacia ti, en función de cómo la trataste mientras estaba hechizada.
+
+#### Desplazamiento  <!-- p. 147 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: 1 minuto
+
+<!- p. 148 ->
+
+Lanza 1d20 al final de cada uno de tus turnos hasta que termine el conjuro. Si el resultado es 11 o más, te desvaneces de tu plano de existencia actual y apareces en el Plano Etéreo (si ya estabas allí, el conjuro falla y el espacio de conjuro se pierde). Al principio de tu siguiente turno, y cuando el conjuro termine si estás en el Plano Etéreo, regresarás a un espacio sin ocupar de tu elección que puedas ver a 3 m o menos del espacio del que te desvaneciste. Si no hay ningún espacio sin ocupar en ese alcance, aparecerás en el espacio sin ocupar más cercano (elegido al azar si hay más de un espacio igual de cerca). Como acción, puedes poner fin a este conjuro. Mientras estás en el Plano Etéreo, puedes ver y oír lo que sucede en el plano del que procedes, que se muestra en distintos tonos de gris, pero no puedes ver nada que esté a más de 18 m. Solo puedes afectar a criaturas que estén en el Plano Etéreo y solo estas criaturas te pueden afectar a ti. Las criaturas que no estén allí no podrán percibirte ni interactuar contigo, a menos que tengan la capacidad de hacerlo.
+
+#### Desplazamiento entre planos  <!-- p. 148 -->
+
+*Conjuración nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una vara de metal con forma
+
+de horquilla que valga al menos 250 po, sintonizada con un plano de existencia concreto) Duración: Instantáneo
+
+Tú y hasta ocho criaturas voluntarias que unan sus manos formando un círculo sois transportadas a un plano de existencia distinto. Puedes especificar un destino en términos generales, como la Ciudad de Oropel en el Plano Elemental del Fuego o el palacio de Dispater en el segundo nivel de los Nueve Infiernos, y apareceréis en ese destino o cerca de él. Si intentas llegar a la Ciudad de Oropel, por ejemplo, podrías llegar a su Calle de Acero, delante de su Puerta de Cenizas, o encontrarte mirando a la ciudad desde el Mar de Fuego, a discreción de tu GM. Como alternativa, si conoces la secuencia de sellos de un círculo de teletransportación en otro plano de existencia, este conjuro puede llevarte hasta dicho círculo. Si el círculo de teletransportación es demasiado pequeño como para que quepan todas las criaturas que has transportado, aparecerán en los espacios sin ocupar más cercanos a él. Puedes usar este conjuro para desterrar a una criatura no voluntaria a otro plano. Elige una criatura dentro de tu alcance y haz un ataque de
+
+conjuro cuerpo a cuerpo contra ella. Si impacta, la criatura deberá hacer una tirada de salvación de Carisma. Si la falla, será transportada a una ubicación aleatoria del plano de existencia que especifiques. Una criatura transportada de este modo deberá buscar su propio modo de regresar a tu plano de existencia actual.
+
+#### Destierro  <!-- p. 148 -->
+
+*Abjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un objeto desagradable para
+
+el objetivo) Duración: Concentración, hasta 1 minuto
+
+Intentas mandar a otro plano de existencia a una criatura que puedas ver dentro del alcance. El objetivo deberá superar una tirada de salvación de Carisma o será desterrada. Si el objetivo es nativo del plano de existencia en el que estás, lo desterrarás a un semiplano inofensivo. Mientras se encuentre allí, el objetivo estará incapacitado y seguirá allí hasta que el conjuro termine, momento en el que reaparecerá en el espacio que abandonó o en el espacio sin ocupar más cercano si dicho espacio está ocupado. Si el objetivo pertenece a un plano de existencia distinto al actual, desaparecerá con un ruido sordo y volverá a su plano natal. Si el conjuro termina antes de que haya pasado 1 minuto, reaparecerá en el espacio que abandonó o en el espacio sin ocupar más cercano si dicho espacio está ocupado. De lo contrario, no regresará. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Detectar el bien y el mal  <!-- p. 148 -->
+
+*Adivinación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Hasta que termine el conjuro, sabrás si hay una aberración, un celestial, un elemental, un feérico, un infernal o un muerto viviente a 9 m o menos de ti, además del lugar donde está la criatura. De forma similar, sabrás si hay un lugar o un objeto a 9 m
+
+<!- p. 149 ->
+
+o menos de ti que se haya consagrado o profanado mágicamente. Este conjuro es capaz de atravesar la mayoría de las barreras, pero se ve bloqueado por 30 cm de piedra, 2,5 cm de cualquier metal común, una lámina fina de plomo o 90 cm de madera o tierra.
+
+#### Detectar magia  <!-- p. 149 -->
+
+*Adivinación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Hasta que termine el conjuro, podrás percibir la presencia de magia a 9 m o menos de ti. Si la detectas de esta manera, puedes usar tu acción para ver un aura débil alrededor de cualquier objeto o criatura visibles que estén en la zona y a los que afecte la magia, y podrás distinguir a qué escuela mágica pertenece, si pertenece a alguna. Este conjuro es capaz de atravesar la mayoría de las barreras, pero se ve bloqueado por 30 cm de piedra, 2,5 cm de cualquier metal común, una lámina fina de plomo o 90 cm de madera o tierra.
+
+#### Detectar pensamientos  <!-- p. 149 -->
+
+*Adivinación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una pieza de cobre) Duración: Concentración, hasta 1 minuto
+
+Hasta que termine el conjuro, puedes leer los pensamientos de ciertas criaturas. Cuando lances el conjuro y como acción cada turno hasta que el conjuro termine, puedes concentrar tu mente en una criatura cualquiera que puedas ver a 9 m o menos de ti. Si la criatura que elijas tiene una Inteligencia de 3 o menos o no habla ningún idioma, no se verá afectada. Al principio descubres los pensamientos superficiales de la criatura, en lo que tiene ocupada su mente en ese momento. Como acción, puedes cambiar tu atención a los pensamientos de otra criatura o intentar sondear en más profundidad la mente de la misma criatura. Si profundizas, el objetivo tendrá que hacer una tirada de salvación de Sabiduría. Si la falla, descubrirás su forma de razonar (si la tiene), su estado emocional y algo que sea de gran importancia en su mente (como una preocupación, algo que ame o algo que odie). Si la supera, el conjuro termina. De cualquier forma,
+
+el objetivo sabrá que estás sondeando su mente y, a menos que desplaces tu atención a los pensamientos de otra criatura, podrá usar su acción en su turno para hacer una prueba de Inteligencia enfrentada a tu prueba de Inteligencia; si la supera, el conjuro termina. Las preguntas dirigidas verbalmente a la criatura objetivo conforman de manera natural el curso de su pensamiento, por lo que este conjuro resulta especialmente efectivo en un interrogatorio. También puedes usar este conjuro para detectar la presencia de criaturas conscientes que no puedas ver. Cuando lances el conjuro o como acción hasta que termine el conjuro, podrás buscar pensamientos a 9 m o menos de ti. El conjuro puede atravesar barreras, pero 60 cm de roca, 5 cm de cualquier metal que no sea el plomo o una lámina fina de plomo te bloquearán. No podrás detectar a ninguna criatura que tenga una Inteligencia de 3 o menos o que no hable ningún idioma. En cuanto detectes la presencia de una criatura de esta forma, podrás leer sus pensamientos hasta que termine el conjuro como se describe anteriormente, aunque no puedas verla, pero siempre que se mantenga dentro del alcance.
+
+#### Detectar trampas  <!-- p. 149 -->
+
+*Adivinación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Detectas la presencia de cualquier trampa dentro del alcance que esté en la línea de visión. En lo que concierne a este conjuro, una trampa incluye cualquier cosa que pudiera infligir un efecto repentino o inesperado que consideres dañino o indeseable y que su creador diseñara específicamente para tal fin. Por tanto, el conjuro detectaría una zona afectada por el conjuro *alarma*, un *glifo custodio* o una trampa de pozo mecánica, pero no revelaría una debilidad natural del suelo, un techo inestable o un socavón oculto. Este conjuro solo revela que hay una trampa, pero no te indica su ubicación. Aun así, descubres la naturaleza general del peligro que supone una trampa que detectas.
+
+#### Detectar venenos y enfermedades  <!-- p. 150 -->
+
+*Adivinación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una hoja de tejo) Duración: Concentración, hasta 10 minutos
+
+Hasta que termine el conjuro, podrás percibir la presencia y la ubicación de venenos, criaturas venenosas y enfermedades a 9 m o menos de ti. También identificarás el tipo de veneno, criatura venenosa o enfermedad, respectivamente. Este conjuro es capaz de atravesar la mayoría de las barreras, pero se ve bloqueado por 30 cm de piedra, 2,5 cm de cualquier metal común, una lámina fina de plomo o 90 cm de madera o tierra.
+
+#### Disco flotante  <!-- p. 150 -->
+
+*Conjuración nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una gota de mercurio) Duración: 1 hora
+
+Este conjuro crea un plano de fuerza horizontal de 90 cm de diámetro y 2,5 cm de grosor que flota 90 cm por encima del suelo en un espacio sin ocupar de tu elección que puedas ver dentro del alcance. El disco dura hasta que termina el conjuro y puede soportar un peso de hasta 250 kg. Si se pone más peso sobre él, el conjuro termina y todo lo que hay en el disco cae al suelo. El disco permanecerá inmóvil mientras estés a 6 m o menos de él. Si te alejas a más de 6 m de él, te seguirá para mantenerse a 6 m de ti. Se puede mover por terreno irregular y subir y bajar escaleras, pendientes y similares, pero no puede superar un cambio de elevación de 3 m o más. Por ejemplo, el disco no puede cruzar un pozo de 3 m de profundidad ni salir de él si se crea en el fondo de este. Si te alejas más de 30 m del disco (normalmente, porque no pueda superar un obstáculo para seguirte), el conjuro termina.
+
+#### Disfrazarse  <!-- p. 150 -->
+
+*Ilusionismo nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: 1 hora
+
+Haces que tú (incluyendo tu vestimenta, armadura, armas y otras posesiones que lleves contigo) parezcas diferente hasta que el conjuro termine o utilices tu acción para ponerle fin. Puedes aparentar tener una altura 30 cm mayor o menor y una complexión delgada, gorda o intermedia. No puedes cambiar tu tipo de cuerpo, de modo que debes adoptar una forma que tenga la misma configuración de miembros. Por lo demás, la ilusión puede modificar todo lo que quieras de tu aspecto. Los cambios realizados por este conjuro pueden descubrirse mediante una inspección física. Por ejemplo, si usas este conjuro para añadir un sombrero a tu vestimenta, los objetos atravesarán el sombrero y cualquiera que lo toque no sentirá nada o simplemente notará tu cabeza y pelo. Si utilizas este conjuro para parecer más delgado, la mano de cualquiera que intente tocarte se chocará contigo, aunque parezca estar en medio de la nada. Para darse cuenta de que te has disfrazado, una criatura puede emplear su acción en inspeccionar tu apariencia y deberá superar una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros.
+
+#### Disipar el bien y el mal  <!-- p. 150 -->
+
+*Abjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (agua bendita o plata y hierro
+
+en polvo) Duración: Concentración, hasta 1 minuto
+
+Una energía resplandeciente te rodea y te protege frente a feéricos, muertos vivientes y criaturas originarias de más allá del Plano Material. Hasta que termine el conjuro, celestiales, elementales, feéricos, infernales y muertos vivientes tendrán desventaja en las tiradas de ataque contra ti. Puedes poner fin al conjuro anticipadamente si usas cualquiera de las siguientes funciones especiales. ***Despido.*** Como tu acción, haces un ataque de conjuro cuerpo a cuerpo contra un celestial, un elemental, un feérico, un infernal o un muerto viviente a tu alcance. Si impacta, intentas devolver a la criatura a su plano natal. La criatura deberá superar una tirada de salvación de Carisma o será devuelta a su plano natal (si no está allí ya). Si no están en su plano natal, los muertos vivientes son enviados al Páramo Sombrío, y los feéricos, a los Parajes Feéricos.
+
+<!- p. 151 ->
+
+***Romper encantamiento.*** Como tu acción, tocas a una criatura a tu alcance que esté asustada, hechizada o poseída por un celestial, un elemental, un feérico, un infernal o un muerto viviente y la criatura a la que toques dejará de estar asustada, hechizada o poseída.
+
+#### Disipar magia  <!-- p. 151 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Elige una criatura, un objeto o un efecto mágico dentro del alcance. Cualquier conjuro de nivel 3 o inferior presente en el objetivo termina inmediatamente. Para cada conjuro de nivel 4 o superior, haz una prueba de característica usando tu aptitud mágica. La CD es de 10 + el nivel del conjuro. Si la tirada tiene éxito, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, disipas automáticamente los efectos de los conjuros cuyo nivel sea menor o igual al nivel del espacio de conjuro que hayas utilizado.
+
+#### Dominar bestia  <!-- p. 151 -->
+
+*Encantamiento nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Intentas encantar a una bestia que puedas ver dentro del alcance. Esta deberá superar una tirada de salvación de Sabiduría o quedará hechizada por ti hasta que termine el conjuro. Si tú o cualquier criatura que sea amistosa contigo estáis luchando contra ella, tendrá ventaja en la tirada de salvación. Mientras la bestia esté hechizada, tendrás un vínculo telepático con ella mientras estéis en el mismo plano de existencia. Puedes usar este vínculo telepático para darle órdenes a la criatura mientras siempre y cuando estés consciente (no requiere acción), la cual hará todo lo posible por obedecerlas. Puedes especificar un modo de proceder general y sencillo, como “ataca a esa criatura”, “corre hacia allí” o “hazte con ese objeto”. Si la criatura lleva a cabo la orden y no recibe más instrucciones de tu parte, se defiende y trata de preservar su vida lo mejor que puede.
+
+Puedes emplear tu acción para asumir el control absoluto del objetivo. Hasta el final de tu siguiente turno, la criatura solo realizará las acciones que tú elijas y no hará nada que no le permitas hacer. Durante este tiempo, también puedes hacer que use una reacción, pero eso te obligará a usar tu propia reacción también. Cada vez que el objetivo reciba daño, hará una nueva tirada de salvación de Sabiduría contra el conjuro. Si la supera, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5, su duración será la concentración, hasta 10 minutos. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6, su duración será la concentración, hasta 1 hora. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, su duración será la concentración, hasta 8 horas.
+
+#### Dominar monstruo  <!-- p. 151 -->
+
+*Encantamiento nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Intentas encantar a una criatura que puedas ver dentro del alcance. Esta deberá superar una tirada de salvación de Sabiduría o quedará hechizada por ti hasta que termine el conjuro. Si tú o cualquier criatura que sea amistosa contigo estáis luchando contra ella, tendrá ventaja en la tirada de salvación. Mientras la criatura esté hechizada, tendrás un vínculo telepático con ella mientras estéis en el mismo plano de existencia. Puedes usar este vínculo telepático para darle órdenes a la criatura mientras siempre y cuando estés consciente (no requiere acción), la cual hará todo lo posible por obedecerlas. Puedes especificar un modo de proceder general y sencillo, como “ataca a esa criatura”, “corre hacia allí” o “hazte con ese objeto”. Si la criatura lleva a cabo la orden y no recibe más instrucciones de tu parte, se defiende y trata de preservar su vida lo mejor que puede. Puedes emplear tu acción para asumir el control absoluto del objetivo. Hasta el final de tu siguiente turno, la criatura solo realizará las acciones que tú elijas y no hará nada que no le permitas hacer. Durante este tiempo, también puedes hacer que use una reacción, pero eso te obligará a usar tu propia reacción también.
+
+<!- p. 152 ->
+
+Cada vez que el objetivo reciba daño, hará una nueva tirada de salvación de Sabiduría contra el conjuro. Si la supera, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 9, su duración será la concentración, hasta 8 horas.
+
+#### Dominar persona  <!-- p. 152 -->
+
+*Encantamiento nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Intentas encantar a un humanoide que puedas ver dentro del alcance. Este deberá superar una tirada de salvación de Sabiduría o quedará hechizado por ti hasta que termine el conjuro. Si tú o cualquier criatura que sea amistosa contigo estáis luchando contra él, tendrá ventaja en la tirada de salvación. Mientras el objetivo esté hechizado, tendrás un vínculo telepático con él mientras estéis en el mismo plano de existencia. Puedes usar este vínculo telepático para darle órdenes siempre y cuando estés consciente (no requiere acción), y el objetivo hará todo lo posible por obedecerlas. Puedes especificar un modo de proceder general y sencillo, como “ataca a esa criatura”, “corre hacia allí” o “hazte con ese objeto”. Si la criatura lleva a cabo la orden y no recibe más instrucciones de tu parte, se defiende y trata de preservar su vida lo mejor que puede. Puedes emplear tu acción para asumir el control absoluto del objetivo. Hasta el final de tu siguiente turno, solo realizará las acciones que tú elijas y no hará nada que no le permitas hacer. Durante este tiempo, también puedes hacer que use una reacción, pero eso te obligará a usar tu propia reacción también. Cada vez que el objetivo reciba daño, hará una nueva tirada de salvación de Sabiduría contra el conjuro. Si la supera, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6, su duración será la concentración, hasta 10 minutos. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7, su duración será la concentración, hasta 1 hora. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 8 o superior, su duración será la concentración, hasta 8 hora.
+
+#### Don de lenguas  <!-- p. 152 -->
+
+*Adivinación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, M (una pequeña representación
+
+en arcilla de un zigurat) Duración: 1 hora
+
+Este conjuro permite a la criatura que toques comprender cualquier idioma hablado que oiga. Además, cuando el objetivo hable, cualquier criatura que conozca al menos un idioma y pueda oír al objetivo entenderá lo que dice.
+
+#### Dormir  <!-- p. 152 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S, M (una pizca de arena fina,
+
+pétalos de rosa o un grillo) Duración: 1 minuto
+
+Este conjuro sume a las criaturas en un sueño mágico. Tira 5d8; el resultado será el total de puntos de golpe de las criaturas a las que puede afectar este conjuro. Las criaturas que se encuentren a 6 m o menos de un punto de tu elección dentro del alcance se verán afectadas en orden ascendente de sus puntos de golpe actuales (se ignora a las criaturas inconscientes). Empezando por la criatura que tenga la menor cantidad de puntos de golpe actuales, cada criatura afectada por el conjuro cae inconsciente hasta que este termine, hasta que reciba daño o hasta que alguien utilice una acción para despertarla zarandeándola o abofeteándola. Resta del total los puntos de golpe de cada criatura a la que afecte antes de continuar con la siguiente que tenga menos puntos. Los puntos de golpe de una criatura tendrán que ser iguales o menores al total restante para que el conjuro le afecte. Este conjuro no afecta a los muertos vivientes ni las criaturas inmunes a ser hechizadas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, tira 2d8 adicionales por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Dulce descanso  <!-- p. 153 -->
+
+*Nigromancia nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pizca de sal y una pieza
+
+de cobre en cada uno de los ojos del cadáver, que deben permanecer ahí hasta que termine el conjuro) Duración: 10 días
+
+Tocas un cadáver u otro tipo de restos mortales. Hasta que termine el conjuro, el objetivo está protegido de la descomposición y no se puede convertir en un muerto viviente. El conjuro también amplía el tiempo máximo para resucitar al objetivo, ya que los días que pasa bajo su influencia no cuentan para el límite de tiempo de conjuros como *alzar a los muertos*.
+
+#### Embelesar  <!-- p. 153 -->
+
+*Encantamiento nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: 1 minuto
+
+Creas una serie de palabras encantadoras que provocan que una o más criaturas de tu elección a las que puedas ver dentro del alcance y que puedan oírte deban hacer una tirada de salvación de Sabiduría. Cualquier criatura que no pueda ser hechizada superará la tirada de salvación automáticamente y, si tú o tus compañeros estáis luchando contra una criatura, esta tendrá ventaja en la tirada. Si la falla, el objetivo tendrá desventaja en las pruebas de Sabiduría (Percepción) hechas para percibir a cualquier criatura que no seas tú hasta que el conjuro termine o hasta que ya no pueda oírte. El conjuro termina si te incapacitan o ya no puedes hablar.
+
+#### Encantar animal  <!-- p. 153 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (unas migajas de comida) Duración: 24 horas
+
+Este conjuro te permite convencer a una bestia de que no quieres causarle ningún daño. Elige a una bestia que puedas ver dentro del alcance. Debe poder verte y oírte. Si su Inteligencia es de 4 o más, el conjuro falla. De lo contrario, la bestia deberá
+
+superar una tirada de salvación de Sabiduría o quedará hechizada por ti hasta que termine el conjuro. Si alguno de tus compañeros o tú hacéis daño al objetivo, el conjuro terminará. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes afectar a una bestia adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Encontrar el camino  <!-- p. 153 -->
+
+*Adivinación nivel 6*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V, S, M (un juego de herramientas de
+
+adivinación, como huesos, palitos de marfil, cartas, dientes o runas grabadas, con un valor de 100 po y un objeto del sitio que quieres hallar) Duración: Concentración, hasta 1 día
+
+Este conjuro te permite encontrar la ruta física más corta y directa a una ubicación fija y específica que conozcas y que esté en el mismo plano de existencia. Si nombras un destino en otro plano de existencia, uno que se mueva (como una fortaleza móvil) o uno que no sea específico (como “la guarida de un dragón verde”), el conjuro falla. Hasta que termine el conjuro y mientras estés en el mismo plano de existencia que el destino, sabrás lo lejos que está y en qué dirección se halla. Mientras viajes hacia allí, siempre que tengas que elegir entre varios caminos, sabrás automáticamente cuál es la ruta más corta y directa hasta el destino (aunque no necesariamente la más segura).
+
+#### Encontrar familiar  <!-- p. 153 -->
+
+*Conjuración nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 hora Alcance: 3 m Componentes: V, S, M (10 po de carbón, incienso
+
+y hierbas que se deben consumir en el fuego de un brasero de latón) Duración: Instantáneo
+
+Obtienes el servicio de un familiar, un espíritu que puede adoptar la forma de un animal de tu elección: araña, búho, caballito de mar, cangrejo, comadreja, cuervo, gato, halcón, lagarto, murciélago, pez (mordedor), pulpo, rana (sapo), rata o serpiente venenosa. El familiar, que aparecerá en un espacio sin ocupar dentro del alcance, tiene el perfil de la forma elegida, aunque es un celestial, un feérico o un infernal (a tu elección) en vez de una bestia.
+
+<!- p. 154 ->
+
+Tu familiar actúa con independencia de ti, pero siempre obedece tus órdenes. En combate, tira su propia iniciativa y actúa en su propio turno. Un familiar no puede atacar, pero puede realizar otras acciones de manera normal. Si los puntos de golpe del familiar se reducen a 0, desaparecerá y no dejará atrás ninguna forma física, y reaparecerá después de que vuelvas a lanzar este conjuro. Mientras tu familiar esté a 30 m o menos de ti, puedes comunicarte con él telepáticamente. Además, como acción, puedes ver a través de sus ojos y escuchar lo que oiga hasta el principio de tu siguiente turno, y también obtienes los beneficios de cualquier sentido especial que tenga. Durante este tiempo, estarás ciego y sordo con tus propios sentidos. Como acción, puedes hacer que tu familiar desaparezca temporalmente y este esperará en una dimensión de bolsillo a que vuelvas a llamarlo. Como alternativa, puedes hacer que se desvanezca para siempre. Como acción, mientras esté desaparecido temporalmente, puedes hacer que reaparezca en un espacio sin ocupar a 9 m o menos de ti. No puedes tener más de un familiar al mismo tiempo. Si lanzas este conjuro mientras ya tengas un familiar, en su lugar harás que adopte una nueva forma. Elige una de las formas de la lista que aparece anteriormente y tu familiar se transformará en la criatura elegida. Por último, cuando lances un conjuro con un alcance de toque, puedes hacer que tu familiar sea quien toque al objetivo como si lo hubiera lanzado él. Tu familiar debe estar a 30 m o menos de ti y debe usar su reacción para tocar al objetivo cuando tú lances el conjuro. Si el conjuro requiere una tirada de ataque, usarás tu modificador para ella.
+
+#### Engañar  <!-- p. 154 -->
+
+*Ilusionismo nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: S Duración: Concentración, hasta 1 hora
+
+Te vuelves invisible al mismo tiempo que un doble ilusorio de ti aparece en tu sitio. El doble dura hasta que termine el conjuro, pero la invisibilidad finaliza si atacas o lanzas un conjuro. Puedes usar tu acción para hacer que tu doble ilusorio se mueva hasta el doble de tu velocidad y hacer que realice gestos, hable y se comporte del modo que quieras.
+
+Puedes ver a través de sus ojos y oír con sus oídos como si estuvieras en su ubicación. En cada uno de tus turnos como acción adicional, puedes cambiar de usar sus sentidos a usar los tuyos, o viceversa. Mientras uses sus sentidos, estarás cegado y ensordecido respecto a tu propio entorno.
+
+#### Enlace telepático  <!-- p. 154 -->
+
+*Adivinación nivel 5 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (trozos de cáscara de huevo
+
+de dos tipos distintos de criaturas) Duración: 1 hora
+
+Forjas un enlace telepático entre hasta ocho criaturas voluntarias de tu elección dentro del alcance y las vinculas psíquicamente unas con otras hasta que termine el conjuro. Las criaturas con una puntuación de Inteligencia de 2 o menos no se verán afectadas por él. Hasta que el conjuro termine, los objetivos se pueden comunicar telepáticamente mediante el vínculo, tanto si tienen un idioma común como si no. Esta comunicación se puede producir a cualquier distancia, pero no se extiende a otros planos de existencia.
+
+#### Enmarañar  <!-- p. 154 -->
+
+*Conjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Del suelo brotan vides y malas hierbas en un cuadrado de 6 m de lado que se inicia en un punto dentro del alcance. Hasta que termine el conjuro, estas plantas convertirán la zona en terreno difícil. Cualquier criatura que esté en la zona cuando lances el conjuro deberá superar una tirada de salvación de Fuerza o quedará apresada por la maraña de plantas hasta que el conjuro termine. Una criatura apresada por las plantas puede utilizar su acción para hacer una prueba de Fuerza contra tu CD de salvación de conjuros. Si la supera, se liberará. Cuando el conjuro termine, las plantas conjuradas se marchitarán.
+
+#### Ensueño  <!-- p. 155 -->
+
+*Ilusionismo nivel 5*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Especial Componentes: V, S, M (un puñado de arena, una
+
+pincelada de tinta y una pluma de escribir arrancada de un pájaro dormido) Duración: 8 horas
+
+Este conjuro moldea los sueños de una criatura. Elige a una criatura que conozcas como objetivo del conjuro, que debe estar en el mismo plano de existencia que tú. No es posible contactar mediante este conjuro con criaturas que no duermen, como los elfos. Tú o una criatura voluntaria a la que toques entraréis en un estado de trance y serviréis de mensajero. Durante el trance, el mensajero será consciente de lo que le rodea, pero no podrá realizar acciones ni moverse. Si el objetivo está dormido, el mensajero aparece en sus sueños y puede conversar con él mientras siga dormido, hasta que el conjuro termine. El mensajero también puede dar forma al entorno del sueño y crear paisajes, objetos y otras imágenes. El mensajero puede salir del trance en cualquier momento, lo que pondrá fin al efecto del conjuro anticipadamente. Al despertar, el objetivo recordará el sueño a la perfección. Si el objetivo está despierto cuando lances el conjuro, el mensajero lo sabrá y podrá poner fin al trance (y al conjuro) o esperar a que se duerma, momento en el cual aparecerá en los sueños de dicho objetivo. Puedes hacer que el mensajero se le aparezca al objetivo como un ser monstruoso y aterrador. Si lo haces, el mensajero podrá entregar un mensaje de un máximo de 10 palabras y luego el objetivo tendrá que hacer una tirada de salvación de Sabiduría. Si la falla, los ecos de la monstruosidad fantasmal provocarán una pesadilla que durará hasta que el objetivo deje de dormir e impedirá que este obtenga ningún beneficio de ese descanso. Además, cuando despierte, sufrirá 3d6 de daño psíquico. Si tienes un elemento corporal, un mechón de pelo, un trozo de uña o un pedazo similar del cuerpo del objetivo, este tendrá desventaja en su tirada de salvación.
+
+#### Entender idiomas  <!-- p. 155 -->
+
+*Adivinación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una pizca de hollín y sal) Duración: 1 hora
+
+Hasta que termine el conjuro, entiendes el significado literal de las palabras que escuches en cualquier idioma. También comprendes todas las palabras escritas que ves, independientemente del idioma en el que estén, pero debes tocar la superficie en la que estén inscritas. Tardas aproximadamente 1 minuto en leer una página. Este conjuro no descifra mensajes secretos de un texto o un glifo, como un sello arcano, que no formen parte de un lenguaje escrito.
+
+#### Escudo  <!-- p. 155 -->
+
+*Abjuración nivel 1*
+
+Tiempo de lanzamiento: 1 reacción, que llevas
+
+a cabo cuando te impacta un ataque o eres el objetivo del conjuro *proyectil mágico* Alcance: Lanzador Componentes: V, S Duración: 1 asalto
+
+Aparece una barrera invisible de fuerza mágica que te protege. Hasta el principio de tu siguiente turno, tienes un bonificador de +5 a la CA, incluido contra el ataque al que reacciona, y no recibes ningún daño del conjuro *proyectil mágico*.
+
+#### Escudo de fe  <!-- p. 155 -->
+
+*Abjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 18 m Componentes: V, S, M (un pequeño pergamino
+
+que contenga un fragmento de texto sagrado) Duración: Concentración, hasta 10 minutos
+
+Un campo titilante envuelve a una criatura de tu elección dentro del alcance y le otorga un bonificador de +2 a la CA hasta que el conjuro termine.
+
+#### Escudo de fuego  <!-- p. 155 -->
+
+*Evocación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una luciérnaga o una pizca
+
+de fósforo) Duración: 10 minutos
+
+<!- p. 156 ->
+
+Unas llamas finas y tenues envuelven tu cuerpo hasta que termine el conjuro y emiten luz brillante en un radio de 3 m y luz tenue 3 m más allá. Puedes poner fin al conjuro anticipadamente si usas una acción para disiparlo. Las llamas te proporcionan un escudo cálido o un escudo frío, a tu elección. El escudo cálido te proporciona resistencia al daño de frío, mientras que el escudo frío te concede resistencia al daño de fuego. Además, siempre que una criatura a 1,5 m o menos de ti te impacte con un ataque cuerpo a cuerpo, el escudo estallará en llamas. El atacante recibirá 2d8 de daño de fuego de un escudo cálido o 2d8 de daño de frío de uno frío.
+
+#### Escudriñar  <!-- p. 156 -->
+
+*Adivinación nivel 5*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Lanzador Componentes: V, S, M (un canalizador que valga
+
+al menos 1000 po, como una bola de cristal, un espejo de plata o una pila llena de agua bendita) Duración: Concentración, hasta 10 minutos
+
+Puedes ver y oír a una criatura concreta de tu elección que esté en el mismo plano de existencia que tú. El objetivo tiene que hacer una tirada de salvación de Sabiduría, modificada en función de lo bien que conozcas al objetivo y el tipo de conexión física que tengas con él. Si un objetivo sabe que estás lanzando este conjuro, puede fallar la tirada de salvación voluntariamente si quiere que lo observes.
+
+Modificador de latirada de salvación De segundas (has oído hablar del objetivo)
+
+Conocimiento
+
++5
+
+De primera mano (has conocido al objetivo)
+
++0
+
+Familiar (conoces bien al objetivo) −5
+
+Modificador de latirada de salvación Dibujo o retrato −2 Posesión o prenda −4 Parte del cuerpo, mechón de pelo, trozo de uña o similar
+
+Conexión
+
+−10
+
+Si supera la tirada de salvación, el objetivo no se verá afectado y no podrás volver a usar este conjuro contra él durante 24 horas. Si la falla, el conjuro crea un sensor invisible a 3 m o menos de él. Puedes ver y oír a través del sensor como si estuvieras allí. El sensor se mueve a la vez que el objetivo y permanece a 3 m o menos de él hasta que termine el conjuro. Cualquier criatura que
+
+pueda ver objetos invisibles verá el sensor como un orbe luminoso del tamaño aproximado de tu puño. En vez de elegir a una criatura, puedes escoger una ubicación que hayas visto antes como objetivo del conjuro. Cuando lo hagas, el sensor aparecerá en ese lugar y no se moverá.
+
+#### Esfera congelante  <!-- p. 156 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 90 m Componentes: V, S, M (una esfera de cristal
+
+pequeña) Duración: Instantáneo
+
+Un globo glacial de energía helada surge de las puntas de tus dedos y golpea un punto de tu elección dentro del alcance, donde explota en una esfera de 18 m de radio. Todas las criaturas que estén dentro de esa zona deberán hacer una tirada de salvación de Constitución. Si la fallan, recibirán 10d6 daño de frío. Si la superan, recibirán la mitad de daño. Si el globo golpea una masa de agua o un líquido que sea agua en su mayoría (sin incluir las criaturas hechas de agua), congelará dicho líquido hasta una profundidad de 15 cm en un área cuadrada de 9 m de lado. El hielo dura 1 minuto. Las criaturas que estuvieran nadando en la superficie del agua congelada quedarán atrapadas en el hielo. Una criatura atrapada puede utilizar una acción para hacer una prueba de Fuerza contra tu CD de salvación de conjuros para liberarse. Si lo deseas, puedes no lanzar el globo tras completar el conjuro. En ese caso, en tu mano aparecerá un pequeño orbe de tamaño similar a una piedra de honda y que resulta frío al tacto. En cualquier momento, tú o una criatura a la que le entregues el orbe podéis lanzarlo con la mano (hasta un alcance de 12 m) o arrojarlo con una honda (hasta el alcance normal de la honda). Se hará añicos al impactar y causará el mismo efecto que si el conjuro se hubiera lanzado de manera normal. También puedes dejar el orbe en el suelo sin hacerlo pedazos y, tras 1 minuto, si nadie lo ha hecho estallar, explotará. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, el daño aumenta en 1d6 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Esfera de llamas  <!-- p. 157 -->
+
+*Conjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un poco de sebo, una pizca
+
+de azufre y algo de hierro en polvo) Duración: Concentración, hasta 1 minuto
+
+Una esfera de fuego de 1,5 m de diámetro aparece en un espacio sin ocupar de tu elección dentro del alcance y se mantiene hasta que el conjuro termine. Cualquier criatura que acabe su turno a 1,5 m o menos de la esfera deberá hacer una tirada de salvación de Destreza. Dicha criatura sufrirá 2d6 de daño de fuego si la falla o la mitad del daño si la supera. Como acción adicional, puedes mover la esfera hasta 9 m dentro del alcance. Si embistes con la esfera a una criatura, esta debe hacer la tirada de salvación contra el daño de la esfera, que ya no podrá moverse más durante este turno. Cuando mueves la esfera, puedes llevarla por encima de barreras de hasta 1,5 m de alto y hacer que salte huecos de hasta 3 m de ancho. La esfera prende los objetos inflamables que no lleve o vista nadie y emite luz brillante en un radio de 6 m y luz tenue otros 6 m más allá. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño aumenta en 1d6 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Esfera elástica  <!-- p. 157 -->
+
+*Evocación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una pieza semiesférica
+
+de cristal transparente y una pieza semiesférica de goma arábiga que encaje con la anterior) Duración: Concentración, hasta 1 minuto
+
+Una esfera de fuerza resplandeciente rodea a una criatura o un objeto de tamaño Grande o menor dentro del alcance. Una criatura no voluntaria deberá hacer una tirada de salvación de Destreza. Si la falla, la criatura quedará encerrada hasta que termine el conjuro. Nada (ni objetos físicos ni energía ni los efectos de otros conjuros) puede atravesar la barrera en ninguna de sus direcciones, aunque una criatura que esté en la esfera puede respirar en su interior. La esfera es inmune a todo el daño y una criatura o un objeto en su interior no puede sufrir daño por
+
+ataques o efectos que se originen en el exterior y tampoco puede dañar a nada que haya fuera de la esfera. La esfera no pesa nada y tiene un tamaño justo como para contener a la criatura o el objeto de su interior. Una criatura encerrada puede usar su acción para empujar las paredes de la esfera y hacerla rodar a hasta la mitad de su velocidad. De forma similar, otras criaturas pueden recoger la esfera y moverla. Un conjuro *desintegrar* que haga objetivo a la esfera la destruirá, pero no dañará nada que haya dentro.
+
+#### Espada arcana  <!-- p. 157 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (una espada en miniatura de
+
+platino con empuñadura y pomo de cobre y zinc, con un valor de 250 po) Duración: Concentración, hasta 1 minuto
+
+Creas un plano de fuerza con forma de espada que levitará dentro del alcance y durará hasta que termine el conjuro. Cuando aparezca la espada, puedes realizar un ataque de conjuro cuerpo a cuerpo contra un objetivo de tu elección que se encuentre a 1,5 m o menos de ella. Si impacta, el objetivo recibe 3d10 de daño de fuerza. Hasta que el conjuro termine, podrás usar una acción adicional en cada uno de tus turnos para mover la espada hasta 6 m a un punto que puedas ver y repetir este ataque contra el mismo objetivo o contra uno distinto.
+
+#### Espejismo arcano  <!-- p. 157 -->
+
+*Ilusionismo nivel 7*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Vista Componentes: V, S Duración: 10 días
+
+Haces que el terreno de una zona cuadrada de hasta 1,5 km de lado tenga el aspecto, los sonidos, los olores e incluso las sensaciones de otro tipo de terreno. Sin embargo, la forma general de este terreno no se modificará. Podrías hacer que un campo abierto o una carretera se parezcan a un pantano, una colina, una grieta u otro tipo de terreno difícil o infranqueable. Se puede hacer que un estanque parezca una pradera cubierta de hierba, que un precipicio se aparezca como una suave cuesta
+
+<!- p. 158 ->
+
+o que un barranco pedregoso y estrecho se presente como una carretera amplia y lisa. De forma similar, puedes alterar el aspecto de las estructuras o añadir algunas donde no las hay. El conjuro no disfraza, oculta ni añade criaturas. La ilusión incluye elementos sonoros, visuales, táctiles y olfativos, por lo que puede convertir un lugar despejado en un terreno difícil (o viceversa) o entorpecer de otra forma el movimiento por la zona. Cualquier parte del terreno ilusorio (como una piedra o un palo) que se saque de la zona desaparece de inmediato. Las criaturas con visión verdadera pueden ver a través de la ilusión y distinguir la verdadera forma del terreno. Sin embargo, todos los demás elementos de la ilusión permanecen, por lo que, aunque dichas criaturas serán conscientes de que se trata de una ilusión, podrán interactuar físicamente con ella.
+
+#### Espíritus guardianes  <!-- p. 158 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (radio de 4,5 m) Componentes: V, S, M (un símbolo sagrado) Duración: Concentración, hasta 10 minutos
+
+Invocas espíritus para pedirles su protección. Hasta que termine el conjuro, revolotean a tu alrededor en un radio de 4,5 m. Si eres bueno o neutral, su forma espectral aparece como angelical o feérica (a tu elección). Si eres malvado, su forma es infernal. Cuando lanzas este conjuro, puedes elegir cualquier cantidad de criaturas que puedas ver para que no les afecte. La velocidad de una criatura afectada se reduce a la mitad mientras se encuentre en el área. Cuando entre por primera vez en un turno o comience su turno en el área, tendrá que hacer una tirada de salvación de Sabiduría. Si la falla, recibirá 3d8 de daño radiante (si eres bueno o neutral) o 3d8 de daño necrótico (si eres malvado). Si la supera, recibirá la mitad de daño. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d8 por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Excursión etérea  <!-- p. 158 -->
+
+*Transmutación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Hasta 8 horas
+
+Entras en las regiones fronterizas del Plano Etéreo, en la zona donde se superpone con tu plano actual. Permaneces en la Frontera Etérea hasta que termine el conjuro o hasta que uses tu acción para finalizarlo. Durante este tiempo, puedes moverte en cualquier dirección. Si te mueves hacia arriba o hacia abajo, cada metro de movimiento te cuesta 1 m adicional. Puedes ver y oír lo que sucede en el plano del que procedes, pero todo tiene un aspecto grisáceo y no puedes ver nada que esté a más de 18 m. Mientras estés en el Plano Etéreo, solo puedes afectar a criaturas que estén en ese plano y solo estas criaturas te pueden afectar a ti. Las criaturas que no estén en el Plano Etéreo no podrán percibirte ni interactuar contigo, a menos que tengan una capacidad especial o algún tipo de magia que les confiera la posibilidad de hacerlo. Ignoras todos los objetos y efectos que no estén en el Plano Etéreo, lo que te permite atravesar los objetos que percibes en el plano del que procedes. Cuando el conjuro termine, regresarás inmediatamente al plano del que procedes en el punto que ocupes en ese momento. Si ocupas el mismo punto que un objeto sólido o una criatura cuando esto suceda, te desplazarás inmediatamente al espacio sin ocupar más cercano que puedas ocupar y recibirás 2 de daño de fuerza por cada 30 cm que te hayas movido. Este conjuro no tiene efecto si lo lanzas mientras estás en el Plano Etéreo o en un plano que no tenga frontera con él, como alguno de los Planos Exteriores. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 8 o superior, puedes elegir como objetivo a hasta tres criaturas voluntarias (incluida tú) por cada nivel por encima de 7 que tenga el espacio que hayas empleado. Estas criaturas deben estar a 3 m o menos de ti cuando lances este conjuro.
+
+#### Explosión solar  <!-- p. 158 -->
+
+*Evocación nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (fuego y un trozo de heliolita) Duración: Instantáneo
+
+Una zona de 18 m de radio centrada en un punto de tu elección dentro del alcance resplandece con una brillante luz solar. Todas las criaturas situadas en esa luz deberán hacer una tirada de salvación de Constitución. Si la fallan, recibirán 12d6 daño radiante y quedarán cegadas durante 1 minuto. Si la superan, recibirán la mitad de daño y no quedarán
+
+<!- p. 159 ->
+
+cegadas por este conjuro. Los muertos vivientes y los cienos tienen desventaja en esta tirada de salvación. Una criatura cegada por este conjuro realiza una tirada de salvación de Constitución al final de cada uno de sus turnos. Si la supera, dejará de estar cegada. Este conjuro dispersa cualquier oscuridad que haya en la zona y que fuera creada por un conjuro.
+
+#### Fabricar  <!-- p. 159 -->
+
+*Transmutación nivel 4*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Conviertes materias primas en productos del mismo material. Por ejemplo, puedes fabricar un puente de madera a partir de unos árboles, una cuerda con un trozo de cáñamo o ropas usando lino o lana. Elige materias primas que puedas ver dentro del alcance. Puedes fabricar un objeto Grande o más pequeño (que quepa en un cubo de 3 m de lado u ocho cubos conectados de 1,5 m de lado), siempre y cuando tengas suficiente material. Sin embargo, si trabajas con metal, piedra u otra sustancia mineral, el objeto fabricado no puede ser mayor que Mediano (y debe caber en un solo cubo de 1,5 m de lado). La calidad de los objetos creados por el conjuro es equivalente a la de las materias primas. Con este conjuro no se pueden crear ni transmutar criaturas u objetos mágicos. Tampoco puedes usarlo para crear objetos que generalmente requieran un alto grado de habilidad manual, como joyas, armas, vidrio o armaduras, a menos que tengas competencia en el tipo de herramientas de artesano usadas para elaborar esos objetos.
+
+#### Falsa vida  <!-- p. 159 -->
+
+*Nigromancia nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una pequeña cantidad
+
+de alcohol o bebidas espirituosas) Duración: 1 hora
+
+Te fortaleces mediante una copia nigromántica de vida y obtienes 1d4 + 4 puntos de golpe temporales hasta que termine el conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, obtienes 5 puntos de golpe temporales adicionales
+
+por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Favor divino  <!-- p. 159 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Tu plegaria te fortifica con un resplandor divino. Hasta que el conjuro termine, tus ataques con arma infligen 1d4 de daño radiante adicional si impactan.
+
+#### Festín de héroes  <!-- p. 159 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 9 m Componentes: V, S, M (un cuenco incrustado
+
+de gemas que valga al menos 1000 po y que se consume como parte del conjuro) Duración: Instantáneo
+
+Conjuras un gran festín compuesto de alimentos y bebidas de extraordinaria calidad. Se tarda 1 hora en consumirlo, desparece al final de ese tiempo y sus efectos benéficos no se aplican hasta que concluye dicha hora. En el festín pueden participar hasta doce criaturas más aparte de ti. Una criatura que participe en el festín obtiene varios beneficios. La criatura se cura de todas las enfermedades y los venenos, se vuelve inmune al veneno y a ser asustada, y realiza todas las tiradas de salvación de Sabiduría con ventaja. Además, sus puntos de golpe máximos aumentan en 2d10 y recupera la misma cantidad de puntos de golpe. Estos beneficios duran 24 horas.
+
+#### Flecha ácida  <!-- p. 159 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S, M (ruibarbo en polvo
+
+y el estómago de una culebra) Duración: Instantáneo
+
+Una brillante flecha verde sale disparada hacia un objetivo dentro del alcance y estalla en una lluvia de ácido. Haz un ataque de conjuro a distancia contra el objetivo. Si impacta, este recibe 4d4 de daño de ácido inmediatamente y 2d4 de daño de ácido al final de su siguiente turno. Si falla, la flecha salpica al objetivo con ácido y le causa la mitad del
+
+<!- p. 160 ->
+
+daño inicial y ningún daño al final de su siguiente turno. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño (tanto el inicial como el posterior) aumenta en 1d4 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Forma gaseosa  <!-- p. 160 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un poco de gasa y una voluta
+
+de humo) Duración: Concentración, hasta 1 hora
+
+Transformas en una niebla fina a una criatura voluntaria a la que toques, junto con todo lo que lleve o vista, hasta que termine el conjuro. El conjuro termina si sus puntos de golpe se reducen a 0. Una criatura incorpórea no se ve afectada. Mientras está en esta forma, el único método de movimiento del objetivo es una velocidad volando de 3 m. Puede entrar en el espacio de otra criatura y ocuparlo. El objetivo tiene resistencia al daño no mágico y tiene ventaja en las tiradas de salvación de Fuerza, Destreza y Constitución. El objetivo puede atravesar agujeros pequeños, aberturas estrechas e incluso simples grietas, pero trata los líquidos como si fueran superficies sólidas. No puede caerse y permanece levitando en el aire, aunque sea aturdido o incapacitado. En forma de neblina, el objetivo no puede hablar ni manipular objetos y no puede soltar, usar ni interactuar de ninguna otra forma con cualquier objeto que llevara o sostuviera. El objetivo no puede atacar ni lanzar conjuros.
+
+#### Fuego feérico  <!-- p. 160 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: Concentración, hasta 1 minuto
+
+El conjuro ilumina con luz azul, verde o violeta, a tu elección, el contorno de todos los objetos en un cubo de 6 m dentro del alcance. También se ilumina el contorno de cualquier criatura dentro del área que falle una tirada de salvación de Destreza. Hasta que termine el conjuro, los objetos y criaturas afectados emiten luz tenue en un radio de 3 m.
+
+Todas las tiradas de ataque contra una criatura u objeto afectado tienen ventaja si el atacante puede ver a su objetivo. Además, la criatura u objeto afectado por el conjuro no podrá beneficiarse de ser invisible.
+
+#### Fundirse con la piedra  <!-- p. 160 -->
+
+*Transmutación nivel 3 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: 8 horas
+
+Entras en un objeto o una superficie de piedra lo suficientemente grande como para que tu cuerpo quepa dentro y tanto tú como todo el equipo que lleves os fundís con la piedra hasta que termine el conjuro. Usas tu movimiento para entrar en la piedra en un punto que puedas tocar. No queda nada de tu presencia visible ni que se pueda detectar mediante sentidos que no sean mágicos. Mientras estés fundido con la piedra, no puedes ver lo que sucede fuera y tienes desventaja en las pruebas de Sabiduría (Percepción) que hagas para escuchar sonidos en el exterior. Eres consciente del paso del tiempo y puedes lanzar conjuros sobre ti. Puedes usar tu movimiento para salir de la piedra por el punto en el que entraste, lo que pone fin al conjuro. Por lo demás, no te puedes mover. Un daño menor hecho a la piedra no te afecta, pero su destrucción parcial o un cambio en su forma (de manera que ya no quepas en ella) te expulsa y te causa 6d6 de daño contundente. La destrucción completa de la piedra (o su transmutación en una sustancia distinta) te expulsa de ella y te inflige 50 de daño contundente. Si se te expulsa de la piedra, caes derribado en un espacio sin ocupar junto al punto en el que entraste en ella.
+
+#### Geas  <!-- p. 160 -->
+
+*Encantamiento nivel 5*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 18 m Componentes: V Duración: 30 días
+
+Das una orden mágica a una criatura que puedas ver dentro del alcance que la obligue a prestar algún servicio o le impida realizar alguna acción o actividad que tú decidas. Si la criatura puede entenderte, deberá superar una tirada de salvación de Sabiduría o quedará hechizada por ti hasta que termine el conjuro. Mientras esté hechizada por ti,
+
+<!- p. 161 ->
+
+recibirá 5d10 de daño psíquico cada vez que actúe de una forma directamente contraria a tus instrucciones, pero no más de una vez al día. Si una criatura no puede comprenderte, no se verá afectada por el conjuro. Puedes dar cualquier orden que quieras, siempre que no sea una actividad que suponga una muerte segura. Si das una orden suicida, el conjuro termina. Puedes poner fin al conjuro anticipadamente si usas una acción para disiparlo. Un conjuro *deseo*, *levantar maldición* o *restablecimiento mayor* también le pone fin. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 u 8, su duración es de 1 año. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 9, dura hasta que se le pone fin mediante uno de los conjuros mencionados anteriormente.
+
+#### Glifo custodio  <!-- p. 161 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (incienso y diamante en polvo
+
+que valgan al menos 200 po y que se consumen como parte del conjuro) Duración: Hasta que sea disipado o se active
+
+Cuando lanzas este conjuro, inscribes un glifo que daña a las demás criaturas, bien en una superficie (como una mesa o un trozo de un suelo o una pared) o bien en un objeto que se pueda cerrar (como un libro, un pergamino o un cofre del tesoro) para ocultar dicho glifo. Si eliges una superficie, el glifo puede abarcar una zona de hasta 3 m de diámetro. Si eliges un objeto, este debe permanecer en su sitio; si se mueve más de 3 m respecto al lugar donde lanzaste el conjuro, el glifo se romperá y el conjuro terminará sin activarse. El glifo es casi invisible y requiere superar una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros para descubrirlo. Cuando lances el conjuro, decide qué dispara el glifo. En el caso de los glifos inscritos en una superficie, las situaciones que suelen activarlos incluyen tocarlos o pisarlos, quitar otro objeto que los cubra, acercarse a cierta distancia de ellos o manipular el objeto en el que están inscritos. En el caso de los glifos inscritos en un objeto, suelen activarse al abrir ese objeto, al acercarse a una cierta distancia de él, al mirar el glifo o al leerlo. En cuanto un glifo se activa, este conjuro termina.
+
+Puedes perfeccionar aún más el disparador para que el conjuro se active únicamente bajo ciertas circunstancias o según ciertas características físicas (como un peso y una altura), de acuerdo con un tipo de criatura (por ejemplo, la protección podría definirse para que afecte a las aberraciones o los drows) o en función del alineamiento. También puedes establecer condiciones sobre qué criaturas no activarán el glifo; por ejemplo, las que pronuncien una contraseña. Cuando inscribas el glifo, elige *glifo de conjuro* o *runas explosivas*. ***Glifo de conjuro.*** Puedes almacenar un conjuro preparado de nivel 3 o inferior en el glifo si lo lanzas como parte de la creación de dicho glifo. El conjuro debe tener como objetivo una sola criatura o un área. El conjuro almacenado no tiene ningún efecto inmediato cuando se lanza de esta manera. Cuando el glifo se activa, el conjuro almacenado se lanza. Si el conjuro tiene un objetivo, elige como dicho objetivo a la criatura que haya activado el glifo. Si afecta a un área, la zona está centrada en esa criatura. Si el conjuro invoca criaturas hostiles o crea objetos o trampas perjudiciales, aparecerán lo más cerca posible del intruso y lo atacarán. Si el conjuro requiere concentración, no terminará hasta alcanzar su duración máxima. ***Runas explosivas.*** Cuando se activa, el glifo estalla con energía mágica en una esfera de 6 m de radio centrada en él. La esfera se propaga más allá de las esquinas. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Destreza. Sufrirán 5d8 de daño de ácido, frío, fuego, relámpago o trueno si la fallan (el tipo que elijas al crear el glifo) o la mitad del daño si la superan. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño de un glifo de *runas explosivas* aumenta en 1d8 por cada nivel por encima de 3 que tenga el espacio que hayas empleado. Si creas un *glifo deconjuro*, puedes almacenar cualquier conjuro de hasta el mismo nivel que el espacio de conjuro que hayas empleado para el *glifo custodio*.
+
+#### Globo de invulnerabilidad  <!-- p. 161 -->
+
+*Abjuración nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (radio de 3 m) Componentes: V, S, M (una cuenta de cristal o de
+
+vidrio, que se rompe cuando el conjuro termina) Duración: Concentración, hasta 1 minuto
+
+<!- p. 162 ->
+
+Una barrera inmóvil y levemente brillante se alza en un radio de 3 m a tu alrededor y permanecerá ahí hasta que termine el conjuro. Cualquier conjuro de nivel 5 o inferior lanzado desde fuera de la barrera no puede afectar a las criaturas y los objetos que hay dentro de ella, incluso si se lanza empleando un espacio de conjuro de nivel superior. Dicho conjuro puede hacer objetivo a criaturas y objetos que estén dentro de la barrera, pero no tendrá ningún efecto en ellos. De forma similar, el interior de la barrera estará excluido de las áreas afectadas por dichos conjuros. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, la barrera bloquea los conjuros de un nivel superior por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Golpe flamígero  <!-- p. 162 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (una pizca de azufre) Duración: Instantáneo
+
+Una columna vertical de fuego divino cae rugiendo desde los cielos en una ubicación que especifiques. Todas las criaturas situadas en un cilindro de 3 m de radio y 12 m de alto centrado en un punto dentro del alcance deberán realizar una tirada de salvación de Destreza. Sufrirán 4d6 de daño de fuego y 4d6 de daño radiante si la fallan o la mitad del daño si la superan. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el daño de fuego o el daño radiante (el que quieras) aumenta en 1d6 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Grasa  <!-- p. 162 -->
+
+*Conjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un poco de piel de cerdo
+
+o de mantequilla) Duración: 1 minuto
+
+Una grasa resbaladiza cubre una zona cuadrada del suelo de 3 m de lado centrada en un punto dentro del alcance y que la convierte en terreno difícil hasta que termina el conjuro. Cuando aparezca la grasa, las criaturas que haya en esa zona deberán superar una tirada de salvación
+
+de Destreza o caerán derribadas. Una criatura que entre en la zona o empiece su turno ahí deberá superar una tirada de salvación de Destreza o caerá derribada.
+
+#### Guarda contra la muerte  <!-- p. 162 -->
+
+*Abjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: 8 horas
+
+Tocas a una criatura y le concedes cierta protección frente a la muerte. La primera vez que los puntos de golpe del objetivo fueran a reducirse a 0 como resultado de recibir daño, en lugar de eso, se reducen a 1 y el conjuro termina. Si el conjuro sigue activo cuando el objetivo sufre un efecto que fuera a matarlo al instante sin causarle daño, se niega ese efecto y el conjuro termina.
+
+#### Guardas y guardias  <!-- p. 162 -->
+
+*Abjuración nivel 6*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Toque Componentes: V, S, M (incienso, un poco de azufre
+
+y aceite, un cordel atado, un poco de sangre de mole sombría y una vara de plata pequeña que valga al menos 10 po) Duración: 24 horas
+
+Creas una protección que cubre hasta 250 m2 de espacio en el suelo (una zona cuadrada de 15 m de lado, 100 zonas cuadradas de 1,5 m de lado o 25 zonas cuadradas de 3 m de lado). La zona protegida puede tener hasta 6 m de altura y tener la forma que desees. Puedes proteger varias plantas de una fortaleza si divides el área de efecto entre ellas, siempre que puedas entrar en cada zona contigua mientras lanzas el conjuro. Cuando lances este conjuro, puedes especificar criaturas individuales que no se vean afectadas por parte o la totalidad de los efectos que elijas. También puedes especificar una contraseña que, al pronunciarse en voz alta, haga que quien la pronuncie sea inmune a estos efectos. *Guardas y guardias* crea los siguientes efectos en la zona protegida. ***Escaleras.*** Todas las escaleras de la zona protegida se llenan de telas de araña de arriba abajo, como si estuvieran afectadas por el conjuro *telaraña*. Mientras dure *guardas y guardias*, estas telas de
+
+<!- p. 163 ->
+
+araña vuelven a generarse en un plazo de 10 minutos si se queman o se rompen. ***Pasillos.*** Todos los pasillos protegidos se llenan de niebla y pasan a estar muy oscuros. Además, en cada intersección o en cada camino que se divida y que permita elegir una dirección, hay un 50 % de probabilidad de que una criatura que no seas tú piense que va en la dirección contraria a la que haya elegido. ***Puertas.*** Todas las puertas de la zona protegida están cerradas de manera mágica, como si estuvieran afectadas por un conjuro *cerraduraarcana*. Además, puedes cubrir hasta 10 puertas con una ilusión (equivalente a un objeto ilusorio creado con el conjuro *ilusión menor*) para que parezcan simples trozos de pared. ***Otro efecto del conjuro.*** Puedes producir uno de los siguientes efectos mágicos dentro de la zona protegida de la fortaleza:
+
+• Situar *boca mágica* en dos lugares. • Situar *luces danzantes* en cuatro pasillos. Puedes designar un patrón sencillo que las luces reproducirán mientras dure *guardas y guardias*. • Situar *nube apestosa* en dos lugares. Los vapores aparecerán en los lugares que designes y, mientras *guardas y guardias* dure, regresarán en un plazo de 10 minutos si los dispersa el viento. • Situar una *ráfaga de viento* continua en un pasillo o una sala. • Situar una *sugestión* en un lugar. Selecciona una zona cuadrada de hasta 1,5 m de lado y cualquier criatura que entre en dicha zona o pase por ella recibirá la sugestión mentalmente. Toda la zona protegida irradia magia. Si se lanza con éxito un conjuro *disipar magia* sobre un efecto específico, únicamente eliminará dicho efecto. Si lanzas este conjuro cada día durante todo un año, puedes crear una estructura que esté protegida permanentemente.
+
+#### Guardián de la fe  <!-- p. 163 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V Duración: 8 horas
+
+Un guardián espectral de tamaño Grande aparece en un espacio sin ocupar de tu elección que puedas ver dentro del alcance y levita sobre él hasta que termine el conjuro. El guardián ocupa ese espacio
+
+y es imperceptible, excepto por una espada brillante y un escudo con el símbolo de tu deidad. Cualquier criatura hostil hacia ti que entre en un espacio a 3 m o menos del guardián por primera vez en un turno deberá hacer una tirada de salvación de Destreza. Dicha criatura sufrirá 20 de daño radiante si la falla o la mitad del daño si la supera. El guardián se desvanece cuando ha causado un total de 60 de daño.
+
+#### Guía  <!-- p. 163 -->
+
+*Adivinación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Tocas a una criatura voluntaria. Una sola vez antes de que termine el conjuro, el objetivo puede tirar 1d4 y sumar el resultado a una prueba de característica que elija. Puede tirar el dado antes o después de realizar la prueba de característica. Después, el conjuro termina.
+
+#### Hablar con las plantas  <!-- p. 163 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (radio de 9 m) Componentes: V, S Duración: 10 minutos
+
+Insuflas una consciencia y una animación limitadas a las plantas a 9 m o menos de ti, lo que les otorga la capacidad de comunicarse contigo y obedecer órdenes sencillas que les des. Puedes preguntar a las plantas acerca de sucesos que hayan ocurrido en la zona del conjuro durante el último día y conseguir información sobre qué criaturas han pasado por allí, el clima y otras circunstancias. También puedes convertir el terreno difícil debido al crecimiento vegetal (como matorrales y maleza) en terreno normal hasta que termine el conjuro. O puedes convertir un terreno normal en el que haya plantas en terreno difícil hasta que termine el conjuro y hacer que las enredaderas y las ramas dificulten el avance de tus perseguidores, por ejemplo. Las plantas podrían desempeñar otras tareas en tu nombre, a discreción de tu GM. El conjuro no permite que las plantas se liberen del suelo y se desplacen, pero sí que pueden mover libremente sus ramas, zarcillos y tallos.
+
+<!- p. 164 ->
+
+Si hay una criatura de tipo “planta” en la zona, puedes comunicarte con ella como si compartierais un idioma común, pero no obtienes ninguna capacidad mágica de influir en ella. Este conjuro puede provocar que las plantas creadas por el conjuro *enmarañar* liberen a una criatura apresada.
+
+#### Hablar con los animales  <!-- p. 164 -->
+
+*Adivinación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: 10 minutos
+
+Obtienes la capacidad de entender y de comunicarte verbalmente con bestias hasta que termine el conjuro. El conocimiento y la consciencia de muchas bestias están limitados por su inteligencia, pero, como mínimo, pueden transmitirte información sobre ubicaciones y monstruos cercanos, incluyendo cualquier cosa que puedan percibir o hayan percibido durante el último día. Podrías lograr persuadir a una bestia para que te haga un pequeño favor, a discreción de tu GM.
+
+#### Hablar con los muertos  <!-- p. 164 -->
+
+*Nigromancia nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V, S, M (incienso para quemar) Duración: 10 minutos
+
+Otorgas una apariencia de vida e inteligencia a un cadáver de tu elección dentro del alcance para que pueda responder a tus preguntas. El cadáver debe tener boca y no puede ser un muerto viviente. El conjuro falla si el cadáver ya ha sido el objetivo de este conjuro durante los últimos 10 días. Hasta que el conjuro termine, puedes hacerle al cadáver hasta cinco preguntas. Este solo sabe lo que sabía en vida, incluidos los idiomas. Sus respuestas suelen ser breves, crípticas o repetitivas, y no se siente obligado a darte una respuesta verdadera si eres hostil con él o te reconoce como un enemigo. Este conjuro no devuelve el alma de la criatura a su cuerpo, solo anima su espíritu. Por tanto, el cadáver no puede aprender nueva información, no entiende nada que haya sucedido después su muerte y no puede especular sobre eventos futuros.
+
+#### Hacer añicos  <!-- p. 164 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (una lasca de mica) Duración: Instantáneo
+
+Un súbito y fuerte tañido de intensidad dolorosa brota de un punto de tu elección que se encuentre dentro del alcance. Todas las criaturas situadas en una esfera de 3 m de radio centrada en ese punto deberán hacer una tirada de salvación de Constitución. Sufrirán 3d8 de daño de trueno si la fallan o la mitad del daño si la superan. Las criaturas hechas de un material inorgánico, como piedra, cristal o metal, tendrán desventaja en esta tirada de salvación. Los objetos no mágicos que se encuentren dentro del área del conjuro también recibirán el daño, salvo si los lleva o viste una criatura. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño aumenta en 1d8 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Hallar corcel  <!-- p. 164 -->
+
+*Conjuración nivel 2*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 9 m Componentes: V, S Duración: Instantáneo
+
+Invocas un espíritu que asume la forma de una montura inusualmente inteligente, fuerte y leal, y creas un vínculo eterno con ella. La montura aparecerá en un espacio sin ocupar dentro del alcance y adoptará la forma que tú elijas: un alce, un caballo de guerra, un camello, un mastín o un poni. (Tu GM puede permitir invocar otros animales como monturas). La montura tiene el perfil de la forma elegida, aunque es un celestial, un feérico o un infernal (a tu elección) en vez de su tipo normal. Además, si tu montura tiene una Inteligencia de 5 o menos, esta pasa a ser de 6 y obtiene la capacidad de comprender un idioma de tu elección que hables tú. Tu montura te sirve tanto en combate como fuera de él y tienes un vínculo instintivo con ella que os permite luchar como si fuerais un solo ser. Mientras montes en ella, puedes hacer que cualquier conjuro que lances y que solo te haga objetivo a ti también haga objetivo a tu montura. Si los puntos de golpe de la montura se reducen a 0, desaparecerá y no dejará atrás ninguna forma
+
+<!- p. 165 ->
+
+física. Como acción, también puedes hacer que se desvanezca en cualquier momento. En cualquiera de los casos, si vuelves a lanzar este conjuro, se invocará la misma montura con sus puntos de golpe máximos recuperados. Mientras tu montura esté a 1,5 km o menos de ti, puedes comunicarte con ella telepáticamente. No puedes tener más de una montura vinculada con este conjuro al mismo tiempo. Como acción, puedes liberar a la montura de su vínculo en cualquier momento, lo que hará que desaparezca.
+
+#### Hechizar persona  <!-- p. 165 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: 1 hora
+
+Intentas hechizar a un humanoide que puedas ver dentro del alcance. El objetivo debe hacer una tirada de salvación de Sabiduría, para la que tiene ventaja si está luchando contra ti o tus compañeros. Si falla la tirada de salvación, queda hechizado por ti hasta que el conjuro termine o tú o uno de tus compañeros le dañéis de alguna manera. La criatura hechizada te considera un conocido amistoso. Cuando el conjuro termine, sabrá que la hechizaste. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado. En el momento de elegirlas como objetivo, las criaturas deben estar a 9 m o menos de todas las demás.
+
+#### Heroísmo  <!-- p. 165 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Insuflas valor a una criatura voluntaria a la que toques. Hasta que el conjuro termine, la criatura es inmune a ser asustada y obtiene una cantidad de puntos de golpe temporales igual a tu modificador por aptitud mágica al principio de cada uno de sus turnos. Cuando el conjuro termina, el objetivo pierde todos los puntos de golpe temporales que le queden por este conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior,
+
+puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Hoja de fuego  <!-- p. 165 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Lanzador Componentes: V, S, M (hoja de zumaque) Duración: Concentración, hasta 10 minutos
+
+Haces aparecer una hoja ardiente en tu mano libre que es similar en tamaño y forma a una cimitarra y que durará hasta que termine el conjuro. Si sueltas la hoja, desparece, pero puedes volver a invocarla como acción adicional. Puedes emplear tu acción para hacer un ataque de conjuro cuerpo a cuerpo con la hoja ardiente. Si impacta, el objetivo recibe 3d6 de daño de fuego. La hoja llameante emite luz brillante en un radio de 3 m y luz tenue 3 m más allá. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d6 por cada dos niveles por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Identificar  <!-- p. 165 -->
+
+*Adivinación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (una perla que valga al menos
+
+100 po y una pluma de búho) Duración: Instantáneo
+
+Eliges un objeto o una criatura, que deberás tocar durante el lanzamiento del conjuro. Si se trata de un objeto mágico o de un objeto imbuido de magia, averiguarás sus propiedades y cómo usarlas, si hace falta sintonizarse con él para utilizarlo y cuántas cargas tiene, si corresponde. Si hay conjuros que afecten al objeto, sabrás cuáles son. Si el objeto se creó mediante un conjuro, también averiguarás cuál es. Si tocas a una criatura en lugar de un objeto, averiguarás qué conjuros le afectan en ese momento, si hay alguno.
+
+#### Ilusión menor  <!-- p. 165 -->
+
+*Ilusionismo (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: S, M (un poco de vellón) Duración: 1 minuto
+
+<!- p. 166 ->
+
+Creas un sonido o una imagen de un objeto situado dentro del alcance que permanecerá hasta que termine el conjuro. La ilusión también termina si lanzas el conjuro de nuevo o si utilizas una acción para finalizarlo. Si creas un sonido, su volumen se situará entre el de un susurro y el de un grito. Puede ser tu voz, la de otra criatura, el rugido de un león, un redoblar de tambores o cualquier otro sonido que elijas. El sonido continúa incesante mientras dure el conjuro o puedes originar sonidos distintos en diferentes momentos antes del fin del conjuro. Si creas la imagen de un objeto (como una silla, pisadas embarradas o un pequeño cofre), este no podrá ser mayor que un cubo de 1,5 m de lado. La imagen no puede generar sonido, luz, olor o cualquier otro efecto sensorial. La interacción física con la imagen revela que es una ilusión, ya que las cosas pueden atravesarla. Si una criatura emplea su acción para examinar la imagen o el sonido, puede determinar que es una ilusión si tiene éxito en una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la criatura descubre que se trata de una ilusión, esta se irá desvaneciendo para esa criatura.
+
+#### Ilusión programada  <!-- p. 166 -->
+
+*Ilusionismo nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un poco de vellón y polvo
+
+de jade que valga al menos 25 po) Duración: Hasta que sea disipado
+
+Creas una ilusión de un objeto, una criatura u otro tipo de fenómeno visible dentro del alcance que se activa cuando se produce una condición específica. Hasta entonces, la ilusión es imperceptible. No puede tener un tamaño mayor que un cubo de 9 m de lado y, cuando lanzas el conjuro, tú decides cómo se comporta y el sonido que emite. Esta actuación programada puede durar hasta 5 minutos. Cuando se produzca la condición especificada, la ilusión se activará y actuará de la manera que hayas escrito. En cuanto finalice su actuación, desaparecerá y permanecerá inactiva durante 10 minutos, tras lo cual se puede volver a activar. La condición de activación puede ser tan genérica o detallada como quieras, aunque debe basarse en condiciones visuales o audibles que se produzcan a 9 m o menos de la zona. Por ejemplo, puedes crear una ilusión en la que aparezcas tú y adviertas a otros de que no abran una puerta con trampa o puedes
+
+hacer que la ilusión solo se active cuando una criatura diga la palabra o la frase correcta. La interacción física con la imagen revela que es una ilusión, ya que las cosas pueden atravesarla. Si una criatura emplea su acción para examinar la imagen, puede determinar que es una ilusión si supera una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la criatura descubre que la imagen es una ilusión, no se dejará engañar por ella y los sonidos que emita le sonarán huecos.
+
+#### Imagen mayor  <!-- p. 166 -->
+
+*Ilusionismo nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un poco de vellón) Duración: Concentración, hasta 10 minutos
+
+Creas una imagen de un objeto, una criatura u otro tipo de fenómeno visible cuyas dimensiones no excedan las de un cubo de 6 m de lado. La imagen aparece en un sitio que puedas ver dentro del alcance y se mantiene hasta el final del conjuro. Parece completamente real, incluidos los sonidos, olores y temperatura, que corresponden a lo que se representa. No puedes crear suficiente calor o frío para hacer daño, ni un sonido lo bastante fuerte como para causar daño de trueno o ensordecer a una criatura ni un olor que pueda causar náuseas a una criatura (como el hedor de un troglodita). Mientras estés dentro del alcance de la ilusión, puedes utilizar tu acción para moverla a otro sitio dentro de dicho alcance. Al cambiarla de sitio, puedes alterar su apariencia de forma que sus movimientos parezcan naturales. Por ejemplo, si creas la imagen de una criatura y la mueves, puedes alterarla de forma que parezca estar andando. De forma similar, puedes hacer que la ilusión produzca distintos sonidos en diferentes momentos e incluso mantener una conversación, por ejemplo. La interacción física con la imagen revela que es una ilusión, ya que las cosas pueden atravesarla. Si una criatura emplea su acción para examinar la imagen, puede determinar que es una ilusión si supera una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la criatura descubre que la imagen es una ilusión, no se dejará engañar por ella y sus otras cualidades sensoriales se irán desvaneciendo para esa criatura. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior,
+
+<!- p. 167 ->
+
+el conjuro se mantiene hasta que es disipado, sin requerir concentración.
+
+#### Imagen múltiple  <!-- p. 167 -->
+
+*Ilusionismo nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: 1 minuto
+
+En tu espacio aparecen tres duplicados ilusorios de ti. Hasta que el conjuro termine, estos duplicados se mueven a la vez que tú e imitan tus acciones cambiando de posición, por lo que es imposible saber cuál es la imagen real. Puedes emplear tu acción para hacer que los duplicados se desvanezcan. Hasta que el conjuro termine, cada vez que una criatura te haga objetivo de un ataque, tira 1d20 para determinar si ese ataque se dirige hacia uno de tus duplicados. Si tienes tres duplicados, debes sacar 6 o más para cambiar el objetivo del ataque a un duplicado. Si tienes dos, debes sacar 8 o más. Si tienes uno, debes sacar 11 o más. La CA de un duplicado es 10 + tu modificador por Destreza. Si un ataque impacta a un duplicado, este se destruye. Un duplicado solo se puede destruir mediante un ataque que le impacte e ignora los demás daños y efectos. Cuando los tres duplicados son destruidos, el conjuro termina. Las criaturas que no puedan ver, que utilicen sentidos distintos a la vista (como la visión ciega) o que puedan percibir que las ilusiones son falsas (como sucede con visión verdadera) no se verán afectadas por este conjuro.
+
+#### Imagen silenciosa  <!-- p. 167 -->
+
+*Ilusionismo nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un poco de vellón) Duración: Concentración, hasta 10 minutos
+
+Creas una imagen de un objeto, una criatura u otro tipo de fenómeno visible cuyas dimensiones no excedan las de un cubo de 4,5 m de lado. La imagen aparece en un sitio que puedas ver dentro del alcance y se mantiene hasta el final del conjuro. La imagen es solamente visual; no está acompañada de sonido, olor u otros efectos sensoriales. Puedes utilizar tu acción para moverla a otro sitio dentro del alcance. Al cambiarla de sitio, puedes alterar su apariencia de forma que sus movimientos
+
+parezcan naturales. Por ejemplo, si creas la imagen de una criatura y la mueves, puedes alterarla de forma que parezca estar andando. La interacción física con la imagen revela que es una ilusión, ya que las cosas pueden atravesarla. Si una criatura emplea su acción para examinar la imagen, puede determinar que es una ilusión si supera una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la criatura descubre que la imagen es una ilusión, no se dejará engañar por ella.
+
+#### Impacto certero  <!-- p. 167 -->
+
+*Adivinación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: S Duración: Concentración, hasta 1 asalto
+
+Extiendes la mano y señalas con un dedo a un objetivo dentro del alcance. Tu magia te proporciona un breve conocimiento de las defensas de ese objetivo. En tu siguiente turno, obtienes ventaja en tu primera tirada de ataque contra el objetivo, siempre que este conjuro no haya finalizado.
+
+#### Imponer maldición  <!-- p. 167 -->
+
+*Nigromancia nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Tocas a una criatura, la cual debe superar una tirada de salvación de Sabiduría o quedará maldecida hasta que termine el conjuro. Cuando lances este conjuro, elige la naturaleza de la maldición de entre estas opciones:
+
+• Elige una puntuación de característica. Mientras el objetivo esté maldito, tendrá desventaja en las pruebas de característica y tiradas de salvación hechas con esa puntuación de característica. • Mientras el objetivo esté maldito, tendrá desventaja en las tiradas de ataque contra ti. • Mientras el objetivo esté maldito, deberá realizar una tirada de salvación de Sabiduría al principio de cada uno de sus turnos. Si la falla, malgastará su acción ese turno sin hacer nada. • Mientras el objetivo esté maldito, tus ataques y conjuros le infligirán 1d8 de daño necrótico adicional.
+
+<!- p. 168 ->
+
+Un conjuro *levantar maldición* pone fin a este efecto. Si tu GM lo cree conveniente, puedes elegir un efecto alternativo para la maldición, pero este no podrá ser más poderoso que los descritos anteriormente y tu GM tendrá la última palabra sobre él. ***A niveles superiores.*** Si lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, su duración será la concentración, hasta 10 minutos. Si usas un espacio de conjuro de nivel 5 o superior, la duración será de 8 horas. Si usas un espacio de conjuro de nivel 7 o superior, la duración será de 24 horas. Si usas un espacio de conjuro de nivel 9, el conjuro durará hasta que sea disipado. Si usas un espacio de conjuro de nivel 5 o superior, la duración no requiere concentración.
+
+#### Indetectable  <!-- p. 168 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pizca de polvo de
+
+diamante que valga al menos 25 po, espolvoreado encima del objetivo y que se consume como parte del conjuro) Duración: 8 horas
+
+Hasta que termine el conjuro, escondes a un objetivo que toques ante la magia de adivinación. Este puede ser una criatura voluntaria, o un lugar o un objeto que no midan más de 3 m en ninguna de sus dimensiones. El objetivo no podrá ser el objetivo de ninguna magia de adivinación ni podrá ser percibido mediante sensores mágicos de escudriñamiento.
+
+#### Infligir heridas  <!-- p. 168 -->
+
+*Nigromancia nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+Haz un ataque de conjuro cuerpo a cuerpo contra una criatura que esté a tu alcance. Si impacta, el objetivo recibe 3d10 de daño necrótico. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el daño aumenta en 1d10 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Inmovilizar monstruo  <!-- p. 168 -->
+
+*Encantamiento nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m
+
+Componentes: V, S, M (un trozo de hierro pequeño
+
+y recto) Duración: Concentración, hasta 1 minuto
+
+Elige a una criatura que puedas ver dentro del alcance. El objetivo debe superar una tirada de salvación de Sabiduría o quedará paralizado hasta que termine el conjuro. Este conjuro no afecta a los muertos vivientes. Al final de cada uno de sus turnos, el objetivo puede realizar otra tirada de salvación de Sabiduría. Si la supera, el conjuro termina para ese objetivo. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 5 que tenga el espacio que hayas empleado. En el momento de elegirlas como objetivo, las criaturas deben estar a 9 m o menos de todas las demás.
+
+#### Inmovilizar persona  <!-- p. 168 -->
+
+*Encantamiento nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un trozo de hierro pequeño
+
+y recto) Duración: Concentración, hasta 1 minuto
+
+Elige a un humanoide que puedas ver dentro del alcance. El objetivo debe superar una tirada de salvación de Sabiduría o quedará paralizado hasta que termine el conjuro. Al final de cada uno de sus turnos, el objetivo puede realizar otra tirada de salvación de Sabiduría. Si la supera, el conjuro termina para ese objetivo. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, puedes elegir como objetivo a un humanoide adicional por cada nivel por encima de 2 que tenga el espacio que hayas empleado. En el momento de elegirlos como objetivo, los humanoides deben estar a 9 m o menos de todos los demás.
+
+#### Insecto gigante  <!-- p. 168 -->
+
+*Transmutación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Transformas a hasta diez ciempiés, tres arañas, cinco avispas o un escorpión dentro del alcance en versiones gigantes de su forma natural hasta que termine el conjuro. Un ciempiés se convierte en un
+
+<!- p. 169 ->
+
+ciempiés gigante; una araña, en una araña gigante; una avispa, en una avispa gigante, y un escorpión, en un escorpión gigante. Cada criatura obedece tus órdenes verbales y en combate actúa en tu turno cada asalto. Tu GM tiene el perfil de estas criaturas y resuelve sus acciones y su movimiento. Una criatura mantendrá su tamaño gigante hasta que termine el conjuro, hasta que sus puntos de golpe se reduzcan a 0 o hasta que uses una acción para disipar el efecto de ella. Tu GM podría permitirte elegir objetivos diferentes. Por ejemplo, si transformas a una abeja, su versión gigante podría tener el mismo perfil que una avispa gigante.
+
+#### Invertir la gravedad  <!-- p. 169 -->
+
+*Transmutación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 30 m Componentes: V, S, M (un imán natural y virutas
+
+de hierro) Duración: Concentración, hasta 1 minuto
+
+Este conjuro invierte la gravedad en un cilindro de 15 m de radio y 30 m de alto centrado en un punto dentro del alcance. Todos los objetos y las criaturas que no estén fijados al suelo de la zona de alguna forma caerán hacia arriba y llegarán a la parte superior del área cuando lances este conjuro. Una criatura puede hacer una tirada de salvación de Destreza para agarrarse a un objeto fijo a su alcance y así evitar la caída. Si en esta caída se encuentran objetos sólidos (como un techo), los objetos y las criaturas que caen se golpearán contra ellos igual que sucedería en una caída hacia abajo normal. Si un objeto o una criatura llega a la parte superior de la zona sin golpearse contra nada, permanecerá allí hasta que termine el conjuro. Al final del conjuro, los objetos y las criaturas afectados volverán a caer, esta vez hacia abajo.
+
+#### Invisibilidad  <!-- p. 169 -->
+
+*Ilusionismo nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pestaña recubierta
+
+de goma arábica) Duración: Concentración, hasta 1 hora
+
+Una criatura a la que tocas se vuelve invisible hasta que el conjuro termine. Además, cualquier cosa que
+
+el objetivo vista o lleve consigo también será invisible mientras siga llevándola encima. Para cada objetivo, el conjuro termina si ataca o lanza un conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Invisibilidad mejorada  <!-- p. 169 -->
+
+*Ilusionismo nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Una criatura a la que tocas o tú os volvéis invisibles hasta que el conjuro termine. Además, cualquier cosa que el objetivo vista o lleve consigo también será invisible mientras siga llevándola encima.
+
+#### Invocación instantánea  <!-- p. 169 -->
+
+*Conjuración nivel 6 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (un zafiro con un valor
+
+de 1000 po) Duración: Hasta que sea disipado
+
+Tocas un objeto que pese 5 kg o menos y cuya dimensión más grande sea de 1,8 m o menos. El conjuro deja una marca invisible en su superficie e inscribe también de manera invisible el nombre del objeto en el zafiro que usas como componente material. Cada vez que lances este conjuro, deberás usar un zafiro distinto. En cualquier momento a partir de entonces, puedes usar tu acción para decir el nombre del objeto y aplastar el zafiro. El objeto aparecerá en tu mano al instante, sin importar las distancias físicas o interplanares, y el conjuro terminará. Si hay otra criatura que sostenga o lleve el objeto, este no se transportará hasta ti al aplastar el zafiro, sino que sabrás quién es la criatura que lo tiene en su posesión y aproximadamente dónde se encuentra esa criatura en dicho momento. Un conjuro *disipar magia* o un efecto similar que se aplique con éxito al zafiro pondrá fin al efecto de este conjuro.
+
+#### Jaula de fuerza  <!-- p. 170 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 30 m Componentes: V, S, M (polvo de rubí con un valor
+
+de 1500 po) Duración: 1 hora
+
+Una prisión inmóvil e invisible con forma de cubo y compuesta de fuerza mágica surge en una zona de tu elección dentro del alcance. Puede ser una jaula o una caja de paredes sólidas, según desees. Una prisión con forma de jaula puede tener hasta 6 m de lado y estar hecha de barrotes de 1,25 cm de diámetro separados 1,25 cm entre sí. Una prisión con forma de caja puede tener hasta 3 m de lado. Creará una barrera sólida que impida que cualquier materia la atraviese y bloqueará cualquier conjuro que se lance a esa zona o desde ella. Cuando lances el conjuro, cualquier criatura que esté completamente dentro del área de la jaula quedará atrapada en ella. A las criaturas que se encuentren solo parcialmente dentro del área o sean demasiado grandes para caber en ella se las empujará lejos del centro de la jaula hasta estar completamente fuera de la zona. Una criatura que esté dentro de la jaula no puede salir de ella por medios que no sean mágicos. Si la criatura intenta usar el teletransporte o el viaje interplanar para huir de su prisión, primero deberá hacer una tirada de salvación de Carisma. Si la supera, podrá usar esa magia para salir de la jaula. Si la falla, no podrá salir de ella y se perderá el espacio de conjuro o el efecto. La jaula también se extiende hasta el Plano Etéreo e impide el viaje etéreo. Este conjuro no se puede eliminar mediante *disipar magia*.
+
+#### Laberinto  <!-- p. 170 -->
+
+*Conjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Destierras a una criatura que puedas ver dentro del alcance a un semiplano laberíntico. El objetivo permanecerá allí hasta que termine el conjuro o hasta que escape del laberinto. El objetivo puede utilizar su acción para intentar escapar. Si lo hace, tendrá que realizar una prueba
+
+de Inteligencia con CD 20. Si la supera, escapará y el conjuro terminará (un minotauro o un demonio goristro la superan automáticamente). Cuando el conjuro termine, el objetivo reaparecerá en el espacio que abandonó o en el espacio sin ocupar más cercano si dicho espacio está ocupado.
+
+#### Labia  <!-- p. 170 -->
+
+*Transmutación nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V Duración: 1 hora
+
+Hasta que el conjuro termine, cuando hagas una prueba de Carisma, puedes sustituir el resultado de la tirada por un 15. Además, digas lo que digas, cualquier magia usada para detectar si dices la verdad indicará que la estás diciendo.
+
+#### Levantar maldición  <!-- p. 170 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+Con tan solo tocar a una criatura o un objeto, eliminarás todas las maldiciones que le afecten. Si el objetivo es un objeto mágico maldito, la maldición permanecerá, pero este conjuro romperá la sintonización del objeto con el dueño, lo que le permitirá quitárselo o deshacerse de él.
+
+#### Levitar  <!-- p. 170 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un pequeño lazo de cuero
+
+o una pieza de alambre dorado con la forma de una taza con un mango alargado en un lado) Duración: Concentración, hasta 10 minutos
+
+Una criatura o un objeto de tu elección que puedas ver dentro del alcance se eleva verticalmente hasta 6 m y se mantiene suspendido hasta que el conjuro termine. El conjuro puede hacer levitar a un objetivo que pese hasta 250 kg y no afecta a una criatura no voluntaria que supere una tirada de salvación de Constitución. El objetivo solo puede moverse empujándose o tirando de un objeto fijo o una superficie a su alcance (como una pared o techo), lo que le permite
+
+<!- p. 171 ->
+
+desplazarse como si estuviera trepando. En tu turno, puedes variar la altitud del objetivo hasta 6 m en cualquier sentido. Si tú mismo eres el objetivo, te puedes mover hacia arriba o abajo como parte de tu movimiento. En caso contrario, puedes usar tu acción para mover al objetivo, que deberá permanecer dentro del alcance del conjuro. Cuando el conjuro termine, el objetivo flotará suavemente hasta llegar al suelo si todavía está en el aire.
+
+#### Libertad de movimiento  <!-- p. 171 -->
+
+*Abjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una tira de cuero atada
+
+alrededor del brazo o de un apéndice similar) Duración: 1 hora
+
+Tocas a una criatura voluntaria. Hasta que termine el conjuro, el movimiento del objetivo no se ve afectado por el terreno difícil y los conjuros y otros efectos mágicos no pueden reducir su velocidad ni hacer que esté apresado o paralizado. El objetivo también puede gastar 1,5 m de movimiento para escapar automáticamente de ataduras no mágicas, como unas esposas o una criatura que lo tenga agarrado. Por último, estar bajo el agua no impone ninguna penalización al movimiento y los ataques del objetivo.
+
+#### Llama permanente  <!-- p. 171 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (polvo de rubí con un valor
+
+de 50 po, que se consume como parte del conjuro) Duración: Hasta que sea disipado
+
+Una llama, con un brillo igual al de una antorcha, brota de un objeto que tocas. El efecto es el de una llama normal, pero no genera calor ni consume oxígeno. Una *llama permanente* se puede tapar u ocultar, pero no se puede apagar ni extinguir.
+
+#### Llama sagrada  <!-- p. 171 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Un fulgor de llamas desciende sobre una criatura que puedas ver dentro del alcance. El objetivo deberá superar una tirada de salvación de Destreza o sufrirá 1d8 de daño radiante. Además, el objetivo no podrá beneficiarse de ninguna cobertura en esta tirada de salvación. El daño del conjuro aumenta en 1d8 cuando alcanzas el nivel 5 (2d8), el nivel 11 (3d8) y el nivel 17 (4d8).
+
+#### Llamar al relámpago  <!-- p. 171 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Aparece una nube de tormenta con forma de cilindro con 3 m de altura y un radio de 18 m centrada en un punto que puedas ver a 30 m de altura directamente sobre ti. El conjuro falla si no puedes ver ningún punto en el aire donde podría aparecer la nube de tormenta (por ejemplo, si estás en una estancia en la que la nube no quepa). Cuando lances el conjuro, elige un punto que puedas ver dentro del alcance y de la nube surgirá un relámpago que caerá en ese punto. Todas las criaturas que estén a 1,5 m o menos de ese punto deberán realizar una tirada de salvación de Destreza. Sufrirán 3d10 de daño de relámpago si la fallan o la mitad del daño si la superan. Hasta que el conjuro termine, en cada uno de tus turnos puedes usar tu acción para volver a invocar otro relámpago y elegir como objetivo el mismo punto u otro distinto. Si estás al aire libre en medio de una tormenta cuando lanzas este conjuro, controlarás esa tormenta en lugar de crear una nueva. En estas condiciones, el daño del conjuro aumenta en 1d10. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d10 por cada nivel del espacio por encima de 3.
+
+#### Localizar animales o plantas  <!-- p. 171 -->
+
+*Adivinación nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (un poco de pelaje de
+
+un sabueso) Duración: Instantáneo
+
+Describe o nombra un tipo específico de bestia o planta. Te concentras en la voz de la naturaleza
+
+<!- p. 172 ->
+
+que te rodea y descubres la dirección y la distancia hasta la criatura o la planta de ese tipo más cercana que esté a 7,5 km o menos, siempre y cuando haya alguna.
+
+#### Localizar criatura  <!-- p. 172 -->
+
+*Adivinación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (un poco de pelaje
+
+de un sabueso) Duración: Concentración, hasta 1 hora
+
+Describe o nombra una criatura que conozcas. Presientes la dirección en la que se encuentra dicha criatura, siempre y cuando esté a 300 m o menos de ti. Si la criatura se está moviendo, conoces la dirección de su movimiento. El conjuro puede localizar a una criatura específica que conozcas o a la criatura más cercana de un tipo específico (como un humano o un unicornio), siempre que hayas visto a una criatura así de cerca (a 9 m o menos) al menos una vez. Si una criatura que describas o nombres está adoptando una forma distinta, por ejemplo por estar bajo los efectos de un conjuro *polimorfar*, este conjuro no la localiza. Tampoco puede localizar a una criatura si hay alguna corriente de agua de al menos 3 m de ancho que bloquee cualquier ruta directa entre dicha criatura y tú.
+
+#### Localizar objeto  <!-- p. 172 -->
+
+*Adivinación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una ramita con forma
+
+de horquilla) Duración: Concentración, hasta 10 minutos
+
+Describe o nombra un objeto que conozcas. Presientes la dirección en la que se encuentra dicho objeto, siempre y cuando esté a 300 m o menos de ti. Si el objeto se está moviendo, conoces la dirección de su movimiento. El conjuro puede localizar un objeto específico que conozcas, siempre que lo hayas visto de cerca (a 9 m o menos) al menos una vez. Como alternativa, el conjuro puede localizar el objeto más cercano de un tipo particular, como un cierto tipo de ropa, joyas, muebles, herramientas o armas. El conjuro no puede localizar un objeto si hay cualquier grosor de plomo, incluso una fina lámina,
+
+que bloquee cualquier ruta directa entre dicho objeto y tú.
+
+#### Luces danzantes  <!-- p. 172 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (una pizca de fósforo,
+
+un pedazo de olmo montano o un gusano luminiscente) Duración: Concentración, hasta 1 minuto
+
+Creas hasta cuatro luces del tamaño de antorchas dentro del alcance. Puedes darles la apariencia de antorchas, linternas u orbes luminosos, y levitarán hasta que el termine conjuro. También puedes combinar las cuatro luces para formar una luz de aspecto vagamente humanoide y de tamaño Mediano. En ambos casos, cada luz proyecta una luz tenue en un radio de 3 m. Como acción adicional durante tu turno, puedes mover las luces hasta 18 m a una nueva ubicación dentro del alcance. Cada luz debe estar a 6 m o menos de otra luz creada por este conjuro y se desvanecerá si sale del alcance del mismo.
+
+#### Luz  <!-- p. 172 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, M (una luciérnaga o musgo
+
+fosforescente) Duración: 1 hora
+
+Tocas un objeto cuyo tamaño no supere los 3 m en ninguna dimensión. Hasta el final del conjuro, el objeto emitirá luz brillante en un radio de 6 m y luz tenue otros 6 m más allá. La luz puede tener el color que desees. Tapar completamente el objeto con un material opaco bloquea la luz. El conjuro termina si lo lanzas de nuevo o si utilizas una acción para finalizarlo. Si eliges como objetivo un objeto que una criatura hostil sostenga o lleve puesto, dicha criatura deberá superar una tirada de salvación de Destreza para evitar el conjuro.
+
+#### Luz del día  <!-- p. 172 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: 1 hora
+
+<!- p. 173 ->
+
+Una esfera de luz de 18 m de radio se propaga desde un punto de tu elección dentro del alcance. La esfera es de luz brillante y emite luz tenue 18 m más allá. Si eliges un punto de un objeto que tú sujetes o uno que nadie lleve o vista, la luz se emitirá desde dicho objeto y se desplazará con él. Si se cubre por completo el elemento afectado con un objeto opaco, como una cazuela o un casco, la luz se bloqueará. Si cualquier parte del área de este conjuro se superpone con una zona de oscuridad creada por un conjuro de nivel 3 o inferior, el conjuro que creó dicha oscuridad se disipará.
+
+#### Mal de ojo  <!-- p. 173 -->
+
+*Nigromancia nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Hasta que el conjuro termine, tus ojos se convierten en un vacío oscuro dotado de un poder terrorífico. Una criatura de tu elección que puedas ver a 18 m o menos de ti deberá superar una tirada de salvación de Sabiduría o se verá afectada por uno de los efectos descritos debajo, a tu elección, hasta que termine el conjuro. En cada uno de tus turnos hasta que el conjuro termine, puedes usar tu acción para hacer objetivo a otra criatura, pero no puedes volver a elegir a una que haya superado una tirada de salvación contra este lanzamiento de *mal de ojo*. ***Náuseas.*** El objetivo tiene desventaja en las tiradas de ataque y las pruebas de característica. Al final de cada uno de sus turnos, puede realizar otra tirada de salvación de Sabiduría. Si la supera, el efecto termina. ***Pánico.*** El objetivo queda asustado de ti. En cada uno de sus turnos, la criatura asustada deberá realizar la acción de correr para alejarse de ti por la ruta más corta y segura disponible, a menos que no haya por dónde huir. Si el objetivo se mueve a un lugar que esté al menos a 18 m de ti donde no pueda verte, el efecto termina. ***Sueño.*** El objetivo cae inconsciente. Se despierta si recibe daño o si otra criatura utiliza una acción para zarandearlo y despertarlo.
+
+#### Mano arcana  <!-- p. 173 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (una cáscara de huevo
+
+y un guante de piel de serpiente) Duración: Concentración, hasta 1 minuto
+
+Creas una mano de fuerza de tamaño Grande, brillante y translúcida en un espacio sin ocupar que puedas ver dentro del alcance. Esta mano durará hasta que el conjuro termine y estará bajo tus órdenes, imitando los movimientos de tu propia mano. La mano es un objeto con una CA de 20 y una cantidad de puntos de golpe igual a tus puntos de golpe máximos. Si sus puntos de golpe se reducen a 0, el conjuro termina. Tiene una Fuerza de 26 (+8) y una Destreza de 10 (+0). La mano no ocupa el espacio en el que está. Cuando lances el conjuro y como acción adicional en tus turnos siguientes, puedes mover la mano hasta 18 m y luego usar uno de los siguientes efectos. ***Mano apresadora.*** La mano intenta agarrar a una criatura Enorme o más pequeña que esté a 1,5 m o menos de ella. Usa la puntuación de Fuerza de la mano para resolver el agarre. Si el objetivo es Mediano o más pequeño, tienes ventaja en la prueba. Mientras la mano esté agarrando al objetivo, puedes usar una acción adicional para que lo aplaste. Si lo haces, el objetivo recibirá una cantidad de daño contundente igual a 2d6 + tu modificador por aptitud mágica. ***Mano contundente.*** La mano intenta empujar a una criatura que esté a 1,5 m o menos de ella en la dirección que elijas. Haz una tirada enfrentada entre la Fuerza de la mano y una prueba de Fuerza (Atletismo) del objetivo. Si el objetivo es Mediano o más pequeño, tienes ventaja en la prueba. Si la superas, la mano empujará al objetivo hasta 1,5 m más una distancia igual a 1,5 m × tu modificador por aptitud mágica. La mano se mueve a la vez que el objetivo para permanecer a 1,5 m o menos de él. ***Mano interpuesta.*** La mano se interpone entre ti y una criatura de tu elección hasta que le ordenes que haga algo distinto. Se moverá para permanecer entre el objetivo y tú, y te proporcionará cobertura media contra él. El objetivo no puede atravesar el espacio de la mano si su puntuación de Fuerza es menor o igual a la puntuación de Fuerza de la mano. Si su Fuerza es mayor que la de la mano, podrá avanzar hacia ti pasando por el espacio en el que está la mano, pero ese espacio se considerará terreno difícil para él. ***Puño cerrado.*** La mano golpea a una criatura o un objeto a 1,5 m o menos de ella. Haz un ataque de conjuro cuerpo a cuerpo con la mano usando tu perfil. Si impacta, el objetivo recibe 4d8 de daño de fuerza. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior,
+
+<!- p. 174 ->
+
+el daño de la opción de puño cerrado aumenta en 2d8 y el de la mano apresadora aumenta en 2d6 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Mano de mago  <!-- p. 174 -->
+
+*Conjuración (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: 1 minuto
+
+Conjuras una mano espectral flotante en un punto de tu elección dentro del alcance. La mano permanecerá hasta que el conjuro termine o hasta que utilices una acción para finalizarlo. Además, la mano desaparecerá si en algún momento está a más de 9 m de ti o si vuelves a lanzar este conjuro. Puedes emplear tu acción para controlar la mano y utilizarla para manipular un objeto, abrir una puerta o un recipiente que no estén cerrados con llave, sacar un objeto de un recipiente abierto o guardarlo en él, o verter el contenido de un vial. Cada vez que la uses, puedes mover la mano hasta 9 m. La mano no puede atacar, activar objetos mágicos ni llevar más de 5 kg de peso.
+
+#### Manos ardientes  <!-- p. 174 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cono de 4,5 m) Componentes: V, S Duración: Instantáneo
+
+Juntas las manos, con los pulgares tocándose y los dedos estirados, para crear una fina capa de llamas que se proyecta desde la punta de los dedos. Todas las criaturas situadas en un cono de 4,5 m deben realizar una tirada de salvación de Destreza. Sufrirán 3d6 de daño de fuego si la fallan o la mitad del daño si la superan. Los objetos inflamables que se encuentren en la zona arderán siempre y cuando no los lleve o vista alguien. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el daño aumenta en 1d6 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Mansión magnífica  <!-- p. 174 -->
+
+*Conjuración nivel 7*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 90 m Componentes: V, S, M (un portal en miniatura
+
+tallado en marfil, un trozo pequeño de mármol pulido y una cucharita de plata, cada uno que valga al menos 5 po) Duración: 24 horas
+
+Conjuras una morada extradimensional dentro del alcance que dura hasta que termine el conjuro. Eliges dónde se encuentra su única entrada, que brilla tenuemente y tiene 1,5 m de ancho y 3 m de alto. Tú y cualquier criatura que designes cuando lances el conjuro podréis entrar en la morada extradimensional mientras el portal permanezca abierto. Puedes abrir el portal si estás a 9 m o menos de él. Mientras está cerrado, el portal es invisible. Al otro lado del portal encuentras un fastuoso recibidor, tras el cual se hallan numerosas estancias. La atmósfera es limpia, fresca y cálida. Puedes crear cualquier plano de planta que desees, pero el espacio no puede superar los 50 cubos, cada uno de 3 m de lado. El lugar está amueblado y decorado como elijas. Contiene comida suficiente como para servir un banquete de 9 platos a hasta 100 personas. El personal de servicio está compuesto de 100 sirvientes casi transparentes que atienden a todos los que entran. Tú decides el aspecto visual de estos sirvientes y su atuendo, y estos obedecen tus órdenes al pie de la letra. Los sirvientes pueden realizar las tareas que haría un sirviente humano normal, pero no pueden atacar ni realizar ninguna acción que dañaría directamente a otra criatura. Por lo tanto, pueden traer y llevar cosas, limpiar, arreglar y plegar ropa, encender fuegos, servir comida y vino, etc. Los sirvientes pueden ir a cualquier parte de la mansión, pero no pueden salir de ella. Los muebles y otros objetos creados por este conjuro se convierten en humo si se sacan de la morada. Cuando el conjuro termina, todas las criaturas que estén en el espacio extradimensional son expulsadas a los espacios más cercanos a la entrada.
+
+#### Marca del cazador  <!-- p. 174 -->
+
+*Adivinación nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 27 m Componentes: V Duración: Concentración, hasta 1 hora
+
+<!- p. 175 ->
+
+Eliges a una criatura que puedas ver dentro del alcance y la marcas místicamente como tu presa. Hasta que el conjuro termine, infliges 1d6 de daño adicional al objetivo siempre que le impactes con un ataque con arma y tienes ventaja en cualquier prueba de Sabiduría (Percepción o Supervivencia) que realices para encontrarlo. Si los puntos de golpe del objetivo se reducen a 0 antes de que el conjuro termine, puedes usar una acción adicional en uno de tus siguientes turnos para marcar a una nueva criatura. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o 4, puedes mantener tu concentración en el conjuro hasta 8 horas. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, puedes mantener tu concentración en el conjuro hasta 24 horas.
+
+#### Marchitar  <!-- p. 175 -->
+
+*Nigromancia nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Instantáneo
+
+Una criatura que puedas ver dentro del alcance se ve envuelta por una energía nigromántica que le extrae los fluidos y la vitalidad. El objetivo deberá hacer una tirada de salvación de Constitución. Sufrirá 8d8 de daño necrótico si la falla o la mitad del daño si la supera. Este conjuro no afecta ni a autómatas ni a muertos vivientes. Si tu objetivo es una criatura de tipo “planta” o una planta mágica, tendrá desventaja en la tirada de salvación y el conjuro le causará el máximo daño. Si tu objetivo es una planta no mágica que no sea una criatura, como un árbol o un arbusto, no hará ninguna tirada de salvación: simplemente se marchitará y morirá. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, el daño aumenta en 1d8 por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Mastín fiel  <!-- p. 175 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (un silbato plateado diminuto,
+
+un trozo de hueso y un hilo) Duración: 8 horas
+
+Conjuras un perro guardián fantasmal en un espacio sin ocupar que puedas ver dentro del alcance, donde permanecerá hasta que termine el conjuro, hasta que hagas que se desvanezca como acción o hasta que te alejes más de 30 m de él. El mastín es invisible para todas las criaturas menos tú y no se le puede dañar. Cuando una criatura Pequeña o de mayor tamaño se acerque a 9 m o menos de él sin decir la contraseña que especifiques al lanzar el conjuro, el mastín empezará a ladrar ruidosamente. El perro ve a las criaturas invisibles y puede ver en el Plano Etéreo. Ignora las ilusiones. Al principio de cada uno de tus turnos, el mastín tratará de morder a 1 criatura que esté a 1,5 m o menos de él y que sea hostil hacia ti. El bonificador de ataque del mastín es igual a tu modificador por aptitud mágica + tu bonificador por competencia. Si impacta, causa 4d8 de daño perforante.
+
+#### Mensaje  <!-- p. 175 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un alambre de cobre corto) Duración: 1 asalto
+
+Señalas con el dedo a una criatura dentro del alcance y susurras un mensaje. El objetivo (y únicamente el objetivo) escucha el mensaje y puede responder con un susurro que solamente tú puedes oír. Puedes lanzar este conjuro a través de objetos físicos si conoces al objetivo y sabes que está detrás de la barrera. El silencio mágico, 30 cm de piedra, 2,5 cm de cualquier metal común, una lámina fina de plomo o 90 cm de madera bloquean el conjuro. Este no tiene que seguir una línea recta y puede doblar libremente las esquinas o atravesar aberturas.
+
+#### Mensajero animal  <!-- p. 175 -->
+
+*Encantamiento nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (unas migajas de comida) Duración: 24 horas
+
+Mediante este conjuro, usas un animal para que entregue un mensaje. Elige a una bestia Diminuta que puedas ver dentro del alcance, como una ardilla, un arrendajo azul o un murciélago. Indica un lugar, que tienes que haber visitado, y da una descripción general del destinatario, como “un hombre o una mujer que lleva un uniforme de guardia de la ciudad”
+
+<!- p. 176 ->
+
+o “una enana pelirroja con un gorro puntiagudo”. Además, le transmites al animal un mensaje de hasta 25 palabras. Hasta que termine el conjuro, la bestia objetivo viajará hacia el lugar elegido y recorrerá aproximadamente 75 km cada 24 horas si se trata de un mensajero volador y 37,5 km en el caso de otros animales. Cuando el mensajero llegue a su destino, entregará tu mensaje a la criatura que le hayas descrito y reproducirá el sonido de tu voz. El mensajero solo le hablará a una criatura que coincida con la descripción que le hayas dado. Si el mensajero no llega a su destino antes de que el conjuro termine, el mensaje se pierde y la bestia regresa al lugar donde lanzaste el conjuro. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, la duración aumenta en 48 horas por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Mente en blanco  <!-- p. 176 -->
+
+*Abjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: 24 horas
+
+Hasta que el conjuro termine, una criatura voluntaria que toques es inmune al daño psíquico, a cualquier efecto que fuera a detectar sus emociones o leer sus pensamientos, a los conjuros de adivinación y al estado de hechizada. El conjuro frustra incluso los conjuros *deseo* y los conjuros o efectos de poder similar usados para afectar a la mente del objetivo o para obtener información de él.
+
+#### Moldear la piedra  <!-- p. 176 -->
+
+*Transmutación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (arcilla blanda, que se
+
+debe moldear para que tenga aproximadamente la forma deseada para el objeto de piedra) Duración: Instantáneo
+
+Tocas un objeto de piedra de tamaño Mediano o más pequeño, o una sección de piedra que no mida más de 1,5 m en cualquier dimensión, y lo moldeas para que adquiera cualquier forma que desees. Por ejemplo, podrías transformar una piedra grande en un arma, un ídolo o un cofre, o crear un pasaje pequeño a través de una pared, siempre que esta
+
+tenga un espesor inferior a 1,5 m. También podrías transformar una puerta de piedra o su marco para dejarla sellada. El objeto que crees puede tener hasta dos bisagras y un pestillo, pero no es posible dotarlo de detalles mecánicos más precisos.
+
+#### Mover la tierra  <!-- p. 176 -->
+
+*Transmutación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (una hoja de hierro y una
+
+bolsa pequeña con una mezcla de tierras: arcilla, marga y arena) Duración: Concentración, hasta 2 horas
+
+Elige una zona de terreno que no tenga más de 12 m de lado dentro del alcance. Puedes cambiar como quieras la forma de la tierra, la arena o la arcilla del área hasta que termine el conjuro. Puedes aumentar o reducir la elevación de la zona, crear o llenar una zanja, levantar o derribar una pared o formar una columna. La extensión de cualquiera de estos cambios no puede superar la mitad de la dimensión más larga de la zona. Por lo tanto, si afectas a un cuadrado de 12 m de lado, puedes crear una columna de hasta 6 m de altura, aumentar o reducir la elevación del cuadrado hasta 6 m, cavar una zanja de hasta 6 m de profundidad, etc. A estos cambios les cuesta 10 minutos completarse. Al final de cada 10 minutos que pases concentrándote en el conjuro, podrás elegir una nueva zona de terreno que modificar. Como la transformación de la zona se produce lentamente, las criaturas que haya en ella generalmente no quedarán atrapadas por el movimiento del suelo ni sufrirán daños por ello. Este conjuro no puede manipular la piedra natural ni las construcciones de piedra. Las rocas y las estructuras se desplazan para acomodar el nuevo terreno. Si la forma que le das al terreno hace que una estructura sea inestable, esta podría hundirse. De forma similar, este conjuro no afecta directamente al crecimiento vegetal y la tierra desplazada se lleva con ella cualquier planta que haya.
+
+#### Muro de espinas  <!-- p. 176 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un puñado de espinas
+
+vegetales) Duración: Concentración, hasta 10 minutos
+
+<!- p. 177 ->
+
+Creas un resistente muro de maleza, enmarañada y flexible, que está repleta de espinas puntiagudas como agujas. Este muro aparecerá dentro del alcance sobre una superficie sólida y durará hasta que termine el conjuro. Eliges si crear un muro recto de hasta 18 m de longitud, 3 m de altura y 1,5 m de grosor o un círculo de arbustos de hasta 6 m de diámetro, 6 m de altura y 1,5 m de grosor. El muro bloquea la línea de visión. Cuando el muro aparezca, todas las criaturas situadas en su área de efecto deberán hacer una tirada de salvación de Destreza. Si la fallan, sufrirán 7d8 de daño perforante, o la mitad del daño si la superan. Una criatura puede atravesar el muro, pero es un proceso lento y doloroso. Una criatura que atraviese el muro deberá gastar 4 m de movimiento por cada metro que avance. Además, la primera vez que una criatura entre en el muro en un turno o comience su turno allí, deberá hacer una tirada de salvación de Destreza. Recibirá 7d8 de daño cortante si la falla o la mitad del daño si la supera. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, ambos tipos de daño aumentan en 1d8 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Muro de fuego  <!-- p. 177 -->
+
+*Evocación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un trozo pequeño
+
+de fósforo) Duración: Concentración, hasta 1 minuto
+
+Creas un muro de fuego en una superficie sólida dentro del alcance. Puedes formar un muro recto de hasta 18 m de longitud, 6 m de altura y 30 cm de grosor o un muro circular de hasta 6 m de diámetro, 6 m de altura y 30 cm de grosor. El muro es opaco y durará hasta que termine el conjuro. Cuando el muro aparezca, todas las criaturas situadas en su área de efecto deberán hacer una tirada de salvación de Destreza. Si la fallan, sufrirán 5d8 de daño de fuego, o la mitad del daño si la superan. Un lado del muro, que seleccionas cuando lanzas el conjuro, causa 5d8 de daño de fuego a cada criatura que termine su turno a 3 m o menos de ese lado o dentro del muro. Una criatura recibirá el mismo daño cuando entre en el muro por primera
+
+vez en un turno o termine su turno allí. El otro lado del muro no causa ningún daño. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, el daño aumenta en 1d8 por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Muro de fuerza  <!-- p. 177 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (una pizca de polvo
+
+resultante de triturar una gema transparente) Duración: Concentración, hasta 10 minutos
+
+Un muro de fuerza invisible surge de la nada en un punto de tu elección dentro del alcance. Este muro adopta la orientación que tú elijas y puede ser tanto una barrera horizontal o vertical como estar situado en ángulo. También puede flotar o estar apoyado en una superficie sólida. Puedes darle forma de cúpula semiesférica con un radio de hasta 3 m o puedes hacer que sea una superficie plana compuesta por hasta 10 paneles de 3 m por 3 m. Cada panel debe estar adyacente a otro panel. En cualquiera de las formas, el muro tiene un grosor de 6,2 mm y durará hasta que termine el conjuro. Al aparecer, si el muro atraviesa el espacio de una criatura, esta es empujada hacia un lado del muro (tú eliges cuál). Nada puede atravesar el muro físicamente. Es inmune a todo el daño y no se puede eliminar mediante *disipar magia*. Sin embargo, un conjuro *desintegrar* destruye el muro al instante. El muro también se extiende hasta el Plano Etéreo e impide el viaje etéreo a través de él.
+
+#### Muro de hielo  <!-- p. 177 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un trozo pequeño de cuarzo) Duración: Concentración, hasta 10 minutos
+
+Creas un muro de hielo en una superficie sólida dentro del alcance. Puedes darle forma de cúpula semiesférica con un radio de hasta 3 m o puedes hacer que sea una superficie plana compuesta por hasta 10 paneles cuadrados de 3 m de lado. Cada panel debe estar adyacente a otro panel. En cualquiera de las formas, el muro tiene un grosor de 30 cm y durará hasta que termine el conjuro. Al aparecer, si el muro atraviesa el espacio de una criatura, esta es empujada hacia un lado del muro
+
+<!- p. 178 ->
+
+y debe hacer una tirada de salvación de Destreza. Si la falla, la criatura sufre 10d6 de daño de frío, o la mitad del daño si la supera. El muro es un objeto que se puede dañar y, por tanto, atravesar. Tiene una CA de 12 y 30 puntos de golpe por cada sección de 3 m de lado, y es vulnerable al daño de fuego. Si se reduce una sección del muro de 3 m de lado a 0 puntos de golpe, se destruirá y dejará una capa de aire gélido en el lugar que ocupaba. Una criatura que pase por la capa de aire gélido por primera vez en un turno deberá hacer una tirada de salvación de Constitución. Sufrirá 5d6 de daño de frío si la falla o la mitad del daño si la supera. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior, el daño que causa el muro al aparecer aumenta en 2d6 y el que se sufre por cruzar la capa de aire gélido aumenta en 1d6 por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Muro de piedra  <!-- p. 178 -->
+
+*Evocación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un bloque de granito
+
+pequeño) Duración: Concentración, hasta 10 minutos
+
+Un muro no mágico de piedra sólida brota en un punto de tu elección dentro del alcance. Tiene 15 cm de grosor y está compuesto de 10 paneles de 3 m por 3 m, cada uno de los cuales debe estar adyacente al menos a otro panel. Como alternativa, puedes crear paneles de 3 m por 6 m cuyo grosor sea solo de 7,5 cm. Al aparecer, si el muro atraviesa el espacio de una criatura, esta es empujada hacia un lado del muro (tú eliges cuál). Si una criatura fuera a quedar rodeada por todas partes por el muro (o por el muro y otra superficie sólida), puede hacer una tirada de salvación de Destreza. Si la supera, podrá usar su reacción para moverse hasta su velocidad y no quedar encerrada por el muro. El muro puede adoptar la forma que desees, pero no puede ocupar el mismo espacio que una criatura o un objeto. El muro no tiene por qué ser vertical ni apoyarse en ninguna base firme. Sin embargo, sí debe fundirse con alguna masa de piedra existente que lo sostenga firmemente. Así, podrías usar este conjuro para formar un puente que cruce una sima o para crear una rampa.
+
+Si creas un muro que se extienda más de 6 m, debes reducir a la mitad el tamaño de cada panel para crear soportes. Puedes moldear el muro forma tosca para que tenga almenas, parapetos, etc. El muro es un objeto hecho de piedra que se puede dañar y, por tanto, atravesar. Cada panel tiene una CA de 15 y 30 puntos de golpe por cada 2,5 cm de grosor. Si los puntos de golpe de un panel se reducen a 0, se destruye, lo que podría provocar que los paneles conectados se derrumben, a discreción de tu GM. Si mantienes tu concentración en este conjuro durante toda su duración posible, el muro se vuelve permanente y no se puede disipar. De lo contrario, desaparece en cuanto el conjuro termine.
+
+#### Muro de viento  <!-- p. 178 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (un abanico diminuto y una
+
+pluma de origen exótico) Duración: Concentración, hasta 1 minuto
+
+Un muro conformado por un intenso viento surge del suelo en un punto de tu elección dentro del alcance. Puedes formar un muro de hasta 15 m de longitud, 4,5 m de altura y 30 cm de grosor. Puedes darle a ese muro la forma que quieras, siempre que trace una ruta continua por el suelo, y durará hasta que termine el conjuro. Cuando el muro aparezca, todas las criaturas situadas en su área de efecto deberán hacer una tirada de salvación de Fuerza. Sufrirán 3d8 de daño contundente si la fallan o la mitad del daño si la superan. El viento fuerte mantiene a raya la niebla, el humo y otros gases. Las criaturas voladoras de tamaño Pequeño o menor no pueden atravesar el muro. Los materiales sueltos de poco peso que entran en el muro salen volando hacia arriba. Las flechas, los virotes y otros proyectiles ordinarios lanzados a objetivos que estén detrás del muro salen despedidos hacia arriba y fallan automáticamente. (Los pedruscos lanzados por gigantes o máquinas de asedio y los proyectiles similares no se ven afectados). Las criaturas en forma gaseosa no pueden atravesarlo.
+
+#### Muro prismático  <!-- p. 179 -->
+
+*Abjuración nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: 10 minutos
+
+Un plano de luz rutilante y multicolor forma un muro vertical opaco (de hasta 27 m de largo, 9 m de alto y 2,5 cm de grosor) centrado en un punto que puedas ver dentro del alcance. Como alternativa, puedes hacer que el muro adquiera la forma de una esfera de hasta 9 m de diámetro centrada en un punto de tu elección dentro del alcance. El muro permanecerá allí hasta que termine el conjuro. Si lo colocas de forma que pase a través de un espacio ocupado por una criatura, el conjuro falla y pierdes tu acción y el espacio de conjuro. El muro emite luz brillante hasta 30 m y luz tenue 30 m más allá. Las criaturas que indiques en el momento de lanzar el conjuro y tú podéis atravesar el muro y quedaros cerca de él sin sufrir daños. Si otra criatura que pueda ver el muro se acerca a 6 m o menos de él, deberá superar una tirada de salvación de Constitución o quedará cegada durante 1 minuto. El muro consta de siete capas, cada una de un color distinto. Cuando una criatura intenta meter la mano en el muro o atravesarlo, lo debe hacer capa por capa hasta superarlas todas. A medida que atraviese cada capa, deberá hacer una tirada de salvación de Destreza o será afectada por las propiedades de la capa correspondiente, que se describen más adelante. El muro se puede destruir, también capa por capa, en orden de rojo a violeta, por el medio específico para cada una de ellas. Cuando una capa es destruida, permanece así hasta que termine el conjuro. Una *vara de anulación* destruye un *muro prismático*, pero un *campo antimagia* no tiene ningún efecto sobre él. ***1. Rojo.*** La criatura sufre 10d6 de daño de fuego si falla la tirada de salvación o la mitad del daño si la supera. Mientras esta capa permanezca en pie, los ataques a distancia no mágicos no podrán atravesar el muro. Esta capa se puede destruir si se le infligen al menos 25 de daño de frío. ***2. Naranja.*** La criatura sufre 10d6 de daño de ácido si falla la tirada de salvación o la mitad del daño si la supera. Mientras esta capa permanezca en pie, los ataques a distancia mágicos no podrán atravesar el muro. La capa es destruida por un viento fuerte.
+
+***3. Amarillo.*** La criatura sufre 10d6 de daño de relámpago si falla la tirada de salvación o la mitad del daño si la supera. Esta capa se puede destruir si se le infligen al menos 60 de daño de fuerza. ***4. Verde.*** La criatura sufre 10d6 de daño de veneno si falla la tirada de salvación o la mitad del daño si la supera. Un conjuro *pasamuros* u otro del mismo nivel o superior que puedan abrir un portal en una superficie sólida destruirán esta capa. ***5. Azul.*** La criatura sufre 10d6 de daño de frío si falla la tirada de salvación o la mitad del daño si la supera. Esta capa se puede destruir si se le infligen al menos 25 de daño de fuego. ***6. Añil.*** Si falla la tirada de salvación, la criatura quedará apresada. A continuación, deberá realizar una tirada de salvación de Constitución al final de cada uno de sus turnos. Si la supera tres veces, el conjuro terminará. Si la falla tres veces, se convertirá en piedra permanentemente y sufre el estado de petrificado. Los éxitos y los fallos no tienen por qué ser consecutivos: lleva la cuenta de ambos hasta que la criatura tenga tres de un mismo tipo. Mientras esta capa permanezca en pie, no se podrán lanzar conjuros a través del muro. La capa se destruye mediante luz brillante emitida por un conjuro *luz del día* u otro similar del mismo nivel o superior. ***7. Violeta.*** Si falla la tirada de salvación, la criatura quedará cegada. A continuación, deberá realizar una tirada de salvación de Sabiduría al principio de tu siguiente turno. Si la supera, la ceguera finalizará. Si la falla, la criatura será transportada a otro plano a elección de tu GM y ya no estará cegada. (Generalmente, una criatura que esté en un plano que no sea su plano natal es enviado a este, mientras que las demás criaturas son lanzadas al Plano Astral o al Plano Etéreo). La capa se destruye mediante un conjuro *disipar magia* u otro similar del mismo nivel o superior que pueda poner fin a conjuros y efectos mágicos.
+
+#### Nube aniquiladora  <!-- p. 179 -->
+
+*Conjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Creas una esfera de niebla venenosa amarilloverdosa de 6 m de radio centrada en un punto de tu elección dentro del alcance. La niebla se propaga más allá de las esquinas y durará hasta que termine el conjuro o hasta que un viento intenso la disperse,
+
+<!- p. 180 ->
+
+lo que pondrá fin al conjuro. La zona que ocupa está muy oscura. Cuando una criatura entre en la zona del conjuro por primera vez en un turno o comience su turno allí, deberá hacer una tirada de salvación de Constitución. Dicha criatura sufrirá 5d8 de daño de veneno si la falla o la mitad del daño si la supera. Las criaturas se ven afectadas incluso si aguantan la respiración o no necesitan respirar. La niebla se aleja de ti 3 m al principio de cada uno de tus turnos siguiendo el contorno del suelo. Al pesar más que el aire, sus vapores se hunden en la tierra e incluso se pueden filtrar por las aberturas que haya. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el daño aumenta en 1d8 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Nube apestosa  <!-- p. 180 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S, M (un huevo podrido o varias
+
+hojas de col fétida) Duración: Concentración, hasta 1 minuto
+
+Creas una esfera de gas nauseabundo y amarillento de 6 m de radio centrada en un punto dentro del alcance. La nube se propaga más allá de las esquinas y la zona está muy oscura. Esta nube de gas permanece en el aire hasta que termine el conjuro. Todas las criaturas que estén completamente dentro de la nube al principio de su turno deberán hacer una tirada de salvación de Constitución contra veneno. Si la fallan, gastarán su acción ese turno con náuseas y tambaleándose. Las criaturas que no necesiten respirar o que sean inmunes al veneno superarán automáticamente esta tirada de salvación. Un viento moderado (de al menos 15 km/h) dispersa la nube tras 4 asaltos. Un viento fuerte (de al menos 30 km/h) dispersa la nube tras 1 asalto.
+
+#### Nube de oscurecimiento  <!-- p. 180 -->
+
+*Conjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Creas una esfera de niebla de 6 m de radio centrada en un punto dentro del alcance. La esfera se propaga más allá de las esquinas y la zona está muy oscura.
+
+Durará hasta que termine el conjuro o hasta que un viento moderado o de mayor velocidad (de al menos 15 km/h) la disperse. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el radio de la niebla aumenta en 6 m por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Nube incendiaria  <!-- p. 180 -->
+
+*Conjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Una nube turbulenta de humo salpicada de ascuas incandescentes aparece en una esfera de 6 m de radio centrada en un punto dentro del alcance. La nube se propaga más allá de las esquinas y la zona está muy oscura. Durará hasta que termine el conjuro o hasta que un viento moderado o de mayor velocidad (de al menos 15 km/h) la disperse. Cuando la nube aparezca, todas las criaturas que estén en ella deberán hacer una tirada de salvación de Destreza. Sufrirán 10d8 de daño de fuego si la fallan o la mitad del daño si la superan. Una criatura también deberá hacer esta tirada de salvación cuando entre en el área del conjuro por primera vez en un turno o termine su turno allí. La nube se aleja directamente de ti 3 m en la dirección que elijas al principio de cada uno de tus turnos.
+
+#### Ojo arcano  <!-- p. 180 -->
+
+*Adivinación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (un poco de pelo de
+
+murciélago) Duración: Concentración, hasta 1 hora
+
+Creas un ojo mágico e invisible dentro del alcance que levitará en el aire hasta que termine el conjuro. Recibes mentalmente información visual desde el ojo, que tiene visión normal y visión en la oscuridad hasta 9 m. El ojo puede mirar en todas las direcciones. Como acción, puedes mover el ojo hasta 9 m en cualquier dirección. No hay límite a la distancia que se puede alejar el ojo, pero no puede entrar en otro plano de existencia. El ojo no podrá atravesar una
+
+<!- p. 181 ->
+
+barrera sólida, pero podrá pasar por cualquier abertura de 2,5 cm de diámetro como mínimo.
+
+#### Ola atronadora  <!-- p. 181 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cubo de 4,5 m) Componentes: V, S Duración: Instantáneo
+
+Una ola de fuerza atronadora surge de tu cuerpo. Todas las criaturas en un cubo de 4,5 m adyacente a ti deben hacer una tirada de salvación de Constitución. Si la fallan, recibirán 2d8 de daño de trueno y serán empujadas 3 m respecto a ti. Si la superan, recibirán la mitad de daño y no se las empujará. Además, a los objetos sueltos que estén completamente dentro del área de efecto se les empujará automáticamente 3 m respecto a ti. El conjuro provoca un retumbo audible a 90 m de distancia. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el daño aumenta en 1d8 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Orden imperiosa  <!-- p. 181 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: 1 asalto
+
+Das una orden de una sola palabra a una criatura que puedas ver dentro del alcance. El objetivo debe superar una tirada de salvación de Sabiduría o verse obligado a obedecer la orden en su próximo turno. Este conjuro no tiene efecto si el objetivo es un muerto viviente, si no entiende tu idioma o si la orden es directamente perjudicial para él. Más adelante puedes encontrar ejemplos de órdenes típicas y sus efectos, aunque puedes dar otras distintas a las que se describen aquí. En ese caso, tu GM decide cómo reacciona el objetivo. Si la criatura no puede obedecer la orden, el conjuro termina. ***Acércate.*** El objetivo se acerca a ti por la ruta más corta y directa posible, y su turno acaba si se sitúa a 1,5 m o menos de ti. ***Detente.*** El objetivo no se mueve ni realiza ninguna acción. Si puede, una criatura que esté volando permanecerá en el aire. Si para ello debe
+
+moverse, volará la distancia mínima necesaria para seguir en el aire. ***Huye.*** El objetivo emplea su turno en alejarse de ti de la manera más rápida posible. ***Póstrate.*** El objetivo cae derribado y acaba su turno. ***Suelta.*** El objetivo suelta lo que sea que esté sujetando y acaba su turno. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes afectar a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado. En el momento de elegirlas como objetivo, las criaturas deben estar a 9 m o menos de todas las demás.
+
+#### Oscuridad  <!-- p. 181 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, M (pelaje de murciélago y un poco
+
+de alquitrán o de carbón) Duración: Concentración, hasta 10 minutos
+
+Hasta que termine el conjuro, una oscuridad mágica se propaga desde un punto a tu elección dentro del alcance y llena una esfera de 4,5 m de radio. Esta oscuridad se propaga más allá de las esquinas. Una criatura con visión en la oscuridad no puede ver a través de ella y la luz no mágica no puede alumbrarla. Si el punto elegido es un objeto que tú sujetes o uno que nadie lleve o vista, la oscuridad se extenderá desde el objeto y se desplazará con él. Si se cubre por completo la fuente con un objeto opaco, como una cazuela o un casco, la oscuridad se bloqueará. Si cualquier parte del área de este conjuro se superpone con una zona de luz creada por un conjuro de nivel 2 o inferior, el conjuro que creó dicha luz se disipará.
+
+#### Palabra de curación  <!-- p. 181 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Una criatura de tu elección que puedas ver dentro del alcance recupera una cantidad de puntos de golpe igual a 1d4 + tu modificador por aptitud
+
+<!- p. 182 ->
+
+mágica. Este conjuro no afecta ni a autómatas ni a muertos vivientes. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, la curación aumenta en 1d4 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Palabra de curación en masa  <!-- p. 182 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Recitas palabras de sanación y haces que hasta seis criaturas que elijas y que puedas ver dentro del alcance recuperen una cantidad de puntos de golpe igual a 1d4 + tu modificador por aptitud mágica. Este conjuro no afecta ni a autómatas ni a muertos vivientes. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, la curación aumenta en 1d4 por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Palabra de poder: aturdir  <!-- p. 182 -->
+
+*Encantamiento nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Pronuncias una palabra de poder capaz de aturdir la mente de una criatura que puedas ver dentro del alcance, a la que deja ofuscada. Si el objetivo tiene 150 puntos de golpe o menos, quedará aturdido. De lo contrario, el conjuro no tendrá efecto. El objetivo aturdido deberá realizar una tirada de salvación de Constitución al final de cada uno de sus turnos. Si la supera, el efecto de aturdimiento terminará.
+
+#### Palabra de poder: matar  <!-- p. 182 -->
+
+*Encantamiento nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V Duración: Instantáneo
+
+Pronuncias una palabra de poder capaz de matar al instante a una criatura que puedas ver dentro del
+
+alcance. Si la criatura elegida tiene 100 puntos de golpe o menos, morirá. De lo contrario, el conjuro no tendrá efecto.
+
+#### Palabra de regreso  <!-- p. 182 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 1,5 m Componentes: V Duración: Instantáneo
+
+Tú y hasta cinco criaturas voluntarias a 1,5 m o menos de ti os teletransportáis al instante a un santuario designado previamente. Tú y cualquier criatura que se teletransporte contigo apareceréis en el espacio sin ocupar más cercano al punto designado al preparar el santuario (consulta más adelante). Si lanzas este conjuro sin preparar antes un santuario, no tiene ningún efecto. Debes designar un santuario lanzando este conjuro en un lugar que esté dedicado a tu deidad o fuertemente vinculado a ella, como un templo. Si intentas lanzar el conjuro de esta forma en una zona que no esté dedicada a tu deidad, el conjuro no tiene ningún efecto.
+
+#### Palabra divina  <!-- p. 182 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 9 m Componentes: V Duración: Instantáneo
+
+Pronuncias una palabra divina impregnada del poder que dio forma al mundo en los albores de la creación. Elige cualquier cantidad de criaturas que puedas ver dentro del alcance. Cada criatura que pueda oírte deberá hacer una tirada de salvación de Carisma. Si la falla, sufrirá un efecto basado en sus puntos de golpe actuales:
+
+• 50 puntos de golpe o menos: ensordecida durante 1 minuto. • 40 puntos de golpe o menos: ensordecida y cegada durante 10 minutos. • 30 puntos de golpe o menos: ensordecida, cegada y aturdida durante 1 hora. • 20 puntos de golpe o menos: muerte instantánea. Con independencia de sus puntos de golpe actuales, cualquier celestial, feérico o infernal que falle su tirada de salvación se verá forzado a regresar a su plano de origen (si no está en él ya) y no podrá
+
+<!- p. 183 ->
+
+regresar a tu plano actual durante 24 horas por cualquier medio que no sea un conjuro *deseo*.
+
+#### Parar el tiempo  <!-- p. 183 -->
+
+*Transmutación nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V Duración: Instantáneo
+
+Detienes el paso del tiempo brevemente para todo el mundo menos para ti. Para las demás criaturas, el tiempo no avanza, mientras que tú puedes llevar a cabo 1d4 + 1 turnos seguidos, durante los cuales puedes usar acciones y moverte con normalidad. Este conjuro termina si una de las acciones que usas o uno de los efectos que creas durante este periodo afecta a una criatura que no seas tú o a un objeto que lleve o vista alguien que no seas tú. También termina si te mueves a un sitio que esté a más de 300 m del lugar donde lo lanzaste.
+
+#### Pasamuros  <!-- p. 183 -->
+
+*Transmutación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una pizca de semillas
+
+de sésamo) Duración: 1 hora
+
+Aparece un pasaje en un punto de tu elección que puedas ver en una superficie de madera, yeso o piedra (como una pared, un techo o un suelo) dentro del alcance y se mantiene hasta que termine el conjuro. Tú eliges las dimensiones de la abertura: hasta 1,5 m de ancho, 2,4 m de alto y 6 m de largo. El pasaje no crea ninguna inestabilidad en la estructura que lo rodea. Cuando la abertura desaparece, las criaturas o los objetos que sigan en el pasaje creado por el conjuro serán expulsados sin daño alguno al espacio sin ocupar más cercano a la superficie sobre la que lanzaste el conjuro.
+
+#### Pasar sin rastro  <!-- p. 183 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (cenizas producto de quemar
+
+una hoja de muérdago y una ramita de abeto) Duración: Concentración, hasta 1 hora
+
+Un velo de sombras y silencio surge de ti e impide que a tus compañeros y a ti os detecten. Hasta que termine el conjuro, todas las criaturas que elijas a 9 m o menos de ti (incluyéndote a ti) tendrán un bonificador de +10 en las pruebas de Destreza (Sigilo) y no podrán ser rastreadas excepto por medios mágicos. Una criatura que reciba este bonificador no dejará tras de sí huellas ni ningún otro signo de su paso.
+
+#### Paso arbóreo  <!-- p. 183 -->
+
+*Conjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Obtienes la capacidad de entrar en un árbol y moverte desde dentro al interior de otro árbol del mismo tipo que esté a 150 m o menos. Ambos árboles tienen que estar vivos y ser al menos del mismo tamaño que tú. Para entrar en un árbol debes gastar 1,5 m de movimiento. Al instante conoces la ubicación de todos los demás árboles del mismo tipo situados a 150 m o menos y, como parte del movimiento gastado para entrar en el árbol, puedes pasar al interior de uno de esos árboles o salir del árbol en el que estás. Apareces en un punto de tu elección a 1,5 m o menos del árbol de destino gastando otros 1,5 m de movimiento. Si no te queda movimiento, apareces a 1,5 m o menos del árbol en el que entraste. Puedes usar esta capacidad de transporte una vez por asalto hasta que termine el conjuro y debes terminar cada turno fuera de un árbol.
+
+#### Paso brumoso  <!-- p. 183 -->
+
+*Conjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Lanzador Componentes: V Duración: Instantáneo
+
+Una niebla plateada te rodea brevemente y te teletransportas hasta 9 m a un espacio sin ocupar que puedas ver.
+
+#### Patrón hipnótico  <!-- p. 184 -->
+
+*Ilusionismo nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: S, M (una varilla de incienso
+
+encendida o un vial de cristal lleno de material fosforescente) Duración: Concentración, hasta 1 minuto
+
+Creas un patrón de colores que se retuercen en el aire en el interior de un cubo de 9 m de lado dentro del alcance. El patrón aparece un instante y se desvanece. Todas las criaturas que estén en la zona y vean el patrón deberán hacer una tirada de salvación de Sabiduría. Si la fallan, quedarán hechizadas hasta que termine el conjuro. Mientras estén hechizadas por este conjuro, las criaturas tendrán una velocidad de 0 y estarán incapacitadas. El conjuro finaliza para una criatura afectada si esta recibe daño o si alguien más emplea una acción para sacudir a dicha criatura y sacarla de su estupor.
+
+#### Pequeña choza  <!-- p. 184 -->
+
+*Evocación nivel 3 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador (semiesfera de 3 m de radio) Componentes: V, S, M (una cuenta de cristal
+
+pequeña) Duración: 8 horas
+
+A tu alrededor surge una cúpula de fuerza de 3 m de radio que te cubre y que permanece fija hasta que termine el conjuro. El conjuro termina si abandonas esta zona. En la cúpula caben nueve criaturas de tamaño Mediano o más pequeñas, además de ti. El conjuro fracasa si la zona incluye a una criatura de mayor tamaño o más de nueve criaturas. Las criaturas y los objetos que haya en la cúpula cuando lances este conjuro pueden moverse por ella libremente. El resto de criaturas y objetos no pueden atravesarla. Los conjuros y otros efectos mágicos no pueden propagarse a través de la cúpula ni se pueden lanzar a través de ella. Dentro de este sitio, la atmósfera es cómoda y seca, con independencia del clima exterior. Hasta que el conjuro termine, puedes ordenar que el interior tenga iluminación tenue o esté oscuro. Desde el exterior, la cúpula es opaca y del color que elijas, pero es transparente desde el interior.
+
+#### Perdición  <!-- p. 184 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una gota de sangre) Duración: Concentración, hasta 1 minuto
+
+Hasta tres criaturas de tu elección a las que puedas ver dentro del alcance deberán hacer tiradas de salvación de Carisma. Hasta que el conjuro termine, siempre que un objetivo que falle esta tirada de salvación haga una tirada de ataque o una tirada de salvación, deberá tirar 1d4 y restar el resultado de esas tiradas. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Piedad con los moribundos  <!-- p. 184 -->
+
+*Nigromancia (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+Tocas a una criatura viva que tenga 0 puntos de golpe. La criatura pasa a estar estable. Este conjuro no afecta ni a autómatas ni a muertos vivientes.
+
+#### Piel pétrea  <!-- p. 184 -->
+
+*Abjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (polvo de diamante que
+
+valga al menos 100 po y que se consume como parte del conjuro) Duración: Concentración, hasta 1 hora
+
+Este conjuro hace que la carne de una criatura voluntaria a la que toques se vuelva tan dura como la piedra. Hasta que el conjuro termine, el objetivo tiene resistencia al daño contundente, cortante y perforante no mágico.
+
+#### Piel robliza  <!-- p. 185 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un puñado de corteza
+
+de roble) Duración: Concentración, hasta 1 hora
+
+Tocas a una criatura voluntaria. Hasta que el conjuro termine, la piel del objetivo tendrá una apariencia rugosa similar a la corteza de un árbol y su CA no podrá ser inferior a 16, con independencia del tipo de armadura que lleve.
+
+#### Plaga de insectos  <!-- p. 185 -->
+
+*Conjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 90 m Componentes: V, S, M (unos granos de azúcar,
+
+algunos granos de cereal y una pizca de grasa) Duración: Concentración, hasta 10 minutos
+
+Un enjambre de langostas mordedoras llenan una esfera de 6 m de radio centrada en un punto de tu elección dentro del alcance. La esfera se propaga más allá de las esquinas, permanece hasta que termine el conjuro y la zona se considera ligeramente oscura. El área de la esfera es terreno difícil. Cuando la esfera aparezca, todas las criaturas que estén en ella deberán hacer una tirada de salvación de Constitución. Sufrirán 4d10 de daño perforante si la fallan o la mitad del daño si la superan. Una criatura también deberá hacer esta tirada de salvación cuando entre en el área del conjuro por primera vez en un turno o termine su turno allí. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 6 o superior, el daño aumenta en 1d10 por cada nivel por encima de 5 que tenga el espacio que hayas empleado.
+
+#### Plegaria de curación  <!-- p. 185 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 9 m Componentes: V Duración: Instantáneo
+
+Cada una de hasta seis criaturas de tu elección que puedas ver dentro del alcance recupera una cantidad de puntos de golpe igual a 2d8 + tu modificador por aptitud mágica. Este conjuro no afecta ni a autómatas ni a muertos vivientes.
+
+***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, la curación aumenta en 1d8 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Polimorfar  <!-- p. 185 -->
+
+*Transmutación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un capullo de oruga) Duración: Concentración, hasta 1 hora
+
+Este conjuro transforma a una criatura que puedas ver dentro del alcance y le da una nueva forma. Una criatura no voluntaria debe hacer una tirada de salvación de Sabiduría para evitar el efecto. El conjuro no surte ningún efecto en un cambiaformas o en una criatura con 0 puntos de golpe. Esta transformación dura hasta que termine el conjuro o hasta que los puntos de golpe del objetivo se reduzcan a 0 o este muera. La nueva forma puede ser cualquier bestia cuyo valor de desafío sea igual o menor que el del objetivo (o que el nivel del objetivo si este no tiene un valor de desafío). El perfil del objetivo, incluidas las puntuaciones de característica mentales, se sustituye por el de la bestia elegida, pero conserva su alineamiento y su personalidad. El objetivo asume los puntos de golpe de su nuevo aspecto y, cuando recupera su forma normal, también recupera los puntos de golpe que tenía antes de la transformación. Si recupera su aspecto porque sus puntos de golpe se reducen a 0, cualquier daño sobrante se aplica a su forma normal. Mientras este daño sobrante no reduzca los puntos de golpe de su forma normal a 0, no quedará inconsciente. Las acciones que puede realizar la criatura están limitadas por la naturaleza de su nueva forma y no podrá hablar ni lanzar conjuros, ni tampoco realizar acciones que requieran de las manos o el habla. El equipo del objetivo se funde con su nueva forma y no puede activar, usar, empuñar ni beneficiarse de ninguno de sus objetos.
+
+#### Polimorfar verdadero  <!-- p. 185 -->
+
+*Transmutación nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (una gota de mercurio,
+
+un poco de goma arábiga y un jirón de humo) Duración: Concentración, hasta 1 hora
+
+<!- p. 186 ->
+
+Elige a una criatura o un objeto no mágico que puedas ver dentro del alcance. Transformas a la criatura en otra diferente o en un objeto, o al objeto en una criatura (el objeto no lo puede llevar ni vestir otra criatura). Esta transformación dura hasta que termine el conjuro o hasta que los puntos de golpe del objetivo se reduzcan a 0 o este muera. Si te concentras en este conjuro durante toda su duración, la transformación dura hasta que se disipe. Este conjuro no surte ningún efecto en un cambiaformas o en una criatura con 0 puntos de golpe. Una criatura no voluntaria puede hacer una tirada de salvación de Sabiduría y, si la supera, el conjuro no le afectará. ***Criatura en criatura.*** Si conviertes a una criatura en otro tipo de criatura, la nueva forma puede ser cualquier tipo que elijas cuyo valor de desafío sea igual o menor que el del objetivo (o que su nivel si el objetivo no tiene un valor de desafío). El perfil del objetivo, incluidas las puntuaciones de característica mentales, se sustituye por el de la nueva forma, pero conserva su alineamiento y su personalidad. El objetivo asume los puntos de golpe de su nuevo aspecto y, cuando recupera su forma normal, también recupera los puntos de golpe que tenía antes de la transformación. Si recupera su aspecto porque sus puntos de golpe se reducen a 0, cualquier daño sobrante se aplica a su forma normal. Mientras este daño sobrante no reduzca los puntos de golpe de su forma normal a 0, no quedará inconsciente. Las acciones que puede realizar la criatura están limitadas por la naturaleza de su nueva forma y no podrá hablar ni lanzar conjuros, ni tampoco realizar acciones que requieran de las manos o el habla, a menos que su nueva forma sea capaz de realizar dichas acciones. El equipo del objetivo se funde con su nueva forma y no puede activar, usar, empuñar ni beneficiarse de ninguno de sus objetos. ***Objeto en criatura.*** Puedes convertir un objeto en cualquier tipo de criatura, siempre que el tamaño de dicha criatura no sea mayor que el del objeto y que su valor de desafío sea de 9 o menos. La criatura es amistosa contigo y tus compañeros y actúa en cada uno de tus turnos. Tú decides qué acción realiza y cómo se mueve. Tu GM tiene el perfil de la criatura y resuelve todas sus acciones y su movimiento. Si el conjuro se vuelve permanente, dejas de controlar a la criatura, que puede seguir siendo amistosa contigo en función de cómo la hayas tratado. ***Criatura en objeto.*** Si conviertes a una criatura en un objeto, se transforma en esa forma junto con todo
+
+lo que lleve o vista. El perfil de la criatura pasa a ser el del objeto y no tiene recuerdos del tiempo pasado en esa forma después de que el conjuro termine y recupere su forma normal.
+
+#### Portal  <!-- p. 186 -->
+
+*Conjuración nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un diamante que valga
+
+al menos 5000 po) Duración: Concentración, hasta 1 minuto
+
+Conjuras un portal que enlaza un espacio sin ocupar que puedas ver dentro del alcance con una ubicación precisa situada en otro plano de existencia. El portal es una abertura circular a la que puedes dar un diámetro de entre 1,5 y 6 m, que puedes orientar en la dirección que elijas y que durará hasta que termine el conjuro. El portal tiene una parte delantera y otra trasera en cada plano en el que aparece y solo es posible desplazarse a través de él si se atraviesa por la parte delantera. Cualquier cosa que lo haga es transportada al instante al otro plano y aparecerá en el espacio sin ocupar más cercano al portal. Las deidades y otros gobernantes de planos pueden impedir que los portales creados mediante este conjuro se abran en su presencia o en cualquier lugar dentro de sus dominios. Cuando lances el conjuro, puedes decir el nombre de una criatura específica (no sirven un pseudónimo, un título o un apodo). Si esa criatura está en un plano distinto al tuyo, el portal se abrirá cerca de ella y la atraerá a través de él al espacio sin ocupar más cercano en tu lado de dicho portal. No obtienes ningún poder especial sobre la criatura y será libre de actuar según tu GM considere apropiado: puede irse, atacarte o ayudarte.
+
+#### Potenciar característica  <!-- p. 186 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (piel o una pluma de
+
+una bestia) Duración: Concentración, hasta 1 hora
+
+Tocas a una criatura y le concedes una mejora mágica. Elige uno de los siguientes efectos, que el objetivo obtendrá hasta que el conjuro termine. ***Agilidad de gato.*** El objetivo tiene ventaja en las pruebas de Destreza. Además, no sufre daños por
+
+<!- p. 187 ->
+
+caídas desde 6 m de altura o menos si no está incapacitado. ***Astucia de zorro.*** El objetivo tiene ventaja en las pruebas de Inteligencia. ***Esplendor de águila.*** El objetivo tiene ventaja en las pruebas de Carisma. ***Fuerza de toro.*** El objetivo tiene ventaja en las pruebas de Fuerza y su capacidad de carga se dobla. ***Resistencia de oso.*** El objetivo tiene ventaja en las pruebas de Constitución. Además, gana 2d6 puntos de golpe temporales, que se pierden cuando el conjuro termina. ***Sabiduría de búho.*** El objetivo tiene ventaja en las pruebas de Sabiduría. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Presagio  <!-- p. 187 -->
+
+*Adivinación nivel 9*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (una pluma de colibrí) Duración: 8 horas
+
+Tocas a una criatura voluntaria y la dotas de una capacidad limitada de ver el futuro inmediato. Hasta que termine el conjuro, el objetivo no puede ser sorprendido y tiene ventaja en las tiradas de ataque, pruebas de característica y tiradas de salvación. Además, otras criaturas tienen desventaja en las tiradas de ataque contra el objetivo hasta que termine el conjuro. Este conjuro termina inmediatamente si lo vuelves a lanzar antes de que termine su duración.
+
+#### Prestidigitación  <!-- p. 187 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V, S Duración: Hasta 1 hora
+
+Este conjuro es un truco mágico menor que los lanzadores de conjuros novatos emplean para practicar. Produces uno de los siguientes efectos mágicos dentro del alcance:
+
+• Creas un efecto sensorial instantáneo e inofensivo, como una lluvia de chispas, una ligera ráfaga de viento, tenues notas musicales o un olor extraño.
+
+• Enciendes o apagas al instante una vela, una antorcha o una hoguera pequeña. • Limpias o ensucias al instante un objeto de hasta 0,03 m3. • Enfrías, calientas o das sabor a un material inerte de hasta 0,03 m3 durante 1 hora. • Haces que aparezca una mancha de color, una pequeña marca o un símbolo en un objeto o superficie durante 1 hora. • Creas un abalorio no mágico o una imagen ilusoria que te cabe en la mano y dura hasta el final de tu siguiente turno. Si lanzas este conjuro varias veces, puedes mantener activos a la vez hasta tres de sus efectos no instantáneos. Para finalizar cualquiera de ellos, deberás emplear una acción.
+
+#### Prohibición  <!-- p. 187 -->
+
+*Abjuración nivel 6 (ritual)*
+
+Tiempo de lanzamiento: 10 minutos Alcance: Toque Componentes: V, S, M (unas gotas de agua bendita,
+
+incienso raro y rubí en polvo que valgan al menos 1000 po) Duración: 1 día
+
+Creas una protección contra los viajes mágicos que cubre una zona del suelo de 4000 m2 hasta una altura de 9 m. Hasta que termine el conjuro, ninguna criatura podrá teletransportarse a esa zona ni entrar en ella usando portales, como los creados por el conjuro *portal*. El conjuro protege la zona frente al viaje interplanar, por lo que impide que cualquier criatura entre en el área mediante el Plano Astral, el Plano Etéreo, los Parajes Feéricos, el Páramo Sombrío o el conjuro *desplazamiento entre planos*. Además, el conjuro daña a los tipos de criaturas que elijas al lanzarlo. Elige uno o más de los siguientes: celestiales, elementales, feéricos, infernales y muertos vivientes. Cuando una criatura de las elegidas entre en la zona del conjuro por primera vez en un turno o comience su turno allí, recibirá 5d10 de daño necrótico o radiante (a tu elección cuando lanzas el conjuro). Cuando lanzas este conjuro, puedes designar una contraseña. Si una criatura pronuncia la contraseña al entrar en el área, no recibirá daño del conjuro. La zona del conjuro no se puede superponer con la de otro conjuro *prohibición*. Si lanzas *prohibición* todos los días durante 30 días en la misma ubicación, el conjuro durará hasta que sea disipado y los componentes materiales se consumirán en el último lanzamiento.
+
+#### Protección contra el bien y el mal  <!-- p. 188 -->
+
+*Abjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (agua bendita o plata
+
+y hierro en polvo que se consumen como parte del conjuro) Duración: Concentración, hasta 10 minutos
+
+Hasta que el conjuro termine, una criatura voluntaria a la que toques estará protegida contra ciertos tipos de criaturas: aberraciones, celestiales, elementales, feéricos, infernales y muertos vivientes. La protección concede varios beneficios. Las criaturas de esos tipos tendrán desventaja en las tiradas de ataque contra el objetivo. El objetivo tampoco podrá quedar asustado, hechizado o poseído por ellas. Si el objetivo ya está asustado, hechizado o poseído por una criatura de estos tipos, dicho objetivo tendrá ventaja en cualquier nueva tirada de salvación contra el efecto correspondiente.
+
+#### Protección contra energía  <!-- p. 188 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Concentración, hasta 1 hora
+
+Hasta que termine el conjuro, la criatura voluntaria a la que toques tendrá resistencia a un tipo de daño de tu elección: ácido, frío, fuego, relámpago o trueno.
+
+#### Protección contra veneno  <!-- p. 188 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: 1 hora
+
+Tocas a una criatura y, si está envenenada, neutralizas el veneno. Si el objetivo está afectado por más de un veneno, neutralizas uno que sepas que está presente o uno al azar. Hasta que termine el conjuro, el objetivo tiene ventaja en las tiradas de salvación contra veneno y resistencia al daño de veneno.
+
+#### Proyección astral  <!-- p. 188 -->
+
+*Nigromancia nivel 9*
+
+Tiempo de lanzamiento: 1 hora Alcance: 3 m Componentes: V, S, M (por cada criatura afectada
+
+por este conjuro, debes proporcionar un jacinto que valga al menos 1000 po y una barra de plata finamente labrada que valga al menos 100 po, que se consumen como parte del conjuro) Duración: Especial
+
+Tú y hasta ocho criaturas voluntarias dentro del alcance proyectáis vuestros cuerpos astrales al Plano Astral (si ya estáis allí, el conjuro falla y el espacio de conjuro se pierde). El cuerpo material que dejas atrás queda inconsciente y está en un estado de animación suspendida; no necesita aire ni comida y no envejece. Tu cuerpo astral se parece a tu forma mortal en casi todo y replica tu perfil de juego y tus posesiones. La principal diferencia es que tiene un cordón plateado que sale de entre tus omóplatos y flota tras de ti, desvaneciéndose y haciéndose invisible a los 30 cm. Este cordón es el ancla con tu cuerpo material y, mientras se conserve intacto, podrás volver a casa. Si se corta el cordón (algo que solo puede suceder si un efecto especifica concretamente que lo hace), tu alma y tu cuerpo se separan y mueres al instante. Tu forma astral puede viajar libremente por el Plano Astral y atravesar portales que lleven a cualquier otro plano. Si entras en un nuevo plano o regresas al que estabas cuando lanzaste este conjuro, tu cuerpo y tus posesiones se transportarán a través del cordón de plata, lo que te permitirá reintroducirte en tu cuerpo nada más entrar en el nuevo plano. Tu forma astral es una encarnación separada. El daño que sufra y otros efectos que se le apliquen no afectan a tu cuerpo físico ni persisten cuando regresas a él. El conjuro termina para tus compañeros y para ti cuando usas tu acción para disiparlo. Al hacerlo, las criaturas afectadas regresan a su cuerpo físico y despiertan. El conjuro también podría terminar antes de tiempo para cualquiera de tus compañeros o para ti. Si se lanza con éxito *disipar magia* sobre un cuerpo astral o físico, el conjuro terminará para esa criatura. Si los puntos de golpe del cuerpo original de una criatura o de su forma astral se reducen a 0, el conjuro terminará para ella. Si el conjuro termina y el cordón de plata está intacto, este tira de la forma astral de la criatura y la devuelve a su cuerpo, lo que pone fin al estado de animación suspendida.
+
+<!- p. 189 ->
+
+Si vuelves a tu cuerpo prematuramente, tus compañeros permanecerán en su forma astral y deberán buscar la forma de regresar a sus cuerpos, generalmente haciendo que sus puntos de golpe desciendan a 0.
+
+#### Proyectar imagen  <!-- p. 189 -->
+
+*Ilusionismo nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 750 km Componentes: V, S, M (una pequeña reproducción
+
+de ti hecha de materiales que valgan al menos 5 po) Duración: Concentración, hasta 1 día
+
+Creas una copia ilusoria de ti que dura hasta que termine el conjuro. La copia puede aparecer en cualquier lugar dentro del alcance que hayas visto antes, sin importar que haya obstáculos que se interpongan. La ilusión tiene tu aspecto y suena como tú, pero es intangible. Si recibe cualquier daño, desaparecerá y el conjuro terminará. Puedes usar tu acción para hacer que esta ilusión se mueva hasta el doble de tu velocidad y que realice gestos, hable y se comporte del modo que quieras. Imita tu gestualidad a la perfección. Puedes ver a través de sus ojos y oír con sus oídos como si estuvieras en su espacio. En tu turno como acción adicional, puedes cambiar de usar sus sentidos a usar los tuyos, o viceversa. Mientras uses sus sentidos, estarás cegado y ensordecido respecto a tu propio entorno. La interacción física con la imagen revela que es una ilusión, ya que las cosas pueden atravesarla. Si una criatura emplea su acción para examinar la imagen, puede determinar que es una ilusión si supera una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros. Si la criatura descubre que la imagen es una ilusión, no se dejará engañar por ella y los sonidos que emita le sonarán huecos.
+
+#### Proyectil mágico  <!-- p. 189 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Creas tres dardos brillantes de fuerza mágica y cada uno de ellos impacta contra una criatura de tu elección a la que puedas ver dentro del alcance. Cada dardo inflige 1d4 + 1 de daño de fuerza al
+
+objetivo. Todos los dardos impactan a la vez y puedes dirigirlos para que impacten contra una sola criatura o contra varias. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, creas un dardo adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Puerta dimensional  <!-- p. 189 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 150 m Componentes: V Duración: Instantáneo
+
+Te teletransportas desde tu ubicación actual a cualquier otro punto dentro del alcance y llegas exactamente al sitio deseado. Puede ser un lugar que tengas a la vista, uno que logres visualizar o uno que puedas describir indicando la distancia y la dirección, como “60 m en línea recta hacia abajo” o “hacia arriba y hacia el noroeste en un ángulo de 45 grados, a 90 m”. Puedes llevar contigo objetos siempre que su peso no supere tu capacidad de carga. También puedes transportar a una criatura voluntaria de tu tamaño o menor que lleve equipo hasta su capacidad de carga. Esta criatura debe estar a 1,5 m o menos de ti cuando lances este conjuro. Si fueras a llegar a un lugar que ya esté ocupado por un objeto o una criatura, tú y cualquier criatura que viaje contigo recibiréis 4d6 de daño de fuerza y el conjuro no os teletransportará.
+
+#### Purificar comida y bebida  <!-- p. 189 -->
+
+*Transmutación nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V, S Duración: Instantáneo
+
+Toda la comida y la bebida no mágica dentro de una esfera de 1,5 m de radio centrada en un punto de tu elección dentro del alcance se purifica y queda libre de veneno y enfermedades.
+
+#### Ráfaga de viento  <!-- p. 189 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (línea de 18 m) Componentes: V, S, M (la semilla de una legumbre) Duración: Concentración, hasta 1 minuto
+
+<!- p. 190 ->
+
+De ti surge una ráfaga de viento fuerte en una línea recta de 18 m de largo y 3 m de ancho en la dirección que elijas hasta que el conjuro termine. Todas las criaturas que empiecen su turno en esa línea deberán superar una tirada de salvación de Fuerza o serán empujadas 4,5 m en la dirección de la línea. Cualquier criatura que esté en la línea deberá gastar 2 m de movimiento por cada metro que se mueva para acercarse a ti. La ráfaga dispersa el gas o el vapor y apaga velas, antorchas y otras llamas desprotegidas de la zona. Hace que las llamas protegidas, como las de los faroles, se agiten salvajemente y tienen un 50 % de probabilidad de apagarse. Como acción adicional en cada uno de tus turnos antes de que el conjuro termine, puedes cambiar la dirección en la que la línea surge de ti.
+
+#### Ralentizar  <!-- p. 190 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (una gota de melaza) Duración: Concentración, hasta 1 minuto
+
+Alteras el tiempo alrededor de hasta seis criaturas de tu elección en un cubo de 12 m de lado dentro del alcance. Cada objetivo deberá superar una tirada de salvación de Sabiduría o se verá afectado hasta que termine el conjuro. Un objetivo afectado ve cómo su velocidad se reduce a la mitad, sufre un penalizador de −2 a la CA y a las tiradas de salvación de Destreza, y no puede llevar a cabo reacciones. En su turno, podrá usar una acción o una acción adicional, pero no ambas. Con independencia de las capacidades o los objetos mágicos de la criatura, no podrá realizar más de un ataque cuerpo a cuerpo o a distancia durante su turno. Si la criatura intenta lanzar un conjuro con un tiempo de lanzamiento de 1 acción, tira 1d20. Si el resultado es 11 o más, el conjuro no tendrá efecto hasta el siguiente turno de la criatura y esta deberá usar su acción en dicho turno para completar el conjuro. Si no puede, el conjuro se perderá. Una criatura afectada por este conjuro realiza una tirada de salvación de Sabiduría al final de su turno. Si la supera, el efecto acaba para ella.
+
+#### Rayo abrasador  <!-- p. 190 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Instantáneo
+
+Creas tres rayos de fuego y se los lanzas contra objetivos dentro del alcance. Puedes arrojárselos todos a un solo objetivo o dividirlos entre varios. Haz un ataque de conjuro a distancia por cada rayo. Si impacta, el objetivo recibe 2d6 de daño de fuego. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, puedes crear un rayo adicional por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Rayo de escarcha  <!-- p. 190 -->
+
+*Evocación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Lanzas un rayo helado de luz blanquiazul hacia una criatura dentro del alcance. Haz un ataque de conjuro a distancia contra el objetivo. Si impacta, el objetivo recibe 1d8 de daño de frío y su velocidad se reduce en 3 m hasta el principio de tu siguiente turno. El daño del conjuro aumenta en 1d8 cuando alcanzas el nivel 5 (2d8), el nivel 11 (3d8) y el nivel 17 (4d8).
+
+#### Rayo de luna  <!-- p. 190 -->
+
+*Evocación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S, M (varias semillas de cualquier
+
+planta con semillas en forma de media luna y un trozo de feldespato opalescente) Duración: Concentración, hasta 1 minuto
+
+Un rayo de luz pálida y plateada brilla en un cilindro de 1,5 m de radio y 12 m de alto centrado en un punto dentro del alcance. Hasta que el conjuro termine, una luz tenue llena el cilindro. Cuando una criatura entre en la zona del conjuro por primera vez en un turno o comience su turno allí, quedará rodeada por unas llamas espectrales que le causarán un dolor abrasador y deberá hacer una
+
+<!- p. 191 ->
+
+tirada de salvación de Constitución. Sufrirá 2d10 de daño radiante si la falla o la mitad del daño si la supera. Un cambiaformas realiza esta tirada de salvación con desventaja. Si la falla, volverá al instante a su forma original y no podrá asumir una distinta hasta que salga de la luz del conjuro. En cada uno de tus turnos después de lanzar el conjuro, puedes usar una acción para mover el haz 18 m en cualquier dirección. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, el daño aumenta en 1d10 por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Rayo debilitador  <!-- p. 191 -->
+
+*Nigromancia nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+De tu dedo surge un haz negro de energía debilitadora que se dirige a una criatura dentro del alcance. Haz un ataque de conjuro a distancia contra el objetivo. Si impacta, el objetivo solo infligirá la mitad de daño con ataques con arma que usen la Fuerza hasta que el conjuro termine. Al final de cada uno de sus turnos, el objetivo puede realizar una tirada de salvación de Constitución contra el conjuro. Si la supera, el conjuro termina.
+
+#### Rayo solar  <!-- p. 191 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (línea de 18 m) Componentes: V, S, M (una lupa) Duración: Concentración, hasta 1 minuto
+
+De tu mano surge un rayo de luz brillante en una línea de 1,5 m de ancho y 18 m de largo. Todas las criaturas situadas en esa línea deberán hacer una tirada de salvación de Constitución. Si la fallan, recibirán 6d8 de daño radiante y quedarán cegadas hasta tu siguiente turno. Si la superan, recibirán la mitad de daño y no quedarán cegadas por este conjuro. Los muertos vivientes y los cienos tienen desventaja en esta tirada de salvación. Como acción en cada uno de tus turnos hasta que el conjuro termine, puedes crear una nueva línea de luz radiante.
+
+Hasta que termine el conjuro, en tu mano brilla una mota de luz brillante, que emite luz brillante en un radio de 9 m y luz tenue 9 m más allá. Esta luz es luz solar.
+
+#### Recado  <!-- p. 191 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Ilimitado Componentes: V, S, M (un alambre de cobre corto) Duración: 1 asalto
+
+Envías un mensaje corto de 25 palabras o menos a una criatura que conozcas. Esta escucha el mensaje en su mente, te reconoce como emisor si sabe quién eres y puede responder de manera similar inmediatamente. Este conjuro permite que las criaturas con una puntuación de Inteligencia de al menos 1 entiendan el significado del mensaje. Puedes enviar el mensaje a cualquier distancia e incluso a otros planos de existencia, pero si el objetivo está en un plano diferente al tuyo, existe una probabilidad del 5 % de que el mensaje no llegue.
+
+#### Recluir  <!-- p. 191 -->
+
+*Transmutación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un polvo de diamante,
+
+esmeralda, rubí y zafiro que valga al menos 5000 po y que se consume como parte del conjuro) Duración: Hasta que sea disipado
+
+Mediante este conjuro, es posible ocultar a una criatura voluntaria o un objeto e impedir su detección hasta que termine el conjuro. Cuando lanzas el conjuro y tocas al objetivo, este se vuelve invisible y no puede ser objetivo de conjuros de adivinación ni se puede percibir mediante sensores de escudriñamiento creados por conjuros de adivinación. Si el objetivo es una criatura, caerá en un estado de animación suspendida: el tiempo dejará de pasar para ella y no envejecerá. Puedes establecer una condición para que el conjuro termine antes de tiempo, que puede ser cualquier cosa que elijas, pero debe ocurrir o ser visible a 1,5 km o menos del objetivo. Por ejemplo, “cuando transcurran 1000 años” o “cuando se despierte la tarasca”. Este conjuro también termina si el objetivo recibe cualquier daño.
+
+#### Reencarnar  <!-- p. 192 -->
+
+*Transmutación nivel 5*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (aceites y ungüentos raros
+
+que valgan al menos 1000 po y que se consumen como parte del conjuro) Duración: Instantáneo
+
+Tocas a un humanoide muerto o una parte de sus restos. Siempre que la criatura no lleve muerta más de 10 días, el conjuro forma un nuevo cuerpo adulto y luego llama al alma para que entre en él. Si el alma del objetivo no está libre o no está dispuesta a hacerlo, el conjuro falla. La magia crea un nuevo cuerpo para que la criatura lo habite, lo que probablemente haga que cambie su raza. Tu GM tirará 1d100 y consultará la siguiente tabla para determinar la forma que adopta la criatura cuando recupera la vida, o puede elegir una forma que desee.
+
+d100Raza 01–04 Dracónido 05–12 Elfo de los bosques 13–16 Elfo oscuro 17–25 Elfo, alto 26–34 Enano de las colinas 35–42 Enano de las montañas 43–48 Gnomo de las rocas 49–52 Gnomo de los bosques 53–72 Humano 73–80 Mediano fornido 81–88 Mediano piesligeros 89–92 Semielfo 93–96 Semiorco 97–100 Tiefling La criatura reencarnada recuerda su vida y sus experiencias anteriores. Conserva las capacidades que tenía en su forma original, pero cambia su raza anterior por la nueva y, por tanto, sus atributos raciales también cambian.
+
+#### Regenerar  <!-- p. 192 -->
+
+*Transmutación nivel 7*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (una rueda de plegarias
+
+y agua bendita) Duración: 1 hora
+
+Tocas a una criatura y estimulas su capacidad natural de curación. El objetivo recupera 4d8 +
+
+15 puntos de golpe. Hasta que termine el conjuro, recupera 1 punto de golpe al principio de cada uno de sus turnos (10 puntos de golpe por minuto). Los miembros mutilados del objetivo (dedos, piernas, colas, etc.), si los hubiera, se recuperan transcurridos 2 minutos. Si tienes el miembro cercenado y lo mantienes pegado al muñón, el conjuro hace que se unan inmediatamente.
+
+#### Relámpago  <!-- p. 192 -->
+
+*Evocación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (línea de 30 m) Componentes: V, S, M (un poco de pelaje y una vara
+
+de ámbar, cristal o vidrio) Duración: Instantáneo
+
+Un relámpago que forma una línea recta de 30 m de largo y 1,5 m de ancho surge de ti en la dirección que elijas. Todas las criaturas situadas en esa línea deberán hacer una tirada de salvación de Destreza. Sufrirán 8d6 de daño de relámpago si la fallan o la mitad del daño si la superan. El relámpago prenderá todos los objetos inflamables que se encuentren en el área y que no lleve o vista alguien. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d6 por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Relámpago en cadena  <!-- p. 192 -->
+
+*Evocación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (un poco de pelaje, tres
+
+alfileres de plata y un trozo de ámbar o vidrio o una vara de cristal) Duración: Instantáneo
+
+Creas un relámpago que se dirige a un objetivo de tu elección al que puedas ver dentro del alcance. A continuación, de ese objetivo surgirán otros tres relámpagos dirigidos a otros tantos objetivos, cada uno de los cuales deberá estar a 9 m o menos del primero. Un objetivo puede ser una criatura o un objeto y solo puede ser objetivo de uno de los relámpagos. Cada objetivo deberá hacer una tirada de salvación de Destreza y sufrirá 10d8 de daño de relámpago si la falla o la mitad del daño si la supera. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7 o superior,
+
+<!- p. 193 ->
+
+surge un relámpago adicional del primer objetivo a otro objetivo por cada nivel por encima de 6 que tenga el espacio que hayas empleado.
+
+#### Reparar  <!-- p. 193 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (dos imanes naturales) Duración: Instantáneo
+
+Este conjuro repara una sola grieta o desgarrón en un objeto que toques, como un eslabón roto en una cadena, las dos mitades de una llave partida, una capa rasgada o una fuga en una bota de vino. Mientras la grieta o el desgarrón no tengan más de 30 cm de tamaño en ninguna de sus dimensiones, lo arreglarás sin dejar rastro del daño. Este conjuro puede reparar el componente físico de un objeto mágico o de un autómata, pero no puede restaurar su magia.
+
+#### Reprensión infernal  <!-- p. 193 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 reacción, que llevas
+
+a cabo en respuesta a que te dañe una criatura a 18 m o menos de ti que puedas ver Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Señalas con el dedo y la criatura que te ha dañado se ve rodeada momentáneamente por llamas infernales. Dicha criatura deberá hacer una tirada de salvación de Destreza. Sufrirá 2d10 de daño de fuego si la falla o la mitad del daño si la supera. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el daño aumenta en 1d10 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Resistencia  <!-- p. 193 -->
+
+*Abjuración (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una capa en miniatura) Duración: Concentración, hasta 1 minuto
+
+Tocas a una criatura voluntaria. Una sola vez antes de que termine el conjuro, el objetivo puede tirar 1d4 y sumar el resultado a una tirada de salvación que elija. Puede tirar el dado antes o después
+
+de realizar la tirada de salvación. Después, el conjuro termina.
+
+#### Respirar bajo el agua  <!-- p. 193 -->
+
+*Transmutación nivel 3 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (un junco corto o una pajita) Duración: 24 horas
+
+Este conjuro concede a hasta diez criaturas voluntarias que puedas ver dentro del alcance la capacidad de respirar bajo el agua hasta que el conjuro termine. Las criaturas afectadas también conservan su modo de respiración normal.
+
+#### Restablecimiento mayor  <!-- p. 193 -->
+
+*Abjuración nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (diamante en polvo que valga
+
+al menos 100 po y que se consume como parte del conjuro) Duración: Instantáneo
+
+Impregnas de energía positiva a una criatura a la que toques para deshacer un efecto debilitante. Puedes reducir un nivel de cansancio del objetivo o poner fin a alguno de los siguientes efectos que esté sufriendo:
+
+• Un efecto que haya hechizado o petrificado al objetivo. • Una maldición, incluida la sintonización del objetivo con un objeto mágico maldito. • Cualquier reducción de una de las puntuaciones de característica del objetivo. • Un efecto que reduzca los puntos de golpe máximos del objetivo.
+
+#### Restablecimiento menor  <!-- p. 193 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S Duración: Instantáneo
+
+Tocas a una criatura y curas una enfermedad o un estado que la aflija. Dicho estado puede ser cegado, ensordecido, envenenado o paralizado.
+
+#### Resurrección  <!-- p. 194 -->
+
+*Nigromancia nivel 7*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (un diamante que valga
+
+al menos 1000 po y que se consume como parte del conjuro) Duración: Instantáneo
+
+Tocas a una criatura muerta que no lleve más de un siglo fallecida, que no haya muerto de vieja y que no sea un muerto viviente. Si su alma está libre y lo desea, el objetivo vuelve a la vida con todos sus puntos de golpe. Este conjuro neutraliza cualquier veneno y cura las enfermedades normales que afectaran a la criatura cuando murió. Sin embargo, no acaba con las enfermedades mágicas, las maldiciones y similares; si estos efectos no se eliminan antes de lanzar el conjuro, vuelven a afectar al objetivo cuando regresa a la vida. Este conjuro cierra todas las heridas mortales y devuelve las partes del cuerpo que falten. Regresar de entre los muertos es una experiencia complicada. El objetivo sufre un penalizador de −4 en todas las tiradas de ataque, las tiradas de salvación y las pruebas de característica. Cada vez que finalice un descanso largo, el penalizador se reduce en 1 hasta desaparecer. Lanzar este conjuro para devolver la vida a una criatura que lleve muerta un año o más te exige un gran esfuerzo. Hasta que finalices un descanso largo, no podrás volver a lanzar conjuros y tendrás desventaja en todas las tiradas de ataque, las pruebas de característica y las tiradas de salvación.
+
+#### Resurrección verdadera  <!-- p. 194 -->
+
+*Nigromancia nivel 9*
+
+Tiempo de lanzamiento: 1 hora Alcance: Toque Componentes: V, S, M (unas gotas de agua bendita
+
+y diamantes que valgan al menos 25 000 po y que se consumen como parte del conjuro) Duración: Instantáneo
+
+Tocas a una criatura que no lleve más de 200 años muerta y que falleciera por cualquier motivo menos de vieja. Si su alma está libre y lo desea, la criatura vuelve a la vida con todos sus puntos de golpe. Este conjuro cierra todas las heridas, neutraliza cualquier veneno, cura todas las enfermedades y levanta las maldiciones que afectaran a la criatura
+
+cuando murió. También sustituye los órganos y las extremidades que le falten. El conjuro incluso puede proporcionar un nuevo cuerpo si el original ya no existe, en cuyo caso debes pronunciar el nombre de la criatura. A continuación, esta aparecerá en un espacio sin ocupar que elijas a 3 m o menos de ti.
+
+#### Retirada expeditiva  <!-- p. 194 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Este conjuro te permite moverte a una gran velocidad. Cuando lo lances, y luego como acción adicional en cada uno de tus turnos hasta que el conjuro termine, puedes realizar la acción de correr.
+
+#### Revivir  <!-- p. 194 -->
+
+*Nigromancia nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (diamantes con un valor de
+
+300 po que se consumen como parte del conjuro) Duración: Instantáneo
+
+Tocas a una criatura que haya muerto en el último minuto. Esa criatura vuelve a la vida con 1 punto de golpe. Este conjuro no puede devolver a la vida a una criatura que haya muerto de vieja ni puede devolverle las partes del cuerpo que haya perdido.
+
+#### Risa horrible  <!-- p. 194 -->
+
+*Encantamiento nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S, M (tartas diminutas
+
+y una pluma que agitas en el aire) Duración: Concentración, hasta 1 minuto
+
+A una criatura de tu elección a la que puedas ver dentro del alcance todo le parece tremendamente divertido y le entran ataques de risa si el conjuro la afecta. El objetivo debe superar una tirada de salvación de Sabiduría o caerá derribado, quedando incapacitado y sin poder levantarse hasta que termine el conjuro. Cualquier criatura con una puntuación de Inteligencia de 4 o menos no se verá afectada. Al final de cada uno de sus turnos y cada vez que reciba daño, el objetivo puede realizar otra tirada
+
+<!- p. 195 ->
+
+de salvación de Sabiduría. El objetivo tendrá ventaja en la tirada de salvación si la ha realizado por sufrir daño. Si la supera, el conjuro termina.
+
+#### Rociada de color  <!-- p. 195 -->
+
+*Ilusionismo nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cono de 4,5 m) Componentes: V, S, M (una pizca de arena
+
+o polvo pintado de rojo, amarillo y azul) Duración: 1 asalto
+
+De tu mano brota una ráfaga de luces brillantes y parpadeantes de múltiples colores. Tira 6d10; el resultado será el total de puntos de golpe de las criaturas a las que puede afectar este conjuro. Las criaturas situadas en un cono de 4,5 m que se origina en ti se verán afectadas en orden ascendente de sus puntos de golpe actuales (se ignora a las criaturas inconscientes y a las que no puedan ver). Empezando por la criatura que tenga la menor cantidad de puntos de golpe actuales, cada criatura afectada por el conjuro quedará cegada hasta que este termine. Resta del total los puntos de golpe de cada criatura a la que afecte antes de continuar con la siguiente que tenga menos puntos. Los puntos de golpe de una criatura tendrán que ser iguales o menores al total restante para que el conjuro le afecte. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, tira 2d10 adicionales por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Rociada prismática  <!-- p. 195 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cono de 18 m) Componentes: V, S Duración: Instantáneo
+
+De tu mano surge un fogonazo de ocho rayos de luz multicolor. Cada uno de ellos es de un color distinto y tiene una finalidad y un poder diferentes. Todas las criaturas situadas en un cono de 18 m deberán hacer una tirada de salvación de Destreza. Para cada objetivo, tira 1d8 para determinar qué rayo de color le afecta. ***1. Rojo.*** El objetivo sufre 10d6 de daño de fuego si falla la tirada de salvación o la mitad del daño si la supera.
+
+***2. Naranja.*** El objetivo sufre 10d6 de daño de ácido si falla la tirada de salvación o la mitad del daño si la supera. ***3. Amarillo.*** El objetivo sufre 10d6 de daño de relámpago si falla la tirada de salvación o la mitad del daño si la supera. ***4. Verde.*** El objetivo sufre 10d6 de daño de veneno si falla la tirada de salvación o la mitad del daño si la supera. ***5. Azul.*** El objetivo sufre 10d6 de daño de frío si falla la tirada de salvación o la mitad del daño si la supera. ***6. Añil.*** Si falla la tirada de salvación, el objetivo queda apresado. A continuación, deberá realizar una tirada de salvación de Constitución al final de cada uno de sus turnos. Si la supera tres veces, el conjuro terminará. Si la falla tres veces, se convertirá en piedra permanentemente y sufre el estado de petrificado. Los éxitos y los fallos no tienen por qué ser consecutivos: lleva la cuenta de ambos hasta que el objetivo tenga tres de un mismo tipo. ***7. Violeta.*** Si falla la tirada de salvación, el objetivo queda cegado. A continuación, deberá realizar una tirada de salvación de Sabiduría al principio de tu siguiente turno. Si la supera, la ceguera finalizará. Si la falla, la criatura será transportada a otro plano de existencia a elección de tu GM y ya no estará cegada. (Generalmente, una criatura que esté en un plano que no sea su plano natal es enviado a este, mientras que las demás criaturas son lanzadas al Plano Astral o al Plano Etéreo). ***8. Especial.*** El objetivo es alcanzado por dos rayos. Tira dos veces más y repite la tirada si el resultado es 8.
+
+#### Rociada venenosa  <!-- p. 195 -->
+
+*Conjuración (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V, S Duración: Instantáneo
+
+Extiendes la mano hacia una criatura que puedas ver dentro del alcance y la fumigas con una nube de gas venenoso que sale de la palma de tu mano. La criatura deberá superar una tirada de salvación de Constitución o sufrirá 1d12 de daño de veneno. El daño de este conjuro aumenta en 1d12 cuando alcanzas el nivel 5 (2d12), el nivel 11 (3d12) y el nivel 17 (4d12).
+
+#### Romper la mente  <!-- p. 196 -->
+
+*Encantamiento nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (un puñado de arcilla, cristal,
+
+vidrio o esferas minerales) Duración: Instantáneo
+
+Atacas la mente de una criatura que puedas ver dentro del alcance para intentar destrozar su intelecto y su personalidad. El objetivo sufre 4d6 de daño psíquico y tiene que hacer una tirada de salvación de Inteligencia. Si la falla, la Inteligencia y el Carisma de la criatura se convierten en 1 y no podrá lanzar conjuros, activar objetos mágicos, comprender ningún idioma ni comunicarse de ninguna forma inteligible. Sin embargo, sí que podrá identificar a sus amigos, seguirlos e incluso protegerlos. Al final de cada 30 días, la criatura puede repetir su tirada de salvación contra este conjuro. Si la supera, el conjuro termina. El conjuro también se puede disipar mediante *curar*, *deseo* o *restablecimiento mayor*.
+
+#### Saber druídico  <!-- p. 196 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Instantáneo
+
+Susurras a los espíritus de la naturaleza y produces uno de los siguientes efectos dentro del alcance:
+
+• Creas un efecto sensorial diminuto e inofensivo que predice el clima que habrá en tu ubicación durante las siguientes 24 horas. El efecto se manifiesta como un orbe dorado para los cielos despejados, una nube para la lluvia, copos de nieve para la nieve, etc. Este efecto persiste durante 1 asalto. • Haces que, al instante, una flor florezca, una vaina de semillas se abra o el brote de una hoja germine. • Creas un efecto sensorial instantáneo e inofensivo, como la caída de unas hojas, un soplo de viento, el sonido de un animal pequeño o un tenue olor a mofeta. El efecto debe caber en un cubo de 1,5 m de lado. • Enciendes o apagas al instante una vela, una antorcha o una hoguera pequeña.
+
+#### Saeta guía  <!-- p. 196 -->
+
+*Evocación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: 1 asalto
+
+Lanzas un rayo de luz hacia una criatura de tu elección dentro del alcance. Haz un ataque de conjuro a distancia contra el objetivo. Si impacta, la criatura recibe 4d6 de daño radiante. Además, la siguiente tirada de ataque contra el objetivo tiene ventaja si se realiza antes del final de tu siguiente turno, gracias a la tenue luz mística que lo iluminará hasta ese momento. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, el daño aumenta en 1d6 por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Salpicadura ácida  <!-- p. 196 -->
+
+*Conjuración (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Instantáneo
+
+Lanzas una burbuja de ácido. Elige una criatura dentro del alcance o dos criaturas dentro del alcance que estén a 1,5 m o menos la una de la otra. Cada objetivo deberá superar una tirada de salvación de Destreza o sufrirá 1d6 de daño de ácido. El daño del conjuro aumenta en 1d6 cuando alcanzas el nivel 5 (2d6), el nivel 11 (3d6) y el nivel 17 (4d6).
+
+#### Salto  <!-- p. 196 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (la pata trasera de un
+
+saltamontes) Duración: 1 minuto
+
+Tocas a una criatura y su distancia de salto se triplica hasta que el conjuro termine.
+
+#### Sanctasanctórum privado  <!-- p. 197 -->
+
+*Abjuración nivel 4*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 36 m Componentes: V, S, M (una lámina fina de plomo,
+
+un trozo de cristal opaco, un fajo de algodón o tela y crisolita en polvo) Duración: 24 horas
+
+Haces que una zona dentro del alcance sea mágicamente segura. Esta zona es un cubo que puede tener un tamaño desde tan solo 1,5 m de lado a hasta 30 m. Permanecerá hasta que termine el conjuro o hasta que utilices una acción para disiparlo. Cuando lanzas el conjuro, eliges el tipo de seguridad que proporciona de entre las siguientes propiedades:
+
+• El sonido no puede atravesar la barrera del perímetro de la zona protegida. • La barrera de la zona protegida parece oscura y con niebla, impidiendo ver a través de ella (incluso a la visión en la oscuridad). • Dentro de la zona protegida no pueden aparecer sensores creados mediante conjuros de adivinación, ni estos pueden atravesar la barrera del perímetro. • Las criaturas en la zona no pueden ser el objetivo de conjuros de adivinación. • Nada puede teletransportarse ni al interior ni al exterior del área protegida. • El viaje interplanar está bloqueado dentro de la zona. Si este conjuro se lanza en el mismo lugar todos los días durante un año, el efecto se hace permanente. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, puedes aumentar el tamaño del cubo en 30 m por cada nivel por encima de 4 que tenga el espacio que hayas empleado. Así, si usas un espacio de conjuro de nivel 5, podrías proteger un cubo de hasta 60 m de lado.
+
+#### Santuario  <!-- p. 197 -->
+
+*Abjuración nivel 1*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: 9 m Componentes: V, S, M (un espejo de plata pequeño) Duración: 1 minuto
+
+Proteges de los ataques a una criatura que esté dentro del alcance. Hasta el final del conjuro, cualquier criatura que haga objetivo a la criatura protegida con un ataque o un conjuro hostil deberá realizar antes una tirada de salvación de Sabiduría. Si la falla, la criatura deberá elegir un nuevo objetivo o perder el ataque o conjuro. Este conjuro no salvaguarda a la criatura protegida ante los efectos de área, como la explosión de una bola de fuego. Si la criatura protegida realiza un ataque o lanza un conjuro que afecte a una criatura enemiga, este conjuro terminará.
+
+#### Semiplano  <!-- p. 197 -->
+
+*Conjuración nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: S Duración: 1 hora
+
+Creas una puerta de sombras en una superficie sólida plana que puedas ver dentro del alcance. La puerta es lo bastante amplia como para permitir que las criaturas de tamaño Mediano la atraviesen sin problemas. Cuando se abre, esta puerta lleva a un semiplano que parece ser una sala vacía de 9 m en cada dimensión hecha de madera o piedra. Cuando el conjuro termine, la puerta desaparecerá y todas las criaturas y los objetos que haya dentro del semiplano quedarán atrapados allí, ya que la puerta también se desvanecerá en el otro lado. Cada vez que lances este conjuro, puedes crear un nuevo semiplano o hacer que la puerta de sombras conecte con un semiplano que hayas creado previamente con el conjuro. Además, si conoces la naturaleza y el contenido de un semiplano creado cuando otra criatura lanzó este conjuro, en su lugar puedes hacer que la puerta de sombras conecte con dicho semiplano.
+
+#### Señal de esperanza  <!-- p. 197 -->
+
+*Abjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Este conjuro proporciona esperanza y vitalidad. Elige cualquier cantidad de criaturas dentro del alcance. Hasta que el conjuro termine, todos los objetivos tienen ventaja en sus tiradas de salvación de Sabiduría y sus tiradas de salvación contra
+
+<!- p. 198 ->
+
+muerte, y también recuperan la cantidad máxima posible de puntos de golpe en cualquier curación.
+
+#### Shillelagh  <!-- p. 198 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 acción adicional Alcance: Toque Componentes: V, S, M (muérdago, una hoja
+
+de trébol y un garrote o un bastón) Duración: 1 minuto
+
+La madera de un garrote o un bastón que sostengas se ve impregnada del poder de la naturaleza. Hasta que termine el conjuro, puedes usar tu aptitud mágica en lugar de tu Fuerza para las tiradas de ataque y de daño de tus ataques cuerpo a cuerpo usando esa arma y el dado de daño pasa a ser 1d8. El arma también se vuelve mágica si no lo es ya. El conjuro termina si lo vuelves a lanzar o si sueltas el arma.
+
+#### Silencio  <!-- p. 198 -->
+
+*Ilusionismo nivel 2 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Hasta que termine el conjuro, creas una esfera de 6 m de radio centrada en un punto de tu elección dentro del alcance. Ningún sonido podrá atravesarla ni originarse en su interior. Toda criatura u objeto es inmune al daño de trueno si se halla completamente dentro de la esfera, y las criaturas están ensordecidas en su interior. Dentro de ella es imposible lanzar conjuros que tengan un componente verbal.
+
+#### Símbolo  <!-- p. 198 -->
+
+*Abjuración nivel 7*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (mercurio, fósforo y diamante
+
+y ópalo en polvo que valgan al menos 1000 po en total y que se consumen como parte del conjuro) Duración: Hasta que sea disipado o se active
+
+Cuando lanzas este conjuro, inscribes un glifo dañino bien en una superficie (como un trozo de un suelo, una pared o una mesa) o bien en un objeto que se pueda cerrar para ocultar dicho glifo (como un libro, un pergamino o un cofre del tesoro). Si eliges una superficie, el glifo puede abarcar una zona de hasta 3 m de diámetro. Si eliges un objeto, este debe
+
+permanecer en su sitio; si se mueve más de 3 m respecto al lugar donde lanzaste el conjuro, el glifo se romperá y el conjuro terminará sin activarse. El glifo es casi invisible y requiere superar una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros para descubrirlo. Cuando lances el conjuro, decide qué dispara el glifo. En el caso de los glifos inscritos en una superficie, las situaciones que suelen activarlos incluyen tocarlos o situarse sobre ellos, quitar otro objeto que los cubra, acercarse a cierta distancia de ellos o manipular el objeto en el que están. En el caso de los glifos inscritos en un objeto, suelen activarse al abrir ese objeto, al acercarse a una cierta distancia de él, al mirar el glifo o al leerlo. Puedes perfeccionar aún más el disparador para que el conjuro se active únicamente bajo ciertas circunstancias o según ciertas características físicas de una criatura (como un peso y una altura) o de acuerdo con un tipo físico (por ejemplo, la protección podría definirse para que afecte a las sagas o los cambiaformas). También puedes especificar qué criaturas no activarán el glifo; por ejemplo, las que pronuncien una contraseña. Cuando inscribas el glifo, elige uno de los efectos de debajo. Una vez activado, el glifo brilla y llena una esfera de 18 m de radio con luz tenue durante 10 minutos, tras lo cual el conjuro termina. Todas las criaturas que haya en la esfera cuando el glifo se active serán objetivo de su efecto, al igual que una criatura entre en ella por primera vez en un turno o comience su turno allí. ***Aturdimiento.*** Cada objetivo deberá hacer una tirada de salvación de Sabiduría y, si la falla, quedará aturdido durante 1 minuto. ***Desesperanza.*** Cada objetivo deberá hacer una tirada de salvación de Carisma. Si la falla, quedará sumido en la desesperación durante 1 minuto. En este tiempo, no podrá atacar ni hacer objetivo a ninguna criatura con capacidades, conjuros u otros efectos mágicos perjudiciales. ***Discordia.*** Cada objetivo deberá hacer una tirada de salvación de Constitución. Si la falla, el objetivo discutirá y se enfrentará verbalmente a otras criaturas durante 1 minuto. Durante este tiempo, no podrá comunicarse de forma razonable y tendrá desventaja en las tiradas de ataque y las pruebas de característica. ***Dolor.*** Cada objetivo deberá hacer una tirada de salvación de Constitución y, si la falla, quedará incapacitado por un dolor insoportable durante 1 minuto.
+
+<!- p. 199 ->
+
+***Dormir.*** Cada objetivo deberá hacer una tirada de salvación de Sabiduría y, si la falla, quedará inconsciente durante 10 minutos. Una criatura se despierta si recibe daño o si alguien utiliza una acción para sacudirla o abofetearla. ***Locura.*** Cada objetivo deberá hacer una tirada de salvación de Inteligencia. Si la falla, se volverá loco durante 1 minuto. Una criatura enloquecida no podrá realizar acciones, no podrá entender lo que dicen otras criaturas, no podrá leer y solo dirá cosas sin sentido. Tu GM controlará su movimiento, que será errático. ***Muerte.*** Cada objetivo deberá hacer una tirada de salvación de Constitución; sufrirá 10d10 de daño necrótico si la falla o la mitad del daño si la supera. ***Terror.*** Cada objetivo deberá hacer una tirada de salvación de Sabiduría y, si la falla, quedará asustado durante 1 minuto. Mientras esté asustado, el objetivo soltará lo que sea que esté sujetando y deberá alejarse al menos 9 m del glifo en cada uno de sus turnos si puede.
+
+#### Simulacro  <!-- p. 199 -->
+
+*Ilusionismo nivel 7*
+
+Tiempo de lanzamiento: 12 horas Alcance: Toque Componentes: V, S, M (nieve o hielo en cantidad
+
+suficiente para hacer una copia a tamaño real de la criatura duplicada, algo de pelo, trozos de uña u otra parte del cuerpo de esa criatura colocadas dentro de la nieve o el hielo y polvo de rubí que valga al menos 1500 po, espolvoreado sobre el duplicado y que se consume como parte del conjuro) Duración: Hasta que sea disipado
+
+Das forma a un duplicado ilusorio de una bestia o un humanoide que esté dentro del alcance durante todo el tiempo de lanzamiento del conjuro. El duplicado es una criatura, parcialmente real y formada a partir de hielo o nieve, y puede realizar acciones y verse afectada de otras formas como una criatura normal. Su apariencia es igual que la de la criatura original, pero tiene la mitad de los puntos de golpe máximos de esta y se forma sin ningún equipo. Por lo demás, la ilusión emplea todo el perfil de la criatura a la que duplica. El simulacro es amistoso contigo y con las criaturas que designes. Obedece tus órdenes verbales, se mueve y se comporta de acuerdo con tus deseos y actúa en tu turno durante el combate. El simulacro carece de capacidad de aprender o de hacerse más poderoso, por lo que su nivel y sus otras
+
+características nunca aumentan ni puede recuperar los espacios de conjuro utilizados. Si el simulacro recibe daño, puedes repararlo en un laboratorio de alquimia usando hierbas y minerales raros con un valor de 100 po por cada punto de golpe que recupere. El simulacro dura hasta que sus puntos de golpe se reducen a 0, momento en el que vuelve a convertirse en nieve o hielo y se derrite al instante. Si vuelves a lanzar este conjuro, todos los duplicados activos que hayas creado con él antes se destruyen al instante.
+
+#### Sirviente invisible  <!-- p. 199 -->
+
+*Conjuración nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un trozo de cuerda
+
+y un pedazo de madera) Duración: 1 hora
+
+Este conjuro crea una fuerza invisible, sin mente y sin forma, que realiza las tareas sencillas que le ordenes hasta que el conjuro termine. El sirviente surge en un espacio sin ocupar en el suelo dentro del alcance. Tiene una CA de 10, 1 punto de golpe, una Fuerza de 2 y no puede atacar. Si sus puntos de golpe se reducen a 0, el conjuro termina. Una vez en cada uno de tus turnos como acción adicional, puedes ordenar mentalmente al sirviente que se mueva hasta 4,5 m y que interaccione con un objeto. El sirviente puede realizar tareas sencillas que también podría llevar a cabo un sirviente humano, como traer y llevar cosas, limpiar, remendar, plegar ropa, encender un fuego y servir comida o vino. En cuanto das la orden, el sirviente realiza la tarea lo mejor que puede hasta que la completa y luego espera tu siguiente orden. Si ordenas al sirviente que lleve a cabo una tarea que lo alejaría más de 18 m de ti, el conjuro termina.
+
+#### Sordera/ceguera  <!-- p. 199 -->
+
+*Nigromancia nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V Duración: 1 minuto
+
+Puedes cegar o dejar sordo a un enemigo. Elige a una criatura que puedas ver dentro del alcance para que haga una tirada de salvación de Constitución. Si la falla, el objetivo quedará cegado o ensordecido (a tu elección) hasta que termine el conjuro. Al final
+
+<!- p. 200 ->
+
+de cada uno de sus turnos, el objetivo puede realizar una tirada de salvación de Constitución. Si la supera, el conjuro termina. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 3 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 2 que tenga el espacio que hayas empleado.
+
+#### Sugestión  <!-- p. 200 -->
+
+*Encantamiento nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V, M (la lengua de una serpiente
+
+y un trozo de panal o una gota de aceite dulce) Duración: Concentración, hasta 8 horas
+
+Ejerces una influencia mágica sobre una criatura que puedas ver dentro del alcance y que te pueda oír y entender, y le sugieres un curso de acción (en solo una o dos frases). Las criaturas que no pueden ser hechizadas son inmunes a este efecto. Debes sugerir el curso de acción de forma que suene razonable. Si le pides a la criatura que se apuñale a sí misma, se empale en una lanza, se inmole o haga cualquier otra cosa obviamente perjudicial, el conjuro terminará. El objetivo deberá hacer una tirada de salvación de Sabiduría. Si la falla, llevará a cabo la acción que le sugeriste lo mejor que pueda. El curso de acción sugerido puede continuar durante todo el conjuro. Si la actividad se puede completar en menos tiempo, el conjuro finaliza cuando el sujeto termina de hacer lo que se le pidió que hiciera. También puedes concretar las condiciones que pondrán en marcha una actividad especial durante el conjuro. Por ejemplo, podrías sugerir que una caballero le dé su caballo de guerra al primer mendigo que vea. Si la condición no se cumple antes de que termine el conjuro, la actividad no se lleva a cabo. Si alguno de tus compañeros o tú hacéis daño al objetivo, el conjuro terminará.
+
+#### Sugestión en masa  <!-- p. 200 -->
+
+*Encantamiento nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, M (la lengua de una serpiente
+
+y un trozo de panal o una gota de aceite dulce) Duración: 24 horas
+
+Ejerces una influencia mágica sobre hasta doce criaturas que puedas ver dentro del alcance y que te puedan oír y entender, y les sugieres un curso de acción (en solo una o dos frases). Las criaturas que no pueden ser hechizadas son inmunes a este efecto. Debes sugerir el curso de acción de forma que suene razonable. Si le pides a una criatura que se apuñale a sí misma, se empale en una lanza, se inmole o haga cualquier otra cosa obviamente perjudicial, se negará automáticamente el efecto del conjuro. Cada objetivo tiene que hacer una tirada de salvación de Sabiduría. Si la falla, llevará a cabo la acción que le sugeriste lo mejor que pueda. El curso de acción sugerido puede continuar durante todo el conjuro. Si la actividad se puede completar en menos tiempo, el conjuro finaliza cuando el sujeto termina de hacer lo que se le pidió que hiciera. También puedes concretar las condiciones que pondrán en marcha una actividad especial durante el conjuro. Por ejemplo, podrías sugerir que un grupo de soldados entreguen todo su dinero al primer mendigo que vean. Si la condición no se cumple antes de que termine el conjuro, la actividad no se lleva a cabo. Si alguno de tus compañeros o tú hacéis daño a una criatura afectada por este conjuro, el conjuro terminará para esa criatura. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 7, su duración será de 10 días. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 8, su duración será de 30 días. Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 9, su duración será de 1 año y 1 día.
+
+#### Taumaturgia  <!-- p. 200 -->
+
+*Transmutación (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 9 m Componentes: V Duración: Hasta 1 minuto
+
+Manifiestas un pequeño milagro o señal de poder sobrenatural dentro del alcance. Produces uno de los siguientes efectos mágicos dentro del alcance:
+
+• Tu voz resuena hasta tres veces más alto de lo normal durante 1 minuto. • Haces que las llamas parpadeen, brillen más, se atenúen o cambien de color durante 1 minuto. • Provocas que la tierra tiemble sin causar daños durante 1 minuto.
+
+<!- p. 201 ->
+
+• Creas un sonido instantáneo que procede de un punto de tu elección dentro del alcance. Por ejemplo, el retumbar de un trueno, el graznido de un cuervo o unos susurros de mal agüero. • Abres o cierras de golpe una puerta o ventana que no esté cerrada con llave. • Cambias el aspecto de tus ojos durante 1 minuto. Si lanzas este conjuro varias veces, puedes mantener activos a la vez hasta tres de sus efectos de un minuto. Para finalizar cualquiera de ellos, deberás emplear una acción.
+
+#### Telaraña  <!-- p. 201 -->
+
+*Conjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S, M (un poco de tela de araña) Duración: Concentración, hasta 1 hora
+
+Conjuras una masa de telarañas densa y pegajosa en un punto que elijas dentro del alcance. Las telarañas ocupan un cubo de 6 m de lado desde ese punto hasta que el conjuro termine. La zona cubierta se considera ligeramente oscura y terreno difícil. Si las telarañas no están ancladas entre dos objetos sólidos (como muros o árboles) o extendidas sobre un suelo, muro o techo, se vendrán abajo y el conjuro terminará al principio de tu siguiente turno. Las telarañas dispuestas sobre una superficie plana tienen una profundidad de 1,5 m. Cualquier criatura que comience su turno en las telarañas o que entre en ellas durante este deberá hacer una tirada de salvación de Destreza. Si la falla, quedará apresada mientras siga en las telarañas o hasta que se libere. Una criatura apresada puede utilizar su acción para hacer una prueba de Fuerza contra tu CD de salvación de conjuros. Si la supera, dejará de estar apresada. Las telarañas son inflamables. Cualquier cubo de telarañas de 1,5 m de lado expuesto al fuego se quema por completo en 1 asalto y causa 2d4 de daño de fuego a cualquier criatura que comience su turno en el incendio.
+
+#### Telequinesis  <!-- p. 201 -->
+
+*Transmutación nivel 5*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: Concentración, hasta 10 minutos
+
+Obtienes la capacidad de mover o manipular criaturas u objetos con la mente. Cuando lanzas este conjuro, y como tu acción cada asalto hasta que termine el conjuro, puedes imponer tu voluntad sobre una criatura o un objeto que puedas ver dentro del alcance y provocar el efecto correspondiente de los indicados debajo. Puedes afectar al mismo objetivo cada asalto o elegir uno nuevo cada vez. Si cambias de objetivo, el anterior dejará de estar afectado por el conjuro. ***Criatura.*** Puedes intentar mover a una criatura de tamaño Enorme o más pequeña. Haz una prueba de característica con tu aptitud mágica enfrentada a una prueba de Fuerza de la criatura. Si ganas la tirada enfrentada, mueves a la criatura hasta 9 m en cualquier dirección, incluso hacia arriba, pero no más allá del alcance del conjuro. Hasta el final de tu siguiente turno, la criatura estará apresada por tu agarre telequinético. Si elevas a una criatura, quedará suspendida en el aire. En asaltos posteriores, puedes usar tu acción para intentar mantener tu agarre telequinético sobre la criatura repitiendo la tirada enfrentada. ***Objeto.*** Puedes intentar mover un objeto que pese hasta 500 kg. Si el objeto no lo lleva ni viste nadie, lo mueves automáticamente hasta 9 m en cualquier dirección, pero no más allá del alcance del conjuro. Si el objeto lo lleva o lo viste una criatura, deberás hacer una prueba de característica con tu aptitud mágica enfrentada a una prueba de Fuerza de esa criatura. Si la superas, alejarás el objeto de esa criatura y lo moverás hasta 9 m en cualquier dirección, pero no más allá del alcance del conjuro. Puedes ejercer un control más preciso de los objetos con tu agarre telequinético, como, por ejemplo, manipular una herramienta sencilla o abrir una puerta o un contenedor, guardar o sacar un objeto de un contenedor abierto o verter el contenido de un vial.
+
+#### Teletransporte  <!-- p. 201 -->
+
+*Conjuración nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V Duración: Instantáneo
+
+Este conjuro os transporta a un destino que elijas a ti y a hasta ocho criaturas voluntarias de tu elección o a un solo objeto que puedas ver dentro del alcance. Si el objetivo es un objeto, debe poder caber entero en un cubo de 3 m de lado y no puede llevarlo o vestirlo una criatura no voluntaria.
+
+<!- p. 202 ->
+
+Debes conocer el destino que elijas y también debe estar en el mismo plano de existencia que tú. Lo bien que conoces el destino es decisivo para conseguir llegar a él. Tu GM tira 1d100 y consulta la tabla.
+
+Apartado
+
+Áreasimilar
+
+delobjetivo
+
+En elobjetivo Círculo permanente
+
+FamiliaridadPercance
+
+— — — 01–100
+
+Objeto asociado — — — 01–100 Muy familiar 01–05 06–13 14–24 25–100 Visto esporádicamente
+
+01–33 34–43 44–53 54–100
+
+Visto una vez 01–43 44–53 54–73 74–100 Descripción 01–43 44–53 54–73 74–100 Destino falso 01–50 51–100 — — ***Familiaridad.*** “Círculo permanente” se refiere a un círculo de teletransportación permanente cuya secuencia de sellos conozcas. Por “objeto asociado” se entiende que posees un objeto tomado del destino deseado durante los últimos seis meses, como un libro de la biblioteca de un mago, ropa de cama de un dormitorio real o un trozo de mármol de la tumba secreta de un liche. “Muy familiar” es un sitio en el que has estado muy a menudo, que has estudiado detenidamente o que puedas ver cuando lanzas el conjuro. “Visto esporádicamente” es un lugar que has visto más de una vez, pero que no conoces muy bien. “Visto una vez” es un lugar que solo has visto una vez, quizá mediante la magia. “Descripción” es un lugar del que conoces la ubicación y el aspecto gracias a una descripción obtenida de segunda mano, quizá por un mapa. “Destino falso” es un lugar que no existe. Es posible que trataras de escrudiñar el sanctasanctórum de un enemigo, pero que, en su lugar, vieras una ilusión, o puede que intentes teletransportarte a una ubicación familiar que ya no existe. ***En el objetivo.*** Tu grupo y tú (o el objeto objetivo) aparecéis donde tú querías. ***Apartado del objetivo.*** Tu grupo y tú (o el objeto objetivo) aparecéis a una distancia aleatoria del destino en una dirección al azar. La distancia respecto al objetivo es de 1d10 × 1d10 por ciento de la distancia que se debía recorrer. Por ejemplo, si estabas intentando recorrer 180 km, aterrizas lejos del objetivo y sacas 5 y 3 en los dos d10, estarías apartado del objetivo un 15 %, es decir, 27 km. Tu GM determinará al azar la dirección en la que te has desviado tirando 1d8 y designando el 1 como el norte, el 2 como el noreste, el 3 como el este y así
+
+sucesivamente siguiendo los puntos de la brújula. Si te estabas teletransportando a una ciudad costera y acabas a 27 km de ella en mar abierto, podrías tener problemas. ***Área similar.*** Tu grupo y tú (o el objeto objetivo) acabáis en una zona diferente pero que se parece visual o temáticamente al área objetivo. Si te dirigías a tu laboratorio, por ejemplo, podrías acabar en el laboratorio de otro mago o en una tienda de suministros de alquimia que tenga muchos de los objetos y las herramientas que también tienes tú. En general, aparecerás en el espacio similar más cercano al objetivo, pero como el conjuro no tiene límite de alcance, podrías acabar en cualquier lugar del plano. ***Percance.*** La magia impredecible del conjuro da como resultado un viaje complicado. Cada criatura que se teletransporta (o el objeto objetivo) recibe 3d10 de daño de fuerza y tu GM vuelve a tirar en la tabla para ver dónde acabáis (se pueden producir varios percances, que causarán daño cada una de las veces).
+
+#### Tentáculos negros  <!-- p. 202 -->
+
+*Conjuración nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 27 m Componentes: V, S, M (un trozo de tentáculo
+
+de un pulpo gigante o un calamar gigante) Duración: Concentración, hasta 1 minuto
+
+Unos tentáculos color ébano que se retuercen llenan un cuadrado en el suelo de 6 m de lado que puedas ver dentro del alcance. Hasta que termine el conjuro, estos tentáculos convertirán la zona en terreno difícil. Cuando una criatura entre en la zona afectada por primera vez en un turno o comience su turno allí, deberá superar una tirada de salvación de Destreza o recibirá 3d6 de daño contundente y quedará apresada por los tentáculos hasta que el conjuro termine. Una criatura que empiece su turno en la zona y siga apresada por los tentáculos recibirá 3d6 de daño contundente. Una criatura apresada por los tentáculos puede utilizar su acción para hacer una prueba de Fuerza o Destreza (a su elección) contra tu CD de salvación de conjuros. Si la supera, se liberará.
+
+#### Terremoto  <!-- p. 203 -->
+
+*Evocación nivel 8*
+
+Tiempo de lanzamiento: 1 acción Alcance: 150 m Componentes: V, S, M (una pizca de tierra, un trozo
+
+de roca y un poco de arcilla) Duración: Concentración, hasta 1 minuto
+
+Creas una perturbación sísmica en un punto del suelo que puedas ver dentro del alcance. Hasta que termine el conjuro, una intensa sacudida afecta al suelo en un círculo de 30 m de radio centrado en ese punto y hace temblar a las criaturas y las estructuras que estén en contacto con la tierra en esa zona. El suelo de la zona se vuelve terreno difícil. Todas las criaturas que haya en el suelo y se estén concentrando deberán hacer una tirada de salvación de Constitución. Si la fallan, perderán la concentración. Cuando lances este conjuro y al final de cada turno en el que mantengas la concentración, todas las criaturas que haya en el suelo en la zona deberán hacer una tirada de salvación de Destreza. Si la fallan, quedarán derribadas. Este conjuro puede tener efectos adicionales en función del terreno de la zona, según decida tu GM. ***Grietas.*** Se abren grietas en toda el área de efecto del conjuro al principio de tu siguiente turno tras lanzar el conjuro. Se abren un total de 1d6 de esas grietas en lugares elegidos por tu GM. Cada una tiene una profundidad de 1d10 × 3 m y una anchura de 3 m, y se extiende desde un borde del área del conjuro hasta el lado contrario. Una criatura que esté en un punto en el que se abra una grieta deberá superar una tirada de salvación de Destreza o caerá en ella. Si la supera, la criatura se moverá a la vez que se abre el borde de la grieta y se mantendrá allí. Si se abre una fisura debajo de una estructura, provocará que esta se derrumbe automáticamente (consulta a continuación). ***Estructuras.*** El temblor causa 50 de daño contundente a cualquier estructura que esté en contacto con el suelo de la zona cuando lances el conjuro y al principio de cada uno de tus turnos hasta que el conjuro termine. Si los puntos de golpe de una estructura se reducen a 0, se derrumbará y podría dañar a las criaturas cercanas. Una criatura que esté a una distancia igual a la mitad de la altura de la estructura o más cerca deberá hacer una tirada de salvación de Destreza. Si la falla, sufrirá 5d6 de daño contundente, será derribada y quedará enterrada entre los escombros. Para escapar, como
+
+acción tendrá que superar una prueba de Fuerza (Atletismo) con CD 20. Tu GM puede aumentar o reducir la CD, en función del tipo de escombros. Si la supera, la criatura sufrirá la mitad del daño y no será derribada ni quedará enterrada.
+
+#### Terreno alucinatorio  <!-- p. 203 -->
+
+*Ilusionismo nivel 4*
+
+Tiempo de lanzamiento: 10 minutos Alcance: 90 m Componentes: V, S, M (una piedra, una ramita y un
+
+trozo de una planta verde) Duración: 24 horas
+
+Haces que un terreno natural en un cubo de 45 m de lado dentro del alcance tenga el aspecto, los sonidos y los olores de otro tipo de terreno natural. Por ejemplo, puedes hacer que un campo abierto o una carretera se parezcan a un pantano, una colina, una grieta u otro tipo de terreno difícil o infranqueable. Se puede hacer que un estanque parezca una pradera cubierta de hierba, que un precipicio se aparezca como una suave cuesta o que un barranco pedregoso y estrecho se presente como una carretera amplia y lisa. El aspecto de las estructuras fabricadas, el equipo y las criaturas en la zona no cambia. Las características táctiles del terreno no cambian, por lo que es probable que las criaturas que entren en la zona descubran que es una ilusión. Si la diferencia no es obvia al tacto, cualquier criatura que examine la ilusión atentamente puede intentar una prueba de Inteligencia (Investigación) contra tu CD de salvación de conjuros para distinguirla. Una criatura que perciba que es una ilusión la verá como una imagen difusa y superpuesta al terreno de detrás.
+
+#### Terror  <!-- p. 203 -->
+
+*Ilusionismo nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador (cono de 9 m) Componentes: V, S, M (una pluma blanca
+
+o el corazón de una gallina) Duración: Concentración, hasta 1 minuto
+
+Proyectas una visión fantasmal que encarna los peores miedos de tus enemigos. Todas las criaturas situadas en un cono de 9 m deberán superar una tirada de salvación de Sabiduría o soltarán cualquier cosa que tengan agarrada y quedarán asustadas hasta que termine el conjuro.
+
+<!- p. 204 ->
+
+Mientras una criatura esté asustada por el conjuro, deberá realizar la acción de correr en todos sus turnos para alejarse de ti por la ruta más corta y segura disponible, a menos que no haya por dónde huir. Si la criatura acaba su turno en un punto desde el que no tenga línea de visión directa de ti, podrá hacer una tirada de salvación de Sabiduría. Si la supera, el conjuro acaba para esa criatura.
+
+#### Terror abyecto  <!-- p. 204 -->
+
+*Ilusionismo nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Aprovechas los terrores más profundos de un grupo de criaturas para crear seres ilusorios en sus mentes que solo ellas pueden ver. Todas las criaturas situadas en una esfera de 9 m de radio centrada en un punto de tu elección dentro del alcance deberán realizar una tirada de salvación de Sabiduría. Si la fallan, quedarán asustadas hasta que termine el conjuro. La ilusión se nutre de los miedos más aterradores de las criaturas y hace realidad sus peores pesadillas como una amenaza implacable. Al final de cada uno de los turnos de una criatura asustada, esta deberá superar una tirada de salvación de Sabiduría o sufrirá 4d10 de daño psíquico. Si la supera, el conjuro acaba para esa criatura.
+
+#### Texto ilusorio  <!-- p. 204 -->
+
+*Ilusionismo nivel 1 (ritual)*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Toque Componentes: V, S, M (tinta con base de plomo que
+
+valga al menos 10 po y que se consume como parte del conjuro) Duración: 10 días
+
+Escribes en pergamino, papel u otro material de escritura adecuado y lo impregnas con una potente ilusión hasta que termine el conjuro. Para ti y las demás criaturas que designes cuando lanzas el conjuro, el texto parece normal, escrito con tu letra, y transmite el significado que pretendieras al escribirlo. Para los demás, el texto parece escrito en letra mágica o desconocida y es ininteligible. Como alternativa, puedes hacer que el texto parezca un mensaje totalmente distinto, escrito con una letra y en un idioma diferentes, aunque el idioma debe ser uno que conozcas.
+
+Si el conjuro se disipa, desaparecerán tanto el escrito original como la ilusión. Una criatura con visión verdadera puede leer el mensaje oculto.
+
+#### Toque helado  <!-- p. 204 -->
+
+*Nigromancia (truco)*
+
+Tiempo de lanzamiento: 1 acción Alcance: 36 m Componentes: V, S Duración: 1 asalto
+
+Creas una mano esquelética y fantasmagórica en el espacio de una criatura dentro del alcance. Haz un ataque de conjuro a distancia contra ella para que la invada el helor de la sepultura. Si impacta, el objetivo recibirá 1d8 de daño necrótico y no podrá recuperar puntos de golpe hasta el principio de tu siguiente turno. Hasta entonces, la mano seguirá aferrada al objetivo. Si impactas a un muerto viviente, este también tendrá desventaja en las tiradas de ataque contra ti hasta el final de tu siguiente turno. El daño del conjuro aumenta en 1d8 cuando alcanzas el nivel 5 (2d8), el nivel 11 (3d8) y el nivel 17 (4d8).
+
+#### Toque vampírico  <!-- p. 204 -->
+
+*Nigromancia nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+El toque de tu mano envuelta en sombras puede absorber la fuerza vital de otros para curar tus heridas. Haz un ataque de conjuro cuerpo a cuerpo contra una criatura que esté dentro de tu alcance. Si impacta, el objetivo sufrirá 3d6 de daño necrótico y tú recuperarás una cantidad de puntos de golpe igual a la mitad del daño necrótico infligido. Hasta que el conjuro termine, podrás realizar el ataque otra vez como acción en cada uno de tus turnos. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, el daño aumenta en 1d6 por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Tormenta de aguanieve  <!-- p. 205 -->
+
+*Conjuración nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S, M (unas gotas de agua
+
+y una pizca de polvo) Duración: Concentración, hasta 1 minuto
+
+Hasta que el conjuro termine, lluvia helada y aguanieve caen en un cilindro de 6 m de alto y 12 m de radio centrado en un punto de tu elección dentro del alcance. La zona está muy oscura y las llamas abiertas que haya en ella se apagan. El suelo de la zona se cubre de hielo resbaladizo y se vuelve terreno difícil. Cuando una criatura entre en el área del conjuro por primera vez en un turno o comience su turno allí, deberá hacer una tirada de salvación de Destreza. Si la falla, caerá derribada. Si una criatura se está concentrando en la zona del conjuro, deberá superar una tirada de salvación de Constitución contra tu CD de salvación de conjuros o perderá la concentración.
+
+#### Tormenta de fuego  <!-- p. 205 -->
+
+*Evocación nivel 7*
+
+Tiempo de lanzamiento: 1 acción Alcance: 45 m Componentes: V, S Duración: Instantáneo
+
+Una tormenta de llamas salvajes surge en una ubicación de tu elección dentro del alcance. El área de la tormenta consta de hasta diez cubos de 3 m de lado que puedes disponer según desees, siempre y cuando cada uno de ellos tenga al menos una cara pegada a la de otro. Todas las criaturas situadas en esa zona deberán hacer una tirada de salvación de Destreza. Sufrirán 7d10 de daño de fuego si la fallan o la mitad del daño si la superan. El fuego dañará los objetos de la zona y hará que ardan los objetos inflamables que no lleve o vista alguien. Si así lo quieres, la vida vegetal de la zona no se verá afectada por este conjuro.
+
+#### Tormenta de hielo  <!-- p. 205 -->
+
+*Evocación nivel 4*
+
+Tiempo de lanzamiento: 1 acción Alcance: 90 m Componentes: V, S, M (unas gotas de agua y una
+
+pizca de polvo) Duración: Instantáneo
+
+Una granizada de hielo duro como la piedra acribilla el suelo en un cilindro de 6 m de radio y 12 m de alto centrado en un punto dentro del alcance. Todas las criaturas situadas en ese cilindro deberán hacer una tirada de salvación de Destreza. Sufrirán 2d8 de daño contundente y 4d6 de daño de frío si la fallan o la mitad del daño si la superan. Las bolas de granizo convierten el área de efecto de la tormenta en terreno difícil hasta el final de tu siguiente turno. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 5 o superior, el daño contundente aumenta en 1d8 por cada nivel por encima de 4 que tenga el espacio que hayas empleado.
+
+#### Tormenta de la venganza  <!-- p. 205 -->
+
+*Conjuración nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: Vista Componentes: V, S Duración: Concentración, hasta 1 minuto
+
+Creas una nube de tormenta que se revuelve alrededor de un punto que puedas ver y se extiende hasta un radio de 108 m. En la zona estallan relámpagos, resuenan truenos y soplan fuertes vientos. Todas las criaturas que estén bajo la nube (a no más de 1500 m bajo ella) cuando aparezca deberán hacer una tirada de salvación de Constitución. Si la fallan, sufrirán 2d6 de daño de trueno y quedarán ensordecidas durante 5 minutos. Cada asalto que mantengas la concentración en este conjuro, la tormenta produce efectos adicionales en tu turno. ***Asalto 2.*** De la nube cae lluvia ácida. Todas las criaturas y objetos que estén debajo de ella sufrirán 1d6 de daño de ácido. ***Asalto 3.*** Convocas seis relámpagos que surgen de la nube y golpean a seis criaturas u objetos de tu elección que estén debajo de ella. Una misma criatura o un mismo objeto no pueden ser víctimas de más de un rayo. Una criatura a la que alcance un relámpago deberá hacer una tirada de salvación de Destreza. La criatura sufre 10d6 de daño de relámpago si falla la tirada de salvación o la mitad del daño si la supera. ***Asalto 4.*** De la nube caen bolas de granizo. Todas las criaturas que estén debajo de ella sufrirán 2d6 de daño contundente. ***Asaltos 5–10.*** La zona bajo la nube se ve asolada por vendavales y aguanieve. El área se vuelve terreno difícil y está muy oscura. Todas las criaturas
+
+<!- p. 206 ->
+
+que estén allí sufren 1d6 de daño de frío. No se pueden realizar ataques con arma a distancia en esa área. El viento y la lluvia cuentan como una distracción grave a efectos de mantener la concentración en conjuros. Por último, las ráfagas de viento fuerte (de 30 a 75 km/h) dispersan automáticamente la niebla, la bruma y cualquier fenómeno similar que se produzca en la zona, tanto natural como mágico.
+
+#### Tormenta de meteoritos  <!-- p. 206 -->
+
+*Evocación nivel 9*
+
+Tiempo de lanzamiento: 1 acción Alcance: 1,5 km Componentes: V, S Duración: Instantáneo
+
+Unos orbes de fuego abrasador caen en picado en cuatro puntos del suelo distintos que puedas ver dentro del alcance. Todas las criaturas situadas en una esfera de 12 m de radio centrada en cada punto que elijas deberán hacer una tirada de salvación de Destreza. La esfera se propaga más allá de las esquinas. Sufrirán 20d6 de daño de fuego y 20d6 de daño contundente si la fallan o la mitad del daño si la superan. Las criaturas que estén situadas en el área de efecto de más de una de las explosiones de fuego solo se verán afectadas por una. El conjuro dañará los objetos de la zona y hará que ardan los objetos inflamables que no lleve o vista alguien.
+
+#### Trepar cual arácnido  <!-- p. 206 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una gota de betún
+
+y una araña) Duración: Concentración, hasta 1 hora
+
+Hasta que el conjuro termine, una criatura voluntaria a la que toques gana la capacidad de moverse hacia arriba, hacia abajo y de lado por superficies verticales, así como boca abajo por techos. Esta manera de moverse no requiere del uso de las manos, que quedan libres. Además, el objetivo obtiene una velocidad trepando igual a su velocidad caminando.
+
+#### Truco de la cuerda  <!-- p. 206 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (extracto de maíz en polvo
+
+y un trozo enrollado de pergamino) Duración: 1 hora
+
+Tocas un trozo de cuerda de hasta 18 m de largo. A continuación, un extremo de esa cuerda se eleva en el aire hasta que toda queda perpendicular al suelo. En la parte superior de la cuerda, una entrada invisible se abre a un espacio extradimensional que dura hasta que el conjuro termine. Para llegar al espacio extradimensional es necesario trepar hasta la parte superior de la cuerda. En dicho espacio caben hasta ocho criaturas de tamaño Mediano o más pequeñas. Se puede tirar de la cuerda para introducirla en el espacio, con lo que desaparecerá de la vista fuera de él. Los ataques y los conjuros no pueden atravesar la entrada del espacio extradimensional, ni hacia dentro ni hacia fuera, pero las criaturas del interior pueden ver lo que sucede fuera a través de una ventana de 0,9 m por 1,5 m centrada en la cuerda. Todo lo que esté dentro del espacio extradimensional caerá fuera cuando el conjuro termine.
+
+#### Urna mágica  <!-- p. 206 -->
+
+*Nigromancia nivel 6*
+
+Tiempo de lanzamiento: 1 minuto Alcance: Lanzador Componentes: V, S, M (una gema, un cristal,
+
+un relicario u otro recipiente ornamental que valga al menos 500 po) Duración: Hasta que sea disipado
+
+Tu cuerpo entra en estado catatónico y tu alma lo abandona y entra en el recipiente que has usado como componente material del conjuro. Mientras tu alma esté dentro del recipiente, serás consciente de lo que te rodea, igual que si estuvieras en el espacio de dicho recipiente. No puedes moverte o usar reacciones. La única acción que puedes realizar es proyectar tu alma hasta 30 m del recipiente, bien para regresar a tu cuerpo viviente (y poner fin al conjuro) o bien para tratar de poseer el cuerpo de un humanoide. Puedes intentar poseer a cualquier humanoide que esté a 30 m o menos de ti que puedas ver (las criaturas protegidas mediante un conjuro *círculomágico* o *protección contra el bien y el mal* no pueden ser poseídas). El objetivo deberá hacer una tirada de
+
+<!- p. 207 ->
+
+salvación de Carisma. Si la falla, tu alma se introducirá en el cuerpo del objetivo y la suya quedará atrapada en el recipiente. Si la supera, resistirá tus esfuerzos por poseerlo y no podrás intentar volver a poseerlo durante 24 horas. En cuanto posees el cuerpo de una criatura, lo controlas. Tu perfil se sustituye por el de esa criatura, aunque conservas tu alineamiento y tus puntuaciones de Inteligencia, Sabiduría y Carisma. Conservas los beneficios de tus rasgos de clase. Si el objetivo tiene niveles de clase, no puedes usar ninguno de sus rasgos de clase. Por su parte, el alma de la criatura poseída puede percibir desde el recipiente usando sus propios sentidos, pero no puede moverse ni realizar ninguna acción. Mientras posees un cuerpo, puedes usar tu acción para volver del cuerpo anfitrión al recipiente si está a 30 m o menos de ti, lo que hace que el alma de la criatura anfitriona regrese a su propio cuerpo. Si el cuerpo anfitrión muere mientras estás en él, la criatura muere y tú debes hacer una tirada de salvación de Carisma contra tu propia CD de salvación de conjuros. Si la superas, volverás al recipiente si está a 30 m o menos de ti. De lo contrario, morirás. Si el recipiente es destruido o el conjuro termina, tu alma volverá a tu cuerpo inmediatamente. Si tu cuerpo está a más de 30 m de ti o está muerto cuando intentes volver a él, morirás. Si el alma de otra criatura está en el recipiente cuando es destruido, esa alma volverá a su cuerpo, siempre y cuando esté vivo y a 30 m o menos de ella. De lo contrario, esa criatura morirá. Cuando el conjuro termine, el recipiente se destruirá.
+
+#### Ver invisibilidad  <!-- p. 207 -->
+
+*Adivinación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Lanzador Componentes: V, S, M (una pizca de talco y una
+
+cantidad mínima de plata en polvo) Duración: 1 hora
+
+Hasta que termine el conjuro, ves a las criaturas y los objetos invisibles como si fueran visibles y puedes ver en el Plano Etéreo. Las criaturas y los objetos etéreos tienen una apariencia fantasmal y translúcida.
+
+#### Viajar con el viento  <!-- p. 207 -->
+
+*Transmutación nivel 6*
+
+Tiempo de lanzamiento: 1 minuto Alcance: 9 m Componentes: V, S, M (fuego y agua bendita) Duración: 8 horas
+
+Tú y hasta diez criaturas voluntarias que puedas ver dentro del alcance asumís una forma gaseosa hasta que termine el conjuro y tenéis la apariencia de jirones de nubes. En esta forma de nube, una criatura tiene una velocidad volando de 90 m y resistencia al daño de las armas no mágicas. Las únicas acciones que puede realizar una criatura en esta forma son la acción de correr o volver a su forma normal. Recuperar la forma normal lleva 1 minuto, tiempo durante el cual la criatura está incapacitada y no se puede mover. Hasta que el conjuro termine, una criatura puede volver a adoptar la forma de nube, lo que también supone 1 minuto de transformación. Si una criatura se encuentra en forma de nube y volando cuando el efecto termina, desciende 18 m por asalto durante 1 minuto hasta aterrizar, lo que hace sin ningún peligro. Si transcurrido ese minuto no ha aterrizado, caerá la distancia restante.
+
+#### Viajar mediante plantas  <!-- p. 207 -->
+
+*Conjuración nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: 3 m Componentes: V, S Duración: 1 asalto
+
+Este conjuro crea un vínculo mágico entre una planta inanimada de tamaño Grande o mayor dentro del alcance y otra planta a cualquier distancia en el mismo plano de existencia. Tienes que haber visto o tocado la planta de destino al menos una vez antes. Hasta que termine el conjuro, cualquier criatura puede entrar en la planta objetivo y salir por la de destino gastando 1,5 m de movimiento.
+
+#### Vínculo protector  <!-- p. 207 -->
+
+*Abjuración nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un par de anillos de platino
+
+con un valor de al menos 50 po cada uno que debéis llevar puestos tanto tú como el objetivo hasta que acabe el conjuro) Duración: 1 hora
+
+<!- p. 208 ->
+
+Este conjuro protege a una criatura voluntaria a la que toques y crea una conexión mística entre vosotros hasta que el conjuro termine. Mientras el objetivo esté a 18 m o menos de ti, obtiene un bonificador de +1 a la CA y a las tiradas de salvación, así como resistencia a todo el daño. Sin embargo, cada vez que reciba daño, tú sufrirás la misma cantidad de daño. El conjuro termina si tus puntos de golpe se reducen a 0 o si el objetivo y tú os separáis más de 18 m. También termina si se lanza otra vez sobre cualquiera de las dos criaturas conectadas o si utilizas una acción para finalizarlo.
+
+#### Visión en la oscuridad  <!-- p. 208 -->
+
+*Transmutación nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pizca de zanahoria seca
+
+o un ágata) Duración: 8 horas
+
+Tocas a una criatura voluntaria para concederle la capacidad de ver en la oscuridad. Hasta que termine el conjuro, tendrá visión en la oscuridad hasta 18 m.
+
+#### Visión veraz  <!-- p. 208 -->
+
+*Adivinación nivel 6*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (un ungüento para los ojos
+
+que cueste 25 po, hecho con hongos pulverizados, azafrán y grasa, y que se consume como parte del conjuro) Duración: 1 hora
+
+Este conjuro concede a la criatura voluntaria que toques la capacidad de ver las cosas como son realmente. Hasta que termine el conjuro, tendrá visión verdadera, percibirá las puertas secretas ocultas por la magia y podrá ver en el Plano Etéreo, todo hasta una distancia de 36 m.
+
+#### Volar  <!-- p. 208 -->
+
+*Transmutación nivel 3*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pluma del ala
+
+de cualquier pájaro) Duración: Concentración, hasta 10 minutos
+
+Tocas a una criatura voluntaria. Hasta que termine el conjuro, el objetivo consigue una velocidad
+
+volando de 18 m. Cuando el conjuro acabe, el objetivo caerá si aún está en el aire, excepto si puede detener la caída. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 4 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 3 que tenga el espacio que hayas empleado.
+
+#### Zancada prodigiosa  <!-- p. 208 -->
+
+*Transmutación nivel 1*
+
+Tiempo de lanzamiento: 1 acción Alcance: Toque Componentes: V, S, M (una pizca de tierra) Duración: 1 hora
+
+Tocas a una criatura y su velocidad aumenta en 3 m hasta que el conjuro termine. ***A niveles superiores.*** Cuando lanzas este conjuro mediante un espacio de conjuro de nivel 2 o superior, puedes elegir como objetivo a una criatura adicional por cada nivel por encima de 1 que tenga el espacio que hayas empleado.
+
+#### Zona de la verdad  <!-- p. 208 -->
+
+*Encantamiento nivel 2*
+
+Tiempo de lanzamiento: 1 acción Alcance: 18 m Componentes: V, S Duración: 10 minutos
+
+Creas una zona mágica que protege contra el engaño en una esfera de 4,5 m de radio centrada en un punto de tu elección dentro del alcance. Hasta que el conjuro termine, una criatura que entre en la zona del conjuro por primera vez en un turno o comience su turno allí deberá hacer una tirada de salvación de Carisma. Si la falla, no podrá decir una mentira voluntariamente mientras esté en el radio del conjuro. Tú sabes si una criatura supera o falla su tirada de salvación. Una criatura afectada es consciente del conjuro y, por lo tanto, puede evitar responder a preguntas a las que normalmente respondería con una mentira. Dicha criatura puede dar respuestas evasivas siempre y cuando esté en los límites de la verdad.
+
+## Trampas  <!-- p. 209 -->
+
+Casi cualquier lugar puede ocultar una trampa. Un mal paso en una vieja tumba podría activar una serie de hojas giratorias que atraviesen armaduras y huesos. Esas enredaderas de aspecto inofensivo que cuelgan en la entrada de una cueva podrían agarrar y asfixiar a cualquiera que las atraviese. Una red escondida entre los árboles podría caer sobre unos viajeros que pasen bajo ella. En un juego de fantasía, los aventureros incautos pueden morir por una caída, arder vivos o ser víctima de una andanada de dardos envenenados. Una trampa puede ser de naturaleza mecánica o mágica. Las trampas mecánicas incluyen pozos, trampas de flecha, piedras que caen, estancias que se inundan, cuchillas giratorias o cualquier cosa que se active mediante un mecanismo. Las trampasmágicas son conjuros o dispositivos basados en la magia. Los dispositivos de base mágica ponen en marcha efectos de conjuros al activarse, mientras que las trampas de conjuro son conjuros como *glifocustodio* y *símbolo* que funcionan como trampas.
+
+### Trampas dentro del juego  <!-- p. 209 -->
+
+Cuando unos aventureros se topan con una trampa, debes entender cómo se activa dicha trampa y lo que hace, así como la posibilidad de que los personajes la detecten para desactivarla o esquivarla.
+
+#### Activar una trampa  <!-- p. 209 -->
+
+La mayoría de las trampas se activan cuando una criatura va a algún lugar o toca algo que el creador de la trampa quería proteger. Los activadores comunes incluyen pisar una placa de presión o una sección falsa del suelo, tropezar con un cable trampa, girar el pomo de una puerta y usar la llave equivocada en una cerradura. Las trampas mágicas suelen prepararse para que se activen cuando una criatura entre en una zona o toque un objeto. Algunas de estas (como el conjuro *glifo custodio*) tienen condiciones de activación más complicadas, como una contraseña que impide que la trampa se dispare.
+
+#### Detectar y desactivar una trampa  <!-- p. 209 -->
+
+Generalmente, una inspección detenida permite percibir algún elemento de una trampa. Los personajes podrían darse cuenta de que una baldosa desnivelada oculta una placa de presión, detectar el brillo que se refleja en un cable trampa, percibir unos pequeños orificios en las paredes de las que
+
+saldrán chorros de fuego o detectar de cualquier otra forma algo que señale la presencia de una trampa. La descripción de una trampa especifica las pruebas y las CD necesarias para detectarla, desactivarla o ambas cosas. Un personaje que esté buscando una trampa de manera activa puede intentar una prueba de Sabiduría (Percepción) contra la CD de la trampa. También puedes comparar la CD para detectar la trampa con la puntuación de Sabiduría (Percepción) pasiva de cada personaje para determinar si alguien del grupo percibe dicha trampa al pasar. Si los aventureros detectan una trampa antes de activarla, podrían ser capaces de desactivarla, bien permanentemente o bien el tiempo suficiente como para atravesarla. Puedes pedir una prueba de Inteligencia (Investigación) para que un personaje deduzca lo que se debe hacer, seguida de una prueba de Destreza con herramientas de ladrón para realizar el desmontaje. Cualquier personaje puede intentar una prueba de Inteligencia (Conocimiento Arcano) para detectar o desactivar una trampa mágica, además de cualquier otra prueba indicada en la descripción de dicha trampa. Las CD son las mismas, independientemente de la prueba que se use. Además, el conjuro *disiparmagia* tiene posibilidades de desactivar la mayoría de las trampas mágicas. La descripción de una trampa mágica proporciona la CD para la prueba de característica hecha cuando se usa *disipar magia*. En la mayoría de los casos, la descripción de una trampa es lo suficientemente clara como para que sepas si las acciones de un personaje le permiten localizar una trampa o desmontarla. Como casi siempre, no permitas que la tirada de un dado dé al traste con una interpretación inteligente y una buena planificación. Usa el sentido común y emplea la descripción de la trampa para decidir qué sucede. Ningún diseño puede prever todas las acciones que quizá intenten los personajes. Si una acción revelaría claramente que hay una trampa, deberías permitir que un personaje la descubra sin tener que realizar una prueba de característica. Por ejemplo, si un personaje levanta una alfombra bajo la que se oculta una placa de presión, habrá encontrado el activador de la trampa sin necesidad de ninguna prueba. Desactivar trampas puede ser algo más complicado. Piensa en un cofre del tesoro que tenga una trampa. Si se abre el cofre sin tirar antes de las dos asas de sus lados, un mecanismo del interior lanza una andanada de agujas envenenadas contra
+
+<!- p. 210 ->
+
+cualquiera que esté delante. Tras inspeccionar el cofre y hacer algunas pruebas, los personajes siguen sin saber si hay una trampa. En lugar de limitarse a abrir el cofre, colocan un escudo delante de él y lo abren desde lejos con una vara de hierro. En este caso, la trampa se activa igualmente, pero las agujas se clavan en el escudo y no les causan ningún daño. A menudo, las trampas se diseñan con mecanismos que permiten desactivarlas o eludirlas. Los monstruos inteligentes que colocan trampas en sus guaridas o cerca de ellas necesitan formas de esquivarlas sin sufrir daños. Dichas trampas pueden tener palancas ocultas que desactiven sus activadores o una puerta secreta que oculte un pasaje que permita sortear la trampa.
+
+#### Efectos de las trampas  <!-- p. 210 -->
+
+Los efectos de las trampas pueden ser desde molestos hasta letales mediante el uso de elementos como flechas, estacas, cuchillas, veneno, gas tóxico, ráfagas de fuego y pozos profundos. Las trampas más letales combinan varios elementos para matar, herir, atrapar o expulsar a cualquier criatura que tenga la mala suerte de activarla. La descripción de cada trampa especifica lo que pasa cuando se activa. El bonificador de ataque de una trampa, la CD de salvación para resistir sus efectos y el daño que causa pueden variar dependiendo de su gravedad. Usa las tablas “CD de salvación y bonificadores de ataque de las trampas” y “Gravedad del daño por nivel” para obtener sugerencias basadas en tres niveles de gravedad de las trampas. Una trampa diseñada para ser un contratiempo rara vez matará o dañará gravemente a los personajes de los niveles indicados, mientras que una peligrosa es probable que produzca daños graves (e incluso la muerte) a los personajes de esos niveles. Por su parte, una trampa mortal es probable que mate a los personajes de los niveles mostrados.
+
+#### CD de salvación y bonificadores de ataque de las trampas  <!-- p. 210 -->
+
+Gravedad dela trampa
+
+CD desalvación
+
+Bonificador
+
+de ataque Contratiempo 10–11 De +3 a +5 Peligrosa 12–15 De +6 a +8 Mortal 16–20 De +9 a +12
+
+#### Gravedad del daño por nivel  <!-- p. 210 -->
+
+Nivel del personajeContratiempoPeligrosaMortal 1–4 1d10 2d10 4d10 5–10 2d10 4d10 10d10 11–16 4d10 10d10 18d10 17–20 10d10 18d10 24d10
+
+#### Trampas complejas  <!-- p. 210 -->
+
+Las trampas complejas funcionan como las normales, excepto que, una vez activadas, ejecutan una serie de acciones cada asalto. Eso hace que lidiar con una de ellas sea más parecido a un encuentro de combate. Cuando se active una trampa compleja, tira iniciativa por ella. Su descripción incluirá un bonificador de iniciativa. En su turno, la trampa se vuelve a activar y, a menudo, realiza una acción. Puede realizar varios ataques contra los intrusos, crear un efecto que cambie con el paso del tiempo o producir algún otro tipo de desafío dinámico. Por lo demás, una trampa compleja se puede detectar y desactivar o eludir de las formas habituales. Por ejemplo, si una trampa provoca que una sala se inunde lentamente, funcionará mejor como trampa compleja. En su turno, el nivel del agua sube y, tras varios asaltos, la estancia queda completamente inundada.
+
+### Trampas de ejemplo  <!-- p. 210 -->
+
+En esta sección se incluyen diferentes trampas mágicas y mecánicas con distintos niveles de letalidad, presentadas en orden alfabético.
+
+#### Aguja envenenada  <!-- p. 210 -->
+
+*Trampa mecánica*
+
+Hay una aguja envenenada oculta en la cerradura de un cofre del tesoro o en algo que una criatura podría querer abrir. Si este objeto se abre sin la llave adecuada, la aguja se dispara y administra una dosis de veneno. Cuando se activa la trampa, la aguja se extiende 7,5 cm desde la cerradura. Una criatura dentro del alcance recibirá 1 de daño perforante más 11 (2d10) de daño de veneno, y deberá superar una tirada de salvación de Constitución con CD 15 o quedará envenenada durante 1 hora. Si un personaje supera una prueba de Inteligencia (Investigación) con CD 20, se dará cuenta de que hay una trampa por las alteraciones que se han efectuado en la cerradura para meter dicha trampa en ella. Para desactivar la trampa, se debe superar una prueba de Destreza con CD 15 usando herramientas de ladrón, lo que permitirá extraer la aguja
+
+<!- p. 211 ->
+
+de la cerradura. Si se falla esta tirada, la trampa se activará.
+
+#### Dardos envenenados  <!-- p. 211 -->
+
+*Trampa mecánica*
+
+Cuando una criatura pisa una placa de presión oculta, unos dardos envenenados salen despedidos de unos tubos con resortes o presurizados, astutamente escondidos entre las paredes circundantes. En una misma zona podría haber varias placas de presión, cada una conectada a su propio juego de dardos. Los diminutos orificios de las paredes pueden estar ocultos por el polvo y las telarañas o camuflados entre bajorrelieves, murales o frescos que adornen las paredes. La CD para detectarlos es 15. Si un personaje supera una prueba de Inteligencia (Investigación) con CD 15, podrá deducir que hay una placa de presión por las diferencias entre el mortero y la piedra usados para crearla con el suelo que la rodea. Si se introduce un pincho de hierro u otro objeto bajo la placa de presión, se impedirá que se active la trampa. También se pueden rellenar los orificios con tela o cera para que no se disparen los dardos de su interior. La trampa se activa si se sitúan más de 10 kg de peso sobre la placa de presión, lo que causa que se lancen cuatro dardos. Cada dardo hace un ataque a distancia con un bonificador de +8 contra un objetivo al azar a 3 m o menos de la placa de presión (la visión no influye en esta tirada de ataque). Si no hay objetivos en la zona, los dardos no impactan contra nada. Un objetivo que reciba un impacto recibirá 2 (1d4) de daño perforante y deberá hacer una tirada de salvación de Constitución con CD 15; sufrirá 11 (2d10) de daño de veneno si la falla o la mitad del daño si la supera.
+
+#### Esfera de aniquilación  <!-- p. 211 -->
+
+*Trampa mágica*
+
+Una oscuridad mágica e impenetrable llena las fauces abiertas de un rostro de piedra tallado en una pared. La boca tiene un diámetro de 60 cm y es más o menos circular. De ella no surge ningún sonido, ninguna luz puede iluminar su interior y cualquier materia que entra en ella se destruye al instante. Si se supera una prueba de Inteligencia (Conocimiento Arcano) con CD 20, se averiguará que la boca contiene una *esfera de aniquilación* que no se puede controlar ni mover, pero que, por lo demás, es idéntica a una *esfera de aniquilación* normal. Algunas versiones de la trampa incluyen un encantamiento en el rostro de piedra, como que
+
+las criaturas especificadas sientan un impulso irresistible de acercarse a él e introducirse en la boca. Por lo demás, este efecto es igual al aspecto *simpatía* del conjuro *antipatía/simpatía*. Un conjuro *disipar magia* (CD 18) lanzado con éxito eliminará este encantamiento.
+
+#### Esfera rodante  <!-- p. 211 -->
+
+*Trampa mecánica*
+
+Si se colocan 10 kg o más sobre la placa de presión de esta trampa, se abre una trampilla oculta en el techo y se suelta una esfera rodante de piedra sólida de 3 m de diámetro. Un personaje puede detectar la trampilla y la placa de presión si supera una prueba de Sabiduría (Percepción) con CD 15. Si inspecciona el suelo y supera una prueba de Inteligencia (Investigación) con CD 15, descubrirá ciertas diferencias entre el mortero y la piedra que le indicarán que hay una placa de presión. Si se realiza la misma prueba para inspeccionar el techo, se percibirán variaciones en la mampostería que permitirán descubrir la trampilla. Si se introduce un pincho de hierro u otro objeto bajo la placa de presión, se impedirá que se active la trampa. Si la esfera se activa, todas las criaturas presentes deberán tirar iniciativa, al igual que la esfera, que contará con un bonificador de +8. En su turno, se mueve 18 m en línea recta. La esfera puede atravesar los espacios de las criaturas y estas pueden atravesar el de la esfera tratándolo como terreno difícil. Siempre que la esfera entre en el espacio de una criatura o que una criatura entre en el de la esfera mientras esté rodando, esa criatura deberá superar una tirada de salvación de Destreza con CD 15 o sufrirá 55 (10d10) de daño contundente y será derribada. La esfera se detiene al chocar contra una pared o una barrera similar. No puede doblar esquinas, pero si quienes construyeron la mazmorra eran gente astuta, podrían haber incorporado suaves giros peraltados entre un pasadizo y otro que permitirán a la esfera seguir rodando. Como acción, una criatura a 1,5 m o menos de la esfera puede intentar frenarla, para lo que deberá realizar una prueba de Fuerza con CD 20. Si la supera, la velocidad de la esfera se reducirá en 4,5 m. Si se reduce a 0, dejará de moverse y ya no supondrá ninguna amenaza.
+
+#### Estatua que escupe fuego  <!-- p. 212 -->
+
+*Trampa mágica*
+
+Esta trampa se activa cuando un intruso pisa una placa de presión oculta, lo que provoca que una estatua cercana exhale una llamarada. La estatua puede ser de cualquier cosa, como un dragón o un mago lanzando un conjuro. Detectar la placa de presión o las leves marcas de quemaduras en suelos y paredes tiene una CD de 15. Un conjuro o cualquier otro efecto capaz de percibir la presencia de magia, como *detectar magia*, revelará un aura de magia de evocación alrededor de la estatua. La trampa se activa si se sitúan más de 10 kg de peso sobre la placa de presión, lo que causa que la estatua lance un cono de fuego de 9 m. Todas las criaturas situadas en la trayectoria del fuego deberán hacer una tirada de salvación de Destreza con CD 13; sufrirán 22 (4d10) de daño de fuego si la fallan o la mitad del daño si la superan. Si se introduce un pincho de hierro u otro objeto bajo la placa de presión, se impedirá que se active la trampa. Además, un conjuro *disipar magia* (CD 13) lanzado con éxito sobre la estatua destruirá la trampa.
+
+#### Pozos  <!-- p. 212 -->
+
+*Trampa mecánica*
+
+A continuación hay cuatro trampas de pozo básicas. ***Pozo sencillo.*** Una trampa de pozo sencilla es tan solo un agujero excavado en el suelo, cubierto por una tela grande fijada en los bordes y camuflado con tierra y escombros. La CD para detectarlo es 10. Cualquiera que pise la tela caerá, arrastrará dicha tela al interior del pozo y sufrirá una cantidad de daño que dependerá de la profundidad (generalmente es de 3 m, pero algunos pozos son más profundos). ***Pozo escondido.*** Este pozo está tapado por un material idéntico al del suelo que lo rodea. Si se supera una prueba de Sabiduría (Percepción) con CD 15, se advertirá que no hay pisadas sobre la sección del suelo que conforma la cubierta del pozo. Para confirmar que esa sección del suelo realmente tapa un pozo, es necesario superar una prueba de Inteligencia (Investigación) con CD 15. Cuando una criatura pisa la zona, se abre de golpe como una trampilla y el intruso cae al pozo de debajo, que suele tener entre 3 y 6 m de profundidad, aunque pueden ser más. Una vez detectada la trampa de pozo, se puede introducir un pincho de hierro o un objeto similar
+
+entre la trampilla y el suelo de alrededor para impedir que se abra y poder cruzar sin peligro. Esta trampilla también se puede mantener cerrada mágicamente mediante el conjuro *cerradura arcana* u otro efecto mágico similar. ***Pozo que se cierra.*** Esta trampa de pozo es idéntica a la del pozo escondido, excepto que la trampilla que cubre el pozo incluye un resorte. Cuando una criatura cae al pozo, la trampilla se cierra de golpe y deja a la víctima atrapada dentro. Para abrir la trampilla hace falta superar una prueba de Fuerza con CD 20, aunque también se puede hacer pedazos. Un personaje que esté en el pozo puede intentar desactivar el mecanismo con resorte desde el interior, para lo que deberá superar una prueba de Destreza con CD 15 usando herramientas de ladrón, siempre que tenga el mecanismo a su alcance y pueda ver. En algunos casos, hay un mecanismo (generalmente oculto tras una puerta secreta cercana) que abre el pozo. ***Pozo con pinchos.*** Se trata de una trampa compuesta por un pozo sencillo, escondido o que se cierra, en cuyo fondo hay unas puntiagudas estacas de madera o hierro. Si una criatura cae al pozo, recibirá 11 (2d10) de daño perforante por las estacas, además del daño por la caída. Existen versiones más terribles en las que las estacas están impregnadas de veneno. En ese caso, cualquiera que reciba daño perforante por las estacas deberá hacer una tirada de salvación de Constitución con CD 13; sufrirá 22 (4d10) de daño de veneno si la falla o la mitad del daño si la supera.
+
+#### Red que cae  <!-- p. 212 -->
+
+*Trampa mecánica*
+
+Esta trampa usa un cable que, al tocarlo, suelta una red suspendida del techo. El cable trampa está a 7,5 cm del suelo y se extiende entre dos columnas o árboles, mientras que la red está oculta por telarañas o follaje. La CD para detectar ambos es 10. Para desarmar el cable trampa sin peligro, se debe superar una prueba de Destreza con CD 15 usando herramientas de ladrón. Un personaje que carezca de estas herramientas puede intentar la prueba con desventaja usando cualquier arma o herramienta con filo. Si la falla, la trampa se activará. Cuando se activa la trampa, la red se suelta y cubre un área cuadrada de 3 m de lado. Quienes estén en esa zona quedarán atrapados bajo la red y, si no superan una tirada de salvación de Fuerza con CD 10, también serán derribados. Una criatura puede emplear su acción para hacer una prueba
+
+<!- p. 213 ->
+
+de Fuerza con CD 10. Si tiene éxito, podrá liberarse a sí misma o a otra criatura dentro de su alcance. La red tiene una CA de 10 y 20 puntos de golpe. Si se le causan 5 de daño cortante a la red (CA 10), se destruye una sección cuadrada de 1,5 m de lado y cualquier criatura atrapada en esa sección quedará liberada.
+
+#### Techo que se hunde  <!-- p. 213 -->
+
+*Trampa mecánica*
+
+Esta trampa usa un cable que, cuando se toca, hace que se hundan los soportes que mantienen en su sitio una parte del techo. El cable trampa está a 7,5 cm del suelo y se extiende entre dos travesaños de soporte. La CD para detectarlo es 10. Para desactivar el cable trampa sin peligro, se debe superar una prueba de Destreza con CD 15 usando herramientas de ladrón. Un personaje que carezca de estas herramientas puede intentar la prueba con desventaja usando cualquier arma o herramienta con filo. Si la falla, la trampa se activará. Cualquiera que inspeccione los travesaños podrá determinar con facilidad que están simplemente calzados en su sitio, sin fijar al suelo. Como acción, un personaje puede derribar un travesaño para que la trampa se active. El techo que hay sobre el cable trampa se encuentra en mal estado y cualquiera que lo vea podrá ver que corre el riesgo de desplomarse. Cuando se activa la trampa, el techo inestable se hunde. Todas las criaturas en el área bajo la sección inestable tendrán que realizar una tirada de salvación de Destreza con CD 15; sufrirán 22 (4d10) de daño contundente si la fallan o la mitad del daño si la superan. Una vez activada la trampa, el suelo de la zona se llena de escombros y se convierte en terreno difícil.
+
+## Enfermedades  <!-- p. 214 -->
+
+El reino se ve asolado por una plaga y los aventureros parten en busca de una cura. Poco después de salir de una antigua tumba que llevaba siglos cerrada, una aventurera nota los efectos de una enfermedad que la consume. Por sus ofensas a un Poder Oscuro, un brujo contrae una extraña afección que se propaga siempre que lanza conjuros. Un brote sin importancia podría suponer una mínima merma de los recursos del grupo que se puede solucionar con un conjuro *restablecimientomenor*. Sin embargo, una epidemia grave podría dar origen a una o más aventuras en las que los personajes deban buscar una cura, impedir que la enfermedad se propague y hacer frente a las consecuencias. Una enfermedad que haga algo más que infectar a unos pocos miembros del grupo es un buen elemento dramático para iniciar una trama. Las reglas ayudan a describir los efectos de la enfermedad y cómo se puede curar, pero no hay un conjunto de reglas comunes para determinar cómo se comportan todas las enfermedades. Las enfermedades pueden afectar a cualquier criatura y una afección en concreto podría o no transmitirse de una raza o de un tipo de criatura a otro. Una plaga podría afectar solamente a los autómatas o los muertos vivientes y otra asolar a una comunidad de medianos sin suponer problema alguno para otras razas. Lo que importa es la historia que deseas contar.
+
+### Enfermedades de ejemplo  <!-- p. 214 -->
+
+Las enfermedades descritas aquí son ejemplos de distintas formas en las que estas pueden comportarse en el juego. No dudes en alterar las CD de las tiradas de salvación, los tiempos de incubación, los síntomas o cualquier otra característica para adaptarlas a tus campañas.
+
+#### Fiebre carcajeante  <!-- p. 214 -->
+
+Esta enfermedad afecta a los humanoides, pero los gnomos, sorprendentemente, son inmunes a ella. Las víctimas padecen frecuentes ataques de risa enloquecida, que son los que dan el nombre a la enfermedad y a su siniestro apodo: “los alaridos”. Los síntomas se manifiestan 1d4 horas tras la infección e incluyen fiebre y desorientación. Las criaturas infectadas suman 1 nivel de cansancio, que no se puede eliminar hasta que se cura la enfermedad.
+
+Cualquier suceso que provoque una gran tensión en la criatura infectada (como un combate, recibir daño, experimentar miedo o sufrir una pesadilla) la obligará a hacer una tirada de salvación de Constitución con CD 13. Si la falla, recibirá 5 (1d10) de daño psíquico y quedará incapacitada por una risa enloquecida durante 1 minuto. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, podrá librarse tanto de las carcajadas como del estado de incapacitada. Cualquier criatura humanoide que empiece su turno a 3 m o menos de una criatura infectada mientras sufre un ataque de risa deberá superar una tirada de salvación de Constitución con CD 10 o también se infectará. En cuanto una criatura supera esta tirada, es inmune a la risa enloquecida de esa criatura infectada en concreto durante 24 horas. Al final de cada descanso largo, una criatura infectada puede hacer una tirada de salvación de Constitución con CD 13. Si la supera, la CD para esta tirada de salvación y para la tirada de salvación para evitar un ataque de risa loca se reduce en 1d6. Cuando la CD de la tirada de salvación se reduce a 0, la criatura se recupera de la enfermedad. Si una criatura falla tres de estas tiradas de salvación, será víctima de una locura indefinida determinada al azar, como se describe más adelante.
+
+#### Plaga de las alcantarillas  <!-- p. 214 -->
+
+El término “plaga de las alcantarillas” engloba una amplia variedad de enfermedades que tienen su origen en alcantarillas, montones de basura y aguas pantanosas estancadas, y que a veces transmiten criaturas que habitan en esas zonas, como ratas y otyughs. Si una criatura humanoide es víctima del mordisco de una criatura portadora de la enfermedad o entra en contacto con basura o vísceras contaminadas por ella, tendrá que superar una tirada de salvación de Constitución con CD 11 o quedará infectada. Los síntomas de la plaga de las alcantarillas comienzan a manifestarse en una criatura infectada al cabo de 1d4 días e incluyen fatiga y calambres. La criatura infectada sumará 1 nivel de cansancio, recuperará solo la mitad de los puntos de golpe habituales al utilizar Dados de Golpe y no recuperará puntos de golpe tras un descanso largo. Tras cada descanso largo, una criatura infectada deberá hacer una tirada de salvación de Constitución con CD 11. Si la falla, sumará 1 nivel de cansancio. Si la supera, su nivel de cansancio disminuirá en 1.
+
+<!- p. 215 ->
+
+Si una tirada de salvación superada reduce el nivel de cansancio de la criatura infectada por debajo de 1, se recuperará de la enfermedad.
+
+#### Vista podrida  <!-- p. 215 -->
+
+Esta dolorosa infección provoca hemorragias oculares y, al final, deja a la víctima completamente ciega. Una bestia o un humanoide que beba agua contaminada con vista podrida deberá superar una tirada de salvación de Constitución con CD 15 o se infectará. Un día después de contraer la enfermedad, empezará a ver borroso. La criatura sufrirá un penalizador de −1 en todas las tiradas de ataque y las pruebas de característica que dependan de la vista. Al final de cada descanso largo tras la aparición de los síntomas, el penalizador aumentará en 1. Cuando llegue a −5, la víctima quedará cegada hasta que le devuelvan la vista con un conjuro como *curar* o *restablecimiento menor*. La vista podrida se puede curar mediante una flor rara llamada “ojorradiante”, que crece en algunos pantanos. Un personaje que tenga competencia con útiles de herborista tardará 1 hora en preparar una dosis de ungüento a partir de estas flores. Si se aplica en los ojos antes de un descanso largo, una dosis impide que la enfermedad se agrave tras ese descanso y, tras la aplicación de tres dosis, el ungüento cura la enfermedad por completo.
+
+## Locura  <!-- p. 216 -->
+
+En una campaña normal, los personajes no enloquecen por los horrores a los que deben enfrentarse y la violencia que provocan día a día, pero a veces la tensión de ser aventurero puede ser una carga demasiado pesada. Si tu campaña tiene una marcada temática de terror, la locura podría ser una forma de reforzar ese aspecto y destacar la naturaleza extremadamente terrorífica de las amenazas a las que se enfrentan los aventureros.
+
+### Volverse loco  <!-- p. 216 -->
+
+Diversos efectos mágicos pueden provocar locura en una mente habitualmente estable. Algunos conjuros, como *contactar con otro plano* y *símbolo*, también pueden desequilibrar a un aventurero cuerdo. Si lo deseas, usa las reglas sobre la locura de este apartado en lugar de los efectos que aparecen en las descripciones de esos conjuros*.* También ciertos venenos, enfermedades y efectos planares, como el viento psíquico o los vientos huracanados de Pandemónium, pueden conducir a la locura. E incluso hay artefactos que pueden fracturar la mente de un personaje que los use o se sintonice con ellos. Para resistirse a un efecto que provoque locura, generalmente se necesita una tirada de salvación de Sabiduría o de Carisma.
+
+### Efectos de la locura  <!-- p. 216 -->
+
+La locura puede ser a corto plazo, a largo plazo o indefinida. Los efectos más cotidianos suelen provocar una locura a corto plazo que solo dura unos minutos. Los más aterradores o algunos acumulativos pueden traducirse en una locura a largo plazo o indefinida. Un personaje afectado por una locura a cortoplazo estará sujeto a un efecto de la tabla “Locura a corto plazo” durante 1d10 minutos. Un personaje afectado por una locura a largoplazo estará sujeto a un efecto de la tabla “Locura a largo plazo” durante 1d10 × 10 horas. Un personaje víctima de locura indefinida sufrirá un nuevo defecto de la tabla “Locura indefinida” que durará hasta que se cure.
+
+#### Locura a corto plazo  <!-- p. 216 -->
+
+d100Efecto (dura 1d10 minutos) 01–20 El personaje se encierra en su mente y queda paralizado. El efecto termina si recibe cualquier daño.
+
+d100Efecto (dura 1d10 minutos) 21–30 El personaje queda incapacitado y pasa toda la duración del efecto gritando, riendo o llorando. 31–40 El personaje queda asustado y debe usar su acción y su movimiento cada asalto para huir de la fuente de su miedo. 41–50 El personaje comienza a balbucear y es incapaz de hablar de modo normal y de lanzar conjuros. 51–60 El personaje debe usar su acción en cada asalto para atacar a la criatura más cercana. 61–70 El personaje experimenta unas alucinaciones vívidas y tiene desventaja en las pruebas de característica. 71–75 El personaje hace todo lo que le diga cualquier otra persona, siempre que no sea algo evidentemente autodestructivo. 76–80 El personaje experimenta un ansia incontrolable por ingerir algo raro, como tierra, limo o vísceras. 81–90 El personaje queda aturdido. 91–100 El personaje cae inconsciente.
+
+#### Locura a largo plazo  <!-- p. 216 -->
+
+d100Efecto (dura 1d10 × 10 horas) 01–10 El personaje se siente obligado a repetir la misma actividad una y otra vez, como lavarse las manos, tocar cosas, rezar o contar monedas. 11–20 El personaje experimenta unas alucinaciones vívidas y tiene desventaja en las pruebas de característica. 21–30 El personaje sufre una paranoia extrema y tiene desventaja en las pruebas de Carisma y Sabiduría. 31–40 El personaje se siente intensamente asqueado de algo (generalmente, la fuente de su locura), como si le afectara el efecto de antipatía del conjuro antipatía/simpatía. 41–45 El personaje experimenta un intenso delirio. Elige una poción y el personaje imaginará que está bajo sus efectos. 46–55 El personaje cree firmemente que algo es su “amuleto de la suerte” (que puede ser una persona o un objeto) y tiene desventaja en las tiradas de ataque, las pruebas de característica y las tiradas de salvación si está a más de 9 m de su amuleto. 56–65 El personaje queda cegado (25 %) o ensordecido (75 %). 66–75 El personaje sufre temblores o tics incontrolables que le suponen sufrir desventaja en las tiradas de ataque, las pruebas de característica y las tiradas de salvación que impliquen la Fuerza o la Destreza.
+
+<!- p. 217 ->
+
+d100Efecto (dura 1d10 × 10 horas) 76–85 El personaje sufre amnesia parcial. Sabe quién es y conserva los atributos raciales y los rasgos de clase, pero no reconoce a otras personas ni recuerda nada de lo que le sucediera antes de verse afectado por la locura. 86–90 Siempre que el personaje sufra daño, deberá superar una tirada de salvación de Sabiduría con CD 15 o quedará afectado como si hubiera fallado una tirada de salvación contra el conjuro confusión. El efecto de la confusión dura 1 minuto. 91–95 El personaje pierde la capacidad de hablar. 96–100 El personaje cae inconsciente y no se le puede despertar ni zarandeándolo ni causándole daño.
+
+#### Locura indefinida  <!-- p. 217 -->
+
+d100Defecto (dura hasta que se cura) 01–15 “Estar borracho me mantiene cuerdo”. 16–25 “Me quedo todo lo que encuentro”. 26–30 “Intento parecerme más a alguien que conozco y copio su forma de vestir, sus gestos y su nombre”. 31–35 “Debo retorcer la verdad, exagerar o mentir directamente para resultarle interesante a otra gente”. 36–45 “Lo único que me interesa es conseguir mi objetivo e ignoraré todo lo demás para lograrlo”. 46–50 “Me resulta difícil preocuparme por lo que sucede a mi alrededor”. 51–55 “No me gusta la forma en la que la gente me juzga todo el tiempo”. 56–70 “Soy la persona más lista, sabia, fuerte, rápida y hermosa que conozco”. 71–80 “No tengo duda de que me persiguen unos enemigos poderosos y sus agentes están allá donde voy. Me observan todo el tiempo, lo sé”. 81–85 “Solo hay una persona en quien puedo confiar. Y solo yo puedo ver a este amigo especial”. 86–95 “No me puedo tomar nada en serio. Cuanto más grave es la situación, más divertida me parece”. 96–100 “He descubierto que realmente me gusta matar gente”.
+
+### Curar la locura  <!-- p. 217 -->
+
+Un conjuro *calmar emociones* puede suprimir los efectos de la locura, mientras que un *restableci-miento menor* puede librar a un personaje de una locura a corto o largo plazo. En función del origen de la locura, también pueden resultar útiles los conjuros *disipar el bien y el mal* y *levantar maldición*. Para que un personaje se cure de una locura indefinida, se necesita un conjuro *restablecimientomayor* o una magia más poderosa.
+
+## Objetos  <!-- p. 218 -->
+
+Cuando los personajes tienen que cortar una cuerda, hacer añicos una ventana o destrozar el ataúd de un vampiro, la única regla general es esta: con el tiempo suficiente y las herramientas adecuadas, los aventureros pueden destruir cualquier cosa que se pueda destruir. A la hora de decidir si un personaje logra dañar un objeto, aplica el sentido común. ¿Un guerrero puede atravesar un trozo de un muro de piedra con una espada? No, es probable que la espada se rompa antes que el muro. Para los fines de estas reglas, un objeto es un elemento único e inanimado, como una ventana, una puerta, una espada, un libro, una mesa, una silla o una piedra, no un edificio o un vehículo compuesto de muchos otros objetos.
+
+#### Perfiles de los objetos  <!-- p. 218 -->
+
+Si el tiempo es importante, puedes asignar una Clase de Armadura y puntos de golpe a un objeto que se pueda destruir. También puedes dotarlo de inmunidades, resistencias y vulnerabilidades a tipos específicos de daño. ***Clase de Armadura.*** La Clase de Armadura de un objeto mide lo difícil que es causarle daño al golpearlo (porque dicho objeto no puede apartarse). La tabla “Clase de Armadura de objetos” sugiere distintos valores de CA para diferentes sustancias.
+
+#### Clase de Armadura de objetos  <!-- p. 218 -->
+
+SustanciaCA Tela, papel, cuerda 11 Cristal, vidrio, hielo 13 Madera, hueso 15 Piedra 17 Hierro, acero 19 Mithral 21 Adamantina 23 ***Puntos de golpe.*** Los puntos de golpe de un objeto miden cuánto daño puede soportar antes de perder su integridad estructural. Los objetos resistentes tienen más puntos de golpe que los frágiles. Igualmente, los objetos grandes tienden a tener más puntos de golpe que los pequeños, a menos que romper una parte pequeña del objeto tenga el mismo efecto que romperlo entero. La tabla “Puntos de golpe de objetos” sugiere puntos de golpe para objetos frágiles y resistentes de tamaño Grande o más pequeño.
+
+#### Puntos de golpe de objetos  <!-- p. 218 -->
+
+TamañoFrágilResistente Diminuto (botella, cerradura) 2 (1d4) 5 (2d4) Pequeño (cofre, laúd) 3 (1d6) 10 (3d6) Mediano (barril, candelabro) 4 (1d8) 18 (4d8) Grande (carreta, ventana de 3 × 3 m) 5 (1d10) 27 (5d10)
+
+***Objetos Enormes y Gargantuescos.*** Las armas normales de poco sirven contra muchos objetos Enormes y Gargantuescos, como una estatua colosal, una enorme columna de piedra o un pedrusco gigantesco. Dicho esto, una antorcha puede quemar un tapiz Enorme y un conjuro *terremoto* puede reducir a escombros una estructura colosal. Si quieres, puedes controlar los puntos de golpe de un objeto Enorme o Gargantuesco, o simplemente decidir cuánto tiempo aguantará contra el arma o la fuerza que actúen contra él. Si controlas los puntos de golpe del objeto, divídelo en secciones Grandes o más pequeñas y lleva la cuenta de cada una por separado, ya que destruir una podría acabar con todo el objeto. Por ejemplo, una estatua Gargantuesca de un humano podría venirse abajo si los puntos de golpe de una de sus piernas Grandes se reducen a 0. ***Objetos y tipos de daño.*** Los objetos son inmunes al daño psíquico y de veneno. Si quieres, puedes decidir que algunos tipos de daño sean más efectivos que otros contra un objeto o una sustancia en concreto. Por ejemplo, el daño contundente sirve para destrozar cosas a golpes, pero no para cortar cuerda o cuero, mientras que el papel o los objetos de tela podrían ser vulnerables al daño de fuego y de relámpago. Un pico puede servir para romper una piedra, pero no para talar un árbol. Como siempre, aplica el sentido común. ***Umbral de daño.*** Los objetos de gran tamaño, como los muros de un castillo, suelen tener una resistencia mayor, lo que se representa mediante un umbral de daño. Un objeto que posea un umbral de daño tendrá inmunidad a todo el daño excepto si recibe una cantidad de daño procedente de un único ataque o efecto igual o mayor que su umbral de daño, en cuyo caso sufrirá daño de forma normal. Cualquier daño que no iguale o supere el umbral de daño del objeto se considera superficial y no reduce sus puntos de golpe.
+
+## Venenos  <!-- p. 219 -->
+
+Por su naturaleza mortífera e insidiosa, los venenos son ilegales en casi todas las sociedades, pese a lo cual son una de las herramientas favoritas de asesinos, drows y otras criaturas malvadas. Pueden encontrarse los siguientes cuatro tipos de venenos. ***Contacto.*** Los venenos de contacto pueden impregnarse en un objeto y conservan su eficacia hasta que alguien toca ese objeto o lo lava. Si un veneno de este tipo entra en contacto con la piel desnuda de cualquier criatura, esta sufrirá sus efectos. ***Herida.*** Este tipo de veneno se puede aplicar a armas, munición, componentes de trampas y otros objetos que causan daño cortante o perforante, y conserva su eficacia hasta que se administra al causar una herida o que alguien lave el objeto en el que se ha impregnado. Si una criatura recibe daño cortante o perforante de un objeto recubierto con este tipo de veneno, se verá expuesta a sus efectos. ***Ingerido.*** Para que un veneno ingerido afecte a una criatura, esta debe consumir una dosis completa de dicho veneno, que se puede administrar por medio de alimentos o de líquido. Si así lo deseas, puedes decidir que una dosis parcial tenga un efecto reducido y, por tanto, que la criatura afectada tenga ventaja en la tirada de salvación o que solo sufra la mitad del daño si la falla. ***Inhalado.*** Estos venenos adoptan la forma de polvos o gases que afectan a la víctima cuando los inhala. Si se sopla el polvo para esparcirlo o se libera el gas, las criaturas que estén en un cubo de 1,5 m de lado se verán afectadas y la nube resultante se disipará justo después. Contener la respiración es inútil frente a los venenos inhalados, ya que afectan a las membranas nasales, a los conductos lagrimales y a otras partes del cuerpo.
+
+#### Venenos  <!-- p. 219 -->
+
+ObjetoTipoPrecio por dosis Aceite de taggit Contacto 400 po Esencia de éter Inhalado 300 po Lágrimas de medianoche Ingerido 1500 po Letargo Ingerido 600 po Malicia Inhalado 250 po Moco de carroñero reptante Contacto 200 po Ponzoña de serpiente Herida 200 po Sangre de asesino Ingerido 150 po Suero de la verdad Ingerido 150 po Tintura pálida Ingerido 250 po Vapores de othur quemado Inhalado 500 po Veneno de drow Herida 200 po
+
+ObjetoTipoPrecio por dosis Veneno de guiverno Herida 1200 po Veneno de gusano púrpura Herida 2000 po
+
+### Venenos de ejemplo  <!-- p. 219 -->
+
+Cada tipo de veneno tiene unos efectos debilitadores característicos. ***Aceite de taggit (contacto).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o quedará envenenada durante 24 horas, durante las cuales estará inconsciente. La criatura se despertará si recibe algún daño. ***Esencia de éter (inhalado).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o quedará envenenada durante 8 horas, durante las cuales estará inconsciente. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla. ***Lágrimas de medianoche (ingerido).*** Una criatura que ingiera este veneno no sufrirá ningún efecto hasta que llegue la medianoche. Si para entonces no ha sido neutralizado, deberá realizar una tirada de salvación de Constitución con CD 17; sufrirá 31 (9d6) de daño de veneno si la falla o la mitad del daño si la supera. ***Letargo (ingerido).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o quedará envenenada durante 4d6 horas, durante las cuales estará incapacitada. ***Malicia (inhalado).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 15 o quedará envenenada durante 1 hora, durante la cual estará cegada. ***Moco de carroñero reptante (contacto).*** Este veneno se puede obtener de un carroñero reptante muerto o incapacitado. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o quedará envenenada durante 1 minuto, durante el cual estará paralizada. La criatura puede repetir la tirada de salvación al final de cada uno de sus turnos y, si tiene éxito, se librará del efecto. ***Ponzoña de serpiente (herida).*** Este veneno se puede obtener de una serpiente venenosa gigante muerta o incapacitada. Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 11; sufrirá 10 (3d6) de daño de veneno si la falla o la mitad del daño si la supera.
+
+<!- p. 220 ->
+
+***Sangre de asesino (ingerido).*** Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 10. Si la falla, sufrirá 6 (1d12) de daño de veneno y quedará envenenada durante 24 horas. Si la supera, sufrirá la mitad del daño y no quedará envenenada. ***Suero de la verdad (ingerido).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 11 o quedará envenenada durante 1 hora. Durante ese tiempo, la víctima no podrá decir mentiras voluntariamente, como si estuviera bajo el efecto de un conjuro *zonade la verdad*. ***Tintura pálida (ingerido).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 16 o sufrirá 3 (1d6) de daño de veneno y quedará envenenada. La criatura envenenada deberá repetir la tirada de salvación cada 24 horas; si la falla, recibirá 3 (1d6) de daño de veneno. Hasta que el efecto de este veneno termine, el daño que causa no se puede curar por ningún medio. El efecto termina tras superar siete tiradas de salvación, tras lo cual la criatura se puede curar normalmente. ***Vapores de othur quemado (inhalado).*** Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13; si la falla, sufrirá 10 (3d6) de daño de veneno y deberá repetir la tirada al principio de cada uno de sus turnos. Con cada fallo posterior, sufrirá 3 (1d6) de daño de veneno. Si se supera la tirada de salvación tres veces, el veneno dejará de surtir efecto. ***Veneno de drow (herida).*** Se trata de un veneno que solo suelen elaborar los drows y únicamente en lugares muy alejados de la luz solar. Una criatura que se exponga a este veneno deberá superar una tirada de salvación de Constitución con CD 13 o quedará envenenada durante 1 hora. Si la falla por 5 o más, también quedará inconsciente mientras esté envenenada de esta forma. La criatura se despertará si recibe algún daño o si otra criatura utiliza su acción para despertarla. ***Veneno de guiverno (herida).*** Este veneno se puede obtener de un guiverno muerto o incapacitado. Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 15; sufrirá 24 (7d6) de daño de veneno si la falla o la mitad del daño si la supera.
+
+***Veneno de gusano púrpura (herida).*** Este veneno se puede obtener de un gusano púrpura muerto o incapacitado. Una criatura que se exponga a este veneno deberá hacer una tirada de salvación de Constitución con CD 19; sufrirá 42 (12d6) de daño de veneno si la falla o la mitad del daño si la supera.

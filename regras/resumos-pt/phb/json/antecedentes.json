@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "fonte": "Livro do Jogador (D&D 5e, 2014) em português",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2014",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Acólito",
+   "nome_en": "Acolyte",
+   "pagina": 129,
+   "resumo": "Serviu num templo: Intuição e Religião, dois idiomas e abrigo entre os fiéis."
+  },
+  {
+   "nome": "Artesão de Guilda",
+   "nome_en": "Guild Artisan",
+   "pagina": 130,
+   "resumo": "Membro de guilda: Intuição e Persuasão, ferramentas de artesão e apoio da guilda."
+  },
+  {
+   "nome": "Artista",
+   "nome_en": "Entertainer",
+   "pagina": 131,
+   "resumo": "Artista de palco: Acrobacia e Atuação, disfarce e instrumento; sempre acha onde se apresentar."
+  },
+  {
+   "nome": "Charlatão",
+   "nome_en": "Charlatan",
+   "pagina": 133,
+   "resumo": "Golpista: Enganação e Prestidigitação, kits de disfarce e falsificação e uma identidade falsa."
+  },
+  {
+   "nome": "Criminoso",
+   "nome_en": "Criminal",
+   "pagina": 134,
+   "resumo": "Fora da lei: Enganação e Furtividade, ferramentas de ladrão e um contato no submundo."
+  },
+  {
+   "nome": "Eremita",
+   "nome_en": "Hermit",
+   "pagina": 135,
+   "resumo": "Viveu isolado: Medicina e Religião, kit de herbalismo e uma descoberta única."
+  },
+  {
+   "nome": "Forasteiro",
+   "nome_en": "Outlander",
+   "pagina": 136,
+   "resumo": "Cresceu nos ermos: Atletismo e Sobrevivência, instrumento e ótima noção de terreno."
+  },
+  {
+   "nome": "Herói do Povo",
+   "nome_en": "Folk Hero",
+   "pagina": 137,
+   "resumo": "Herói humilde: Adestrar Animais e Sobrevivência, ferramenta de artesão e hospitalidade do povo."
+  },
+  {
+   "nome": "Marinheiro",
+   "nome_en": "Sailor",
+   "pagina": 138,
+   "resumo": "Viveu no mar: Atletismo e Percepção, ferramentas de navegador e passagem grátis em navios."
+  },
+  {
+   "nome": "Nobre",
+   "nome_en": "Noble",
+   "pagina": 139,
+   "resumo": "Família nobre: História e Persuasão, jogo e idioma, e posição privilegiada na sociedade."
+  },
+  {
+   "nome": "Órfão",
+   "nome_en": "Urchin",
+   "pagina": 140,
+   "resumo": "Cresceu nas ruas: Furtividade e Prestidigitação, kits de disfarce e ladrão e atalhos pela cidade."
+  },
+  {
+   "nome": "Sábio",
+   "nome_en": "Sage",
+   "pagina": 141,
+   "resumo": "Estudioso: Arcanismo e História, dois idiomas e sabe onde encontrar informações."
+  },
+  {
+   "nome": "Soldado",
+   "nome_en": "Soldier",
+   "pagina": 142,
+   "resumo": "Ex-militar: Atletismo e Intimidação, jogo e veículos terrestres e respeito da patente."
+  }
+ ]
+}

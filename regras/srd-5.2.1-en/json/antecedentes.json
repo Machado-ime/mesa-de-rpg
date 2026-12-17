@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "fonte": "SRD 5.2.1 (Wizards of the Coast), CC-BY-4.0",
+  "licenca": "CC-BY-4.0",
+  "atribuicao": "This work includes material from the System Reference Document 5.2.1 (\"SRD 5.2.1\") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "idioma": "en",
+  "regras": "2024"
+ },
+ "itens": [
+  {
+   "id": "acolyte",
+   "nome": "Acolyte",
+   "texto": "Ability Scores: Intelligence, Wisdom, Charisma Feat: Magic Initiate (Cleric) (see “Feats”) Skill Proficiencies: Insight and Religion Tool Proficiency: Calligrapher’s Supplies Equipment: *Choose A or B:* (A) Calligrapher’s Supplies, Book (prayers), Holy Symbol, Parchment (10 sheets), Robe, 8 GP; or (B) 50 GP",
+   "pagina": 83
+  },
+  {
+   "id": "criminal",
+   "nome": "Criminal",
+   "texto": "Ability Scores: Dexterity, Constitution, Intelligence Feat: Alert (see “Feats”) Skill Proficiencies: Sleight of Hand and Stealth Tool Proficiency: Thieves’ Tools Equipment: *Choose A or B:* (A) 2 Daggers, Thieves’ Tools, Crowbar, 2 Pouches, Traveler’s Clothes, 16 GP; or (B) 50 GP",
+   "pagina": 83
+  },
+  {
+   "id": "sage",
+   "nome": "Sage",
+   "texto": "Ability Scores: Constitution, Intelligence, Wisdom Feat: Magic Initiate (Wizard) (see “Feats”) Skill Proficiencies: Arcana and History Tool Proficiency: Calligrapher’s Supplies Equipment: *Choose A or B:* (A) Quarterstaff, Callig- rapher’s Supplies, Book (history), Parchment (8 sheets), Robe, 8 GP; or (B) 50 GP",
+   "pagina": 83
+  },
+  {
+   "id": "soldier",
+   "nome": "Soldier",
+   "texto": "Ability Scores: Strength, Dexterity, Constitution Feat: Savage Attacker (see “Feats”) Skill Proficiencies: Athletics and Intimidation Tool Proficiency: *Choose one kind ofGaming Set* (see “Equipment”) Equipment: *Choose A or B:* (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Healer’s Kit, Quiver, Traveler’s Clothes, 14 GP; or (B) 50 GP",
+   "pagina": 83
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "fonte": "SRD 5.2.1 en español (Wizards of the Coast), CC-BY-4.0",
+  "licenca": "CC-BY-4.0",
+  "atribuicao": "Este trabajo incluye material del Documento de referencia del sistema 5.2.1 (\"SRD 5.2.1\") de Wizards of the Coast LLC, disponible en https://www.dndbeyond.com/srd. El SRD 5.2.1 tiene licencia Creative Commons Attribution 4.0 International, disponible en https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "idioma": "es",
+  "regras": "2024"
+ },
+ "itens": [
+  {
+   "id": "acolito",
+   "nome": "Acólito",
+   "texto": "Puntuaciones de característica: Inteligencia, Sabidu ría, Carisma Dote: Iniciado en la magia (clérigo) (consulta el capí tulo “Dotes”) Competencias en habilidades: Perspicacia y Religión Competencia con herramientas: suministros de calígrafo Equipo: *elige A o B:* (A) suministros de calígrafo, libro (de oraciones), pergamino (10 hojas), símbolo sagrado, túnica y 8 po, o (B) 50 po",
+   "pagina": 89
+  },
+  {
+   "id": "criminal",
+   "nome": "Criminal",
+   "texto": "Puntuaciones de característica: Destreza, Constitu ción, Inteligencia Dote: Alerta (consulta el capítulo “Dotes”) Competencias en habilidades: Juego de manos y Sigilo Competencia con herramientas: herramientas de ladrón Equipo: *elige A o B:* (A) 2 dagas, herramientas de ladrón, palanqueta, 2 bolsas, ropas de viaje y 16 po, o (B) 50 po",
+   "pagina": 89
+  },
+  {
+   "id": "erudito",
+   "nome": "Erudito",
+   "texto": "Puntuaciones de característica: Constitución, Inteli gencia, Sabiduría Dote: Iniciado en la magia (mago) (consulta el capítulo “Dotes”) Competencias en habilidades: Conocimiento arcano e Historia Competencia con herramientas: suministros de calígrafo Equipo: *elige A o B:* (A) bastón, suministros de calí grafo, libro (de historia), pergamino (8 hojas), túnica y 8 po, o (B) 50 po",
+   "pagina": 89
+  },
+  {
+   "id": "soldado",
+   "nome": "Soldado",
+   "texto": "Puntuaciones de característica: Fuerza, Destreza, Constitución Dote: Atacante salvaje (consulta el capítulo “Dotes”) Competencias en habilidades: Atletismo e Intimidación Competencia con herramientas: *elige un tipo dejuego* (consulta el capítulo “Equipo”) Equipo: *elige A o B:* (A) lanza, arco corto, 20 flechas, aljaba, juego (el mismo que arriba), útiles de sanador, ropas de viaje y 14 po, o (B) 50 po",
+   "pagina": 89
+  }
+ ]
+}

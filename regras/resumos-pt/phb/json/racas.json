@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "fonte": "Livro do Jogador (D&D 5e, 2014) em português",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2014",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Anão",
+   "nome_en": "Dwarf",
+   "pagina": 18,
+   "resumo": "+2 Constituição; visão no escuro, resistência a veneno, treino com machados e martelos. Sub-raças: da colina e da montanha."
+  },
+  {
+   "nome": "Elfo",
+   "nome_en": "Elf",
+   "pagina": 21,
+   "resumo": "+2 Destreza; visão no escuro, imune a sono mágico, transe em vez de dormir. Sub-raças: alto elfo, elfo da floresta e drow."
+  },
+  {
+   "nome": "Halfling",
+   "nome_en": "Halfling",
+   "pagina": 26,
+   "resumo": "+2 Destreza; Sortudo (rola de novo 1 natural), Bravo e passa por criaturas maiores. Sub-raças: pés-leves e robusto."
+  },
+  {
+   "nome": "Humano",
+   "nome_en": "Human",
+   "pagina": 29,
+   "resumo": "+1 em todos os atributos (ou a variante: +1 em dois, uma perícia e um talento)."
+  },
+  {
+   "nome": "Draconato",
+   "nome_en": "Dragonborn",
+   "pagina": 32,
+   "resumo": "+2 Força e +1 Carisma; ancestral dracônico define o sopro e a resistência a um tipo de dano."
+  },
+  {
+   "nome": "Gnomo",
+   "nome_en": "Gnome",
+   "pagina": 35,
+   "resumo": "+2 Inteligência; visão no escuro e vantagem contra magias mentais. Sub-raças: da floresta e das rochas."
+  },
+  {
+   "nome": "Meio-Elfo",
+   "nome_en": "Half-Elf",
+   "pagina": 38,
+   "resumo": "+2 Carisma e +1 em dois outros; visão no escuro, herança feérica e duas perícias extras."
+  },
+  {
+   "nome": "Meio-Orc",
+   "nome_en": "Half-Orc",
+   "pagina": 40,
+   "resumo": "+2 Força e +1 Constituição; visão no escuro, Resistência Implacável e Ataques Selvagens."
+  },
+  {
+   "nome": "Tiefling",
+   "nome_en": "Tiefling",
+   "pagina": 42,
+   "resumo": "+2 Carisma e +1 Inteligência; visão no escuro, resistência a fogo e magias de herança infernal."
+  }
+ ]
+}

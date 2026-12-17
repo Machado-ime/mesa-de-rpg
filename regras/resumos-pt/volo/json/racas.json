@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "fonte": "Guia do Volo para Monstros (D&D 5e) em português",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2014",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Aasimar",
+   "pagina": 108,
+   "resumo": "+2 Carisma; visão no escuro, resistência a necrótico e radiante, mãos curativas e um guia celestial. Subtipos: protetor (+1 Sab), flagelador (+1 Con) e caído (+1 For)."
+  },
+  {
+   "nome": "Firbolg",
+   "pagina": 110,
+   "resumo": "+2 Sabedoria e +1 Força; magia de Detectar Magia e Disfarçar-se, Passo Oculto (invisível 1 turno), Constituição Poderosa e fala com bestas e plantas."
+  },
+  {
+   "nome": "Golias",
+   "pagina": 112,
+   "resumo": "+2 Força e +1 Constituição; Atleta Natural, Resistência de Pedra (reduz dano 1d12 + Con), Constituição Poderosa e adaptado à altitude e ao frio."
+  },
+  {
+   "nome": "Kenku",
+   "pagina": 113,
+   "resumo": "+2 Destreza e +1 Sabedoria; Falsificação Experiente, duas perícias de ladrão e imita sons e vozes, mas só fala imitando."
+  },
+  {
+   "nome": "Povo Lagarto",
+   "pagina": 115,
+   "resumo": "+2 Constituição e +1 Sabedoria; mordida, armadura natural (CA 13 + Des), segura o fôlego 15 min, Mandíbula Faminta e artesanato com restos."
+  },
+  {
+   "nome": "Tabaxi",
+   "pagina": 117,
+   "resumo": "+2 Destreza e +1 Carisma; visão no escuro, garras, escalada, Agilidade Felina (dobra o deslocamento), Percepção e Furtividade."
+  },
+  {
+   "nome": "Tritão",
+   "pagina": 119,
+   "resumo": "+1 Força, Constituição e Carisma; anfíbio, nado, magias de controle da água, resistência a frio e fala com criaturas marinhas."
+  },
+  {
+   "nome": "Bugbear",
+   "pagina": 123,
+   "resumo": "+2 Força e +1 Destreza; visão no escuro, braços longos (alcance extra), Furtividade e Ataque Surpresa."
+  },
+  {
+   "nome": "Goblin",
+   "pagina": 123,
+   "resumo": "+2 Destreza e +1 Constituição; visão no escuro, Fúria dos Pequenos (dano extra) e Fuga Ágil (desengajar ou esconder como ação bônus)."
+  },
+  {
+   "nome": "Hobgoblin",
+   "pagina": 123,
+   "resumo": "+2 Constituição e +1 Inteligência; visão no escuro, treino marcial e Salvar as Aparências (bônus por aliados próximos)."
+  },
+  {
+   "nome": "Kobold",
+   "pagina": 123,
+   "resumo": "+2 Destreza e −2 Força; visão no escuro, Táticas de Bando (vantagem com aliado próximo), Encolher-se e sensibilidade à luz do sol."
+  },
+  {
+   "nome": "Orc",
+   "pagina": 124,
+   "resumo": "+2 Força e +1 Constituição, −2 Inteligência; visão no escuro, Agressivo (avança com ação bônus), Constituição Poderosa e perícias ameaçadoras."
+  },
+  {
+   "nome": "Yuan-ti Puro Sangue",
+   "pagina": 124,
+   "resumo": "+2 Carisma e +1 Inteligência; visão no escuro, magias inatas de serpente, resistência mágica e imunidade a veneno."
+  }
+ ]
+}

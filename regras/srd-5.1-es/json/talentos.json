@@ -1,0 +1,17 @@
+{
+ "meta": {
+  "fonte": "SRD 5.1 (Wizards of the Coast) en español",
+  "licenca": "CC-BY-4.0",
+  "atribuicao": "Este trabajo incluye material del Documento de referencia del sistema 5.1 (\"SRD 5.1\") de Wizards of the Coast LLC, disponible en https://dnd.wizards.com/resources/systems-reference-document. El SRD 5.1 tiene licencia Creative Commons Attribution 4.0 International, disponible en https://creativecommons.org/licenses/by/4.0/legalcode.",
+  "idioma": "es",
+  "regras": "2014"
+ },
+ "itens": [
+  {
+   "id": "apresador",
+   "nome": "Apresador",
+   "texto": "Has desarrollado las habilidades necesarias para pelear bien en distancias muy cortas. Obtienes los siguientes beneficios:\n\n*Requisito: Fuerza 13 o más*\n\n• Tienes ventaja en las tiradas de ataque contra una criatura a la que estés agarrando. • Puedes emplear tu acción para inmovilizar a una criatura a la que tengas agarrada. Para ello, haz otra prueba de agarrar. Si la superas, la criatura y tú estaréis apresados hasta que el agarre termine.",
+   "pagina": 78
+  }
+ ]
+}

@@ -1,0 +1,6762 @@
+{
+ "meta": {
+  "fonte": "Livro do Jogador (D&D 5e, 2014) em português",
+  "licenca": "Resumos escritos por nós + número da página. Não contém texto do livro.",
+  "idioma": "pt",
+  "regras": "2014",
+  "nota": "Páginas da edição em PDF em português que você tem. Nomes em inglês servem para ligar ao texto completo do SRD quando existe."
+ },
+ "itens": [
+  {
+   "nome": "Acalmar Emoções",
+   "nome_en": "Calm Emotions",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 214,
+   "classes_cod": "BC",
+   "resumo": "Suprime medo, enfeitiçamento ou hostilidade em criaturas numa área.",
+   "srd": {
+    "srd-5.2.1-en": "calm-emotions",
+    "srd-5.1-en": "calm-emotions"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Adivinhação",
+   "nome_en": "Divination",
+   "nivel": 4,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (incenso e uma oferenda apropriada para sacrifício à sua religião, juntos valendo, no mínimo, 25 po, consumidos pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 214,
+   "classes_cod": "C",
+   "resumo": "Faz uma pergunta a um deus sobre algo que acontecerá em até 7 dias.",
+   "srd": {
+    "srd-5.2.1-en": "divination",
+    "srd-5.1-en": "divination"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ajuda",
+   "nome_en": "Aid",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma pequena fita de tecido branco)",
+   "duracao": "8 horas",
+   "pagina": 214,
+   "classes_cod": "CP",
+   "resumo": "Até três criaturas ganham +5 de PV máximo e atual por 8 horas.",
+   "srd": {
+    "srd-5.2.1-en": "aid",
+    "srd-5.1-en": "aid"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Alarme",
+   "nome_en": "Alarm",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pequeno sino e um pequeno fio de prata)",
+   "duracao": "8 horas",
+   "pagina": 215,
+   "classes_cod": "MR",
+   "resumo": "Protege uma área e avisa quando alguém entra nela.",
+   "srd": {
+    "srd-5.2.1-en": "alarm",
+    "srd-5.1-en": "alarm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aliado Planar",
+   "nome_en": "Planar Ally",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 215,
+   "classes_cod": "C",
+   "resumo": "Pede ajuda a um ser de outro plano em troca de pagamento.",
+   "srd": {
+    "srd-5.2.1-en": "planar-ally",
+    "srd-5.1-en": "planar-ally"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aljava Veloz",
+   "nome_en": "Swift Quiver",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma aljava contendo, pelo menos, uma munição)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 215,
+   "classes_cod": "R",
+   "resumo": "Faz dois ataques à distância extras com ação bônus.",
+   "srd": {},
+   "resumo_detalhado": "Nível 5, transmutação, ação bônus. Sua aljava passa a gerar munição sem fim e, a cada turno, você faz dois ataques à distância com ação bônus."
+  },
+  {
+   "nome": "Alterar Forma",
+   "nome_en": "Shapechange",
+   "nivel": 9,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (uma argola de jade valendo, no mínimo, 1.500 po, que você deve colocar na sua cabeça antes de conjurar a magia)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 215,
+   "classes_cod": "DM",
+   "resumo": "Assume a forma de qualquer criatura que já viu.",
+   "srd": {
+    "srd-5.2.1-en": "shapechange",
+    "srd-5.1-en": "shapechange"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Alterar-Se",
+   "nome_en": "Alter Self",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 216,
+   "classes_cod": "FM",
+   "resumo": "Muda a própria forma: adaptação aquática, armas naturais ou aparência.",
+   "srd": {
+    "srd-5.2.1-en": "alter-self",
+    "srd-5.1-en": "alter-self"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Amizade",
+   "nome_en": "Friends",
+   "nivel": 0,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "S, M (uma pequena quantidade de maquiagem aplicada ao rosto durante a conjuração da magia)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 216,
+   "classes_cod": "BWFM",
+   "resumo": "Vantagem em testes de Carisma contra uma criatura por 1 minuto; ela fica hostil quando o efeito acaba.",
+   "srd": {},
+   "resumo_detalhado": "Truque de encantamento, só componentes somático e material. Por até 1 minuto (concentração), você tem vantagem em testes de Carisma contra uma criatura não hostil. Quando o efeito acaba, ela percebe que foi enfeitiçada e fica hostil a você."
+  },
+  {
+   "nome": "Amizade Animal",
+   "nome_en": "Animal Friendship",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um punhado de comida)",
+   "duracao": "24 horas",
+   "pagina": 216,
+   "classes_cod": "BDR",
+   "resumo": "Convence uma besta de que você não quer fazer mal (fica enfeitiçada).",
+   "srd": {
+    "srd-5.2.1-en": "animal-friendship",
+    "srd-5.1-en": "animal-friendship"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ampliar Plantas",
+   "nome_en": "Plant Growth",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação ou 8 horas",
+   "alcance": "45 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 216,
+   "classes_cod": "BDR",
+   "resumo": "Plantas ficam densas na área ou mais férteis por um ano.",
+   "srd": {
+    "srd-5.2.1-en": "plant-growth",
+    "srd-5.1-en": "plant-growth"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Âncora Planar",
+   "nome_en": "Planar Binding",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma joia valendo, no mínimo, 1.000 po, consumida pela magia)",
+   "duracao": "24 horas",
+   "pagina": 216,
+   "classes_cod": "BCDM",
+   "resumo": "Prende uma criatura extraplanar ao seu serviço.",
+   "srd": {
+    "srd-5.2.1-en": "planar-binding",
+    "srd-5.1-en": "planar-binding"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Andar na Água",
+   "nome_en": "Water Walk",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma rolha)",
+   "duracao": "1 hora",
+   "pagina": 217,
+   "classes_cod": "CDFR",
+   "resumo": "Até dez criaturas andam sobre líquidos.",
+   "srd": {
+    "srd-5.2.1-en": "water-walk",
+    "srd-5.1-en": "water-walk"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Animar Mortos",
+   "nome_en": "Animate Dead",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (uma gota de sangue, um pedaço de carne e uma punhado de pó de osso)",
+   "duracao": "Instantânea",
+   "pagina": 217,
+   "classes_cod": "CM",
+   "resumo": "Cria um esqueleto ou zumbi sob seu comando.",
+   "srd": {
+    "srd-5.2.1-en": "animate-dead",
+    "srd-5.1-en": "animate-dead"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Animar Objetos",
+   "nome_en": "Animate Objects",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 217,
+   "classes_cod": "BFM",
+   "resumo": "Dá vida a objetos que lutam por você.",
+   "srd": {
+    "srd-5.2.1-en": "animate-objects",
+    "srd-5.1-en": "animate-objects"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Antipatia/Simpatia",
+   "nome_en": "Antipathy/Sympathy",
+   "nivel": 8,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (ou um pedaço de alume embebido em vinagre para o efeito de antipatia, ou uma gota de mel para o efeito de simpatia)",
+   "duracao": "10 dias",
+   "pagina": 218,
+   "classes_cod": "DM",
+   "resumo": "Faz certas criaturas fugirem ou serem atraídas por algo.",
+   "srd": {
+    "srd-5.2.1-en": "antipathy-sympathy",
+    "srd-5.1-en": "antipathy-sympathy"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aprimorar Habilidade",
+   "nome_en": "Enhance Ability",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pelo ou penas de uma besta)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 218,
+   "classes_cod": "BCDF",
+   "resumo": "Vantagem nos testes de um atributo e um bônus ligado a ele.",
+   "srd": {
+    "srd-5.2.1-en": "enhance-ability",
+    "srd-5.1-en": "enhance-ability"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aprisionamento",
+   "nome_en": "Imprisonment",
+   "nivel": 9,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pergaminho de representação ou uma estatueta esculpida para se parecer com o alvo e um componente especial, que varia de acordo com a versão da magia que você escolher, valendo, no mínimo, 500 po por Dado de Vida)",
+   "duracao": "Até ser dissipada",
+   "pagina": 218,
+   "classes_cod": "WM",
+   "resumo": "Aprisiona uma criatura de forma mágica e duradoura.",
+   "srd": {
+    "srd-5.2.1-en": "imprisonment",
+    "srd-5.1-en": "imprisonment"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Arca Secreta de Leomund",
+   "nome_en": "Leomund's Secret Chest",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um baú requintado, de 90 cm por 60 cm por 60 cm, construído com materiais raros valendo, no mínimo, 5.000 po e uma réplica Miúda feita do mesmo material valendo, no mínimo, 50 po)",
+   "duracao": "Instantânea",
+   "pagina": 219,
+   "classes_cod": "M",
+   "resumo": "Esconde um baú no Plano Etéreo e o chama de volta.",
+   "srd": {
+    "srd-5.2.1-en": "secret-chest",
+    "srd-5.1-en": "secret-chest"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Área Escorregadia",
+   "nome_en": "Grease",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pouco de pele de porco ou manteiga)",
+   "duracao": "1 minuto",
+   "pagina": 219,
+   "classes_cod": "M",
+   "resumo": "Cobre o chão com graxa; quem entra pode cair.",
+   "srd": {
+    "srd-5.2.1-en": "grease",
+    "srd-5.1-en": "grease"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Arma Elemental",
+   "nome_en": "Elemental Weapon",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 219,
+   "classes_cod": "P",
+   "resumo": "Arma ganha bônus e dano extra de um elemento.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, transmutação. Uma arma não mágica ganha +1 no ataque e 1d4 de dano extra de ácido, frio, fogo, elétrico ou trovejante. Bônus maiores em níveis mais altos."
+  },
+  {
+   "nome": "Arma Espiritual",
+   "nome_en": "Spiritual Weapon",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "1 minuto",
+   "pagina": 219,
+   "classes_cod": "C",
+   "resumo": "Arma flutuante de força que ataca com ação bônus.",
+   "srd": {
+    "srd-5.2.1-en": "spiritual-weapon",
+    "srd-5.1-en": "spiritual-weapon"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Arma Mágica",
+   "nome_en": "Magic Weapon",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 219,
+   "classes_cod": "MP",
+   "resumo": "Uma arma vira mágica com +1 em ataque e dano.",
+   "srd": {
+    "srd-5.2.1-en": "magic-weapon",
+    "srd-5.1-en": "magic-weapon"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Armadura Arcana",
+   "nome_en": "Mage Armor",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pedaço de couro curado)",
+   "duracao": "8 horas",
+   "pagina": 220,
+   "classes_cod": "FM",
+   "resumo": "CA base vira 13 + Destreza para quem está sem armadura.",
+   "srd": {
+    "srd-5.2.1-en": "mage-armor",
+    "srd-5.1-en": "mage-armor"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Armadura de Agathys",
+   "nome_en": "Armor of Agathys",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um copo de água)",
+   "duracao": "1 hora",
+   "pagina": 220,
+   "classes_cod": "W",
+   "resumo": "Ganha PV temporários e causa dano de frio em quem te acerta corpo a corpo.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, abjuração. Você ganha 5 PV temporários por 1 hora. Enquanto tiver esses PV, quem te acertar corpo a corpo sofre 5 de dano de frio. Em nível maior, PV e dano sobem 5 por nível."
+  },
+  {
+   "nome": "Arrombar",
+   "nome_en": "Knock",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 220,
+   "classes_cod": "BFM",
+   "resumo": "Abre fechaduras e trancas, com um estrondo alto.",
+   "srd": {
+    "srd-5.2.1-en": "knock",
+    "srd-5.1-en": "knock"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Assassino Fantasmagórico",
+   "nome_en": "Phantasmal Killer",
+   "nivel": 4,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 220,
+   "classes_cod": "M",
+   "resumo": "Medo ilusório que amedronta e causa dano psíquico a cada turno.",
+   "srd": {
+    "srd-5.2.1-en": "phantasmal-killer",
+    "srd-5.1-en": "phantasmal-killer"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ataque Certeiro",
+   "nome_en": "True Strike",
+   "nivel": 0,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "S",
+   "duracao": "Concentração, até 1 rodada",
+   "pagina": 220,
+   "classes_cod": "BWFM",
+   "resumo": "Estuda o alvo e ganha vantagem no próximo ataque contra ele.",
+   "srd": {
+    "srd-5.2.1-en": "true-strike",
+    "srd-5.1-en": "true-strike"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ataque Visual",
+   "nome_en": "Eyebite",
+   "nivel": 6,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 220,
+   "classes_cod": "BWFM",
+   "resumo": "A cada turno, seu olhar adormece, apavora ou adoece alguém.",
+   "srd": {
+    "srd-5.2.1-en": "eyebite",
+    "srd-5.1-en": "eyebite"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Augúrio",
+   "nome_en": "Augury",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (varetas, ossos ou objetos similarmente marcados valendo, no mínimo, 25 po)",
+   "duracao": "Instantânea",
+   "pagina": 220,
+   "classes_cod": "C",
+   "resumo": "Pressagia se uma ação próxima trará bem, mal, os dois ou nada.",
+   "srd": {
+    "srd-5.2.1-en": "augury",
+    "srd-5.1-en": "augury"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aumentar/Reduzir",
+   "nome_en": "Enlarge/Reduce",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pouco de pó de ferro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 221,
+   "classes_cod": "FM",
+   "resumo": "Dobra ou reduz pela metade o tamanho de uma criatura ou objeto.",
+   "srd": {
+    "srd-5.2.1-en": "enlarge-reduce",
+    "srd-5.1-en": "enlarge-reduce"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aura de Pureza",
+   "nome_en": "Aura of Purity",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 221,
+   "classes_cod": "P",
+   "resumo": "Aura que protege aliados contra doença, veneno e condições.",
+   "srd": {},
+   "resumo_detalhado": "Nível 4, abjuração. Aura de 9 m: aliados não podem ser afetados por doenças, têm resistência a veneno e vantagem em salvaguardas contra várias condições."
+  },
+  {
+   "nome": "Aura de Vida",
+   "nome_en": "Aura of Life",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 221,
+   "classes_cod": "P",
+   "resumo": "Aura dá resistência a necrótico e reergue aliados com 0 PV.",
+   "srd": {
+    "srd-5.2.1-en": "aura-of-life"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aura de Vitalidade",
+   "nome_en": "Aura of Vitality",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 221,
+   "classes_cod": "P",
+   "resumo": "Ação bônus: cura 2d6 em alguém dentro da aura.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, evocação. Aura de 9 m por até 1 minuto; com ação bônus, você cura 2d6 PV de uma criatura dentro dela."
+  },
+  {
+   "nome": "Aura Mágica de Nystul",
+   "nome_en": "Nystul's Magic Aura",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pequeno quadrado de seda)",
+   "duracao": "24 horas",
+   "pagina": 221,
+   "classes_cod": "M",
+   "resumo": "Falsifica ou esconde a aura mágica de um objeto ou criatura.",
+   "srd": {
+    "srd-5.2.1-en": "arcanists-magic-aura",
+    "srd-5.1-en": "arcanists-magic-aura"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Aura Sagrada",
+   "nome_en": "Holy Aura",
+   "nivel": 8,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um minúsculo relicário valendo, no mínimo, 1.000 po, contendo uma relíquia sagrada, como um pedaço de tecido do robe de um santo ou um pedaço de pergaminho de um texto religioso)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 222,
+   "classes_cod": "C",
+   "resumo": "Aliados ganham vantagem em salvaguardas e inimigos têm desvantagem para atacá-los.",
+   "srd": {
+    "srd-5.2.1-en": "holy-aura",
+    "srd-5.1-en": "holy-aura"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Auxílio Divino",
+   "nome_en": "Divine Favor",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 222,
+   "classes_cod": "P",
+   "resumo": "Seus ataques com arma causam 1d4 radiante extra.",
+   "srd": {
+    "srd-5.2.1-en": "divine-favor",
+    "srd-5.1-en": "divine-favor"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Banimento",
+   "nome_en": "Banishment",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um item desagradável ao alvo)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 222,
+   "classes_cod": "WCFMP",
+   "resumo": "Manda uma criatura para outro plano ou um semiplano.",
+   "srd": {
+    "srd-5.2.1-en": "banishment",
+    "srd-5.1-en": "banishment"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Banquete de Heróis",
+   "nome_en": "Heroes' Feast",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma tigela encrustada de gemas valendo, no mínimo, 1.000 po, que é consumida pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 222,
+   "classes_cod": "CD",
+   "resumo": "Banquete que dá PV extras e imunidades por 24 horas.",
+   "srd": {
+    "srd-5.2.1-en": "heroes-feast",
+    "srd-5.1-en": "heroes-feast"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Barreira de Lâminas",
+   "nome_en": "Blade Barrier",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "24 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 222,
+   "classes_cod": "C",
+   "resumo": "Parede de lâminas giratórias que corta quem passa.",
+   "srd": {
+    "srd-5.2.1-en": "blade-barrier",
+    "srd-5.1-en": "blade-barrier"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Bênção",
+   "nome_en": "Bless",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um borrifo de água benta)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 222,
+   "classes_cod": "CP",
+   "resumo": "Até três criaturas somam 1d4 em ataques e salvaguardas.",
+   "srd": {
+    "srd-5.2.1-en": "bless",
+    "srd-5.1-en": "bless"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Boca Encantada",
+   "nome_en": "Magic Mouth",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pedaço de favo de mel e pó de jade valendo, no mínimo, 10 po, consumidos pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 222,
+   "classes_cod": "BM",
+   "resumo": "Implanta uma mensagem que um objeto fala quando algo a ativa.",
+   "srd": {
+    "srd-5.2.1-en": "magic-mouth",
+    "srd-5.1-en": "magic-mouth"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Bola de Fogo",
+   "nome_en": "Fireball",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (uma minúscula bola de guano de morcego e enxofre)",
+   "duracao": "Instantânea",
+   "pagina": 223,
+   "classes_cod": "FM",
+   "resumo": "Explosão de fogo numa esfera de 6 m (salvaguarda de Destreza).",
+   "srd": {
+    "srd-5.2.1-en": "fireball",
+    "srd-5.1-en": "fireball"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Bola de Fogo Controlável",
+   "nome_en": "Delayed Blast Fireball",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (uma minúscula bola de guano de morcego e enxofre)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 223,
+   "classes_cod": "FM",
+   "resumo": "Bola de fogo que fica mais forte quanto mais você segura.",
+   "srd": {
+    "srd-5.2.1-en": "delayed-blast-fireball",
+    "srd-5.1-en": "delayed-blast-fireball"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Bom Fruto",
+   "nome_en": "Goodberry",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um raminho de visco)",
+   "duracao": "Instantânea",
+   "pagina": 223,
+   "classes_cod": "DR",
+   "resumo": "Cria frutinhas que curam 1 PV cada e alimentam por um dia.",
+   "srd": {
+    "srd-5.2.1-en": "goodberry",
+    "srd-5.1-en": "goodberry"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Bordão Místico",
+   "nome_en": "Shillelagh",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Toque",
+   "componentes": "V, S, M (visco, uma folha de trevo e uma clava ou bordão)",
+   "duracao": "1 minuto",
+   "pagina": 223,
+   "classes_cod": "D",
+   "resumo": "Seu cajado ou clava usa o atributo de conjuração no ataque e causa d8.",
+   "srd": {
+    "srd-5.2.1-en": "shillelagh",
+    "srd-5.1-en": "shillelagh"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Braços de Hadar",
+   "nome_en": "Arms of Hadar",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (3 metros de raio)",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 223,
+   "classes_cod": "W",
+   "resumo": "Tentáculos sombrios causam dano necrótico ao redor e tiram reações.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, conjuração. Tentáculos sombrios saem de você: criaturas a até 3 m fazem salvaguarda de Força, sofrem 2d6 necrótico e perdem a reação na falha (metade no sucesso). +1d6 por nível acima do 1º."
+  },
+  {
+   "nome": "Bruxaria",
+   "nome_en": "Hex",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (o olho petrificado de um tritão)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 224,
+   "classes_cod": "W",
+   "resumo": "Amaldiçoa um alvo: dano necrótico extra e desvantagem em um atributo.",
+   "srd": {
+    "srd-5.2.1-en": "hex"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Caminhar em Árvores",
+   "nome_en": "Tree Stride",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 224,
+   "classes_cod": "DR",
+   "resumo": "Entra numa árvore e sai por outra da mesma espécie.",
+   "srd": {
+    "srd-5.2.1-en": "tree-stride",
+    "srd-5.1-en": "tree-stride"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Caminhar no Vento",
+   "nome_en": "Wind Walk",
+   "nivel": 6,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (fogo e água benta)",
+   "duracao": "8 horas",
+   "pagina": 224,
+   "classes_cod": "D",
+   "resumo": "Você e aliados viram nuvens que voam rápido.",
+   "srd": {
+    "srd-5.2.1-en": "wind-walk",
+    "srd-5.1-en": "wind-walk"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Campo Antimagia",
+   "nome_en": "Antimagic Field",
+   "nivel": 8,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (3 metros de raio)",
+   "componentes": "V, S, M (um punhado de pó de ferro ou limalhas de ferro)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 225,
+   "classes_cod": "CM",
+   "resumo": "Esfera onde nenhuma magia funciona.",
+   "srd": {
+    "srd-5.2.1-en": "antimagic-field",
+    "srd-5.1-en": "antimagic-field"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cão Fiel de Mordenkainen",
+   "nome_en": "Mordenkainen's Faithful Hound",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um minúsculo apito de prata, um pedaço de osso e um fio)",
+   "duracao": "8 horas",
+   "pagina": 225,
+   "classes_cod": "M",
+   "resumo": "Cão de guarda invisível que late e morde intrusos.",
+   "srd": {
+    "srd-5.2.1-en": "faithful-hound",
+    "srd-5.1-en": "faithful-hound"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Carne para Pedra",
+   "nome_en": "Flesh to Stone",
+   "nivel": 6,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma pitada de cal, água e terra)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 225,
+   "classes_cod": "WM",
+   "resumo": "Transforma uma criatura aos poucos em pedra.",
+   "srd": {
+    "srd-5.2.1-en": "flesh-to-stone",
+    "srd-5.1-en": "flesh-to-stone"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cativar",
+   "nome_en": "Enthrall",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "1 minuto",
+   "pagina": 225,
+   "classes_cod": "BW",
+   "resumo": "Distrai criaturas: desvantagem para perceber outros além de você.",
+   "srd": {
+    "srd-5.2.1-en": "enthrall",
+    "srd-5.1-en": "enthrall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cegueira/Surdez",
+   "nome_en": "Blindness/Deafness",
+   "nivel": 2,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "1 minuto",
+   "pagina": 226,
+   "classes_cod": "BCFM",
+   "resumo": "Deixa uma criatura cega ou surda.",
+   "srd": {
+    "srd-5.2.1-en": "blindness-deafness",
+    "srd-5.1-en": "blindness-deafness"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Chama Contínua",
+   "nome_en": "Continual Flame",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pó de rubi no valor de 50 po, consumido pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 226,
+   "classes_cod": "CM",
+   "resumo": "Chama sem calor que nunca se apaga.",
+   "srd": {
+    "srd-5.2.1-en": "continual-flame",
+    "srd-5.1-en": "continual-flame"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Chama Sagrada",
+   "nome_en": "Sacred Flame",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 226,
+   "classes_cod": "C",
+   "resumo": "Chama radiante desce sobre um alvo (salvaguarda de Destreza), sem benefício de cobertura.",
+   "srd": {
+    "srd-5.2.1-en": "sacred-flame",
+    "srd-5.1-en": "sacred-flame"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Chicote de Espinhos",
+   "nome_en": "Thorn Whip",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um muda de uma planta com espinhos)",
+   "duracao": "Instantânea",
+   "pagina": 226,
+   "classes_cod": "D",
+   "resumo": "Chicote de vinhas causa dano perfurante e puxa o alvo 3 m na sua direção.",
+   "srd": {},
+   "resumo_detalhado": "Truque de transmutação. Ataque corpo a corpo de magia com alcance de 9 m: causa 1d6 perfurante e, se o alvo for Grande ou menor, puxa-o até 3 m na sua direção. O dano sobe nos níveis 5, 11 e 17."
+  },
+  {
+   "nome": "Chuva de Meteoros",
+   "nome_en": "Meteor Swarm",
+   "nivel": 9,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "1,5 quilômetro",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 226,
+   "classes_cod": "FM",
+   "resumo": "Quatro meteoros de fogo e impacto devastadores.",
+   "srd": {
+    "srd-5.2.1-en": "meteor-swarm",
+    "srd-5.1-en": "meteor-swarm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Círculo da Morte",
+   "nome_en": "Circle of Death",
+   "nivel": 6,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (o pó de uma pérola negra esmagada valendo, no mínimo, 500 po)",
+   "duracao": "Instantânea",
+   "pagina": 226,
+   "classes_cod": "WFM",
+   "resumo": "Esfera de 18 m de energia necrótica.",
+   "srd": {
+    "srd-5.2.1-en": "circle-of-death",
+    "srd-5.1-en": "circle-of-death"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Círculo de Poder",
+   "nome_en": "Circle of Power",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 226,
+   "classes_cod": "P",
+   "resumo": "Aura dá vantagem contra magias e evita dano em sucesso parcial.",
+   "srd": {},
+   "resumo_detalhado": "Nível 5, abjuração. Aura de 9 m: aliados têm vantagem em salvaguardas contra magia e, quando passam em uma que daria metade do dano, não sofrem dano nenhum."
+  },
+  {
+   "nome": "Círculo de Teletransporte",
+   "nome_en": "Teleportation Circle",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "3 metros",
+   "componentes": "V, M (giz e tintas raros infundidos com pedras preciosas no valor de 50 po, consumidos pela magia)",
+   "duracao": "1 rodada",
+   "pagina": 226,
+   "classes_cod": "BFM",
+   "resumo": "Abre um portal para um círculo de teletransporte conhecido.",
+   "srd": {
+    "srd-5.2.1-en": "teleportation-circle",
+    "srd-5.1-en": "teleportation-circle"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Círculo Mágico",
+   "nome_en": "Magic Circle",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (água benta ou pó de prata e ferro valendo, no mínimo, 100 po, consumidos pela magia)",
+   "duracao": "1 hora",
+   "pagina": 227,
+   "classes_cod": "WCMP",
+   "resumo": "Cilindro que barra ou prende certos tipos de criatura.",
+   "srd": {
+    "srd-5.2.1-en": "magic-circle",
+    "srd-5.1-en": "magic-circle"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Clarividência",
+   "nome_en": "Clairvoyance",
+   "nivel": 3,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "1,5 quilômetro",
+   "componentes": "V, S, M (um foco valendo, no mínimo, 100 po, também um chifre cravejado de joias para ouvir ou um olho de vidro para ver)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 227,
+   "classes_cod": "BCFM",
+   "resumo": "Cria um sensor invisível para ver ou ouvir um local conhecido.",
+   "srd": {
+    "srd-5.2.1-en": "clairvoyance",
+    "srd-5.1-en": "clairvoyance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Clone",
+   "nome_en": "Clone",
+   "nivel": 8,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um diamante valendo, no mínimo, 1.000 po e, no mínimo 3 centímetros cúbicos de carne da criatura que será clonada, consumida pela magia, e um receptáculo valendo, no mínimo, 2.000 po que tenha uma tampa selada e seja grande o suficiente para comportar uma criatura Média, como uma urna enorme, um caixão, um cisto cheio de lama no solo ou um recipiente de cristal cheio de água salgada)",
+   "duracao": "Instantânea",
+   "pagina": 227,
+   "classes_cod": "M",
+   "resumo": "Cria um clone que recebe sua alma quando você morre.",
+   "srd": {
+    "srd-5.2.1-en": "clone",
+    "srd-5.1-en": "clone"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Coluna de Chamas",
+   "nome_en": "Flame Strike",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma pitada de enxofre)",
+   "duracao": "Instantânea",
+   "pagina": 227,
+   "classes_cod": "C",
+   "resumo": "Coluna de fogo divino (fogo e radiante).",
+   "srd": {
+    "srd-5.2.1-en": "flame-strike",
+    "srd-5.1-en": "flame-strike"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Comando",
+   "nome_en": "Command",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "1 rodada",
+   "pagina": 228,
+   "classes_cod": "CP",
+   "resumo": "Dá uma ordem de uma palavra que o alvo obedece no próximo turno.",
+   "srd": {
+    "srd-5.2.1-en": "command",
+    "srd-5.1-en": "command"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Compreender Idiomas",
+   "nome_en": "Comprehend Languages",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pitada de fuligem e sal)",
+   "duracao": "1 hora",
+   "pagina": 228,
+   "classes_cod": "BWFM",
+   "resumo": "Entende qualquer idioma falado ou escrito por 1 hora.",
+   "srd": {
+    "srd-5.2.1-en": "comprehend-languages",
+    "srd-5.1-en": "comprehend-languages"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Compulsão",
+   "nome_en": "Compulsion",
+   "nivel": 4,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 228,
+   "classes_cod": "B",
+   "resumo": "Força criaturas a se moverem numa direção.",
+   "srd": {
+    "srd-5.2.1-en": "compulsion",
+    "srd-5.1-en": "compulsion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Comunhão",
+   "nome_en": "Commune",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (incenso e um frasco de água benta ou profana)",
+   "duracao": "1 minuto",
+   "pagina": 228,
+   "classes_cod": "C",
+   "resumo": "Faz três perguntas de sim ou não à sua divindade.",
+   "srd": {
+    "srd-5.2.1-en": "commune",
+    "srd-5.1-en": "commune"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Comunhão com a Natureza",
+   "nome_en": "Commune with Nature",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 228,
+   "classes_cod": "DR",
+   "resumo": "Aprende fatos sobre o terreno ao redor.",
+   "srd": {
+    "srd-5.2.1-en": "commune-with-nature",
+    "srd-5.1-en": "commune-with-nature"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cone de Frio",
+   "nome_en": "Cone of Cold",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 18 metros)",
+   "componentes": "V, S, M (um pequeno cristal ou cone de vidro)",
+   "duracao": "Instantânea",
+   "pagina": 228,
+   "classes_cod": "FM",
+   "resumo": "Cone de 18 m de frio intenso.",
+   "srd": {
+    "srd-5.2.1-en": "cone-of-cold",
+    "srd-5.1-en": "cone-of-cold"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Confusão",
+   "nome_en": "Confusion",
+   "nivel": 4,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (três cascas de noz)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 229,
+   "classes_cod": "BDFM",
+   "resumo": "Criaturas numa esfera agem de forma aleatória.",
+   "srd": {
+    "srd-5.2.1-en": "confusion",
+    "srd-5.1-en": "confusion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conhecimento Lendário",
+   "nome_en": "Legend Lore",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (incenso valendo, no mínimo, 250 po, consumido pela magia e quatro tiras de marfim valendo, no mínimo, 50 po cada)",
+   "duracao": "Instantânea",
+   "pagina": 229,
+   "classes_cod": "BCM",
+   "resumo": "Aprende lendas sobre uma pessoa, lugar ou objeto.",
+   "srd": {
+    "srd-5.2.1-en": "legend-lore",
+    "srd-5.1-en": "legend-lore"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Animais",
+   "nome_en": "Conjure Animals",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 229,
+   "classes_cod": "DR",
+   "resumo": "Convoca espíritos feéricos em forma de bestas.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-animals",
+    "srd-5.1-en": "conjure-animals"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Celestial",
+   "nome_en": "Conjure Celestial",
+   "nivel": 7,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "27 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 229,
+   "classes_cod": "C",
+   "resumo": "Convoca um celestial aliado.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-celestial",
+    "srd-5.1-en": "conjure-celestial"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Elementais Menores",
+   "nome_en": "Conjure Minor Elementals",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "27 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 230,
+   "classes_cod": "DM",
+   "resumo": "Convoca pequenos elementais para lutar por você.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-minor-elementals",
+    "srd-5.1-en": "conjure-minor-elementals"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Elemental",
+   "nome_en": "Conjure Elemental",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (incenso aceso para ar, argila mole para terra, enxofre e fósforo para fogo ou água e areia para água)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 230,
+   "classes_cod": "DM",
+   "resumo": "Convoca um elemental que obedece a você.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-elemental",
+    "srd-5.1-en": "conjure-elemental"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Fada",
+   "nome_en": "Conjure Fey",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "27 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 230,
+   "classes_cod": "WD",
+   "resumo": "Convoca uma criatura feérica.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-fey",
+    "srd-5.1-en": "conjure-fey"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Conjurar Rajada",
+   "nome_en": "Conjure Barrage",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 18 metros)",
+   "componentes": "V, S, M (uma munição ou arma de arremesso)",
+   "duracao": "Instantânea",
+   "pagina": 230,
+   "classes_cod": "R",
+   "resumo": "Arremessa cópias da sua arma num cone.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, conjuração. Você arremessa uma arma ou munição que vira dezenas de cópias num cone de 18 m: 3d8 de dano do tipo da arma (salvaguarda de Destreza)."
+  },
+  {
+   "nome": "Conjurar Saraivada",
+   "nome_en": "Conjure Volley",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (uma munição ou arma de arremesso)",
+   "duracao": "Instantânea",
+   "pagina": 230,
+   "classes_cod": "R",
+   "resumo": "Chuva de munição atinge um cilindro grande.",
+   "srd": {},
+   "resumo_detalhado": "Nível 5, conjuração. Você dispara munição para o alto e uma chuva cai num cilindro de 12 m de raio: 8d8 de dano do tipo da arma (salvaguarda de Destreza)."
+  },
+  {
+   "nome": "Conjurar Seres da Floresta",
+   "nome_en": "Conjure Woodland Beings",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um fruto sagrado por criatura invocada)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 230,
+   "classes_cod": "DR",
+   "resumo": "Convoca criaturas feéricas aliadas.",
+   "srd": {
+    "srd-5.2.1-en": "conjure-woodland-beings",
+    "srd-5.1-en": "conjure-woodland-beings"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Consagrar",
+   "nome_en": "Hallow",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "24 horas",
+   "alcance": "Toque",
+   "componentes": "V, S, M (ervas, óleos e incenso valendo, no mínimo, 1.000 po, consumidos pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 231,
+   "classes_cod": "C",
+   "resumo": "Consagra uma área com proteção e um efeito extra.",
+   "srd": {
+    "srd-5.2.1-en": "hallow",
+    "srd-5.1-en": "hallow"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Consertar",
+   "nome_en": "Mending",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (dois ímãs)",
+   "duracao": "Instantânea",
+   "pagina": 231,
+   "classes_cod": "BCDFM",
+   "resumo": "Conserta uma quebra ou rasgo simples em um objeto.",
+   "srd": {
+    "srd-5.2.1-en": "mending",
+    "srd-5.1-en": "mending"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Constrição",
+   "nome_en": "Entangle",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 231,
+   "classes_cod": "D",
+   "resumo": "Plantas prendem criaturas numa área (ficam impedidas).",
+   "srd": {
+    "srd-5.2.1-en": "entangle",
+    "srd-5.1-en": "entangle"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Contato Extraplanar",
+   "nome_en": "Contact Other Plane",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "1 minuto",
+   "pagina": 231,
+   "classes_cod": "WM",
+   "resumo": "Pergunta a uma entidade de outro plano, com risco à sanidade.",
+   "srd": {
+    "srd-5.2.1-en": "contact-other-plane",
+    "srd-5.1-en": "contact-other-plane"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Contingência",
+   "nome_en": "Contingency",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (uma estátua sua esculpida em marfim e decorada com gemas valendo, no mínimo, 1.500 po)",
+   "duracao": "10 dias",
+   "pagina": 232,
+   "classes_cod": "M",
+   "resumo": "Guarda uma magia que dispara sozinha numa condição.",
+   "srd": {
+    "srd-5.2.1-en": "contingency",
+    "srd-5.1-en": "contingency"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Contramágica",
+   "nome_en": "Counterspell",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 reação, que você realiza quando vê uma criatura a até 18 metros conjurando uma magia",
+   "alcance": "18 metros",
+   "componentes": "S",
+   "duracao": "Instantânea",
+   "pagina": 232,
+   "classes_cod": "WFM",
+   "resumo": "Reação: interrompe uma magia sendo conjurada.",
+   "srd": {
+    "srd-5.2.1-en": "counterspell",
+    "srd-5.1-en": "counterspell"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Controlar a Água",
+   "nome_en": "Control Water",
+   "nivel": 4,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (uma gota de água e uma pitada de poeira)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 232,
+   "classes_cod": "CDM",
+   "resumo": "Controla água parada ou corrente numa grande área.",
+   "srd": {
+    "srd-5.2.1-en": "control-water",
+    "srd-5.1-en": "control-water"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Controlar o Clima",
+   "nome_en": "Control Weather",
+   "nivel": 8,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Pessoal (7,5 quilômetros de raio)",
+   "componentes": "V, S, M (incenso aceso e pedaços de terra e madeira misturados em água)",
+   "duracao": "Concentração, até 8 horas",
+   "pagina": 233,
+   "classes_cod": "CDM",
+   "resumo": "Muda o clima numa área enorme.",
+   "srd": {
+    "srd-5.2.1-en": "control-weather",
+    "srd-5.1-en": "control-weather"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Convocar Familiar",
+   "nome_en": "Find Familiar",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": true,
+   "tempo": "1 hora",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (carvão, incenso e ervas no valor de 10 po, que devem ser consumidos pelo fogo em um braseiro de bronze)",
+   "duracao": "Instantânea",
+   "pagina": 233,
+   "classes_cod": "M",
+   "resumo": "Convoca um espírito em forma de animal que serve como familiar.",
+   "srd": {
+    "srd-5.2.1-en": "find-familiar",
+    "srd-5.1-en": "find-familiar"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Convocar Montaria",
+   "nome_en": "Find Steed",
+   "nivel": 2,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 233,
+   "classes_cod": "P",
+   "resumo": "Convoca um espírito leal em forma de montaria.",
+   "srd": {
+    "srd-5.2.1-en": "find-steed",
+    "srd-5.1-en": "find-steed"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Convocar Relâmpagos",
+   "nome_en": "Call Lightning",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 234,
+   "classes_cod": "D",
+   "resumo": "Nuvem de tempestade que solta relâmpagos a cada turno.",
+   "srd": {
+    "srd-5.2.1-en": "call-lightning",
+    "srd-5.1-en": "call-lightning"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cordão de Flechas",
+   "nome_en": "Cordon of Arrows",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "1,5 metro",
+   "componentes": "V, S, M (quatro ou mais flechas ou virotes)",
+   "duracao": "8 horas",
+   "pagina": 234,
+   "classes_cod": "R",
+   "resumo": "Flechas encantadas disparam sozinhas em quem se aproxima.",
+   "srd": {},
+   "resumo_detalhado": "Nível 2, transmutação. Você finca até quatro munições no chão; quando um inimigo chega a até 9 m, uma delas dispara contra ele (1d6 perfurante, salvaguarda de Destreza). Dura 8 horas."
+  },
+  {
+   "nome": "Coroa da Loucura",
+   "nome_en": "Crown of Madness",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 234,
+   "classes_cod": "BWFM",
+   "resumo": "O humanoide enfeitiçado ataca quem você escolher.",
+   "srd": {},
+   "resumo_detalhado": "Nível 2, encantamento. Um humanoide fica enfeitiçado e, a cada turno, ataca uma criatura que você escolher. Você precisa usar a ação para manter o controle a cada turno."
+  },
+  {
+   "nome": "Corrente de Relâmpagos",
+   "nome_en": "Chain Lightning",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (um pouco de pelo; um pedaço de âmbar, vidro ou um bastão de cristal; e três pinos de prata)",
+   "duracao": "Instantânea",
+   "pagina": 234,
+   "classes_cod": "FM",
+   "resumo": "Raio que salta para até três alvos extras.",
+   "srd": {
+    "srd-5.2.1-en": "chain-lightning",
+    "srd-5.1-en": "chain-lightning"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Crescer Espinhos",
+   "nome_en": "Spike Growth",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (sete espinhos afiados ou sete gravetos, todos com uma ponta afiada)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 234,
+   "classes_cod": "DR",
+   "resumo": "Terreno difícil com espinhos que ferem quem se move.",
+   "srd": {
+    "srd-5.2.1-en": "spike-growth",
+    "srd-5.1-en": "spike-growth"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criação",
+   "nome_en": "Creation",
+   "nivel": 5,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pequeno pedaço de material do mesmo tipo do item que você planeja criar)",
+   "duracao": "Especial",
+   "pagina": 234,
+   "classes_cod": "FM",
+   "resumo": "Cria um objeto temporário de matéria vegetal ou mineral.",
+   "srd": {
+    "srd-5.2.1-en": "creation",
+    "srd-5.1-en": "creation"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criar Alimentos",
+   "nome_en": "Create Food and Water",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 235,
+   "classes_cod": "CP",
+   "resumo": "Cria comida e água para 15 humanoides por um dia.",
+   "srd": {
+    "srd-5.2.1-en": "create-food-and-water",
+    "srd-5.1-en": "create-food-and-water"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criar Chamas",
+   "nome_en": "Produce Flame",
+   "nivel": 0,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "10 minutos",
+   "pagina": 235,
+   "classes_cod": "D",
+   "resumo": "Chama na mão que ilumina e pode ser arremessada causando dano de fogo.",
+   "srd": {
+    "srd-5.2.1-en": "produce-flame",
+    "srd-5.1-en": "produce-flame"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criar Mortos-Vivos",
+   "nome_en": "Create Undead",
+   "nivel": 6,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (um pote de barro cheio de terra de sepultura, um pote de barro cheio de água salobra, e uma ônix negra no valor de 150 po, para cada corpo)",
+   "duracao": "Instantânea",
+   "pagina": 235,
+   "classes_cod": "WCM",
+   "resumo": "Cria carniçais e outros mortos-vivos sob seu controle.",
+   "srd": {
+    "srd-5.2.1-en": "create-undead",
+    "srd-5.1-en": "create-undead"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criar ou Destruir Água",
+   "nome_en": "Create or Destroy Water",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma gota de água se estiver criando ou alguns grãos de areia se estiver destruindo)",
+   "duracao": "Instantânea",
+   "pagina": 235,
+   "classes_cod": "CD",
+   "resumo": "Cria ou elimina água em um recipiente ou área.",
+   "srd": {
+    "srd-5.2.1-en": "create-or-destroy-water",
+    "srd-5.1-en": "create-or-destroy-water"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Criar Passagem",
+   "nome_en": "Passwall",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (algumas sementes de gergelim)",
+   "duracao": "1 hora",
+   "pagina": 235,
+   "classes_cod": "M",
+   "resumo": "Abre uma passagem através de paredes de pedra ou madeira.",
+   "srd": {
+    "srd-5.2.1-en": "passwall",
+    "srd-5.1-en": "passwall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cúpula Antivida",
+   "nome_en": "Antilife Shell",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (3 metros de raio)",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 236,
+   "classes_cod": "D",
+   "resumo": "Barreira que criaturas vivas não conseguem atravessar.",
+   "srd": {
+    "srd-5.2.1-en": "antilife-shell",
+    "srd-5.1-en": "antilife-shell"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cura Completa",
+   "nome_en": "Heal",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 236,
+   "classes_cod": "CD",
+   "resumo": "Cura 70 PV e remove cegueira, surdez e doenças.",
+   "srd": {
+    "srd-5.2.1-en": "heal",
+    "srd-5.1-en": "heal"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Cura Completa em Massa",
+   "nome_en": "Mass Heal",
+   "nivel": 9,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 236,
+   "classes_cod": "C",
+   "resumo": "Distribui até 700 PV de cura e remove condições.",
+   "srd": {
+    "srd-5.2.1-en": "mass-heal",
+    "srd-5.1-en": "mass-heal"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Curar Ferimentos",
+   "nome_en": "Cure Wounds",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 236,
+   "classes_cod": "BCDPR",
+   "resumo": "Cura uma criatura tocada.",
+   "srd": {
+    "srd-5.2.1-en": "cure-wounds",
+    "srd-5.1-en": "cure-wounds"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Curar Ferimentos em Massa",
+   "nome_en": "Mass Cure Wounds",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 236,
+   "classes_cod": "BCD",
+   "resumo": "Cura até seis criaturas numa esfera.",
+   "srd": {
+    "srd-5.2.1-en": "mass-cure-wounds",
+    "srd-5.1-en": "mass-cure-wounds"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dança Irresistível de Otto",
+   "nome_en": "Otto's Irresistible Dance",
+   "nivel": 6,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 236,
+   "classes_cod": "BM",
+   "resumo": "Faz o alvo dançar sem parar, sem poder agir direito.",
+   "srd": {
+    "srd-5.2.1-en": "irresistible-dance",
+    "srd-5.1-en": "irresistible-dance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dedo da Morte",
+   "nome_en": "Finger of Death",
+   "nivel": 7,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 237,
+   "classes_cod": "WFM",
+   "resumo": "Dano necrótico enorme; quem morre vira zumbi seu.",
+   "srd": {
+    "srd-5.2.1-en": "finger-of-death",
+    "srd-5.1-en": "finger-of-death"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Desejo",
+   "nome_en": "Wish",
+   "nivel": 9,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 237,
+   "classes_cod": "FM",
+   "resumo": "A magia mais poderosa: duplica outras magias ou altera a realidade.",
+   "srd": {
+    "srd-5.2.1-en": "wish",
+    "srd-5.1-en": "wish"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Desintegrar",
+   "nome_en": "Disintegrate",
+   "nivel": 6,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um ímã e uma pitada de poeira)",
+   "duracao": "Instantânea",
+   "pagina": 237,
+   "classes_cod": "FM",
+   "resumo": "Raio que causa muito dano de força e vira pó quem cair a 0.",
+   "srd": {
+    "srd-5.2.1-en": "disintegrate",
+    "srd-5.1-en": "disintegrate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Despedaçar",
+   "nome_en": "Shatter",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma lasca de mica)",
+   "duracao": "Instantânea",
+   "pagina": 237,
+   "classes_cod": "BWFM",
+   "resumo": "Estrondo causa dano trovejante numa esfera.",
+   "srd": {
+    "srd-5.2.1-en": "shatter",
+    "srd-5.1-en": "shatter"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Despertar",
+   "nome_en": "Awaken",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "8 horas",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma ágata valendo, no mínimo, 1.000 po que será consumida pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 238,
+   "classes_cod": "BD",
+   "resumo": "Dá inteligência a uma besta ou planta.",
+   "srd": {
+    "srd-5.2.1-en": "awaken",
+    "srd-5.1-en": "awaken"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Despistar",
+   "nome_en": "Mislead",
+   "nivel": 5,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 238,
+   "classes_cod": "BM",
+   "resumo": "Você fica invisível e cria um duplo ilusório.",
+   "srd": {
+    "srd-5.2.1-en": "mislead",
+    "srd-5.1-en": "mislead"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Destruição Banidora",
+   "nome_en": "Banishing Smite",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 238,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano de força e pode banir o alvo.",
+   "srd": {},
+   "resumo_detalhado": "Nível 5, abjuração, ação bônus. Seu próximo acerto causa 5d10 de força extra; se o alvo ficar com 50 PV ou menos, é banido para o plano de origem (ou um semiplano) enquanto durar."
+  },
+  {
+   "nome": "Destruição Cegante",
+   "nome_en": "Blinding Smite",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 238,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano radiante e pode cegar.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, evocação, ação bônus. Seu próximo acerto corpo a corpo causa 3d8 radiante extra e o alvo faz salvaguarda de Constituição ou fica cego, repetindo a salvaguarda a cada turno."
+  },
+  {
+   "nome": "Destruição Colérica",
+   "nome_en": "Wrathful Smite",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 238,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano psíquico extra e pode amedrontar.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, evocação, ação bônus, concentração. Seu próximo acerto corpo a corpo causa 1d6 psíquico extra e o alvo faz salvaguarda de Sabedoria ou fica amedrontado. Ele pode usar uma ação para tentar escapar."
+  },
+  {
+   "nome": "Destruição Estonteante",
+   "nome_en": "Staggering Smite",
+   "nivel": 4,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 238,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano psíquico e desorienta o alvo.",
+   "srd": {},
+   "resumo_detalhado": "Nível 4, evocação, ação bônus. Seu próximo acerto corpo a corpo causa 4d6 psíquico extra; o alvo faz salvaguarda de Sabedoria ou tem desvantagem em ataques e testes e não pode usar reações até o próximo turno."
+  },
+  {
+   "nome": "Destruição Lancinante",
+   "nome_en": "Searing Smite",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 238,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano de fogo extra e incendeia o alvo.",
+   "srd": {
+    "srd-5.2.1-en": "searing-smite"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Destruição Trovejante",
+   "nome_en": "Thunderous Smite",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 239,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano trovejante extra e empurra e derruba.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, evocação, ação bônus. Seu próximo acerto corpo a corpo causa 2d6 trovejante extra com um estrondo audível a 90 m; o alvo faz salvaguarda de Força ou é empurrado 3 m e derrubado."
+  },
+  {
+   "nome": "Detectar Magia",
+   "nome_en": "Detect Magic",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 239,
+   "classes_cod": "BCDFMPR",
+   "resumo": "Sente magia a até 9 m e vê a aura dos objetos mágicos.",
+   "srd": {
+    "srd-5.2.1-en": "detect-magic",
+    "srd-5.1-en": "detect-magic"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Detectar o Bem e Mal",
+   "nome_en": "Detect Evil and Good",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 239,
+   "classes_cod": "CP",
+   "resumo": "Sente aberrações, celestiais, corruptores, elementais, fadas e mortos-vivos próximos.",
+   "srd": {
+    "srd-5.2.1-en": "detect-evil-and-good",
+    "srd-5.1-en": "detect-evil-and-good"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Detectar Pensamentos",
+   "nome_en": "Detect Thoughts",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pedaço de cobre)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 239,
+   "classes_cod": "BFM",
+   "resumo": "Lê pensamentos superficiais e pode sondar mais fundo.",
+   "srd": {
+    "srd-5.2.1-en": "detect-thoughts",
+    "srd-5.1-en": "detect-thoughts"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Detectar Veneno e Doença",
+   "nome_en": "Detect Poison and Disease",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (uma folha de teixo)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 239,
+   "classes_cod": "CDPR",
+   "resumo": "Sente venenos, criaturas venenosas e doenças por perto.",
+   "srd": {
+    "srd-5.2.1-en": "detect-poison-and-disease",
+    "srd-5.1-en": "detect-poison-and-disease"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dificultar Detecção",
+   "nome_en": "Nondetection",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pouco de pó de diamante valendo 25 po polvilhado sobre o alvo, consumido pela magia)",
+   "duracao": "8 horas",
+   "pagina": 239,
+   "classes_cod": "BMR",
+   "resumo": "Esconde um alvo de magias de adivinhação.",
+   "srd": {
+    "srd-5.2.1-en": "nondetection",
+    "srd-5.1-en": "nondetection"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Disco Flutuante de Tenser",
+   "nome_en": "Tenser's Floating Disk",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma gota de mercúrio)",
+   "duracao": "1 hora",
+   "pagina": 240,
+   "classes_cod": "M",
+   "resumo": "Disco de força que carrega até 250 kg e te segue.",
+   "srd": {
+    "srd-5.2.1-en": "floating-disk",
+    "srd-5.1-en": "floating-disk"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Disfarçar-Se",
+   "nome_en": "Disguise Self",
+   "nivel": 1,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "1 hora",
+   "pagina": 240,
+   "classes_cod": "BFM",
+   "resumo": "Muda sua aparência com uma ilusão por 1 hora.",
+   "srd": {
+    "srd-5.2.1-en": "disguise-self",
+    "srd-5.1-en": "disguise-self"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dissipar Magia",
+   "nome_en": "Dispel Magic",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 240,
+   "classes_cod": "BWCDFMP",
+   "resumo": "Encerra magias ativas numa criatura, objeto ou efeito.",
+   "srd": {
+    "srd-5.2.1-en": "dispel-magic",
+    "srd-5.1-en": "dispel-magic"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dissipar o Bem e Mal",
+   "nome_en": "Dispel Evil and Good",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (água benta ou pó de prata e ferro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 240,
+   "classes_cod": "CP",
+   "resumo": "Protege contra certas criaturas e as manda de volta ao plano delas.",
+   "srd": {
+    "srd-5.2.1-en": "dispel-evil-and-good",
+    "srd-5.1-en": "dispel-evil-and-good"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Doença Plena",
+   "nome_en": "Harm",
+   "nivel": 6,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 240,
+   "classes_cod": "C",
+   "resumo": "Doença mágica que causa muito dano necrótico e reduz o PV máximo.",
+   "srd": {
+    "srd-5.2.1-en": "harm",
+    "srd-5.1-en": "harm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dominar Besta",
+   "nome_en": "Dominate Beast",
+   "nivel": 4,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 240,
+   "classes_cod": "DF",
+   "resumo": "Toma controle de uma besta.",
+   "srd": {
+    "srd-5.2.1-en": "dominate-beast",
+    "srd-5.1-en": "dominate-beast"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dominar Monstro",
+   "nome_en": "Dominate Monster",
+   "nivel": 8,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 241,
+   "classes_cod": "BWFM",
+   "resumo": "Toma controle de qualquer criatura.",
+   "srd": {
+    "srd-5.2.1-en": "dominate-monster",
+    "srd-5.1-en": "dominate-monster"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Dominar Pessoa",
+   "nome_en": "Dominate Person",
+   "nivel": 5,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 241,
+   "classes_cod": "BFM",
+   "resumo": "Toma controle de um humanoide.",
+   "srd": {
+    "srd-5.2.1-en": "dominate-person",
+    "srd-5.1-en": "dominate-person"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Druidismo",
+   "nome_en": "Druidcraft",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 241,
+   "classes_cod": "D",
+   "resumo": "Pequenos efeitos da natureza: prever o tempo, fazer flor brotar, efeitos sensoriais.",
+   "srd": {
+    "srd-5.2.1-en": "druidcraft",
+    "srd-5.1-en": "druidcraft"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Duelo Compelido",
+   "nome_en": "Compelled Duel",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 241,
+   "classes_cod": "P",
+   "resumo": "Força uma criatura a lutar contra você (desvantagem contra outros alvos).",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, encantamento, ação bônus. Uma criatura faz salvaguarda de Sabedoria; na falha, tem desvantagem em ataques contra outros que não você e precisa vencer uma salvaguarda para se afastar de você. Dura até 1 minuto."
+  },
+  {
+   "nome": "Encarnação Fantasmagórica",
+   "nome_en": "Weird",
+   "nivel": 9,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 242,
+   "classes_cod": "M",
+   "resumo": "Ilusão de terror que atinge várias criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "weird",
+    "srd-5.1-en": "weird"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Encontrar Armadilhas",
+   "nome_en": "Find Traps",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 242,
+   "classes_cod": "CDR",
+   "resumo": "Percebe se há armadilhas à vista.",
+   "srd": {
+    "srd-5.2.1-en": "find-traps",
+    "srd-5.1-en": "find-traps"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Encontrar o Caminho",
+   "nome_en": "Find the Path",
+   "nivel": 6,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um conjunto de ferramentas de adivinhação – como ossos, bastões de marfim, dentes ou runas esculpidas – no valor de 100 po e um objeto do lugar que você deseja encontrar)",
+   "duracao": "Concentração, até 1 dia",
+   "pagina": 242,
+   "classes_cod": "BCD",
+   "resumo": "Sabe o caminho mais curto até um lugar.",
+   "srd": {
+    "srd-5.2.1-en": "find-the-path",
+    "srd-5.1-en": "find-the-path"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Enfeitiçar Pessoa",
+   "nome_en": "Charm Person",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "1 hora",
+   "pagina": 242,
+   "classes_cod": "BWDFM",
+   "resumo": "Um humanoide fica enfeitiçado e amigável com você.",
+   "srd": {
+    "srd-5.2.1-en": "charm-person",
+    "srd-5.1-en": "charm-person"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Enfraquecer Intelecto",
+   "nome_en": "Feeblemind",
+   "nivel": 8,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (um punhado de barro, cristal, vidro ou esferas minerais)",
+   "duracao": "Instantânea",
+   "pagina": 242,
+   "classes_cod": "BWDM",
+   "resumo": "Destrói o intelecto do alvo (Int e Car viram 1).",
+   "srd": {
+    "srd-5.1-en": "feeblemind"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Enviar Mensagem",
+   "nome_en": "Sending",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Ilimitado",
+   "componentes": "V, S, M (um pequeno e fino pedaço de fio de cobre)",
+   "duracao": "1 rodada",
+   "pagina": 243,
+   "classes_cod": "BCM",
+   "resumo": "Envia uma mensagem curta a alguém conhecido em qualquer lugar.",
+   "srd": {
+    "srd-5.2.1-en": "sending",
+    "srd-5.1-en": "sending"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Escrita Ilusória",
+   "nome_en": "Illusory Script",
+   "nivel": 1,
+   "escola": "ilusão",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "S, M (uma tinta à base de chumbo valendo, no mínimo, 10 po, que é consumida pela magia)",
+   "duracao": "10 dias",
+   "pagina": 243,
+   "classes_cod": "BWM",
+   "resumo": "Escreve uma mensagem que só os escolhidos conseguem ler.",
+   "srd": {
+    "srd-5.2.1-en": "illusory-script",
+    "srd-5.1-en": "illusory-script"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Escudo Arcano",
+   "nome_en": "Shield",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 reação, que você faz quando é atingido por um ataque ou alvo da magia mísseis mágicos",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "1 rodada",
+   "pagina": 243,
+   "classes_cod": "FM",
+   "resumo": "Reação: +5 na CA até seu próximo turno e anula Mísseis Mágicos.",
+   "srd": {
+    "srd-5.2.1-en": "shield",
+    "srd-5.1-en": "shield"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Escudo da Fé",
+   "nome_en": "Shield of Faith",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pequeno pergaminho com alguns textos sagrados escritos nele)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 243,
+   "classes_cod": "CP",
+   "resumo": "+2 na CA de uma criatura.",
+   "srd": {
+    "srd-5.2.1-en": "shield-of-faith",
+    "srd-5.1-en": "shield-of-faith"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Escudo de Fogo",
+   "nome_en": "Fire Shield",
+   "nivel": 4,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pouco de fósforo ou um vagalume)",
+   "duracao": "10 minutos",
+   "pagina": 243,
+   "classes_cod": "M",
+   "resumo": "Chamas dão resistência e ferem quem te acerta corpo a corpo.",
+   "srd": {
+    "srd-5.2.1-en": "fire-shield",
+    "srd-5.1-en": "fire-shield"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Escuridão",
+   "nome_en": "Darkness",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, M (pelo de morcego e uma gota de piche ou pedaço de carvão)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 243,
+   "classes_cod": "WFM",
+   "resumo": "Esfera de escuridão mágica que a visão no escuro não atravessa.",
+   "srd": {
+    "srd-5.2.1-en": "darkness",
+    "srd-5.1-en": "darkness"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Esfera Congelante de Otiluke",
+   "nome_en": "Otiluke's Freezing Sphere",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (uma pequena esfera de cristal)",
+   "duracao": "Instantânea",
+   "pagina": 243,
+   "classes_cod": "M",
+   "resumo": "Globo de frio que explode ou congela água.",
+   "srd": {
+    "srd-5.2.1-en": "freezing-sphere",
+    "srd-5.1-en": "freezing-sphere"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Esfera Flamejante",
+   "nome_en": "Flaming Sphere",
+   "nivel": 2,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pouco de seco, uma pitada de enxofre e uma camada de pó de ferro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 244,
+   "classes_cod": "DM",
+   "resumo": "Esfera de fogo que você rola sobre inimigos.",
+   "srd": {
+    "srd-5.2.1-en": "flaming-sphere",
+    "srd-5.1-en": "flaming-sphere"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Esfera Resiliente de Otiluke",
+   "nome_en": "Otiluke's Resilient Sphere",
+   "nivel": 4,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma peça hemisférica de cristal transparente e uma peça hemisférica que combine de goma arábica)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 244,
+   "classes_cod": "M",
+   "resumo": "Prende uma criatura numa esfera de força impenetrável.",
+   "srd": {
+    "srd-5.2.1-en": "resilient-sphere",
+    "srd-5.1-en": "resilient-sphere"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Espada de Mordenkainen",
+   "nome_en": "Mordenkainen's Sword",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (espada de platina em miniatura com cabo e pomo de cobre e zinco valendo, no mínimo, 250 po)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 245,
+   "classes_cod": "BM",
+   "resumo": "Espada de força que ataca com ação bônus.",
+   "srd": {
+    "srd-5.2.1-en": "arcane-sword",
+    "srd-5.1-en": "arcane-sword"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Espíritos Guardiões",
+   "nome_en": "Spirit Guardians",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (4,5 metros de raio)",
+   "componentes": "V, S, M (um símbolo sagrado)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 245,
+   "classes_cod": "C",
+   "resumo": "Espíritos ao seu redor ferem inimigos e os deixam mais lentos.",
+   "srd": {
+    "srd-5.2.1-en": "spirit-guardians",
+    "srd-5.1-en": "spirit-guardians"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Espirro Ácido",
+   "nome_en": "Acid Splash",
+   "nivel": 0,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 245,
+   "classes_cod": "FM",
+   "resumo": "Bolha de ácido atinge uma ou duas criaturas próximas (salvaguarda de Destreza).",
+   "srd": {
+    "srd-5.2.1-en": "acid-splash",
+    "srd-5.1-en": "acid-splash"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Esquentar Metal",
+   "nome_en": "Heat Metal",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pedaço de ferro e uma chama)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 245,
+   "classes_cod": "BD",
+   "resumo": "Esquenta um objeto de metal, causando dano a quem o segura ou veste.",
+   "srd": {
+    "srd-5.2.1-en": "heat-metal",
+    "srd-5.1-en": "heat-metal"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Estabilizar",
+   "nome_en": "Spare the Dying",
+   "nivel": 0,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 245,
+   "classes_cod": "C",
+   "resumo": "Estabiliza uma criatura com 0 PV.",
+   "srd": {
+    "srd-5.2.1-en": "spare-the-dying",
+    "srd-5.1-en": "spare-the-dying"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Explosão Solar",
+   "nome_en": "Sunburst",
+   "nivel": 8,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (fogo e um pedaço de pedra do sol)",
+   "duracao": "Instantânea",
+   "pagina": 245,
+   "classes_cod": "DFM",
+   "resumo": "Explosão de luz solar que causa dano radiante e cega.",
+   "srd": {
+    "srd-5.2.1-en": "sunburst",
+    "srd-5.1-en": "sunburst"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Fabricar",
+   "nome_en": "Fabricate",
+   "nivel": 4,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 245,
+   "classes_cod": "M",
+   "resumo": "Transforma matéria-prima em objetos prontos.",
+   "srd": {
+    "srd-5.2.1-en": "fabricate",
+    "srd-5.1-en": "fabricate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Falar com Animais",
+   "nome_en": "Speak with Animals",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "10 minutos",
+   "pagina": 246,
+   "classes_cod": "BDR",
+   "resumo": "Conversa com bestas por 10 minutos.",
+   "srd": {
+    "srd-5.2.1-en": "speak-with-animals",
+    "srd-5.1-en": "speak-with-animals"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Falar com os Mortos",
+   "nome_en": "Speak with Dead",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (incenso aceso)",
+   "duracao": "10 minutos",
+   "pagina": 246,
+   "classes_cod": "BC",
+   "resumo": "Um cadáver responde a cinco perguntas.",
+   "srd": {
+    "srd-5.2.1-en": "speak-with-dead",
+    "srd-5.1-en": "speak-with-dead"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Falar com Plantas",
+   "nome_en": "Speak with Plants",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V, S",
+   "duracao": "10 minutos",
+   "pagina": 246,
+   "classes_cod": "BDR",
+   "resumo": "Plantas conversam com você e o terreno vegetal te obedece.",
+   "srd": {
+    "srd-5.2.1-en": "speak-with-plants",
+    "srd-5.1-en": "speak-with-plants"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Flecha Ácida de Melf",
+   "nome_en": "Melf's Acid Arrow",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (folha de ruibarbo em pó e o estômago de uma víbora)",
+   "duracao": "Instantânea",
+   "pagina": 246,
+   "classes_cod": "M",
+   "resumo": "Flecha de ácido com dano agora e no próximo turno.",
+   "srd": {
+    "srd-5.2.1-en": "acid-arrow",
+    "srd-5.1-en": "acid-arrow"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Flecha Relampejante",
+   "nome_en": "Lightning Arrow",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 246,
+   "classes_cod": "R",
+   "resumo": "Próximo ataque à distância vira um raio que atinge o alvo e quem está perto.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, transmutação, ação bônus. Seu próximo ataque à distância vira um relâmpago: 4d8 elétrico no alvo (metade se errar) e 2d8 em quem estiver a 3 m dele."
+  },
+  {
+   "nome": "Fogo das Fadas",
+   "nome_en": "Faerie Fire",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 247,
+   "classes_cod": "BD",
+   "resumo": "Contorna criaturas com luz: ataques contra elas têm vantagem e não ficam invisíveis.",
+   "srd": {
+    "srd-5.2.1-en": "faerie-fire",
+    "srd-5.1-en": "faerie-fire"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Fome de Hadar",
+   "nome_en": "Hunger of Hadar",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (um tentáculo de polvo em conserva)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 247,
+   "classes_cod": "W",
+   "resumo": "Esfera de escuridão gelada que causa frio e ácido.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, conjuração. Esfera de 6 m de escuridão e vazio: quem começa o turno nela sofre 2d6 de frio; quem termina, faz salvaguarda de Destreza ou sofre 2d6 de ácido. É terreno difícil."
+  },
+  {
+   "nome": "Força Fantasmagórica",
+   "nome_en": "Phantasmal Force",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pouco de lã)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 247,
+   "classes_cod": "BFM",
+   "resumo": "Ilusão na mente do alvo que pode causar dano psíquico.",
+   "srd": {
+    "srd-5.2.1-en": "phantasmal-force"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Forjar Morte",
+   "nome_en": "Feign Death",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma pitada de terra de cemitério)",
+   "duracao": "1 hora",
+   "pagina": 247,
+   "classes_cod": "BCDM",
+   "resumo": "O alvo parece morto e fica protegido.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, necromancia, ritual. Uma criatura voluntária parece morta por 1 hora: fica cega e incapacitada, tem resistência a todo dano menos psíquico e pausa doenças e venenos."
+  },
+  {
+   "nome": "Forma Etérea",
+   "nome_en": "Etherealness",
+   "nivel": 7,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "até 8 horas",
+   "pagina": 247,
+   "classes_cod": "BWCFM",
+   "resumo": "Entra no Plano Etéreo.",
+   "srd": {
+    "srd-5.2.1-en": "etherealness",
+    "srd-5.1-en": "etherealness"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Forma Gasosa",
+   "nome_en": "Gaseous Form",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pouco de gaze e um pouco de fumaça)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 248,
+   "classes_cod": "WFM",
+   "resumo": "Vira uma nuvem lenta que voa e passa por frestas.",
+   "srd": {
+    "srd-5.2.1-en": "gaseous-form",
+    "srd-5.1-en": "gaseous-form"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Formas Animais",
+   "nome_en": "Animal Shapes",
+   "nivel": 8,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 24 horas",
+   "pagina": 248,
+   "classes_cod": "D",
+   "resumo": "Transforma aliados em bestas.",
+   "srd": {
+    "srd-5.2.1-en": "animal-shapes",
+    "srd-5.1-en": "animal-shapes"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Glifo de Vigilância",
+   "nome_en": "Glyph of Warding",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (incenso e pó de diamante valendo, no mínimo, 200 po, consumidos pela magia)",
+   "duracao": "Até ser dissipada ou ativada",
+   "pagina": 248,
+   "classes_cod": "BCM",
+   "resumo": "Inscreve uma armadilha mágica de explosão ou magia guardada.",
+   "srd": {
+    "srd-5.2.1-en": "glyph-of-warding",
+    "srd-5.1-en": "glyph-of-warding"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Globo de Invulnerabilidade",
+   "nome_en": "Globe of Invulnerability",
+   "nivel": 6,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (3 metros de raio)",
+   "componentes": "V, S, M (uma perola de vidro ou cristal que se despedaça quando a magia termina)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 249,
+   "classes_cod": "FM",
+   "resumo": "Barreira que bloqueia magias de nível 5 ou menor.",
+   "srd": {
+    "srd-5.2.1-en": "globe-of-invulnerability",
+    "srd-5.1-en": "globe-of-invulnerability"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Globos de Luz",
+   "nome_en": "Dancing Lights",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pouco de fósforo ou wychwood ou um inseto luminoso)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 249,
+   "classes_cod": "BFM",
+   "resumo": "Cria até quatro luzes flutuantes que você move.",
+   "srd": {
+    "srd-5.2.1-en": "dancing-lights",
+    "srd-5.1-en": "dancing-lights"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Golpe Constritor",
+   "nome_en": "Ensnaring Strike",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 249,
+   "classes_cod": "R",
+   "resumo": "Próximo acerto prende o alvo em vinhas espinhosas.",
+   "srd": {
+    "srd-5.2.1-en": "ensnaring-strike"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Guardião da Fé",
+   "nome_en": "Guardian of Faith",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "8 horas",
+   "pagina": 249,
+   "classes_cod": "C",
+   "resumo": "Guardião espectral que causa dano em inimigos próximos.",
+   "srd": {
+    "srd-5.2.1-en": "guardian-of-faith",
+    "srd-5.1-en": "guardian-of-faith"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Heroísmo",
+   "nome_en": "Heroism",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 249,
+   "classes_cod": "BP",
+   "resumo": "Alvo imune a medo e ganha PV temporários a cada turno.",
+   "srd": {
+    "srd-5.2.1-en": "heroism",
+    "srd-5.1-en": "heroism"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Identificação",
+   "nome_en": "Identify",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma perola valendo, no mínimo, 100 po e uma pena de coruja)",
+   "duracao": "Instantânea",
+   "pagina": 249,
+   "classes_cod": "BM",
+   "resumo": "Descobre as propriedades de um item mágico ou magia ativa.",
+   "srd": {
+    "srd-5.2.1-en": "identify",
+    "srd-5.1-en": "identify"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Idiomas",
+   "nome_en": "Tongues",
+   "nivel": 3,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, M (uma pequena estátua de argila de um zigurate)",
+   "duracao": "1 hora",
+   "pagina": 249,
+   "classes_cod": "BWCFM",
+   "resumo": "Entende e é entendido em qualquer idioma falado.",
+   "srd": {
+    "srd-5.2.1-en": "tongues",
+    "srd-5.1-en": "tongues"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ilusão Menor",
+   "nome_en": "Minor Illusion",
+   "nivel": 0,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, M (um pouco de lã)",
+   "duracao": "1 minuto",
+   "pagina": 250,
+   "classes_cod": "BWFM",
+   "resumo": "Cria um som ou uma imagem parada pequena e ilusória.",
+   "srd": {
+    "srd-5.2.1-en": "minor-illusion",
+    "srd-5.1-en": "minor-illusion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ilusão Programada",
+   "nome_en": "Programmed Illusion",
+   "nivel": 6,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pouco de lã e pó de jade valendo, no mínimo, 25 po)",
+   "duracao": "Até ser dissipada",
+   "pagina": 250,
+   "classes_cod": "BM",
+   "resumo": "Ilusão que dispara quando algo acontece.",
+   "srd": {
+    "srd-5.2.1-en": "programmed-illusion",
+    "srd-5.1-en": "programmed-illusion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Imagem Maior",
+   "nome_en": "Major Image",
+   "nivel": 3,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pedaço de lã)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 251,
+   "classes_cod": "BWFM",
+   "resumo": "Ilusão grande com som, cheiro e temperatura.",
+   "srd": {
+    "srd-5.2.1-en": "major-image",
+    "srd-5.1-en": "major-image"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Imagem Silenciosa",
+   "nome_en": "Silent Image",
+   "nivel": 1,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pouco de lã)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 251,
+   "classes_cod": "BFM",
+   "resumo": "Cria uma imagem ilusória sem som que você move.",
+   "srd": {
+    "srd-5.2.1-en": "silent-image",
+    "srd-5.1-en": "silent-image"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Imobilizar Monstro",
+   "nome_en": "Hold Monster",
+   "nivel": 5,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (uma pequena peça de ferro reta)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 252,
+   "classes_cod": "BWFM",
+   "resumo": "Paralisa qualquer criatura.",
+   "srd": {
+    "srd-5.2.1-en": "hold-monster",
+    "srd-5.1-en": "hold-monster"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Imobilizar Pessoa",
+   "nome_en": "Hold Person",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma pequena peça de ferro reta)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 252,
+   "classes_cod": "BWCDFM",
+   "resumo": "Paralisa um humanoide (salvaguarda a cada turno).",
+   "srd": {
+    "srd-5.2.1-en": "hold-person",
+    "srd-5.1-en": "hold-person"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Infligir Ferimentos",
+   "nome_en": "Inflict Wounds",
+   "nivel": 1,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 252,
+   "classes_cod": "C",
+   "resumo": "Toque que causa muito dano necrótico.",
+   "srd": {
+    "srd-5.2.1-en": "inflict-wounds",
+    "srd-5.1-en": "inflict-wounds"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Inseto Gigante",
+   "nome_en": "Giant Insect",
+   "nivel": 4,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 252,
+   "classes_cod": "D",
+   "resumo": "Transforma insetos comuns em versões gigantes aliadas.",
+   "srd": {
+    "srd-5.2.1-en": "giant-insect",
+    "srd-5.1-en": "giant-insect"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Inverter a Gravidade",
+   "nome_en": "Reverse Gravity",
+   "nivel": 7,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "30 metros",
+   "componentes": "V, S, M (um ímã e limalhas de ferro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 252,
+   "classes_cod": "DFM",
+   "resumo": "Inverte a gravidade num cilindro: tudo cai para cima.",
+   "srd": {
+    "srd-5.2.1-en": "reverse-gravity",
+    "srd-5.1-en": "reverse-gravity"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Invisibilidade",
+   "nome_en": "Invisibility",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma pestana envolta em gomaarábica)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 252,
+   "classes_cod": "BWFM",
+   "resumo": "Torna uma criatura invisível até atacar ou conjurar.",
+   "srd": {
+    "srd-5.2.1-en": "invisibility",
+    "srd-5.1-en": "invisibility"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Invisibilidade Maior",
+   "nome_en": "Greater Invisibility",
+   "nivel": 4,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 252,
+   "classes_cod": "BFM",
+   "resumo": "Invisibilidade que continua mesmo atacando ou conjurando.",
+   "srd": {
+    "srd-5.2.1-en": "greater-invisibility",
+    "srd-5.1-en": "greater-invisibility"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Invocação Instantânea de Drawmij",
+   "nome_en": "Drawmij's Instant Summons",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma safira no valor de 1.000 po)",
+   "duracao": "Até ser dissipada",
+   "pagina": 252,
+   "classes_cod": "M",
+   "resumo": "Marca um objeto para chamá-lo de qualquer lugar.",
+   "srd": {
+    "srd-5.2.1-en": "instant-summons",
+    "srd-5.1-en": "instant-summons"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Isolamento",
+   "nome_en": "Sequester",
+   "nivel": 7,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um composto de pós de diamante, esmeralda, rubi e safira valendo, no mínimo, 5.000 po, consumidos pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 253,
+   "classes_cod": "M",
+   "resumo": "Esconde uma criatura ou objeto de qualquer detecção.",
+   "srd": {
+    "srd-5.2.1-en": "sequester",
+    "srd-5.1-en": "sequester"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Labirinto",
+   "nome_en": "Maze",
+   "nivel": 8,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 253,
+   "classes_cod": "M",
+   "resumo": "Prende a criatura num labirinto de outro plano.",
+   "srd": {
+    "srd-5.2.1-en": "maze",
+    "srd-5.1-en": "maze"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Lâmina Flamejante",
+   "nome_en": "Flame Blade",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (folha de sumagre)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 253,
+   "classes_cod": "D",
+   "resumo": "Lâmina de fogo na mão para ataques corpo a corpo de magia.",
+   "srd": {
+    "srd-5.2.1-en": "flame-blade",
+    "srd-5.1-en": "flame-blade"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Lentidão",
+   "nome_en": "Slow",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (uma gota de melaço)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 253,
+   "classes_cod": "FM",
+   "resumo": "Até seis criaturas ficam lentas (menos CA, ações e reações).",
+   "srd": {
+    "srd-5.2.1-en": "slow",
+    "srd-5.1-en": "slow"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Leque Cromático",
+   "nome_en": "Color Spray",
+   "nivel": 1,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 4,5 metros)",
+   "componentes": "V, S, M (um punhado de pó ou areia nas cores vermelha, amarela e azul)",
+   "duracao": "1 rodada",
+   "pagina": 253,
+   "classes_cod": "FM",
+   "resumo": "Luzes ofuscantes cegam criaturas pela soma de PV sorteada.",
+   "srd": {
+    "srd-5.2.1-en": "color-spray",
+    "srd-5.1-en": "color-spray"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Levitação",
+   "nome_en": "Levitate",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma pequena presilha de couro ou um pedaço de fio dourado dobrado em forma de copo com uma haste longa em uma extremidade)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 254,
+   "classes_cod": "FM",
+   "resumo": "Faz uma criatura ou objeto flutuar e subir ou descer.",
+   "srd": {
+    "srd-5.2.1-en": "levitate",
+    "srd-5.1-en": "levitate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ligação Telepática de Rary",
+   "nome_en": "Rary's Telepathic Bond",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (pedaços de cascas de ovos de dois tipos diferentes de criatura)",
+   "duracao": "1 hora",
+   "pagina": 254,
+   "classes_cod": "M",
+   "resumo": "Cria um elo telepático entre até oito criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "telepathic-bond",
+    "srd-5.1-en": "telepathic-bond"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Limpar a Mente",
+   "nome_en": "Mind Blank",
+   "nivel": 8,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "24 horas",
+   "pagina": 254,
+   "classes_cod": "BM",
+   "resumo": "Imunidade a dano psíquico, leitura de mente e enfeitiçamento.",
+   "srd": {
+    "srd-5.2.1-en": "mind-blank",
+    "srd-5.1-en": "mind-blank"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Localizar Animais ou Plantas",
+   "nome_en": "Locate Animals or Plants",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pouco de pelo de um cão de caça)",
+   "duracao": "Instantânea",
+   "pagina": 254,
+   "classes_cod": "BDR",
+   "resumo": "Sente o tipo de besta ou planta mais próximo.",
+   "srd": {
+    "srd-5.2.1-en": "locate-animals-or-plants",
+    "srd-5.1-en": "locate-animals-or-plants"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Localizar Criatura",
+   "nome_en": "Locate Creature",
+   "nivel": 4,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pouco de pelo de um cão de caça)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 254,
+   "classes_cod": "BCDMPR",
+   "resumo": "Sente a direção de uma criatura conhecida.",
+   "srd": {
+    "srd-5.2.1-en": "locate-creature",
+    "srd-5.1-en": "locate-creature"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Localizar Objeto",
+   "nome_en": "Locate Object",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um galho bifurcado)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 254,
+   "classes_cod": "BCDMPR",
+   "resumo": "Sente a direção de um objeto conhecido.",
+   "srd": {
+    "srd-5.2.1-en": "locate-object",
+    "srd-5.1-en": "locate-object"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Loquacidade",
+   "nome_en": "Glibness",
+   "nivel": 8,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "1 hora",
+   "pagina": 254,
+   "classes_cod": "BW",
+   "resumo": "Suas mentiras convencem: Carisma mínimo 15 e passa por detecção de verdade.",
+   "srd": {
+    "srd-5.2.1-en": "glibness",
+    "srd-5.1-en": "glibness"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Lufada de Vento",
+   "nome_en": "Gust of Wind",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (linha de 18 metros)",
+   "componentes": "V, S, M (uma semente de legume)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 254,
+   "classes_cod": "DFM",
+   "resumo": "Linha de vento forte que empurra e dificulta avançar.",
+   "srd": {
+    "srd-5.2.1-en": "gust-of-wind",
+    "srd-5.1-en": "gust-of-wind"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Luz",
+   "nome_en": "Light",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, M (um vaga-lume ou musgo fosforescente)",
+   "duracao": "1 hora",
+   "pagina": 255,
+   "classes_cod": "BCFM",
+   "resumo": "Faz um objeto brilhar como uma tocha por 1 hora.",
+   "srd": {
+    "srd-5.2.1-en": "light",
+    "srd-5.1-en": "light"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Luz do Dia",
+   "nome_en": "Daylight",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "1 hora",
+   "pagina": 255,
+   "classes_cod": "CDFPR",
+   "resumo": "Esfera de luz do dia que dissipa escuridão mágica de nível menor.",
+   "srd": {
+    "srd-5.2.1-en": "daylight",
+    "srd-5.1-en": "daylight"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Malogro",
+   "nome_en": "Blight",
+   "nivel": 4,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 255,
+   "classes_cod": "WDFM",
+   "resumo": "Drena a umidade de uma criatura, causando muito dano necrótico.",
+   "srd": {
+    "srd-5.2.1-en": "blight",
+    "srd-5.1-en": "blight"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mansão Magnífica de Mordenkainen",
+   "nome_en": "Mordenkainen's Magnificent Mansion",
+   "nivel": 7,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (um portal em miniatura esculpido em marfim, um pedaço de mármore polido e uma pequena colher de prata, cada item valendo, no mínimo, 5 po)",
+   "duracao": "24 horas",
+   "pagina": 255,
+   "classes_cod": "BM",
+   "resumo": "Cria uma mansão extradimensional com criados e banquete.",
+   "srd": {
+    "srd-5.2.1-en": "magnificent-mansion",
+    "srd-5.1-en": "magnificent-mansion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Manto do Cruzado",
+   "nome_en": "Crusader's Mantle",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 255,
+   "classes_cod": "P",
+   "resumo": "Aliados próximos causam 1d4 radiante extra com armas.",
+   "srd": {},
+   "resumo_detalhado": "Nível 3, evocação. Aura de 9 m por até 1 minuto: você e aliados nela causam 1d4 radiante extra ao acertar com armas."
+  },
+  {
+   "nome": "Mão de Bigby",
+   "nome_en": "Bigby's Hand",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (uma casca de ovo e uma luva de couro de cobra)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 256,
+   "classes_cod": "M",
+   "resumo": "Mão de força que soca, empurra, agarra ou protege.",
+   "srd": {
+    "srd-5.2.1-en": "arcane-hand",
+    "srd-5.1-en": "arcane-hand"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mãos Flamejantes",
+   "nome_en": "Burning Hands",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 4,5 metros)",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 256,
+   "classes_cod": "FM",
+   "resumo": "Cone de fogo de 4,5 m (salvaguarda de Destreza).",
+   "srd": {
+    "srd-5.2.1-en": "burning-hands",
+    "srd-5.1-en": "burning-hands"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mãos Mágicas",
+   "nome_en": "Mage Hand",
+   "nivel": 0,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "1 minuto",
+   "pagina": 257,
+   "classes_cod": "BWFM",
+   "resumo": "Mão espectral que manipula objetos leves à distância.",
+   "srd": {
+    "srd-5.2.1-en": "mage-hand",
+    "srd-5.1-en": "mage-hand"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Marca da Punição",
+   "nome_en": "Branding Smite",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 257,
+   "classes_cod": "P",
+   "resumo": "Próximo acerto causa dano radiante e revela o alvo invisível.",
+   "srd": {
+    "srd-5.1-en": "branding-smite"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Marca do Caçador",
+   "nome_en": "Hunter's Mark",
+   "nivel": 1,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "27 metros",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 257,
+   "classes_cod": "R",
+   "resumo": "Marca um alvo: +1d6 de dano nele e vantagem para rastreá-lo.",
+   "srd": {
+    "srd-5.2.1-en": "hunters-mark",
+    "srd-5.1-en": "hunters-mark"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Medo",
+   "nome_en": "Fear",
+   "nivel": 3,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 9 metros)",
+   "componentes": "V, S, M (uma pena branca ou o coração de uma galinha)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 257,
+   "classes_cod": "BWFM",
+   "resumo": "Cone que amedronta e faz criaturas fugirem.",
+   "srd": {
+    "srd-5.2.1-en": "fear",
+    "srd-5.1-en": "fear"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mensageiro Animal",
+   "nome_en": "Animal Messenger",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um punhado de comida)",
+   "duracao": "24 horas",
+   "pagina": 257,
+   "classes_cod": "BDR",
+   "resumo": "Uma pequena besta leva sua mensagem a um local.",
+   "srd": {
+    "srd-5.2.1-en": "animal-messenger",
+    "srd-5.1-en": "animal-messenger"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mensagem",
+   "nome_en": "Message",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pedaço curto de fio de cobre)",
+   "duracao": "1 rodada",
+   "pagina": 257,
+   "classes_cod": "BFM",
+   "resumo": "Sussurra uma mensagem a uma criatura e ouve a resposta.",
+   "srd": {
+    "srd-5.2.1-en": "message",
+    "srd-5.1-en": "message"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mesclar-Se Às Rochas",
+   "nome_en": "Meld into Stone",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "8 horas",
+   "pagina": 258,
+   "classes_cod": "CD",
+   "resumo": "Entra numa pedra e fica escondido dentro dela.",
+   "srd": {
+    "srd-5.2.1-en": "meld-into-stone",
+    "srd-5.1-en": "meld-into-stone"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Metamorfose",
+   "nome_en": "Polymorph",
+   "nivel": 4,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um casulo de lagarta)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 258,
+   "classes_cod": "BDFM",
+   "resumo": "Transforma uma criatura em uma besta.",
+   "srd": {
+    "srd-5.2.1-en": "polymorph",
+    "srd-5.1-en": "polymorph"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Metamorfose Verdadeira",
+   "nome_en": "True Polymorph",
+   "nivel": 9,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma gota de mercúrio, uma porção de goma arábica e um pouco de fumaça)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 258,
+   "classes_cod": "BWM",
+   "resumo": "Transforma criaturas ou objetos de forma permanente.",
+   "srd": {
+    "srd-5.2.1-en": "true-polymorph",
+    "srd-5.1-en": "true-polymorph"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Miragem",
+   "nome_en": "Mirage Arcane",
+   "nivel": 7,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Visão",
+   "componentes": "V, S",
+   "duracao": "10 dias",
+   "pagina": 258,
+   "classes_cod": "BDM",
+   "resumo": "Ilusão real de um terreno enorme.",
+   "srd": {
+    "srd-5.2.1-en": "mirage-arcane",
+    "srd-5.1-en": "mirage-arcane"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Missão",
+   "nome_en": "Geas",
+   "nivel": 5,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "30 dias",
+   "pagina": 259,
+   "classes_cod": "BCDMP",
+   "resumo": "Impõe uma ordem mágica que fere quem desobedece.",
+   "srd": {
+    "srd-5.2.1-en": "geas",
+    "srd-5.1-en": "geas"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mísseis Mágicos",
+   "nome_en": "Magic Missile",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 259,
+   "classes_cod": "FM",
+   "resumo": "Três dardos de força que acertam sempre.",
+   "srd": {
+    "srd-5.2.1-en": "magic-missile",
+    "srd-5.1-en": "magic-missile"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Modificar Memória",
+   "nome_en": "Modify Memory",
+   "nivel": 5,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 259,
+   "classes_cod": "BM",
+   "resumo": "Altera as lembranças recentes de uma criatura.",
+   "srd": {
+    "srd-5.2.1-en": "modify-memory",
+    "srd-5.1-en": "modify-memory"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Moldar Rochas",
+   "nome_en": "Stone Shape",
+   "nivel": 4,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (barro mole, que deve ser trabalhado aproximadamente com a forma desejada para o objeto de pedra)",
+   "duracao": "Instantânea",
+   "pagina": 259,
+   "classes_cod": "CDM",
+   "resumo": "Molda um bloco de pedra como quiser.",
+   "srd": {
+    "srd-5.2.1-en": "stone-shape",
+    "srd-5.1-en": "stone-shape"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Montaria Fantasmagórica",
+   "nome_en": "Phantom Steed",
+   "nivel": 3,
+   "escola": "ilusão",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "1 hora",
+   "pagina": 260,
+   "classes_cod": "M",
+   "resumo": "Cria um cavalo ilusório rápido por 1 hora.",
+   "srd": {
+    "srd-5.2.1-en": "phantom-steed",
+    "srd-5.1-en": "phantom-steed"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Mover Terra",
+   "nome_en": "Move Earth",
+   "nivel": 6,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (uma lâmina de ferro e uma pequena sacola contendo uma mistura de solos – argila, barro e areia)",
+   "duracao": "Concentração, até 2 horas",
+   "pagina": 260,
+   "classes_cod": "DFM",
+   "resumo": "Remodela terra, areia ou argila numa grande área.",
+   "srd": {
+    "srd-5.2.1-en": "move-earth",
+    "srd-5.1-en": "move-earth"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Movimentação Livre",
+   "nome_en": "Freedom of Movement",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma fita de couro, enrolada no braço ou apêndice similar)",
+   "duracao": "1 hora",
+   "pagina": 260,
+   "classes_cod": "BCDR",
+   "resumo": "O alvo ignora terreno difícil, paralisia e contenção mágica.",
+   "srd": {
+    "srd-5.2.1-en": "freedom-of-movement",
+    "srd-5.1-en": "freedom-of-movement"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Energia",
+   "nome_en": "Wall of Force",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pouco de pó feito de uma gema transparente esmagada)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 260,
+   "classes_cod": "M",
+   "resumo": "Parede invisível de força quase indestrutível.",
+   "srd": {
+    "srd-5.2.1-en": "wall-of-force",
+    "srd-5.1-en": "wall-of-force"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Espinhos",
+   "nome_en": "Wall of Thorns",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um punhado de espinhos)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 260,
+   "classes_cod": "D",
+   "resumo": "Parede de espinhos que fere e atrasa.",
+   "srd": {
+    "srd-5.2.1-en": "wall-of-thorns",
+    "srd-5.1-en": "wall-of-thorns"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Fogo",
+   "nome_en": "Wall of Fire",
+   "nivel": 4,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pequeno pedaço de fósforo)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 261,
+   "classes_cod": "DFM",
+   "resumo": "Parede de chamas que causa dano a quem passa ou fica perto.",
+   "srd": {
+    "srd-5.2.1-en": "wall-of-fire",
+    "srd-5.1-en": "wall-of-fire"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Gelo",
+   "nome_en": "Wall of Ice",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pequeno pedaço de quartzo)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 261,
+   "classes_cod": "M",
+   "resumo": "Parede de gelo que causa frio e deixa ar gelado.",
+   "srd": {
+    "srd-5.2.1-en": "wall-of-ice",
+    "srd-5.1-en": "wall-of-ice"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Pedra",
+   "nome_en": "Wall of Stone",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um pequeno bloco de granito)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 262,
+   "classes_cod": "DFM",
+   "resumo": "Cria uma parede de pedra sólida.",
+   "srd": {
+    "srd-5.2.1-en": "wall-of-stone",
+    "srd-5.1-en": "wall-of-stone"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha de Vento",
+   "nome_en": "Wind Wall",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um leque minúsculo e uma pena de origem exótica)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 262,
+   "classes_cod": "DR",
+   "resumo": "Parede de vento que desvia projéteis e criaturas pequenas.",
+   "srd": {
+    "srd-5.2.1-en": "wind-wall",
+    "srd-5.1-en": "wind-wall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Muralha Prismática",
+   "nome_en": "Prismatic Wall",
+   "nivel": 9,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "10 minutos",
+   "pagina": 263,
+   "classes_cod": "M",
+   "resumo": "Parede de sete camadas de cor com efeitos diferentes.",
+   "srd": {
+    "srd-5.2.1-en": "prismatic-wall",
+    "srd-5.1-en": "prismatic-wall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Nevasca",
+   "nome_en": "Sleet Storm",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S, M (um punhado de poeira e algumas gotas de água)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 263,
+   "classes_cod": "DFM",
+   "resumo": "Área de granizo que apaga chamas e derruba criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "sleet-storm",
+    "srd-5.1-en": "sleet-storm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Névoa Fétida",
+   "nome_en": "Stinking Cloud",
+   "nivel": 3,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (um ovo podre ou várias folhas de repolho)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 263,
+   "classes_cod": "BFM",
+   "resumo": "Nuvem nauseante que faz criaturas perderem a ação.",
+   "srd": {
+    "srd-5.2.1-en": "stinking-cloud",
+    "srd-5.1-en": "stinking-cloud"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Névoa Mortal",
+   "nome_en": "Cloudkill",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 264,
+   "classes_cod": "FM",
+   "resumo": "Nuvem venenosa que se move e causa muito dano.",
+   "srd": {
+    "srd-5.2.1-en": "cloudkill",
+    "srd-5.1-en": "cloudkill"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Névoa Obscurecente",
+   "nome_en": "Fog Cloud",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 264,
+   "classes_cod": "DFMR",
+   "resumo": "Esfera de névoa que encobre a visão.",
+   "srd": {
+    "srd-5.2.1-en": "fog-cloud",
+    "srd-5.1-en": "fog-cloud"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Nublar",
+   "nome_en": "Blur",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 264,
+   "classes_cod": "FM",
+   "resumo": "Ataques contra você têm desvantagem.",
+   "srd": {
+    "srd-5.2.1-en": "blur",
+    "srd-5.1-en": "blur"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Nuvem de Adagas",
+   "nome_en": "Cloud of Daggers",
+   "nivel": 2,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma lasca de vidro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 264,
+   "classes_cod": "BWFM",
+   "resumo": "Cubo de adagas giratórias que cortam quem está nele.",
+   "srd": {},
+   "resumo_detalhado": "Nível 2, conjuração. Um cubo de 1,5 m cheio de adagas giratórias causa 4d4 cortante a quem entrar ou começar o turno nele. +2d4 por nível acima do 2º."
+  },
+  {
+   "nome": "Nuvem Incendiária",
+   "nome_en": "Incendiary Cloud",
+   "nivel": 8,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 264,
+   "classes_cod": "FM",
+   "resumo": "Nuvem de brasas que causa fogo e se move.",
+   "srd": {
+    "srd-5.2.1-en": "incendiary-cloud",
+    "srd-5.1-en": "incendiary-cloud"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Olho Arcano",
+   "nome_en": "Arcane Eye",
+   "nivel": 4,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um punhado de pelo de morcego)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 264,
+   "classes_cod": "M",
+   "resumo": "Olho invisível que você move e vê através dele.",
+   "srd": {
+    "srd-5.2.1-en": "arcane-eye",
+    "srd-5.1-en": "arcane-eye"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Onda Destrutiva",
+   "nome_en": "Destructive Wave",
+   "nivel": 5,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (9 metros de raio)",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 265,
+   "classes_cod": "P",
+   "resumo": "Onda divina de trovão e radiante ao seu redor que derruba.",
+   "srd": {},
+   "resumo_detalhado": "Nível 5, evocação. Onda de 9 m ao seu redor: 5d6 trovejante mais 5d6 radiante ou necrótico, e quem falhar na salvaguarda de Constituição cai derrubado."
+  },
+  {
+   "nome": "Onda Trovejante",
+   "nome_en": "Thunderwave",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cubo de 4,5 metros)",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 265,
+   "classes_cod": "BDFM",
+   "resumo": "Onda de trovão causa dano e empurra criaturas 3 m.",
+   "srd": {
+    "srd-5.2.1-en": "thunderwave",
+    "srd-5.1-en": "thunderwave"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Oração Curativa",
+   "nome_en": "Prayer of Healing",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 265,
+   "classes_cod": "C",
+   "resumo": "Cura até seis criaturas fora de combate (10 minutos).",
+   "srd": {
+    "srd-5.2.1-en": "prayer-of-healing",
+    "srd-5.1-en": "prayer-of-healing"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Orbe Cromática",
+   "nome_en": "Chromatic Orb",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (um diamante valendo, no mínimo, 50 po)",
+   "duracao": "Instantânea",
+   "pagina": 265,
+   "classes_cod": "FM",
+   "resumo": "Esfera de energia de um tipo de dano à sua escolha.",
+   "srd": {
+    "srd-5.2.1-en": "chromatic-orb"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Orientação",
+   "nome_en": "Guidance",
+   "nivel": 0,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 266,
+   "classes_cod": "CD",
+   "resumo": "O alvo soma 1d4 em um teste de atributo.",
+   "srd": {
+    "srd-5.2.1-en": "guidance",
+    "srd-5.1-en": "guidance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Padrão Hipnótico",
+   "nome_en": "Hypnotic Pattern",
+   "nivel": 3,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "S, M (uma vareta brilhante de incenso ou um frasco de cristal cheio de material fosforescente)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 266,
+   "classes_cod": "BWFM",
+   "resumo": "Padrão de cores deixa criaturas enfeitiçadas e incapacitadas.",
+   "srd": {
+    "srd-5.2.1-en": "hypnotic-pattern",
+    "srd-5.1-en": "hypnotic-pattern"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra Curativa",
+   "nome_en": "Healing Word",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "BCD",
+   "resumo": "Ação bônus: cura uma criatura à distância.",
+   "srd": {
+    "srd-5.2.1-en": "healing-word",
+    "srd-5.1-en": "healing-word"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra Curativa em Massa",
+   "nome_en": "Mass Healing Word",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "C",
+   "resumo": "Ação bônus: cura até seis criaturas à distância.",
+   "srd": {
+    "srd-5.2.1-en": "mass-healing-word",
+    "srd-5.1-en": "mass-healing-word"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra de Poder Atordoar",
+   "nome_en": "Power Word Stun",
+   "nivel": 8,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "BWFM",
+   "resumo": "Atordoa uma criatura com 150 PV ou menos.",
+   "srd": {
+    "srd-5.2.1-en": "power-word-stun",
+    "srd-5.1-en": "power-word-stun"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra de Poder Curar",
+   "nome_en": "Power Word Heal",
+   "nivel": 9,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "B",
+   "resumo": "Cura totalmente uma criatura e remove condições.",
+   "srd": {
+    "srd-5.2.1-en": "power-word-heal"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra de Poder Matar",
+   "nome_en": "Power Word Kill",
+   "nivel": 9,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "BWFM",
+   "resumo": "Mata uma criatura com 100 PV ou menos.",
+   "srd": {
+    "srd-5.2.1-en": "power-word-kill",
+    "srd-5.1-en": "power-word-kill"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra de Recordação",
+   "nome_en": "Word of Recall",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "1,5 metro",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "C",
+   "resumo": "Teletransporta você e aliados para um santuário.",
+   "srd": {
+    "srd-5.2.1-en": "word-of-recall",
+    "srd-5.1-en": "word-of-recall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Palavra Divina",
+   "nome_en": "Divine Word",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 266,
+   "classes_cod": "C",
+   "resumo": "Palavra que ensurdece, cega, atordoa ou mata conforme os PV.",
+   "srd": {
+    "srd-5.2.1-en": "divine-word",
+    "srd-5.1-en": "divine-word"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Parar o Tempo",
+   "nome_en": "Time Stop",
+   "nivel": 9,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 267,
+   "classes_cod": "FM",
+   "resumo": "O tempo para e você age vários turnos seguidos.",
+   "srd": {
+    "srd-5.2.1-en": "time-stop",
+    "srd-5.1-en": "time-stop"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Passo Nebuloso",
+   "nome_en": "Misty Step",
+   "nivel": 2,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 267,
+   "classes_cod": "WFM",
+   "resumo": "Ação bônus: teletransporta até 9 m.",
+   "srd": {
+    "srd-5.2.1-en": "misty-step",
+    "srd-5.1-en": "misty-step"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Passos Longos",
+   "nome_en": "Longstrider",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pouco de barro)",
+   "duracao": "1 hora",
+   "pagina": 267,
+   "classes_cod": "BDMR",
+   "resumo": "+3 m de deslocamento por 1 hora.",
+   "srd": {
+    "srd-5.2.1-en": "longstrider",
+    "srd-5.1-en": "longstrider"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Passos Sem Pegadas",
+   "nome_en": "Pass without Trace",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (cinzas de uma folha de visco queimada e um ramo de pinheiro)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 267,
+   "classes_cod": "DR",
+   "resumo": "+10 em Furtividade para o grupo e sem rastros.",
+   "srd": {
+    "srd-5.2.1-en": "pass-without-trace",
+    "srd-5.1-en": "pass-without-trace"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Patas de Aranha",
+   "nome_en": "Spider Climb",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma gota de betume e uma aranha)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 267,
+   "classes_cod": "WFM",
+   "resumo": "Escala paredes e tetos com as mãos livres.",
+   "srd": {
+    "srd-5.2.1-en": "spider-climb",
+    "srd-5.1-en": "spider-climb"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Pele de Árvore",
+   "nome_en": "Barkskin",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um pedaço de casca de carvalho)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 267,
+   "classes_cod": "DR",
+   "resumo": "A CA do alvo não fica abaixo de 16.",
+   "srd": {
+    "srd-5.2.1-en": "barkskin",
+    "srd-5.1-en": "barkskin"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Pele de Pedra",
+   "nome_en": "Stoneskin",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pó de diamante no valor de 100 po, consumido pela magia)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 267,
+   "classes_cod": "DFMR",
+   "resumo": "Resistência a dano de armas não mágicas.",
+   "srd": {
+    "srd-5.2.1-en": "stoneskin",
+    "srd-5.1-en": "stoneskin"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Pequena Cabana de Leomund",
+   "nome_en": "Leomund's Tiny Hut",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": true,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal (hemisfério de 3 metros de raio)",
+   "componentes": "V, S, M (uma pequena conta de cristal)",
+   "duracao": "8 horas",
+   "pagina": 267,
+   "classes_cod": "BM",
+   "resumo": "Domo de força protegido para descansar por 8 horas.",
+   "srd": {
+    "srd-5.2.1-en": "tiny-hut",
+    "srd-5.1-en": "tiny-hut"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Perdição",
+   "nome_en": "Bane",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (uma gota de sangue)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 268,
+   "classes_cod": "BC",
+   "resumo": "Até três criaturas subtraem 1d4 de ataques e salvaguardas.",
+   "srd": {
+    "srd-5.2.1-en": "bane",
+    "srd-5.1-en": "bane"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Piscar",
+   "nome_en": "Blink",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "1 minuto",
+   "pagina": 268,
+   "classes_cod": "FM",
+   "resumo": "A cada turno pode sumir para o Plano Etéreo.",
+   "srd": {
+    "srd-5.2.1-en": "blink",
+    "srd-5.1-en": "blink"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Porta Dimensional",
+   "nome_en": "Dimension Door",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "150 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 268,
+   "classes_cod": "BWFM",
+   "resumo": "Teletransporta você e um aliado até 150 m.",
+   "srd": {
+    "srd-5.2.1-en": "dimension-door",
+    "srd-5.1-en": "dimension-door"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Portal",
+   "nome_en": "Gate",
+   "nivel": 9,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um diamante valendo, no mínimo, 5.000 po)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 269,
+   "classes_cod": "CFM",
+   "resumo": "Abre um portal para outro plano.",
+   "srd": {
+    "srd-5.2.1-en": "gate",
+    "srd-5.1-en": "gate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Portal Arcano",
+   "nome_en": "Arcane Gate",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "150 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 269,
+   "classes_cod": "WFM",
+   "resumo": "Liga dois portais próximos para atravessar.",
+   "srd": {},
+   "resumo_detalhado": "Nível 6, conjuração. Cria dois portais ligados a até 150 m um do outro; quem entra em um sai pelo outro. Dura até 10 minutos."
+  },
+  {
+   "nome": "Praga",
+   "nome_en": "Contagion",
+   "nivel": 5,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "7 dias",
+   "pagina": 269,
+   "classes_cod": "CD",
+   "resumo": "Infecta a criatura com uma doença mágica.",
+   "srd": {
+    "srd-5.2.1-en": "contagion",
+    "srd-5.1-en": "contagion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Praga de Insetos",
+   "nome_en": "Insect Plague",
+   "nivel": 5,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (alguns grãos de açúcar, alguns miolos de grão e uma mancha de gordura)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 269,
+   "classes_cod": "CDF",
+   "resumo": "Enxame de gafanhotos causa dano numa área.",
+   "srd": {
+    "srd-5.2.1-en": "insect-plague",
+    "srd-5.1-en": "insect-plague"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Prestidigitação",
+   "nome_en": "Prestidigitation",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V, S",
+   "duracao": "Até 1 hora",
+   "pagina": 270,
+   "classes_cod": "BWFM",
+   "resumo": "Truques mágicos menores: limpar, aquecer, acender, marcar, efeitos sensoriais.",
+   "srd": {
+    "srd-5.2.1-en": "prestidigitation",
+    "srd-5.1-en": "prestidigitation"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Prisão de Energia",
+   "nome_en": "Forcecage",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "30 metros",
+   "componentes": "V, S, M (pó de rubi no valor de 1.500 po)",
+   "duracao": "1 hora",
+   "pagina": 270,
+   "classes_cod": "BWM",
+   "resumo": "Jaula ou caixa de força que prende criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "forcecage",
+    "srd-5.1-en": "forcecage"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proibição",
+   "nome_en": "Forbiddance",
+   "nivel": 6,
+   "escola": "abjuração",
+   "ritual": true,
+   "tempo": "10 minutos",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma borrifada de água benta, incensos raros e pó de rubi valendo, no mínimo, 1.000 po)",
+   "duracao": "1 dia",
+   "pagina": 271,
+   "classes_cod": "C",
+   "resumo": "Protege uma área contra teletransporte e certas criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "forbiddance",
+    "srd-5.1-en": "forbiddance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Projeção Astral",
+   "nome_en": "Astral Projection",
+   "nivel": 9,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "3 metros",
+   "componentes": "V, S, M (para cada criatura que você afetar com essa magia, você deve fornecer um jacinto valendo, no mínimo, 1.000 po e uma barra de prata com ornamentos esculpidos valendo, no mínimo, 100 po, todos consumidos pela magia)",
+   "duracao": "Especial",
+   "pagina": 271,
+   "classes_cod": "WCM",
+   "resumo": "Projeta você e aliados no Plano Astral.",
+   "srd": {
+    "srd-5.2.1-en": "astral-projection",
+    "srd-5.1-en": "astral-projection"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Projetar Imagem",
+   "nome_en": "Project Image",
+   "nivel": 7,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "750 quilômetros",
+   "componentes": "V, S, M (uma pequena réplica sua feita com materiais valendo, no mínimo, 5 po)",
+   "duracao": "Concentração, até 1 dia",
+   "pagina": 271,
+   "classes_cod": "BM",
+   "resumo": "Cria uma cópia ilusória sua que fala e conjura por você.",
+   "srd": {
+    "srd-5.2.1-en": "project-image",
+    "srd-5.1-en": "project-image"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proteção contra a Morte",
+   "nome_en": "Death Ward",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "8 horas",
+   "pagina": 271,
+   "classes_cod": "CP",
+   "resumo": "Na primeira vez que cair a 0 PV, fica com 1 PV.",
+   "srd": {
+    "srd-5.2.1-en": "death-ward",
+    "srd-5.1-en": "death-ward"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proteção contra Energia",
+   "nome_en": "Protection from Energy",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 272,
+   "classes_cod": "CDFMR",
+   "resumo": "Resistência a um tipo de dano elemental.",
+   "srd": {
+    "srd-5.2.1-en": "protection-from-energy",
+    "srd-5.1-en": "protection-from-energy"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proteção contra Lâminas",
+   "nome_en": "Blade Ward",
+   "nivel": 0,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "1 rodada",
+   "pagina": 272,
+   "classes_cod": "BWFM",
+   "resumo": "Resistência a dano de armas (contundente, cortante e perfurante) até o próximo turno.",
+   "srd": {},
+   "resumo_detalhado": "Truque de abjuração. Até o fim do seu próximo turno, você tem resistência a dano contundente, cortante e perfurante causado por ataques com armas."
+  },
+  {
+   "nome": "Proteção contra o Bem e Mal",
+   "nome_en": "Protection from Evil and Good",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (água benta ou pó de prata e ferro, consumidos pela magia)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 272,
+   "classes_cod": "WCMP",
+   "resumo": "Protege contra certos tipos de criatura (desvantagem nos ataques deles).",
+   "srd": {
+    "srd-5.2.1-en": "protection-from-evil-and-good",
+    "srd-5.1-en": "protection-from-evil-and-good"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proteção contra Veneno",
+   "nome_en": "Protection from Poison",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "1 hora",
+   "pagina": 272,
+   "classes_cod": "CDPR",
+   "resumo": "Neutraliza veneno e dá resistência e vantagem contra ele.",
+   "srd": {
+    "srd-5.2.1-en": "protection-from-poison",
+    "srd-5.1-en": "protection-from-poison"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Proteger Fortaleza",
+   "nome_en": "Guards and Wards",
+   "nivel": 6,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Toque",
+   "componentes": "V, S, M (incenso aceso, uma porção de enxofre e óleo, uma corda amarrada, uma porção de sangue de tribulo brutal e um pequeno bastão de prata valendo, no mínimo, 10 po)",
+   "duracao": "24 horas",
+   "pagina": 272,
+   "classes_cod": "BM",
+   "resumo": "Protege uma construção com vários efeitos mágicos.",
+   "srd": {
+    "srd-5.2.1-en": "guards-and-wards",
+    "srd-5.1-en": "guards-and-wards"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Purificar Alimentos",
+   "nome_en": "Purify Food and Drink",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 273,
+   "classes_cod": "CDP",
+   "resumo": "Remove veneno e doença de comida e bebida.",
+   "srd": {
+    "srd-5.2.1-en": "purify-food-and-drink",
+    "srd-5.1-en": "purify-food-and-drink"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Queda Suave",
+   "nome_en": "Feather Fall",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 reação, que você realiza quando você ou uma criatura a até 18 metros cair",
+   "alcance": "18 metros",
+   "componentes": "V, M (uma pequena pena ou penugem similar)",
+   "duracao": "1 minuto",
+   "pagina": 273,
+   "classes_cod": "BFM",
+   "resumo": "Reação: até cinco criaturas caem devagar sem dano.",
+   "srd": {
+    "srd-5.2.1-en": "feather-fall",
+    "srd-5.1-en": "feather-fall"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio Adoecente",
+   "nome_en": "Ray of Sickness",
+   "nivel": 1,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 273,
+   "classes_cod": "FM",
+   "resumo": "Raio de dano de veneno que pode envenenar o alvo.",
+   "srd": {
+    "srd-5.2.1-en": "ray-of-sickness"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio Ardente",
+   "nome_en": "Scorching Ray",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 273,
+   "classes_cod": "FM",
+   "resumo": "Três raios de fogo, cada um com sua jogada de ataque.",
+   "srd": {
+    "srd-5.2.1-en": "scorching-ray",
+    "srd-5.1-en": "scorching-ray"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio de Bruxa",
+   "nome_en": "Witch Bolt",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um galho de uma árvore que tenha sido atingida por um relâmpago)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 273,
+   "classes_cod": "WFM",
+   "resumo": "Arco elétrico que continua causando dano a cada turno.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, evocação. Ataque à distância que causa 1d12 elétrico; enquanto durar, você pode usar a ação para causar 1d12 de novo automaticamente. Termina se o alvo se afastar demais ou ficar com cobertura total."
+  },
+  {
+   "nome": "Raio de Fogo",
+   "nome_en": "Fire Bolt",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 273,
+   "classes_cod": "FM",
+   "resumo": "Ataque à distância que causa dano de fogo e incendeia objetos.",
+   "srd": {
+    "srd-5.2.1-en": "fire-bolt",
+    "srd-5.1-en": "fire-bolt"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio de Gelo",
+   "nome_en": "Ray of Frost",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 273,
+   "classes_cod": "FM",
+   "resumo": "Ataque à distância de frio que reduz o deslocamento do alvo.",
+   "srd": {
+    "srd-5.2.1-en": "ray-of-frost",
+    "srd-5.1-en": "ray-of-frost"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio do Enfraquecimento",
+   "nome_en": "Ray of Enfeeblement",
+   "nivel": 2,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 273,
+   "classes_cod": "WM",
+   "resumo": "Ataques com Força do alvo causam metade do dano.",
+   "srd": {
+    "srd-5.2.1-en": "ray-of-enfeeblement",
+    "srd-5.1-en": "ray-of-enfeeblement"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio Guiador",
+   "nome_en": "Guiding Bolt",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "1 rodada",
+   "pagina": 273,
+   "classes_cod": "C",
+   "resumo": "Raio radiante; o próximo ataque contra o alvo tem vantagem.",
+   "srd": {
+    "srd-5.2.1-en": "guiding-bolt",
+    "srd-5.1-en": "guiding-bolt"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio Lunar",
+   "nome_en": "Moonbeam",
+   "nivel": 2,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (várias sementes de qualquer planta lunar e um pedaço de feldspato opalescente)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 274,
+   "classes_cod": "D",
+   "resumo": "Coluna de luz prateada causa dano radiante e revela metamorfos.",
+   "srd": {
+    "srd-5.2.1-en": "moonbeam",
+    "srd-5.1-en": "moonbeam"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Raio Solar",
+   "nome_en": "Sunbeam",
+   "nivel": 6,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (linha de 18 metros)",
+   "componentes": "V, S, M (uma lente de aumento)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 274,
+   "classes_cod": "DFM",
+   "resumo": "Raio de luz solar que causa dano radiante e cega.",
+   "srd": {
+    "srd-5.2.1-en": "sunbeam",
+    "srd-5.1-en": "sunbeam"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Rajada de Veneno",
+   "nome_en": "Poison Spray",
+   "nivel": 0,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 274,
+   "classes_cod": "WDFM",
+   "resumo": "Névoa tóxica causa dano de veneno a uma criatura próxima.",
+   "srd": {
+    "srd-5.2.1-en": "poison-spray",
+    "srd-5.1-en": "poison-spray"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Rajada Mística",
+   "nome_en": "Eldritch Blast",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 275,
+   "classes_cod": "W",
+   "resumo": "Raio de energia de força; dispara mais raios em níveis maiores.",
+   "srd": {
+    "srd-5.2.1-en": "eldritch-blast",
+    "srd-5.1-en": "eldritch-blast"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Rajada Prismática",
+   "nome_en": "Prismatic Spray",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (cone de 18 metros)",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 275,
+   "classes_cod": "FM",
+   "resumo": "Raios de sete cores com efeitos diferentes.",
+   "srd": {
+    "srd-5.2.1-en": "prismatic-spray",
+    "srd-5.1-en": "prismatic-spray"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Recipiente Arcano",
+   "nome_en": "Magic Jar",
+   "nivel": 6,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (uma gema, cristal, relicário ou algum outro tipo de recipiente ornamental valendo, no mínimo, 500 po)",
+   "duracao": "Até ser dissipada",
+   "pagina": 276,
+   "classes_cod": "M",
+   "resumo": "Coloca sua alma num recipiente e possui outros corpos.",
+   "srd": {
+    "srd-5.2.1-en": "magic-jar",
+    "srd-5.1-en": "magic-jar"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Recuo Acelerado",
+   "nome_en": "Expeditious Retreat",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 276,
+   "classes_cod": "WFM",
+   "resumo": "Pode usar Disparada como ação bônus.",
+   "srd": {
+    "srd-5.2.1-en": "expeditious-retreat",
+    "srd-5.1-en": "expeditious-retreat"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Reencarnação",
+   "nome_en": "Reincarnate",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (óleos e unguentos raros valendo, no mínimo, 1.000 po, consumidos pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 277,
+   "classes_cod": "D",
+   "resumo": "Traz o morto de volta num corpo novo e aleatório.",
+   "srd": {
+    "srd-5.2.1-en": "reincarnate",
+    "srd-5.1-en": "reincarnate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Reflexos",
+   "nome_en": "Mirror Image",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "1 minuto",
+   "pagina": 277,
+   "classes_cod": "WFM",
+   "resumo": "Três duplicatas ilusórias desviam ataques.",
+   "srd": {
+    "srd-5.2.1-en": "mirror-image",
+    "srd-5.1-en": "mirror-image"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Regeneração",
+   "nome_en": "Regenerate",
+   "nivel": 7,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma conta de oração e água benta)",
+   "duracao": "1 hora",
+   "pagina": 277,
+   "classes_cod": "BCD",
+   "resumo": "Cura e regenera membros perdidos ao longo do tempo.",
+   "srd": {
+    "srd-5.2.1-en": "regenerate",
+    "srd-5.1-en": "regenerate"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Relâmpago",
+   "nome_en": "Lightning Bolt",
+   "nivel": 3,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal (linha de 30 metros)",
+   "componentes": "V, S, M (um pouco de pelo e uma haste de âmbar, cristal ou vidro)",
+   "duracao": "Instantânea",
+   "pagina": 277,
+   "classes_cod": "FM",
+   "resumo": "Linha de 30 m de raio elétrico.",
+   "srd": {
+    "srd-5.2.1-en": "lightning-bolt",
+    "srd-5.1-en": "lightning-bolt"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Remover Maldição",
+   "nome_en": "Remove Curse",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 277,
+   "classes_cod": "WCMP",
+   "resumo": "Encerra maldições numa criatura ou objeto.",
+   "srd": {
+    "srd-5.2.1-en": "remove-curse",
+    "srd-5.1-en": "remove-curse"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Repouso Tranquilo",
+   "nome_en": "Gentle Repose",
+   "nivel": 2,
+   "escola": "necromancia",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma pitada de sal e uma peça de cobre colocada em cada um dos olhos do corpo, que devem permanecer ai pela duração)",
+   "duracao": "10 dias",
+   "pagina": 277,
+   "classes_cod": "CM",
+   "resumo": "Impede que um cadáver se decomponha ou se levante.",
+   "srd": {
+    "srd-5.2.1-en": "gentle-repose",
+    "srd-5.1-en": "gentle-repose"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Repreensão Infernal",
+   "nome_en": "Hellish Rebuke",
+   "nivel": 1,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 reação, que você faz em resposta ao sofre dano de uma criatura a até 18 metros de você e que você possa ver",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "W",
+   "resumo": "Reação: chamas atingem quem te causou dano.",
+   "srd": {
+    "srd-5.2.1-en": "hellish-rebuke",
+    "srd-5.1-en": "hellish-rebuke"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Resistência",
+   "nome_en": "Resistance",
+   "nivel": 0,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um manto em miniatura)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 278,
+   "classes_cod": "CD",
+   "resumo": "O alvo soma 1d4 em uma salvaguarda.",
+   "srd": {
+    "srd-5.2.1-en": "resistance",
+    "srd-5.1-en": "resistance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Respirar na Água",
+   "nome_en": "Water Breathing",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pedaço de cana ou palha)",
+   "duracao": "24 horas",
+   "pagina": 278,
+   "classes_cod": "DFMR",
+   "resumo": "Até dez criaturas respiram debaixo d'água por 24 horas.",
+   "srd": {
+    "srd-5.2.1-en": "water-breathing",
+    "srd-5.1-en": "water-breathing"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ressurreição",
+   "nome_en": "Resurrection",
+   "nivel": 7,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um diamante valendo, no mínimo, 1.000 po, consumido pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "BC",
+   "resumo": "Revive quem morreu há até um século.",
+   "srd": {
+    "srd-5.2.1-en": "resurrection",
+    "srd-5.1-en": "resurrection"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ressurreição Verdadeira",
+   "nome_en": "True Resurrection",
+   "nivel": 9,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um borrifo de água benta e diamantes valendo, no mínimo, 25.000 po, consumidos pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "CD",
+   "resumo": "Revive quem morreu há até dois séculos, com corpo novo.",
+   "srd": {
+    "srd-5.2.1-en": "true-resurrection",
+    "srd-5.1-en": "true-resurrection"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Restauração Maior",
+   "nome_en": "Greater Restoration",
+   "nivel": 5,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pó de diamante valendo, no mínimo, 100 po, consumido pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "BCD",
+   "resumo": "Remove exaustão, encantos, maldições e reduções graves.",
+   "srd": {
+    "srd-5.2.1-en": "greater-restoration",
+    "srd-5.1-en": "greater-restoration"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Restauração Menor",
+   "nome_en": "Lesser Restoration",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "BCDPR",
+   "resumo": "Encerra uma doença ou a condição cego, surdo, paralisado ou envenenado.",
+   "srd": {
+    "srd-5.2.1-en": "lesser-restoration",
+    "srd-5.1-en": "lesser-restoration"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Reviver os Mortos",
+   "nome_en": "Raise Dead",
+   "nivel": 5,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 hora",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um diamante valendo, no mínimo, 500 po, consumido pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 278,
+   "classes_cod": "BCP",
+   "resumo": "Revive quem morreu há até 10 dias.",
+   "srd": {
+    "srd-5.2.1-en": "raise-dead",
+    "srd-5.1-en": "raise-dead"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Revivificar",
+   "nome_en": "Revivify",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um diamante no valor de 300 po, consumido pela magia)",
+   "duracao": "Instantânea",
+   "pagina": 279,
+   "classes_cod": "CP",
+   "resumo": "Traz de volta quem morreu há no máximo 1 minuto.",
+   "srd": {
+    "srd-5.2.1-en": "revivify",
+    "srd-5.1-en": "revivify"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Riso Histérico de Tasha",
+   "nome_en": "Tasha's Hideous Laughter",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (pequenas tortas e uma pena que é balançada no ar)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 279,
+   "classes_cod": "BM",
+   "resumo": "O alvo cai rindo e fica incapacitado.",
+   "srd": {
+    "srd-5.2.1-en": "hideous-laughter",
+    "srd-5.1-en": "hideous-laughter"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Rogar Maldição",
+   "nome_en": "Bestow Curse",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 279,
+   "classes_cod": "BCM",
+   "resumo": "Amaldiçoa o alvo com um entre vários efeitos negativos.",
+   "srd": {
+    "srd-5.2.1-en": "bestow-curse",
+    "srd-5.1-en": "bestow-curse"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Salto",
+   "nome_en": "Jump",
+   "nivel": 1,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma perna de gafanhoto)",
+   "duracao": "1 minuto",
+   "pagina": 279,
+   "classes_cod": "DFMR",
+   "resumo": "Triplica a distância de salto do alvo.",
+   "srd": {
+    "srd-5.2.1-en": "jump",
+    "srd-5.1-en": "jump"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Santuário",
+   "nome_en": "Sanctuary",
+   "nivel": 1,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "9 metros",
+   "componentes": "V, S, M (um pequeno espelho de prata)",
+   "duracao": "1 minuto",
+   "pagina": 279,
+   "classes_cod": "C",
+   "resumo": "Inimigos precisam passar em salvaguarda de Sabedoria para atacar o alvo.",
+   "srd": {
+    "srd-5.2.1-en": "sanctuary",
+    "srd-5.1-en": "sanctuary"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Santuário Particular de Mordenkainen",
+   "nome_en": "Mordenkainen's Private Sanctum",
+   "nivel": 4,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (uma folha de chumbo, um pedaço de vidro opaco, um chumaço de algodão ou pano e pó de crisólita)",
+   "duracao": "24 horas",
+   "pagina": 279,
+   "classes_cod": "M",
+   "resumo": "Protege uma área contra espionagem, teletransporte e passagem.",
+   "srd": {
+    "srd-5.2.1-en": "private-sanctum",
+    "srd-5.1-en": "private-sanctum"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Saraivada de Espinhos",
+   "nome_en": "Hail of Thorns",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "Pessoal",
+   "componentes": "V",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 280,
+   "classes_cod": "R",
+   "resumo": "Próximo ataque à distância explode em espinhos ao redor do alvo.",
+   "srd": {},
+   "resumo_detalhado": "Nível 1, conjuração, ação bônus. Seu próximo ataque à distância com arma explode em espinhos: o alvo e quem estiver a 1,5 m fazem salvaguarda de Destreza e sofrem 1d10 perfurante (metade no sucesso)."
+  },
+  {
+   "nome": "Semiplano",
+   "nome_en": "Demiplane",
+   "nivel": 8,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "1 hora",
+   "pagina": 280,
+   "classes_cod": "WM",
+   "resumo": "Cria uma porta para um semiplano vazio.",
+   "srd": {
+    "srd-5.2.1-en": "demiplane",
+    "srd-5.1-en": "demiplane"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sentido Bestial",
+   "nome_en": "Beast Sense",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "S",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 280,
+   "classes_cod": "DR",
+   "resumo": "Usa os sentidos de uma besta voluntária.",
+   "srd": {},
+   "resumo_detalhado": "Nível 2, adivinhação, ritual. Você toca uma besta voluntária e passa a ver e ouvir pelos sentidos dela, ficando cego e surdo ao próprio redor enquanto isso."
+  },
+  {
+   "nome": "Servo Invisível",
+   "nome_en": "Unseen Servant",
+   "nivel": 1,
+   "escola": "conjuração",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pedaço de barbante e um pouco de madeira)",
+   "duracao": "1 hora",
+   "pagina": 280,
+   "classes_cod": "BWM",
+   "resumo": "Força invisível que faz tarefas simples.",
+   "srd": {
+    "srd-5.2.1-en": "unseen-servant",
+    "srd-5.1-en": "unseen-servant"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sexto Sentido",
+   "nome_en": "Foresight",
+   "nivel": 9,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma pena de colibri)",
+   "duracao": "8 horas",
+   "pagina": 280,
+   "classes_cod": "BWDM",
+   "resumo": "Vantagem em tudo e inimigos com desvantagem contra o alvo.",
+   "srd": {
+    "srd-5.2.1-en": "foresight",
+    "srd-5.1-en": "foresight"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Silêncio",
+   "nome_en": "Silence",
+   "nivel": 2,
+   "escola": "ilusão",
+   "ritual": true,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 281,
+   "classes_cod": "BCR",
+   "resumo": "Esfera onde nenhum som existe (impede magias verbais).",
+   "srd": {
+    "srd-5.2.1-en": "silence",
+    "srd-5.1-en": "silence"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Símbolo",
+   "nome_en": "Symbol",
+   "nivel": 7,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Toque",
+   "componentes": "V, S, M (mercúrio, fósforo e pó de diamante e opala, com um valor total de, no mínimo, 1.000 po, consumidos pela magia)",
+   "duracao": "Até ser dissipada ou ativada",
+   "pagina": 281,
+   "classes_cod": "BCM",
+   "resumo": "Glifo poderoso que dispara um efeito ao ser ativado.",
+   "srd": {
+    "srd-5.2.1-en": "symbol",
+    "srd-5.1-en": "symbol"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Similaridade",
+   "nome_en": "Seeming",
+   "nivel": 5,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "8 horas",
+   "pagina": 281,
+   "classes_cod": "BFM",
+   "resumo": "Muda a aparência de várias criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "seeming",
+    "srd-5.1-en": "seeming"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Simulacro",
+   "nome_en": "Simulacrum",
+   "nivel": 7,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "12 horas",
+   "alcance": "Toque",
+   "componentes": "V, S, M (neve ou gelo em quantidade suficiente para fazer uma cópia em tamanho real da criatura duplicada; algum cabelo, recortes de unha ou outro pedaço do corpo da criatura, colocado dentro da neve ou gelo; e pó de rubi no valor de 1.500 po, polvilhado sobre a duplicata e consumido pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 282,
+   "classes_cod": "M",
+   "resumo": "Cria uma cópia de neve e gelo de uma criatura que obedece você.",
+   "srd": {
+    "srd-5.2.1-en": "simulacrum",
+    "srd-5.1-en": "simulacrum"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sinal de Esperança",
+   "nome_en": "Beacon of Hope",
+   "nivel": 3,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 282,
+   "classes_cod": "C",
+   "resumo": "Vantagem em Sabedoria e salvaguardas de morte; cura máxima.",
+   "srd": {
+    "srd-5.2.1-en": "beacon-of-hope",
+    "srd-5.1-en": "beacon-of-hope"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sonho",
+   "nome_en": "Dream",
+   "nivel": 5,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Especial",
+   "componentes": "V, S, M (um punhado de areia, um pouco de tinta e uma pena de escrita arrancada de um pássaro adormecido)",
+   "duracao": "8 horas",
+   "pagina": 282,
+   "classes_cod": "BWM",
+   "resumo": "Fala com alguém em sonho e pode causar pesadelo.",
+   "srd": {
+    "srd-5.2.1-en": "dream",
+    "srd-5.1-en": "dream"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sono",
+   "nome_en": "Sleep",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S, M (um punhado de areia fina, pétalas de rosas ou um grilo)",
+   "duracao": "1 minuto",
+   "pagina": 282,
+   "classes_cod": "BFM",
+   "resumo": "Faz criaturas adormecerem conforme a soma de PV sorteada.",
+   "srd": {
+    "srd-5.2.1-en": "sleep",
+    "srd-5.1-en": "sleep"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sugestão",
+   "nome_en": "Suggestion",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V, M (uma língua de cobra e, ou um pedaço de favo de mel ou uma gota de azeite doce)",
+   "duracao": "Concentração, até 8 horas",
+   "pagina": 282,
+   "classes_cod": "BWFM",
+   "resumo": "Sugere um curso de ação razoável que o alvo segue.",
+   "srd": {
+    "srd-5.2.1-en": "suggestion",
+    "srd-5.1-en": "suggestion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sugestão em Massa",
+   "nome_en": "Mass Suggestion",
+   "nivel": 6,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, M (uma língua de cobra e, ou um pedaço de favo de mel ou uma gota de azeite doce)",
+   "duracao": "24 horas",
+   "pagina": 283,
+   "classes_cod": "BWFM",
+   "resumo": "Sugere um curso de ação a até doze criaturas.",
+   "srd": {
+    "srd-5.2.1-en": "mass-suggestion",
+    "srd-5.1-en": "mass-suggestion"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Sussurros Dissonantes",
+   "nome_en": "Dissonant Whispers",
+   "nivel": 1,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 283,
+   "classes_cod": "B",
+   "resumo": "Dano psíquico; o alvo usa a reação para fugir de você.",
+   "srd": {
+    "srd-5.2.1-en": "dissonant-whispers"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Taumaturgia",
+   "nome_en": "Thaumaturgy",
+   "nivel": 0,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "9 metros",
+   "componentes": "V",
+   "duracao": "Até 1 minuto",
+   "pagina": 283,
+   "classes_cod": "C",
+   "resumo": "Pequenos prodígios: voz trovejante, chamas tremulando, tremores, portas batendo.",
+   "srd": {
+    "srd-5.2.1-en": "thaumaturgy",
+    "srd-5.1-en": "thaumaturgy"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Teia",
+   "nome_en": "Web",
+   "nivel": 2,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (um pedaço de teia de aranha)",
+   "duracao": "Concentração, até 1 hora",
+   "pagina": 283,
+   "classes_cod": "FM",
+   "resumo": "Teias grudentas prendem quem estiver na área.",
+   "srd": {
+    "srd-5.2.1-en": "web",
+    "srd-5.1-en": "web"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Telecinésia",
+   "nome_en": "Telekinesis",
+   "nivel": 5,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 284,
+   "classes_cod": "FM",
+   "resumo": "Move criaturas e objetos com a mente.",
+   "srd": {
+    "srd-5.2.1-en": "telekinesis",
+    "srd-5.1-en": "telekinesis"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Telepatia",
+   "nome_en": "Telepathy",
+   "nivel": 8,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Ilimitado",
+   "componentes": "V, S, M (um par de anéis de prata unidos)",
+   "duracao": "24 horas",
+   "pagina": 284,
+   "classes_cod": "M",
+   "resumo": "Elo telepático com alguém conhecido no mesmo plano.",
+   "srd": {},
+   "resumo_detalhado": "Nível 8, evocação. Liga sua mente à de uma criatura conhecida no mesmo plano por 24 horas: vocês trocam palavras, imagens e sensações."
+  },
+  {
+   "nome": "Teletransporte",
+   "nome_en": "Teleport",
+   "nivel": 7,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 285,
+   "classes_cod": "BFM",
+   "resumo": "Leva você e aliados a qualquer lugar do plano.",
+   "srd": {
+    "srd-5.2.1-en": "teleport",
+    "srd-5.1-en": "teleport"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Teletransporte Por Árvores",
+   "nome_en": "Transport via Plants",
+   "nivel": 6,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "3 metros",
+   "componentes": "V, S",
+   "duracao": "1 rodada",
+   "pagina": 286,
+   "classes_cod": "D",
+   "resumo": "Liga duas plantas para viajar entre elas.",
+   "srd": {
+    "srd-5.2.1-en": "transport-via-plants",
+    "srd-5.1-en": "transport-via-plants"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tempestade da Vingança",
+   "nome_en": "Storm of Vengeance",
+   "nivel": 9,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Visão",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 286,
+   "classes_cod": "D",
+   "resumo": "Tempestade enorme com trovão, ácido, raio e granizo.",
+   "srd": {
+    "srd-5.2.1-en": "storm-of-vengeance",
+    "srd-5.1-en": "storm-of-vengeance"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tempestade de Fogo",
+   "nome_en": "Fire Storm",
+   "nivel": 7,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "45 metros",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 286,
+   "classes_cod": "CDF",
+   "resumo": "Cubos de fogo que você distribui pela área.",
+   "srd": {
+    "srd-5.2.1-en": "fire-storm",
+    "srd-5.1-en": "fire-storm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tempestade de Gelo",
+   "nome_en": "Ice Storm",
+   "nivel": 4,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (um pouco de poeira e algumas gotas de água)",
+   "duracao": "Instantânea",
+   "pagina": 286,
+   "classes_cod": "DFM",
+   "resumo": "Granizo causa dano contundente e frio e deixa terreno difícil.",
+   "srd": {
+    "srd-5.2.1-en": "ice-storm",
+    "srd-5.1-en": "ice-storm"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tentáculos Negros de Evard",
+   "nome_en": "Evard's Black Tentacles",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "27 metros",
+   "componentes": "V, S, M (um pedaço de tentáculo de um polvo gigante ou lula gigante)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 286,
+   "classes_cod": "M",
+   "resumo": "Tentáculos agarram e esmagam criaturas numa área.",
+   "srd": {
+    "srd-5.2.1-en": "black-tentacles",
+    "srd-5.1-en": "black-tentacles"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Terremoto",
+   "nome_en": "Earthquake",
+   "nivel": 8,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "150 metros",
+   "componentes": "V, S, M (um pouco de poeira, uma pedra e um pedaço de barro)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 286,
+   "classes_cod": "CDF",
+   "resumo": "Terremoto violento que derruba e destrói estruturas.",
+   "srd": {
+    "srd-5.2.1-en": "earthquake",
+    "srd-5.1-en": "earthquake"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Terreno Alucinógeno",
+   "nome_en": "Hallucinatory Terrain",
+   "nivel": 4,
+   "escola": "ilusão",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "90 metros",
+   "componentes": "V, S, M (uma pedra, um galho e um pouco de planta verde)",
+   "duracao": "24 horas",
+   "pagina": 287,
+   "classes_cod": "BWDM",
+   "resumo": "Faz um terreno natural parecer outro.",
+   "srd": {
+    "srd-5.2.1-en": "hallucinatory-terrain",
+    "srd-5.1-en": "hallucinatory-terrain"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Toque Arrepiante",
+   "nome_en": "Chill Touch",
+   "nivel": 0,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "36 metros",
+   "componentes": "V, S",
+   "duracao": "1 rodada",
+   "pagina": 287,
+   "classes_cod": "WFM",
+   "resumo": "Mão espectral causa dano necrótico e impede o alvo de recuperar PV.",
+   "srd": {
+    "srd-5.2.1-en": "chill-touch",
+    "srd-5.1-en": "chill-touch"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Toque Chocante",
+   "nome_en": "Shocking Grasp",
+   "nivel": 0,
+   "escola": "evocação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S",
+   "duracao": "Instantânea",
+   "pagina": 287,
+   "classes_cod": "FM",
+   "resumo": "Toque elétrico com vantagem contra armadura de metal; o alvo perde reações.",
+   "srd": {
+    "srd-5.2.1-en": "shocking-grasp",
+    "srd-5.1-en": "shocking-grasp"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Toque Vampírico",
+   "nome_en": "Vampiric Touch",
+   "nivel": 3,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 287,
+   "classes_cod": "WM",
+   "resumo": "Toque necrótico que cura você pela metade do dano.",
+   "srd": {
+    "srd-5.2.1-en": "vampiric-touch",
+    "srd-5.1-en": "vampiric-touch"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tranca Arcana",
+   "nome_en": "Arcane Lock",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pó de ouro valendo, no mínimo, 25 po, consumido pela magia)",
+   "duracao": "Até ser dissipada",
+   "pagina": 287,
+   "classes_cod": "M",
+   "resumo": "Tranca mágica numa porta ou baú; só os escolhidos abrem.",
+   "srd": {
+    "srd-5.2.1-en": "arcane-lock",
+    "srd-5.1-en": "arcane-lock"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Truque de Corda",
+   "nome_en": "Rope Trick",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (pó de extrato de milho e um laço de pergaminho trançado)",
+   "duracao": "1 hora",
+   "pagina": 288,
+   "classes_cod": "M",
+   "resumo": "Corda leva a um espaço extradimensional escondido.",
+   "srd": {
+    "srd-5.2.1-en": "rope-trick",
+    "srd-5.1-en": "rope-trick"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Tsunami",
+   "nome_en": "Tsunami",
+   "nivel": 8,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 minuto",
+   "alcance": "Visão",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 6 rodadas",
+   "pagina": 288,
+   "classes_cod": "D",
+   "resumo": "Parede de água gigantesca que esmaga e arrasta.",
+   "srd": {
+    "srd-5.2.1-en": "tsunami"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Velocidade",
+   "nome_en": "Haste",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S, M (uma raspa de raiz de alcaçuz)",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 288,
+   "classes_cod": "FM",
+   "resumo": "Dobra o deslocamento, +2 CA e uma ação extra limitada.",
+   "srd": {
+    "srd-5.2.1-en": "haste",
+    "srd-5.1-en": "haste"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Ver o Invisível",
+   "nome_en": "See Invisibility",
+   "nivel": 2,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um pouco de talco e um pó de prata polvilhado)",
+   "duracao": "1 hora",
+   "pagina": 288,
+   "classes_cod": "BFM",
+   "resumo": "Vê criaturas invisíveis e o Plano Etéreo.",
+   "srd": {
+    "srd-5.2.1-en": "see-invisibility",
+    "srd-5.1-en": "see-invisibility"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Viagem Planar",
+   "nome_en": "Plane Shift",
+   "nivel": 7,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma haste metálica bifurcada valendo, no mínimo, 250 po, sintonizada com um plano de existência em particular)",
+   "duracao": "Instantânea",
+   "pagina": 288,
+   "classes_cod": "WCDFM",
+   "resumo": "Leva criaturas a outro plano ou bane um alvo.",
+   "srd": {
+    "srd-5.2.1-en": "plane-shift",
+    "srd-5.1-en": "plane-shift"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Vidência",
+   "nome_en": "Scrying",
+   "nivel": 5,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "10 minutos",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (um foco valendo, no mínimo, 1.000 po, como uma bola de cristal, espelho de prata ou fonte cheia de água benta)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 289,
+   "classes_cod": "BWCDM",
+   "resumo": "Observa uma criatura ou lugar à distância.",
+   "srd": {
+    "srd-5.2.1-en": "scrying",
+    "srd-5.1-en": "scrying"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Vínculo Protetor",
+   "nome_en": "Warding Bond",
+   "nivel": 2,
+   "escola": "abjuração",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (um par de anéis de platina valendo, no mínimo, 50 po cada, que você e o alvo devem usar pela duração)",
+   "duracao": "1 hora",
+   "pagina": 289,
+   "classes_cod": "C",
+   "resumo": "O alvo ganha +1 CA, salvaguardas e resistência; você divide o dano.",
+   "srd": {
+    "srd-5.2.1-en": "warding-bond",
+    "srd-5.1-en": "warding-bond"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Vinha Esmagadora",
+   "nome_en": "Grasping Vine",
+   "nivel": 4,
+   "escola": "conjuração",
+   "ritual": false,
+   "tempo": "1 ação bônus",
+   "alcance": "9 metros",
+   "componentes": "V, S",
+   "duracao": "Concentração, até 1 minuto",
+   "pagina": 289,
+   "classes_cod": "DR",
+   "resumo": "Vinha que puxa criaturas até ela com ação bônus.",
+   "srd": {},
+   "resumo_detalhado": "Nível 4, conjuração, ação bônus. Uma vinha surge e, a cada turno com ação bônus, puxa uma criatura até 6 m na direção dela (salvaguarda de Destreza)."
+  },
+  {
+   "nome": "Visão da Verdade",
+   "nome_en": "True Seeing",
+   "nivel": 6,
+   "escola": "adivinhação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (unguento para os olhos no valor de 25 po; ele é feito de pó de cogumelo, açafrão e gordura; e é consumido pela magia)",
+   "duracao": "1 hora",
+   "pagina": 289,
+   "classes_cod": "BWCFM",
+   "resumo": "Vê no escuro, o invisível, ilusões e formas verdadeiras.",
+   "srd": {
+    "srd-5.2.1-en": "true-seeing",
+    "srd-5.1-en": "true-seeing"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Visão no Escuro",
+   "nome_en": "Darkvision",
+   "nivel": 2,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (ou um pedaço de cenoura seca ou uma ágata)",
+   "duracao": "8 horas",
+   "pagina": 289,
+   "classes_cod": "DFMR",
+   "resumo": "Dá visão no escuro de 18 m por 8 horas.",
+   "srd": {
+    "srd-5.2.1-en": "darkvision",
+    "srd-5.1-en": "darkvision"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Vitalidade Falsa",
+   "nome_en": "False Life",
+   "nivel": 1,
+   "escola": "necromancia",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Pessoal",
+   "componentes": "V, S, M (uma pequena quantidade de álcool ou bebidas destiladas)",
+   "duracao": "1 hora",
+   "pagina": 289,
+   "classes_cod": "FM",
+   "resumo": "Ganha PV temporários.",
+   "srd": {
+    "srd-5.2.1-en": "false-life",
+    "srd-5.1-en": "false-life"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Voo",
+   "nome_en": "Fly",
+   "nivel": 3,
+   "escola": "transmutação",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "Toque",
+   "componentes": "V, S, M (uma pena da asa de qualquer pássaro)",
+   "duracao": "Concentração, até 10 minutos",
+   "pagina": 290,
+   "classes_cod": "WFM",
+   "resumo": "O alvo ganha deslocamento de voo de 18 m.",
+   "srd": {
+    "srd-5.2.1-en": "fly",
+    "srd-5.1-en": "fly"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Zombaria Viciosa",
+   "nome_en": "Vicious Mockery",
+   "nivel": 0,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V",
+   "duracao": "Instantânea",
+   "pagina": 290,
+   "classes_cod": "B",
+   "resumo": "Insulto mágico causa dano psíquico e desvantagem no próximo ataque do alvo.",
+   "srd": {
+    "srd-5.2.1-en": "vicious-mockery",
+    "srd-5.1-en": "vicious-mockery"
+   },
+   "resumo_detalhado": ""
+  },
+  {
+   "nome": "Zona da Verdade",
+   "nome_en": "Zone of Truth",
+   "nivel": 2,
+   "escola": "encantamento",
+   "ritual": false,
+   "tempo": "1 ação",
+   "alcance": "18 metros",
+   "componentes": "V, S",
+   "duracao": "10 minutos",
+   "pagina": 290,
+   "classes_cod": "BCP",
+   "resumo": "Criaturas na área não conseguem mentir deliberadamente.",
+   "srd": {
+    "srd-5.2.1-en": "zone-of-truth",
+    "srd-5.1-en": "zone-of-truth"
+   },
+   "resumo_detalhado": ""
+  }
+ ]
+}
