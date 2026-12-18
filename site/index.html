@@ -6244,7 +6244,10 @@ const CAT=[
   L:d=>d.itens.map(x=>({n:x.n,en:x.en,s:`ND ${x.nd==null?"—":x.nd} · ${x.t} · regras ${x.ed}`,tx:"",lic:x.ed==="2014"?"a":"b",open:()=>{ if(window.BS){ BS.q=x.n; BS.ed=x.ed; } goto("bestiary"); }}))},
  {k:"itens",f:"itens",t:"Itens mágicos",ic:"💎",d:"Itens mágicos do SRD 5.2.1 e 5.1, com sintonização",go:"rmagic",
   L:d=>d.itens.map(x=>({n:x.n,en:"",s:String(x.tr||"").replace(/,/g,", ")+(x.at?" · sintonização":""),tx:x.t,lic:x.ed==="2014"?"a":"b",open:()=>{ if(window.RG) RG.q=x.n; goto("rmagic"); }}))},
- {k:"equip",f:null,t:"Equipamento",ic:"🎒",d:"Armas, armaduras, ferramentas, montarias e serviços (resumo do Livro do Jogador)",go:"items"}
+ {k:"equip24",f:"equip24",t:"Equipamento 2024 (SRD)",ic:"⚔️",d:"Armas com maestria, armaduras, propriedades e equipamento de aventura das regras 2024",view:"equip24",
+  L:d=>d.itens.map(x=>({n:x.n,en:"",s:x.s+(x.p?" · p. "+x.p:""),tx:x.t,lic:"b"}))},
+ {k:"equip",f:null,t:"Equipamento",ic:"🎒",d:"Armas, armaduras, ferramentas, montarias e serviços (resumo do Livro do Jogador)",go:"items",
+  L:()=>(typeof ITEMS!=="undefined"?ITEMS:[]).map(i=>({n:i.n,en:"",s:[i.s||i.c,i.p,i.w].filter(v=>v&&v!=="–").join(" · "),r:i.d||"",tx:"",lic:"",open:()=>{ if(typeof IT!=="undefined") IT.q=i.n; const e=document.getElementById("it_q"); if(e) e.value=i.n; goto("items"); }}))}
 ];
 window.bbGo=k=>{ const c=CAT.find(x=>x.k===k); if(!c) return; if(c.view){ BB.view=c.view; BB.q=""; paint(); window.scrollTo(0,0); } else goto(c.go); };
 window.bbQ=v=>{ BB.q=v; clearTimeout(BB.timer); BB.timer=setTimeout(()=>{ paint(true); },180); };
@@ -6253,7 +6256,7 @@ const RES={};
 window.bbOpen=(k,i)=>{ const r=(RES[k]||[])[i]; if(r&&r.open) r.open(); };
 function rowHtml(c,r,i){ return `<details class="bb-row"><summary><b>${E(r.n)}</b>${r.en&&r.en!==r.n?` <span class="sm">(${E(r.en)})</span>`:""} <span class="sm">· ${E(r.s||"")}</span>${r.r?`<div class="sm">${E(r.r)}</div>`:""}</summary>
   ${r.tx?`<div class="tx">${E(r.tx)}</div><div class="bb-src">${E(LIC[r.lic]||"")}</div>`:""}${r.open||c.go?`<button onclick="bbOpen('${c.k}',${i})">Abrir em ${E(c.t)}</button>`:""}</details>`; }
-function allLoaded(){ return Promise.all(CAT.filter(c=>c.f).map(c=>load(c.f).then(d=>[c.k,d]).catch(()=>[c.k,null]))); }
+function allLoaded(){ return Promise.all(CAT.map(c=>c.f?load(c.f).then(d=>[c.k,d]).catch(()=>[c.k,null]):Promise.resolve([c.k,c.L?{itens:[]}:null]))); }
 function search(){ const q=nk(BB.q); const box=$$("bb_res"); if(!box) return;
   if(q.length<2){ box.innerHTML=""; return; }
   box.innerHTML=`<p class="small">Procurando…</p>`;

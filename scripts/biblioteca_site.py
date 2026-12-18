@@ -51,3 +51,21 @@ for (f, name), ce in zip(SUB14.items(), EN):
     subs.append({"n": name, "c": pt_of.get(ce, ce), "ce": ce, "ed": "2014", "t": clean(re.sub(r"^#{4,6}\s*", "", m.group(1), flags=re.M)), "p": int(pg.group(1)) if pg else None})
 W("site/regras/subclasses.json", {"meta": {"a51": a51["meta"]["atribuicao"], "a52": a52["meta"]["atribuicao"]}, "itens": sorted(subs, key=lambda x: (x["c"], x["ed"]))})
 print(f"{len(subs)} subclasses")
+
+# Equipamento das regras 2024 (SRD 5.2.1): armas com maestria, armaduras e descrições de equipamento/propriedades
+eq = J("regras/srd-5.2.1-en/json/equipamento.json")
+E2 = eq["itens"]; desc = {n(x["nome"]): clean(x["texto"]) for x in E2["descricoes"]}
+rows = []
+for w in E2["armas"]:
+    t = f"Damage: {w['dano']}\nProperties: {w['propriedades']}\nMastery: {w['maestria']}\nWeight: {w['peso']} · Cost: {w['custo']}"
+    if desc.get(n(w["maestria"])): t += f"\n\n{w['maestria']}: {desc[n(w['maestria'])]}"
+    rows.append({"n": w["nome"], "k": "Arma", "s": (w.get("categoria") or "Weapon") + f" · {w['dano']} · maestria {w['maestria']}", "t": t, "p": w.get("pagina")})
+for a in E2["armaduras"]:
+    t = f"AC: {a['ca']}\nStrength: {a['forca']} · Stealth: {a['furtividade']}\nWeight: {a['peso']} · Cost: {a['custo']}"
+    rows.append({"n": a["nome"], "k": "Armadura", "s": f"CA {a['ca']} · {a['custo']}", "t": t, "p": a.get("pagina")})
+seen_n = {n(r["n"]) for r in rows}
+for d in E2["descricoes"]:
+    if n(d["nome"]) in seen_n: continue
+    rows.append({"n": d["nome"], "k": d.get("secao") or "Equipamento", "s": d.get("secao") or "", "t": clean(d["texto"]), "p": d.get("pagina")})
+W("site/regras/equip24.json", {"meta": {"a52": a52["meta"]["atribuicao"]}, "itens": rows})
+print(f"{len(rows)} entradas de equipamento 2024")
