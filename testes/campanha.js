@@ -54,6 +54,13 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await gm.waitForTimeout(1500); await gm.evaluate(() => bsToMap()); await gm.waitForTimeout(800); await gm.evaluate(() => bsToIni()); await gm.waitForTimeout(600);
   console.log('monstros no mapa:', await gm.evaluate(c => [...window.__mockStore.entries()].filter(([k, v]) => k.startsWith(`campanhas/${c}/tokens/`) && v.hpMax).length, code),
     'iniciativa:', await gm.evaluate(c => [...window.__mockStore.keys()].filter(k => k.startsWith(`campanhas/${c}/iniciativa/`)).length, code));
+  // XP do encontro: mestre dá, jogador soma na ficha
+  await pl.evaluate(() => { openChar(); setMode('use'); }); await pl.waitForTimeout(300);
+  const xp0 = await pl.evaluate(() => +S.xp || 0);
+  await gm.evaluate(() => bsXP()); await gm.waitForTimeout(200); await gm.click('#dlg_ok'); await gm.waitForTimeout(800);
+  console.log('aviso de XP:', await pl.evaluate(() => { const e = document.getElementById('xp_offer'); return e && e.innerText.split('\n')[0]; }));
+  await pl.click('#xp_offer button.primary'); await pl.waitForTimeout(300);
+  console.log('XP do jogador:', xp0, '→', await pl.evaluate(() => +S.xp), 'aviso some:', await pl.evaluate(() => !document.getElementById('xp_offer')));
   await gm.evaluate(c => mpOpen(c), code); await gm.waitForTimeout(900);
   await gm.evaluate(() => { const id = Object.keys(MP.tok).find(k => MP.tok[k].hpMax); mpSel(id); }); await gm.waitForTimeout(200);
   await gm.fill('#mp2_hp', '4'); await gm.click('text=Dano'); await gm.waitForTimeout(300);

@@ -5738,7 +5738,12 @@ function camps(){
   if(!B.camps) return `<p class="small">Procurando suas campanhas…</p>`;
   if(!B.camps.length) return `<p class="small">Crie uma campanha (como mestre) para levar o encontro ao mapa e à iniciativa.</p>`;
   return `<div class="row2" style="align-items:center"><select aria-label="Campanha" onchange="BS.camp=this.value">${B.camps.map(c=>`<option value="${E(c.id)}" ${B.camp===c.id?"selected":""}>${E(c.nome)}</option>`).join("")}</select>
-    <button onclick="bsToMap()" title="Cria um token para cada criatura, com os PV">🗺️ Pôr no mapa</button><button onclick="bsToIni()" title="Rola e coloca cada grupo na iniciativa da campanha">⚔ Pôr na iniciativa</button></div>`; }
+    <button onclick="bsToMap()" title="Cria um token para cada criatura, com os PV">🗺️ Pôr no mapa</button><button onclick="bsToIni()" title="Rola e coloca cada grupo na iniciativa da campanha">⚔ Pôr na iniciativa</button><button onclick="bsXP()" title="Divide o XP dos monstros entre os personagens; cada jogador recebe um aviso para somar na ficha">🏆 Dar XP</button></div>`; }
+window.bsXP=()=>{ const c=B.camp; if(!c) return; const d=difficulty(), P=party(), ms=encMons(); if(!d.xp) { toast("Os monstros deste encontro não têm XP"); return; }
+  const each=Math.floor(d.xp/Math.max(1,P.length)), nome=ms.map(x=>(x.q>1?x.q+"× ":"")+x.m.n).join(", ").slice(0,140);
+  ask(`Dar ${each.toLocaleString("pt-BR")} XP para cada um dos ${P.length} personagens (${d.xp.toLocaleString("pt-BR")} XP do encontro)? Cada jogador recebe um aviso na ficha para somar.`,"Dar XP",async()=>{
+    try{ const id="x"+Date.now().toString(36); await AUTH.db.doc(`campanhas/${c}/premios/${id}`).set({xp:each,total:d.xp,n:P.length,nome,em:Date.now(),por:AUTH.name||"Mestre"});
+      toast("XP enviado aos jogadores"); }catch(e){ toast("Não consegui enviar o XP"); } }); };
 const TAM={tiny:1,small:1,medium:1,large:2,huge:3,gargantuan:4};
 const tamOf=m=>{ const w=(String(m.t).match(/^(\w+)/)||[])[1]; return TAM[String(w).toLowerCase()]||1; };
 window.bsToMap=async()=>{ const c=B.camp; if(!c) return; let n=0, i=0;
@@ -6046,6 +6051,9 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape") hoClose(); });
 <!-- extras:start --><style id="extras-css">
 .wz-dup{position:absolute;top:8px;right:44px;background:transparent;border:1px solid rgba(201,162,39,.35);border-radius:8px;color:inherit;cursor:pointer;font-size:14px;padding:2px 7px;line-height:20px}
 .wz-char:not(:has(.wz-del)) .wz-dup{right:8px}
+#xp_offer{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;z-index:55;background:#1d1813;color:#efe3d0;border:1px solid #c9a227;border-radius:12px;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 24px rgba(0,0,0,.5);max-width:calc(100vw - 24px)}
+#xp_offer .small{color:#cdbb9c}
+
 #s_inv .carga{margin-top:8px}
 #s_inv .cbar{height:6px;border-radius:4px;background:rgba(0,0,0,.12);overflow:hidden;margin-top:3px}
 #s_inv .cbar i{display:block;height:100%;background:#4f7d3d}
@@ -6095,6 +6103,24 @@ function pushConds(){ try{
 const _sv=save;
 save=function(){ const r=_sv.apply(this,arguments); clearTimeout(cT); cT=setTimeout(pushConds,400); return r; };
 window.save=save;
+/* XP dado pelo mestre (campanhas/<C>/premios): o jogador vê um aviso na ficha e soma com um toque */
+const XPW={id:null,un:null,list:[]};
+function xpSub(code){ if(XPW.id===code) return; if(XPW.un){ try{XPW.un();}catch(e){} } XPW.id=code; XPW.list=[]; XPW.un=null;
+  if(!code||!(AUTH.in&&AUTH.db&&AUTH.id)) { xpPaint(); return; }
+  XPW.un=AUTH.db.collection(`campanhas/${code}/premios`).onSnapshot(s=>{ if(XPW.id!==code) return; XPW.list=s.docs.map(d=>({id:d.id,d:d.data()||{}})).sort((a,b)=>(a.d.em||0)-(b.d.em||0)); xpPaint(); },()=>{}); }
+function xpPend(){ const got=(S&&S.xpGot)||[], since=Date.now()-36*3600e3; return UI.gm?[]:XPW.list.filter(x=>!got.includes(x.id)&&(x.d.em||0)>since&&+x.d.xp>0); }
+function xpPaint(){ let el=document.getElementById("xp_offer"); const L=(UI.screen==="sheet"&&S&&S.camp&&S.camp.id===XPW.id)?xpPend():[];
+  if(!L.length){ if(el) el.remove(); return; }
+  if(!el){ el=document.createElement("div"); el.id="xp_offer"; el.setAttribute("role","status"); document.body.appendChild(el); }
+  const x=L[0]; el.innerHTML=`<span>🏆 O mestre deu <b>${(+x.d.xp).toLocaleString("pt-BR")} XP</b>${x.d.nome?` <span class="small">(${escH(x.d.nome)})</span>`:""}${L.length>1?` <span class="small">+${L.length-1} outro${L.length>2?"s":""}</span>`:""}</span>
+    <button class="primary" onclick="xpTake('${x.id}',true)">Somar na ficha</button><button onclick="xpTake('${x.id}',false)">Ignorar</button>`; }
+window.xpTake=function(id,add){ const x=XPW.list.find(y=>y.id===id); if(!x) return; S.xpGot=(S.xpGot||[]).concat(id).slice(-60);
+  if(add){ const old=+S.xp||0; S.xp=old+(+x.d.xp||0); if(typeof addLog==="function") addLog(`🏆 +${x.d.xp} XP (${escH(x.d.nome||"encontro")})`,"XP");
+    const L=S.level||1; const nx=(typeof XP_TABLE!=="undefined")?XP_TABLE[L]:null; toast(`+${x.d.xp} XP${nx&&S.xp>=nx&&L<20?". Dá para subir de nível!":""}`); }
+  save(); renderAll(); xpPaint(); };
+const _raX=renderAll;
+renderAll=function(){ const r=_raX.apply(this,arguments); try{ if(UI.screen==="sheet"&&S&&S.camp&&S.camp.id) xpSub(S.camp.id); xpPaint(); }catch(e){ console.error("xp",e); } return r; };
+window.renderAll=renderAll;
 /* Duplicar personagem: copia a ficha inteira para um novo personagem (sem a campanha) */
 const _rc=renderChars;
 renderChars=function(){ const r=_rc.apply(this,arguments);
