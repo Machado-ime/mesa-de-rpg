@@ -1,0 +1,17 @@
+{
+  "name": "mesa-firebase-sdk",
+  "private": true,
+  "description": "Empacota o Firebase usado pela Mesa de RPG no GitHub Pages",
+  "dependencies": {
+    "firebase": "13.5.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.x",
+    "@firebase/rules-unit-testing": "*",
+    "firebase-tools": "15.40.0"
+  },
+  "scripts": {
+    "sdk": "./gerar-sdk.sh",
+    "emulador": "cd ../.. && firebase emulators:start --only auth,firestore --project demo-mesa"
+  }
+}

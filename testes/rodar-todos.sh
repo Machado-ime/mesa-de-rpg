@@ -13,5 +13,10 @@ for t in fumaca classes rapida campanha documentos biblioteca magicos homebrew c
   echo "$fim" | grep -qE "ERROS \(0\)|errs \[\]" || { falhas=$((falhas+1)); echo "$out" | tail -15; }
 done
 if [ -n "${1:-}" ]; then v=$(node testes/acessibilidade.js "$URL" "$1" 2>&1 | grep "regras violadas" | grep -vc ": 0 regras"); echo "acessibilidade: $v tela(s) com problema"; [ "$v" = 0 ] || falhas=$((falhas+1)); fi
+# Firebase (site próprio): só se o emulador estiver ligado (scripts/firebase: npm run emulador)
+if curl -s -o /dev/null http://127.0.0.1:8080/; then for t in firebase-regras firebase-site; do
+  out=$(node "testes/$t.js" "$URL" 2>&1); fim=$(echo "$out" | grep -E "ERROS \(" | tail -1); echo "$t: ${fim:-sem resumo}"
+  echo "$fim" | grep -q "ERROS (0)" || { falhas=$((falhas+1)); echo "$out" | tail -15; }
+done; else echo "firebase: emulador desligado, pulei"; fi
 echo; [ $falhas = 0 ] && echo "Tudo certo." || echo "$falhas teste(s) com problema."
 exit $falhas

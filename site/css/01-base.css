@@ -278,3 +278,7 @@ body{overflow-x:clip}
 @media(max-width:800px){main{padding-bottom:96px}}
 .ctag{display:inline-block;font-size:10px;padding:0 5px;border-radius:7px;border:1px solid var(--line);color:var(--muted);margin:1px 2px 0 0}
 .ctag.P{border-color:var(--gold);color:var(--gold)}
+/* login com Google (site próprio) */
+.login-card #lg_google{display:flex;align-items:center;justify-content:center;gap:10px}
+.login-card .g-logo{width:22px;height:22px;background:#fff;border-radius:50%;padding:2px;flex:none}
+.login-card button.link{background:none;border:none;color:var(--gold);text-decoration:underline;margin-top:12px;font-size:14px;cursor:pointer;min-height:32px}

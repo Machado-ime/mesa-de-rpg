@@ -13,3 +13,4 @@ Thumbs.db
 desktop.ini
 .vscode/
 *.tmp
+node_modules
