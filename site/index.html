@@ -4012,6 +4012,8 @@ ensureDom();
 })();
 </script><!-- mapa:end -->
 <!-- rolagens:start --><style id="rolagens-css">
+.rl-tot.is-crit{color:#3fae5a!important}.rl-tot.is-fumble{color:#d0534a!important}
+.rl-again{min-height:0!important;min-width:0!important;padding:0 6px!important;font-size:13px;line-height:18px;margin-left:4px;background:transparent;border:1px solid rgba(201,162,39,.4);border-radius:8px;color:inherit;cursor:pointer}
 .rl-fab{position:fixed;right:16px;bottom:16px;z-index:55;width:54px;height:54px;border-radius:50%;font-size:26px;padding:0;background:var(--panel2);border:2px solid var(--gold);box-shadow:0 4px 14px rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center}
 .rl-fab:hover{filter:brightness(1.15)}
 .rl-fab .bd{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:#b3412f;color:#fff;font:700 12px system-ui,sans-serif;display:flex;align-items:center;justify-content:center;padding:0 5px}
@@ -4177,6 +4179,7 @@ function write(c,ent){
 }
 function post(c,e,pub){
   const ent=Object.assign({em:Date.now(),uid:AUTH.id||"local",quem:AUTH.name||"Jogador",pers:"",txt:"",total:"",tipo:"livre",oculto:false},e);
+  if(ent.expr==null) delete ent.expr; if(ent.lab==null) delete ent.lab;
   ent.txt=String(ent.txt).slice(0,1200); ent.total=String(ent.total==null?"":ent.total).slice(0,12); ent.pers=String(ent.pers||"").slice(0,60);
   if(!c||!online()){ ent.camp=null; addLocal(ent); paintFeed(); return; }
   if(!pub&&R.secret&&isGM(c)){
@@ -4198,7 +4201,7 @@ function freeRoll(expr){
   let tag=""; if(r.d20===20) tag=' <span class="crit">CRÍTICO!</span>'; else if(r.d20===1) tag=' <span class="fumble">falha crítica</span>';
   const md=r.advUsed?` <span class="small">(${R.mode==="v"?"vantagem":"desvantagem"})</span>`:(R.mode!=="n"&&!r.hasD20?` <span class="small">(vantagem só vale para d20)</span>`:"");
   const c=R.code;
-  post(c,{txt:`<b>${esc(lab||expr)}</b>${md}: ${r.det} = <b>${r.total}</b>${tag}`,total:r.total,tipo:"livre",pers:persFor(c)});
+  post(c,{txt:`<b>${esc(lab||expr)}</b>${md}: ${r.det} = <b>${r.total}</b>${tag}`,total:r.total,tipo:"livre",pers:persFor(c),expr:expr.slice(0,60),lab:lab});
   if(labEl) labEl.value="";
   if(R.tab!=="log") setTab("log");
 }
@@ -4207,7 +4210,7 @@ window.rlQuick=function(f){ freeRoll("1d"+f); };
 /* rolagem vinda de outras telas (ex.: bestiário): rola, registra e devolve o resultado */
 window.rlFree=function(expr,lab){ const r=roll(expr,R.mode); if(!r) return null;
   let tag=""; if(r.d20===20) tag=' <span class="crit">CRÍTICO!</span>'; else if(r.d20===1) tag=' <span class="fumble">falha crítica</span>';
-  const c=R.code; post(c,{txt:`<b>${esc(String(lab||expr).slice(0,80))}</b>: ${r.det} = <b>${r.total}</b>${tag}`,total:r.total,tipo:"livre",pers:persFor(c)}); return r; };
+  const c=R.code; post(c,{txt:`<b>${esc(String(lab||expr).slice(0,80))}</b>: ${r.det} = <b>${r.total}</b>${tag}`,total:r.total,tipo:"livre",pers:persFor(c),expr:String(expr).slice(0,60),lab:String(lab||"").slice(0,60)}); return r; };
 window.rlMode=function(m){ R.mode=m; paintModes(); };
 window.rlSecret=function(v){ R.secret=!!v; paintModes(); };
 window.rlToggle=function(v){ R.open=v==null?!R.open:!!v; if(R.open) R.unread=0; place(); if(R.open){ const e=q("rl_expr"); if(e&&window.innerWidth>600) e.focus(); } };
@@ -4399,7 +4402,8 @@ function paintFeed(){
     if(x.oculto&&x.camp){ const g=document.createElement("span"); g.className="sct"; g.textContent="🔒 só você vê"; top.appendChild(g); }
     const t=document.createElement("span"); t.className="rl-t"; t.textContent=hm(x.em); top.appendChild(t);
     const tx=document.createElement("div"); tx.className="rl-tx"; tx.appendChild(safeFrag(x.txt));
-    const tot=document.createElement("div"); tot.className="rl-tot"; tot.textContent=String(x.total==null?"":x.total).slice(0,12);
+    const tot=document.createElement("div"); tot.className="rl-tot"+(/class="crit"/.test(x.txt||"")?" is-crit":/class="fumble"/.test(x.txt||"")?" is-fumble":""); tot.textContent=String(x.total==null?"":x.total).slice(0,12);
+    if(x.expr&&x.uid===(AUTH.id||"local")&&typeof x.expr==="string"){ const rb=document.createElement("button"); rb.className="rl-again"; rb.textContent="↻"; rb.title="Rolar de novo"; rb.setAttribute("aria-label","Rolar de novo: "+(x.lab||x.expr)); rb.onclick=()=>window.rlFree(x.expr,x.lab||x.expr); top.appendChild(rb); }
     row.appendChild(top); row.appendChild(tot); row.appendChild(tx); box.appendChild(row);
   }
   if(!c||isGM(c)){ if(items.length){ const b=document.createElement("button"); b.className="small"; b.style.marginTop="6px"; b.textContent=c?"Apagar registro da campanha":"Limpar histórico deste aparelho"; b.onclick=()=>rlClearLog(); box.appendChild(b); } }
@@ -6017,6 +6021,42 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape") hoClose(); });
 
 })();
 </script><!-- documentos:end -->
+
+<!-- extras:start --><style id="extras-css">
+.wz-dup{position:absolute;top:8px;right:44px;background:transparent;border:1px solid rgba(201,162,39,.35);border-radius:8px;color:inherit;cursor:pointer;font-size:14px;padding:2px 7px;line-height:20px}
+.wz-char:not(:has(.wz-del)) .wz-dup{right:8px}
+.wz-open{position:absolute;inset:0;width:100%;height:100%;background:transparent!important;border:0!important;border-radius:inherit;cursor:pointer;z-index:0;padding:0;min-height:0}
+.wz-char .wz-del,.wz-char .wz-dup{z-index:1}
+.wz-char:focus-within{outline:2px solid #c9a227;outline-offset:2px}
+</style>
+<script id="extras-js">
+(function(){
+/* Duplicar personagem: copia a ficha inteira para um novo personagem (sem a campanha) */
+const _rc=renderChars;
+renderChars=function(){ const r=_rc.apply(this,arguments);
+  try{ const cards=document.querySelectorAll("#mc_grid .wz-char");
+    CH.list.forEach((c,i)=>{ const el=cards[i]; if(!el||el.querySelector(".wz-dup")) return;
+      el.removeAttribute("role"); el.removeAttribute("tabindex"); el.onkeydown=null; el.removeAttribute("onkeydown");
+      const o=document.createElement("button"); o.className="wz-open"; o.setAttribute("aria-label","Abrir "+(c.name||"personagem")); o.onclick=e=>{ e.stopPropagation(); openChar(c.id); }; el.insertBefore(o,el.firstChild);
+      const b=document.createElement("button"); b.className="wz-dup"; b.textContent="⧉"; b.title="Duplicar personagem"; b.setAttribute("aria-label","Duplicar "+(c.name||"personagem"));
+      b.onclick=e=>{ e.stopPropagation(); dupChar(c.id); }; el.appendChild(b); }); }catch(e){ console.error("extras",e); }
+  return r; };
+window.renderChars=renderChars;
+window.dupChar=async function(id){
+  const src=readIdx().find(x=>x.id===id); if(!src) return;
+  try{
+    await loadChar(id);
+    const d=structuredClone(S); delete d.camp; delete d._undo; delete d._ts;
+    d.name=((S.name||src.name||"Personagem")+" (cópia)").slice(0,60);
+    d.log=[{h:`⧉ Cópia de <b>${escH(S.name||src.name||"")}</b>`,t:new Date().toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})}];
+    if(AUTH.t){ clearTimeout(AUTH.t); pushCloud(); }
+    const cid="c"+Date.now().toString(36); UI.cid=cid; S=d; syncLevel();
+    CH.list.push({id:cid,name:S.name,desc:descOf(S)}); writeIdx(); save();
+    UI.screen="chars"; renderAll(); toast(`${S.name} criado. Toque nele para abrir e renomear.`);
+  }catch(e){ console.error("extras",e); toast("Não consegui duplicar"); }
+};
+})();
+</script><!-- extras:end -->
 
 <!-- prefs:start --><style id="prefs-css">
 #pf_btn{font-weight:700;letter-spacing:.02em}
