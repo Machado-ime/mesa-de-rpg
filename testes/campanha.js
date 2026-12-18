@@ -38,11 +38,15 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await gm.evaluate(() => mp2Tool('area')); a = at(4, 3, d); await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.up(); await gm.waitForTimeout(300);
   await gm.evaluate(() => { mp2Set('areaTipo', 'cone'); mp2Tool('area'); mp2Tool('area'); }); a = at(10, 10, d); z = at(14, 10, d);
   await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.move(z.x, z.y, { steps: 4 }); await gm.mouse.up(); await gm.waitForTimeout(300);
+  // marcadores: um público e um secreto do mestre
+  await gm.evaluate(() => { MP2.pinTxt = 'Armadilha'; MP2.pinSecret = true; mp2Tool('pin'); }); a = at(5, 5, d); await gm.mouse.click(a.x, a.y); await gm.waitForTimeout(300);
+  await gm.evaluate(() => { MP2.pinTxt = 'Porta'; MP2.pinSecret = false; }); a = at(4, 4, d); await gm.mouse.click(a.x, a.y); await gm.waitForTimeout(300); a = at(15, 12, d); await gm.evaluate(() => { MP2.pinTxt = 'Escondido'; }); await gm.mouse.click(a.x, a.y); await gm.waitForTimeout(300); await gm.evaluate(() => mp2Tool('pin'));
   await gm.evaluate(() => mp2Tool('ruler')); a = at(2, 2, d); z = at(7, 4, d);
   await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.move(z.x, z.y, { steps: 4 }); await gm.mouse.up(); await gm.waitForTimeout(300);
   console.log('névoa/áreas:', await gm.evaluate(c => { const f = window.__mockStore.get(`campanhas/${c}/mapa/neblina`); return JSON.stringify({ on: f && f.on, areas: [...window.__mockStore.keys()].filter(k => k.includes('/areas/')).length }); }, code));
   await pl.waitForTimeout(600);
   await pl.evaluate(() => { mpZoom(0); document.getElementById('mp_view').scrollIntoView(); }); await pl.waitForTimeout(400); await pl.screenshot({ path: '/tmp/camp_pl_fog.png' });
+  console.log('marcadores mestre/jogador:', await gm.evaluate(() => document.querySelectorAll('#mp_stage .mp-pin').length), await pl.evaluate(() => [...document.querySelectorAll('#mp_stage .mp-pin')].map(e => e.innerText).join(',')));
   console.log('jogador vê névoa:', await pl.evaluate(() => !!(MP2.fog && MP2.fog.on) + ' áreas ' + Object.keys(MP2.areas).length));
   await gm.screenshot({ path: '/tmp/camp_gm_map.png' }); await pl.screenshot({ path: '/tmp/camp_pl_map.png' });
   // rolagem do jogador aparece para o mestre

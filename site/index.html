@@ -5382,6 +5382,11 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 
 </script><!-- classes:end -->
 <!-- mapa2:start --><style id="mapa2-css">
+.mp-pin{position:absolute;z-index:4;transform:translate(-50%,-100%);pointer-events:none;display:flex;flex-direction:column;align-items:center}
+.mp-pin span{background:rgba(20,16,12,.88);color:#f3e7cf;font-size:11px;padding:1px 6px;border-radius:6px;white-space:nowrap;max-width:160px;overflow:hidden;text-overflow:ellipsis;order:-1;margin-bottom:2px}
+.mp-pin i{width:14px;height:14px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.6)}
+.mp-pin.sec span{border:1px dashed #c9a227}
+
 .mp-tok .tcnd{position:absolute;top:-8px;right:-8px;display:flex;gap:1px;background:rgba(20,16,12,.85);border-radius:9px;padding:1px 3px;z-index:3;pointer-events:none}
 .mp-tok .tcnd i{font-style:normal;font-size:11px;line-height:14px}
 .tcc .chip{display:inline-flex;align-items:center;gap:3px;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.4);border-radius:10px;padding:0 6px;font-size:12px}
@@ -5429,11 +5434,13 @@ const CORES=["#e0533f","#5b8fc7","#5fa35a","#d4a64a","#a06bd0"];
 function sync(){
   const code=MP().code&&MP().ready!==false?MP().code:null;
   if(code===T.code) return;
-  if(T.unA){ try{T.unA();}catch(e){} T.unA=null; } if(T.unF){ try{T.unF();}catch(e){} T.unF=null; }
+  if(T.unA){ try{T.unA();}catch(e){} T.unA=null; } if(T.unF){ try{T.unF();}catch(e){} T.unF=null; } if(T.unP){ try{T.unP();}catch(e){} T.unP=null; }
+  T.pins={};
   T.code=code; T.areas={}; T.fog=null; T.tool=null; T.ruler=null; T.draft=null;
   if(!code||!online()) return;
   T.unA=AUTH.db.collection(`campanhas/${code}/areas`).onSnapshot(s=>{ if(T.code!==code) return; const o={}; s.docs.forEach(d=>{ o[d.id]=d.data()||{}; }); T.areas=o; draw(); bar(); },()=>{ T.unA=null; });
-  T.unF=AUTH.db.doc(`campanhas/${code}/mapa/neblina`).onSnapshot(s=>{ if(T.code!==code) return; T.fog=s.exists?(s.data()||null):null; drawFog(); bar(); },()=>{ T.unF=null; });
+  T.unP=AUTH.db.collection(`campanhas/${code}/marcas`).onSnapshot(s=>{ if(T.code!==code) return; const o={}; s.docs.forEach(d=>{ o[d.id]=d.data()||{}; }); T.pins=o; drawPins(); bar(); },()=>{ T.unP=null; });
+  T.unF=AUTH.db.doc(`campanhas/${code}/mapa/neblina`).onSnapshot(s=>{ if(T.code!==code) return; T.fog=s.exists?(s.data()||null):null; drawFog(); drawPins(); bar(); },()=>{ T.unF=null; });
 }
 
 /* ---------- névoa: bitset de quadrados revelados em base64 ---------- */
@@ -5503,6 +5510,9 @@ function catcher(){ const st=$$("mp_stage"); if(!st) return; let c=$$("mp_catch"
       if(T.tool==="ruler"){ T.ruler={a:snapC(p),b:snapC(p)}; }
       else if(T.tool==="area"){ const o=T.areaTipo==="cubo"?{x:Math.round(p.x),y:Math.round(p.y)}:snapH(p); T.draft={tipo:T.areaTipo,x:o.x,y:o.y,ang:0,tam:T.areaTam,cor:T.cor}; }
       else if(T.tool==="fog"){ T.fogDrag={a:p,b:p}; }
+      else if(T.tool==="pin"){ const q=snapC(p), txt=(T.pinTxt||"").trim().slice(0,60)||"Marcador"; const id="m"+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+        const m={x:q.x,y:q.y,txt,cor:T.cor,secreto:!!(MP().gm&&T.pinSecret),dono:AUTH.id,donoNome:AUTH.name||"Jogador",em:Date.now()}; T.pins[id]=m; drawPins(); bar();
+        AUTH.db.doc(`campanhas/${T.code}/marcas/${id}`).set(m).catch(()=>{ delete T.pins[id]; drawPins(); bar(); toast("Não consegui pôr o marcador"); }); return; }
       c.dataset.down="1"; draw(); });
     c.addEventListener("pointermove",ev=>{ if(!c.dataset.down) return; const p=pt(ev);
       if(T.tool==="ruler"&&T.ruler){ T.ruler.b=snapC(p); draw(); }
@@ -5528,17 +5538,19 @@ function bar(){
   const view=$$("mp_view"); if(!view||!T.code) return; const d=dims();
   let b=$$("mp2_bar"); if(!b){ b=document.createElement("div"); b.id="mp2_bar"; view.parentNode.insertBefore(b,view); }
   if(!d){ b.innerHTML=""; return; }
-  const gm=!!MP().gm, fog=T.fog&&T.fog.on, A=Object.entries(T.areas);
+  const gm=!!MP().gm, fog=T.fog&&T.fog.on, A=Object.entries(T.areas), fa=document.activeElement&&document.activeElement.id==="mp2_pin";
+  setTimeout(()=>{ if(fa){ const i=$$("mp2_pin"); if(i&&document.activeElement!==i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } } },0);
   b.innerHTML=`<div class="mp-tools">
     <button class="${T.tool==="ruler"?"on":""}" onclick="mp2Tool('ruler')" title="Arraste para medir (1 quadrado = 1,5 m)">📏 Régua</button>
     <span class="grp"><button class="${T.tool==="area"?"on":""}" onclick="mp2Tool('area')" title="Clique e arraste no mapa para colocar">🔥 Área de magia</button>
       <select aria-label="Forma da área" onchange="mp2Set('areaTipo',this.value)">${Object.entries(NOMES).map(([k,n])=>`<option value="${k}" ${T.areaTipo===k?"selected":""}>${n}</option>`).join("")}</select>
       <select aria-label="Tamanho em metros" onchange="mp2Set('areaTam',+this.value)">${[1.5,3,4.5,6,9,12,18,27,36].map(v=>`<option value="${v}" ${T.areaTam===v?"selected":""}>${v.toLocaleString("pt-BR")} m</option>`).join("")}</select>
       ${CORES.map(c=>`<button aria-label="Cor" style="width:22px;height:22px;padding:0;border-radius:50%;background:${c};${T.cor===c?"outline:2px solid #fff;":""}min-height:0;min-width:0" onclick="mp2Set('cor','${c}')"></button>`).join("")}</span>
+    <span class="grp"><button class="${T.tool==="pin"?"on":""}" onclick="mp2Tool('pin')" title="Escreva o texto e clique no mapa">📍 Marcador</button><input id="mp2_pin" value="${E(T.pinTxt||"")}" placeholder="texto (ex.: armadilha)" maxlength="60" style="width:150px" aria-label="Texto do marcador" oninput="MP2.pinTxt=this.value">${gm?`<label class="lbl" style="display:flex;gap:3px;align-items:center"><input type="checkbox" ${T.pinSecret?"checked":""} onchange="MP2.pinSecret=this.checked"> só eu vejo</label>`:""}</span>
     ${gm?`<span class="grp"><span class="lbl">Névoa</span><button class="${fog?"on":""}" onclick="mp2FogOn(${!fog})">${fog?"Ligada":"Desligada"}</button>
       ${fog?`<button class="${T.tool==="fog"&&T.fogMode==="rev"?"on":""}" onclick="mp2Set('fogMode','rev');T_fog()" title="Arraste um retângulo para revelar">Revelar área</button><button class="${T.tool==="fog"&&T.fogMode==="hide"?"on":""}" onclick="mp2Set('fogMode','hide');T_fog()" title="Arraste um retângulo para cobrir">Cobrir área</button><button onclick="mp2FogAll(true)">Revelar tudo</button><button onclick="mp2FogAll(false)">Cobrir tudo</button>`:""}</span>`:""}
-    ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
-  ${hpCtl()}${condCtl()}${window.hoPlBtn?hoPlBtn(T.code):""}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
+    ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):T.tool==="pin"?"Clique no mapa para pôr o marcador.":"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
+  ${hpCtl()}${condCtl()}${window.hoPlBtn?hoPlBtn(T.code):""}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}${pinsVis().length?`<div class="mp-areas">${pinsVis().map(([id,m])=>`<span><i style="background:${E(m.cor||"#e0533f")}"></i>📍 ${m.secreto?"🔒 ":""}${E(m.txt)} · ${E(m.donoNome||"")}${gm||m.dono===AUTH.id?`<button onclick="mp2DelPin('${E(id)}')" aria-label="Tirar marcador">✕</button>`:""}</span>`).join("")}</div>`:""}`;
 }
 /* PV de tokens de monstro (hp/hpMax no token): barra para o mestre, controle no token selecionado */
 function hpBars(){ const gm=!!MP().gm, tok=MP().tok||{};
@@ -5553,6 +5565,13 @@ function hpCtl(){ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!MP().gm||!
 window.mp2Hp=k=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; const v=Math.abs(parseInt(($$("mp2_hp")||{}).value,10)); if(!t||!v) return;
   const hp=clamp((+t.hp||0)+k*v,0,+t.hpMax); t.hp=hp; hpBars(); bar(); if(hp===0) toast(`${t.nome} caiu`);
   AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({hp,em:Date.now()}).catch(()=>toast("Não consegui salvar os PV")); };
+/* Marcadores (pinos) no mapa: campanhas/<C>/marcas/<id> {x,y,txt,cor,secreto,dono}; secretos só o mestre vê */
+function pinsVis(){ const gm=!!MP().gm, d=dims(), fo=!gm&&T.fog&&T.fog.on&&d, fb=fo?fogBits():null;
+  return Object.entries(T.pins||{}).filter(([,m])=>gm||(!m.secreto&&(!fo||bitGet(fb,clamp(Math.floor(+m.y),0,d.rows-1)*d.cols+clamp(Math.floor(+m.x),0,d.cols-1))))); }
+function drawPins(){ const st=$$("mp_stage"), d=dims(); if(!st) return; st.querySelectorAll(".mp-pin").forEach(e=>e.remove()); if(!d) return;
+  pinsVis().forEach(([id,m])=>{ const e=document.createElement("div"); e.className="mp-pin"+(m.secreto?" sec":""); e.style.left=(+m.x/d.cols*100)+"%"; e.style.top=(+m.y/d.rows*100)+"%";
+    e.innerHTML=`<i style="background:${E(m.cor||"#e0533f")}"></i><span>${m.secreto?"🔒 ":""}${E(m.txt)}</span>`; st.appendChild(e); }); }
+window.mp2DelPin=id=>{ delete T.pins[id]; drawPins(); bar(); AUTH.db.doc(`campanhas/${T.code}/marcas/${id}`).delete().catch(()=>{}); };
 /* Condições nos tokens (campo cond: lista de ids), visíveis para todos; mestre ou dono do token alteram */
 const TCOND=[["agarrado","Agarrado","✊"],["amedrontado","Amedrontado","😱"],["atordoado","Atordoado","💫"],["caido","Caído","⤵"],["cego","Cego","🙈"],["enfeiticado","Enfeitiçado","💗"],["envenenado","Envenenado","🤢"],["impedido","Impedido","⛓"],["incapacitado","Incapacitado","😵"],["inconsciente","Inconsciente","💤"],["invisivel","Invisível","👻"],["paralisado","Paralisado","🧊"],["petrificado","Petrificado","🗿"],["surdo","Surdo","🔇"],["concentrando","Concentrando","🔮"],["marcado","Marcado","🎯"]];
 const TC=Object.fromEntries(TCOND.map(c=>[c[0],c]));
@@ -5570,7 +5589,7 @@ window.mp2Cond=(k,on)=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!t||
   const L=(Array.isArray(t.cond)?t.cond:[]).filter(x=>x!==k); if(on) L.push(k); t.cond=L; condBadges(); bar();
   AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({cond:L,em:Date.now()}).catch(()=>toast("Não consegui salvar a condição")); };
 window.T_fog=()=>{ T.tool="fog"; T.ruler=null; catcher(); draw(); bar(); };
-window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); condBadges(); };
+window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); condBadges(); drawPins(); };
 })();
 </script><!-- mapa2:end -->
 
