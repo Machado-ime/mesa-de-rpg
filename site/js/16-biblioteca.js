@@ -33,7 +33,7 @@ const CAT=[
   L:d=>d.itens.map(x=>({n:x.n,en:"",s:String(x.tr||"").replace(/,/g,", ")+(x.at?" · sintonização":""),tx:x.t,lic:x.ed==="2014"?"a":"b",open:()=>{ if(window.RG) RG.q=x.n; goto("rmagic"); }}))},
  {k:"equip24",f:"equip24",t:"Equipamento 2024 (SRD)",ic:"⚔️",d:"Armas com maestria, armaduras, propriedades e equipamento de aventura das regras 2024",view:"equip24",
   L:d=>d.itens.map(x=>({n:x.n,en:"",s:x.s+(x.p?" · p. "+x.p:""),tx:x.t,lic:"b"}))},
- {k:"particular",f:null,t:"Livros particulares",ic:"🔒",d:"Conteúdo dos seus livros pagos, importado só neste aparelho",view:"particular",
+ {k:"particular",f:null,t:"Texto dos seus livros",ic:"🔒",d:"Seções dos seus livros pagos, lidas do seu PDF só neste aparelho",view:"particular",
   L:()=>window.PART?PART.lista():[]},
  {k:"equip",f:null,t:"Equipamento",ic:"🎒",d:"Armas, armaduras, ferramentas, montarias e serviços (resumo do Livro do Jogador)",go:"items",
   L:()=>(typeof ITEMS!=="undefined"?ITEMS:[]).map(i=>({n:i.n,en:"",s:[i.s||i.c,i.p,i.w].filter(v=>v&&v!=="–").join(" · "),r:i.d||"",tx:"",lic:"",open:()=>{ if(typeof IT!=="undefined") IT.q=i.n; const e=document.getElementById("it_q"); if(e) e.value=i.n; goto("items"); }}))}

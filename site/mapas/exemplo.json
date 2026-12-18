@@ -1,0 +1,11 @@
+{
+  "formato": 1,
+  "livro": "exemplo",
+  "titulo": "Mapa de exemplo (vazio)",
+  "edicao": "",
+  "idioma": "pt",
+  "paginasNoPdf": null,
+  "deslocamento": 0,
+  "aviso": "Só títulos e números de página. Nunca coloque trechos do livro neste arquivo.",
+  "secoes": []
+}

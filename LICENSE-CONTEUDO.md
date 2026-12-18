@@ -20,6 +20,10 @@ This work includes material taken from the System Reference Document 5.1 ("SRD 5
 
 This work includes material taken from the Black Flag Reference Document 1.2 ("BFRD 1.2") by Open Design LLC d/b/a Kobold Press, available at koboldpress.com. The BFRD 1.2 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
+## Bibliotecas
+
+- pdf.js 3.11.174 (Mozilla), Apache License 2.0: `site/vendor/pdfjs/` (com `LICENSE`).
+
 ## Ícones, fontes e arte da página (`site/index.html`)
 
 Os ícones vêm de [game-icons.net](https://game-icons.net) (repositório [game-icons/icons](https://github.com/game-icons/icons)), licença [Creative Commons Attribution 3.0 (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/). Foram embutidos na página como símbolos SVG (`<symbol id="ic-...">`), sem o fundo preto original, com cor alterada pela página (`currentColor`) e coordenadas arredondadas para 1 casa decimal.

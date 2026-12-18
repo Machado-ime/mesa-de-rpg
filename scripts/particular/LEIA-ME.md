@@ -1,5 +1,7 @@
 # Scripts para livros particulares
 
+> **Desativado na Mesa (dez/2026).** A Mesa não importa mais estes pacotes .json: o texto de livros pagos só entra pelo importador local de PDF, lido no navegador do próprio jogador (veja `docs/conteudo-licenciado.md`). Os scripts ficam aqui só como histórico e não contêm texto de livro.
+
 Extraem livros pagos que a pessoa tem para **uso pessoal**. O resultado (JSON e Markdown) **nunca entra neste repositório nem na Mesa publicada**: fica no computador, na pasta `Livros/regras/particular/<sigla>/`, e a Mesa importa só no navegador (Biblioteca → Livros particulares).
 
 Ordem:
