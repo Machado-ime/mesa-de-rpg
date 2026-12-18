@@ -27,3 +27,7 @@ As ilustrações dos livros não foram extraídas: a licença CC-BY cobre o text
 - SRD 5.1 em espanhol: 295 de 319 magias identificadas; algumas subclasses ficaram dentro do texto da classe.
 - Equipamento em espanhol: linhas das tabelas sem separar colunas.
 - Black Flag: monstros ainda não separados (estão em `secoes.json` e no Markdown).
+
+## Biblioteca do site
+
+`scripts/biblioteca_site.py` gera `site/regras/antecedentes.json`, `site/regras/blackflag.json` (só magias do Black Flag que não existem no SRD nem no Livro do Jogador) e acrescenta os itens mágicos do SRD 5.1 a `site/regras/itens.json` e gera `site/regras/subclasses.json` (2024 de classes.json, 2014 do Markdown do SRD 5.1). A tela Biblioteca da Mesa junta tudo com busca geral.

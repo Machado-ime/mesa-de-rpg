@@ -20,4 +20,18 @@ This work includes material taken from the System Reference Document 5.1 ("SRD 5
 
 This work includes material taken from the Black Flag Reference Document 1.2 ("BFRD 1.2") by Open Design LLC d/b/a Kobold Press, available at koboldpress.com. The BFRD 1.2 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
+## Ícones, fontes e arte da página (`site/index.html`)
+
+Os ícones vêm de [game-icons.net](https://game-icons.net) (repositório [game-icons/icons](https://github.com/game-icons/icons)), licença [Creative Commons Attribution 3.0 (CC BY 3.0)](https://creativecommons.org/licenses/by/3.0/). Foram embutidos na página como símbolos SVG (`<symbol id="ic-...">`), sem o fundo preto original, com cor alterada pela página (`currentColor`) e coordenadas arredondadas para 1 casa decimal.
+
+| Autor | Ícones | Licença |
+|---|---|---|
+| Lorc (https://lorcblog.blogspot.com) | battle-axe, book-cover, castle, dragon-head, lightning-branches, checked-shield, crossed-swords, fire-ray, fist, gem-pendant, holy-symbol, hood, knapsack, laurels, lyre, pocket-bow, pointy-hat, quill-ink, scroll-unfurled, treasure-map, visored-helm | game-icons.net, CC BY 3.0 |
+| Delapouite (https://delapouite.com) | bookshelf, dice-twenty-faces-twenty, oak-leaf, spell-book, warlock-eye | game-icons.net, CC BY 3.0 |
+| Kier Heyl | elf-helmet | game-icons.net, CC BY 3.0 |
+
+Fonte dos títulos: **Cinzel**, de Natanael Gama, via Google Fonts, licença [SIL Open Font License 1.1](https://openfontlicense.org). Embutida na página como woff2 (subconjunto latino servido pelo Google Fonts), em base64.
+
+O brasão (escudo com espadas cruzadas, louros e d20) é arte própria montada com os ícones acima; o fundo (gradientes e grão em SVG) é arte própria. Nenhuma arte da Wizards of the Coast ou do D&D Beyond é usada.
+
 Dungeons & Dragons e D&D são marcas da Wizards of the Coast. Este projeto não é oficial nem afiliado à Wizards of the Coast ou à Kobold Press.

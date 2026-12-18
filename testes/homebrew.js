@@ -1,0 +1,15 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+const errs=[]; p.on('pageerror',e=>errs.push(e.message));
+await p.goto('http://localhost:8765/'); await p.waitForTimeout(1200); await p.click('#lg_local'); await p.waitForTimeout(400);
+await p.evaluate(()=>goto('bestiary')); await p.waitForTimeout(1500);
+await p.click('text=+ Criar monstro'); await p.fill('#hf_n','Lobo das Cinzas'); await p.fill('#hf_pv','22 (4d8 + 4)'); await p.click('text=Salvar monstro'); await p.waitForTimeout(300);
+console.log('rolagens no criado', await p.evaluate(()=>document.querySelectorAll('.sb .rl').length));
+await p.screenshot({path:'/tmp/hb.png'});
+await p.click('text=+ Adicionar ao encontro'); await p.waitForTimeout(200);
+console.log(await p.evaluate(()=>document.querySelector('.enc').innerText.split('\n').slice(0,8).join(' | ')));
+await p.evaluate(()=>{ BS.ed='2024'; BS.q='goblin'; bsPaint(); }); await p.click('.bs-row .n'); await p.click('text=📋 Usar como base'); await p.waitForTimeout(200);
+console.log('cópia:', await p.inputValue('#hf_n'), await p.inputValue('#hf_pv'));
+await p.reload(); await p.waitForTimeout(1000); await p.click('#lg_local'); await p.evaluate(()=>goto('bestiary')); await p.waitForTimeout(1200);
+console.log('depois de recarregar:', await p.evaluate(()=>BS.data.itens.filter(m=>m.ed==='casa').map(m=>m.n)));
+console.log('errs',errs); await b.close(); })();

@@ -8,7 +8,8 @@ O personagem de exemplo é o Ragnar, um Golias Paladino da Vingança.
 
 ```
 site/              a Mesa de RPG como está publicada
-  index.html       a página (tudo embutido: HTML, CSS e JS)
+  index.html       a página (só o HTML; carrega css/ e js/ na ordem)
+  css/, js/        estilos e scripts, um arquivo por bloco (NN-nome), na ordem em que rodam
   regras/          dados que a página carrega (magias, classes, espécies, itens, talentos)
                    e motor-classes.js, fonte do motor de classes embutido na página
 fichas/            versões anteriores e a ficha original do Ragnar
@@ -28,9 +29,13 @@ python -m http.server 8000
 
 e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("Entrar neste aparelho") e guarda as fichas no `localStorage` do navegador. Login por conta, banco compartilhado das campanhas e geração de PDF dependem do ambiente de Artifacts do Claude.
 
+## Testes
+
+`testes/rodar-todos.sh` serve a pasta `site/` e roda os testes de navegador (Playwright): todas as telas, as 12 classes do nível 1 ao 20, criação rápida, campanha com mestre e jogador (banco simulado em `testes/mock-claude.js`), documentos, biblioteca, itens mágicos e bestiário. Passe o caminho do `axe.min.js` (pacote axe-core) para incluir o teste de acessibilidade.
+
 ## Scripts de extração
 
-Precisam de Python 3 e `pip install pymupdf`. Os PDFs não estão no repositório: baixe-os das fontes oficiais (SRD em https://www.dndbeyond.com/srd, Black Flag em koboldpress.com) e passe o caminho como argumento. Ordem usada: `tomd.py` (PDF → seções), depois `build52.py` / `build51.py` / `buildgen.py` para gerar `json/` e `md/`; `classtab.py`, `equip52.py`, `tab2014.py` e `addequip.py` ajudam com tabelas. Os scripts que geraram `site/regras/*.json` a partir de `regras/` não foram guardados.
+Precisam de Python 3 e `pip install pymupdf`. Os PDFs não estão no repositório: baixe-os das fontes oficiais (SRD em https://www.dndbeyond.com/srd, Black Flag em koboldpress.com) e passe o caminho como argumento. Ordem usada: `tomd.py` (PDF → seções), depois `build52.py` / `build51.py` / `buildgen.py` para gerar `json/` e `md/`; `classtab.py`, `equip52.py`, `tab2014.py` e `addequip.py` ajudam com tabelas. `monstros_site.py` e `biblioteca_site.py` geram parte de `site/regras/*.json`; os scripts das outras listas não foram guardados.
 
 ## Licenças
 

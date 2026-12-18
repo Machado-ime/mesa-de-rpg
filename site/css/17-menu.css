@@ -1,0 +1,9 @@
+/* Menu em dois grupos: Jogar e Consultar; atalhos da biblioteca em linha */
+#menuScreen .mn-h{max-width:920px;margin:22px auto 10px;font-family:Cinzel,Georgia,serif;font-size:15px;letter-spacing:.06em;color:var(--gold);text-align:left;border-bottom:1px solid var(--line);padding-bottom:4px}
+#menuScreen .mn-h:first-of-type{margin-top:8px}
+#menuScreen .menu-grid.mn-jogar,#menuScreen .menu-grid.mn-cons{grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;margin-left:auto;margin-right:auto}
+#menuScreen .mn-atalhos{max-width:920px;margin:10px auto 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:flex-start}
+#menuScreen .mn-atalhos .lbl{font-size:13px;color:var(--muted);margin-right:2px}
+#menuScreen .mn-atalhos button{border-radius:18px;padding:6px 12px;font-size:14px}
+@media(max-width:600px){#menuScreen .menu-grid.mn-jogar,#menuScreen .menu-grid.mn-cons{grid-template-columns:minmax(0,1fr)}}
+#menuScreen .mn-atalhos .lbl{text-transform:none;letter-spacing:0}

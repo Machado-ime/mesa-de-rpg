@@ -1,0 +1,15 @@
+const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+const errs=[]; p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+await p.goto('http://localhost:8765/'); await p.waitForTimeout(1200); await p.click('#lg_local'); await p.waitForTimeout(400);
+await p.evaluate(()=>goto('chars')); await p.waitForTimeout(400);
+await p.click('.wz-dup >> nth=0'); await p.waitForTimeout(800);
+console.log(await p.evaluate(()=>CH.list.map(c=>c.name+' | '+c.desc)));
+await p.screenshot({path:'/tmp/dup.png'});
+await p.click('.wz-char >> nth=1'); await p.waitForTimeout(800);
+console.log('aberto:', await p.evaluate(()=>[S.name,UI.cid,S.level,S.camp]));
+await p.evaluate(()=>{ setMode('use'); rlToggle(true); rlFree('1d20+3','Teste'); }); await p.waitForTimeout(300);
+await p.click('.rl-again'); await p.waitForTimeout(300);
+console.log('registro:', await p.evaluate(()=>document.querySelectorAll('#rl_feed .rl-it').length));
+await p.screenshot({path:'/tmp/again.png'});
+console.log('errs',errs); await b.close(); })();

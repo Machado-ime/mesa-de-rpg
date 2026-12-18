@@ -1,0 +1,27 @@
+/* ===== COND/PDF/NOTAS (ext-cpn) ===== */
+.cx-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;padding:8px 10px;border-radius:8px;background:#3a1712;border:1px solid var(--red);color:#f3c1b8;font-size:13px}
+.cx-bar b{color:#fff}
+.cx-bar .cx-eff{flex-basis:100%;font-size:12px;color:#f3d6cf}
+.cx-chip{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:12px;background:#5c1a14;border:1px solid #c0392b;color:#fff;font-size:12px}
+.cx-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:5px}
+.cx-grid button{text-align:left;font-size:13px;padding:5px 8px;min-height:34px}
+.paper .cx-grid button.on{background:#7a1d12;color:#fff;border-color:#7a1d12;font-weight:600}
+.cx-exh{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.paper .cx-exh button{width:32px;padding:4px 0}
+.paper .cx-exh button.on{background:#7a1d12;color:#fff;border-color:#7a1d12}
+.cx-desc{font-size:12px;color:#5a5247;margin-top:8px;line-height:1.4}
+.cx-desc p{margin:3px 0}
+.cx-conc{margin-top:8px;padding:6px 8px;border-radius:6px;background:#e6eef7;border:1px solid #9bb6d6;color:#24476d;font-size:13px}
+.jr-entry{border-top:1px solid #ddd5c7;padding:7px 0}
+.jr-entry .h{display:flex;justify-content:space-between;gap:6px;align-items:baseline}
+.jr-entry .x{white-space:pre-wrap;font-size:13px;margin-top:3px}
+.jr-form input{width:100%}
+.jr-form{display:grid;gap:6px}
+.pt-wrap{display:grid;grid-template-columns:140px 1fr;gap:10px;align-items:start}
+@media(max-width:420px){.pt-wrap{grid-template-columns:1fr}}
+.pt-img{width:140px;height:180px;border:2px solid #2b2620;border-radius:8px;background:#efe9dd center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;color:#6b6255;font-size:12px;padding:6px}
+.pt-look{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}
+.pt-look label{font-size:11px;display:grid}
+.sh-portrait{width:58px;height:58px;border-radius:50%;border:2px solid #2b2620;background:#efe9dd center/cover no-repeat;flex:none}
+.pdf-btn{margin-top:8px;width:100%}
+.pt-look input{width:100%;min-width:0}

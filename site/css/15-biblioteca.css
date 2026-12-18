@@ -1,0 +1,13 @@
+#bbScreen .bb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin:14px 0}
+#bbScreen .bb-card{text-align:left;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:inherit;cursor:pointer}
+#bbScreen .bb-card .t{font-weight:700;font-size:16px}#bbScreen .bb-card .d{font-size:13px;color:var(--muted);margin-top:3px}
+#bbScreen .bb-card .c{float:right;font-size:12px;color:var(--gold)}
+#bbScreen .bb-q{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#bbScreen .bb-q input{flex:1;min-width:200px;padding:10px 12px;font-size:16px}
+#bbScreen .bb-h{margin:16px 0 6px;font-weight:700;color:var(--gold)}
+#bbScreen .bb-row{border-bottom:1px solid var(--line);padding:6px 0}
+#bbScreen .bb-row summary{cursor:pointer}
+#bbScreen .bb-row .sm{font-size:12px;color:var(--muted)}
+#bbScreen .bb-row .tx{white-space:pre-wrap;font-size:14px;line-height:1.5;margin:6px 0}
+#bbScreen .bb-src{font-size:11px;color:var(--muted);margin-top:4px}
+#bbScreen .bb-out{font-size:13px;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:10px;margin-top:16px}
