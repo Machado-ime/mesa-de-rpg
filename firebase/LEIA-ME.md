@@ -58,6 +58,9 @@ Continuam só no aparelho (`localStorage`/arquivo local). Nada deles vai para o 
 
 ## Para desenvolver e testar
 
+No próprio computador (`localhost` ou arquivo aberto direto) o site fica no modo local, para os testes
+não gravarem no banco de verdade. Para testar o login real em `localhost`, abra com `?firebase=1`.
+
 ```
 cd scripts/firebase && npm install       # Firebase, esbuild e o emulador (precisa de Java 21+)
 npm run emulador                          # liga Auth + Firestore locais (em outro terminal)

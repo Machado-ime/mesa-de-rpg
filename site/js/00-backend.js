@@ -8,7 +8,11 @@
 (function(){
   if(window.claude&&window.claude.use){ window.MESA_BACKEND={tipo:"claude"}; return; }
   const cfg=window.MESA_FIREBASE;
-  if(!cfg||!cfg.apiKey||!cfg.projectId){ window.MESA_BACKEND={tipo:"local"}; return; }
+  // no próprio computador (localhost ou arquivo aberto direto) fica no modo local, para os testes não mexerem no banco
+  // de verdade; ?firebase=1 na URL liga o Firebase mesmo assim (localhost é domínio autorizado)
+  const casa=!location.hostname||/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+  const forca=/[?&]firebase=1\b/.test(location.search)||!!window.MESA_FIREBASE_EMULADOR;
+  if(!cfg||!cfg.apiKey||!cfg.projectId||(casa&&!forca)){ window.MESA_BACKEND={tipo:"local"}; return; }
 
   /* ---- carrega o SDK empacotado (site/vendor/firebase-mesa.js) ---- */
   const base=(document.currentScript&&document.currentScript.src)||location.href;
