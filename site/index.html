@@ -3437,7 +3437,7 @@ function campView(){
      ${st?`<div class="st"><span>PV <b>${esc(st.hp)}/${esc(st.mx)}</b></span><span>CA <b>${esc(st.ac)}</b></span><span>Nível <b>${esc(st.lv)}</b></span></div>`:""}
      <div class="small">Última alteração: ${esc(d.porNome||"?")}, ${esc(hm(d.em))}</div>
      <div class="row" style="margin-top:8px"><button class="primary" onclick="gmOpen('${esc(p.id)}')">Abrir ficha</button><button onclick="campKick('${esc(p.id)}')">Tirar da campanha</button></div></div>`; }).join("")}</div>`}
-  </div>`;
+  </div>${window.hoGmBox?hoGmBox(v):""}`;
 }
 window.campBack=function(){ if(G.view){ G.view=null; if(G.unsubPlayers){ try{G.unsubPlayers();}catch(e){} G.unsubPlayers=null; } G.players=null; paintCamp(); window.scrollTo(0,0); } else goto("menu"); };
 window.campOpen=function(id){ const c=(G.mine||[]).find(x=>x.id===id); if(!c) return; G.view={id,nome:c.d.nome||"Campanha"}; listPlayers(); paintCamp(); window.scrollTo(0,0); };
@@ -3516,7 +3516,7 @@ function paintBanner(){
   if(sheet&&UI.gm){
     bn.className="gm"; bn.innerHTML=`<span>🎲 <b>Modo mestre</b> · ${esc(UI.gm.campNome)} · ficha de <b>${esc(UI.gm.donoNome||"jogador")}</b>. O que você mudar vai direto para a ficha do jogador.</span><span class="sp"></span><button onclick="gmBack()">← Voltar à campanha</button>`;
   } else if(sheet&&S.camp){
-    bn.className="pl"; bn.innerHTML=`<span>🏰 Na campanha <b>${esc(S.camp.nome)}</b>${S.camp.mestre?` (mestre: ${esc(S.camp.mestre)})`:""}. O mestre vê e pode alterar esta ficha.</span><span class="sp"></span><button onclick="campLeave()">Sair da campanha</button>`;
+    bn.className="pl"; bn.innerHTML=`<span>🏰 Na campanha <b>${esc(S.camp.nome)}</b>${S.camp.mestre?` (mestre: ${esc(S.camp.mestre)})`:""}. O mestre vê e pode alterar esta ficha.</span><span class="sp"></span>${window.hoPlBtn?hoPlBtn(S.camp.id):""}<button onclick="campLeave()">Sair da campanha</button>`;
   } else bn.className="hide";
 }
 const _ra=renderAll;
@@ -5528,7 +5528,7 @@ function bar(){
     ${gm?`<span class="grp"><span class="lbl">Névoa</span><button class="${fog?"on":""}" onclick="mp2FogOn(${!fog})">${fog?"Ligada":"Desligada"}</button>
       ${fog?`<button class="${T.tool==="fog"&&T.fogMode==="rev"?"on":""}" onclick="mp2Set('fogMode','rev');T_fog()" title="Arraste um retângulo para revelar">Revelar área</button><button class="${T.tool==="fog"&&T.fogMode==="hide"?"on":""}" onclick="mp2Set('fogMode','hide');T_fog()" title="Arraste um retângulo para cobrir">Cobrir área</button><button onclick="mp2FogAll(true)">Revelar tudo</button><button onclick="mp2FogAll(false)">Cobrir tudo</button>`:""}</span>`:""}
     ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
-  ${hpCtl()}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
+  ${hpCtl()}${window.hoPlBtn?hoPlBtn(T.code):""}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
 }
 /* PV de tokens de monstro (hp/hpMax no token): barra para o mestre, controle no token selecionado */
 function hpBars(){ const gm=!!MP().gm, tok=MP().tok||{};
@@ -5917,6 +5917,107 @@ const _rc=renderChars; window.renderChars=renderChars=function(){ const r=_rc.ap
 try{ if(typeof UI!=="undefined"&&UI.screen==="chars") renderChars(); }catch(e){}
 })();
 </script><!-- rapida:end -->
+<!-- documentos:start --><style id="documentos-css">
+.ho-list{display:grid;gap:10px;margin-top:10px}
+.ho-item{border:1px solid rgba(201,162,39,.35);border-radius:10px;padding:10px;background:rgba(0,0,0,.18)}
+.ho-item .h{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ho-item .h b{flex:1;min-width:140px}
+.ho-item img{max-width:100%;max-height:220px;border-radius:8px;display:block;margin-top:8px}
+.ho-item .tx{white-space:pre-wrap;margin-top:6px}
+.ho-vis{font-size:12px;padding:2px 8px;border-radius:10px;background:#2f5d3a;color:#e8f5ea}
+.ho-vis.off{background:#5a4a3a;color:#efe3d0}
+.ho-form{display:grid;gap:8px}
+.ho-form textarea{min-height:80px;width:100%;box-sizing:border-box}
+#ho_modal{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:60;display:flex;align-items:flex-start;justify-content:center;padding:40px 12px;overflow:auto}
+#ho_modal.hide{display:none}
+#ho_modal .box{background:#1d1813;color:#efe3d0;border:1px solid #c9a227;border-radius:12px;max-width:760px;width:100%;padding:18px}
+#ho_modal .box h2{margin:0 0 6px}
+#ho_modal img{max-height:70vh;cursor:zoom-in}
+.ho-new{background:#c9a227;color:#1d1813;border-radius:10px;padding:0 6px;font-size:11px;font-weight:700;margin-left:4px}
+</style>
+<script id="documentos-js">
+(function(){
+const $$=id=>document.getElementById(id);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const online=()=>!!(typeof AUTH!=="undefined"&&AUTH.in&&AUTH.db&&AUTH.id);
+const SK="mesa-docs-vistos";
+const HO={gm:{id:null,un:null,list:null},pl:{id:null,un:null,list:[]},draft:{t:"",x:"",img:null},busy:false,first:true};
+const seen=()=>{ try{ return JSON.parse(localStorage.getItem(SK)||"{}"); }catch(e){ return {}; } };
+const markSeen=list=>{ const s=seen(); list.forEach(h=>s[h.id]=h.d.em||1); try{ localStorage.setItem(SK,JSON.stringify(s)); }catch(e){} };
+const sorted=docs=>docs.map(x=>({id:x.id,d:x.data()||{}})).sort((a,b)=>(b.d.em||0)-(a.d.em||0));
+function hm(t){ if(!t) return ""; const d=new Date(t); return d.toLocaleDateString("pt-BR")+" "+d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"}); }
+
+/* ---------- mestre ---------- */
+function gmSub(id){
+  if(HO.gm.id===id) return; if(HO.gm.un){ try{HO.gm.un();}catch(e){} }
+  HO.gm={id,un:null,list:null};
+  HO.gm.un=AUTH.db.collection("campanhas/"+id+"/documentos").onSnapshot(s=>{ if(HO.gm.id!==id) return; HO.gm.list=sorted(s.docs); if(window.paintCampPub) paintCampPub(); },()=>{ HO.gm.list=[]; });
+}
+window.hoGmBox=function(v){
+  if(!online()) return ""; gmSub(v.id); const L=HO.gm.list, D=HO.draft;
+  return `<div class="cp-box" id="ho_gm"><h2>📜 Documentos para os jogadores</h2>
+  <p class="small">Cartas, mapas, pistas e retratos. Quando você mostra um documento, ele aparece para todos os jogadores da campanha, na ficha e no mapa.</p>
+  <div class="ho-form">
+    <input id="cp_ho_t" placeholder="Título (ex.: Carta do barão)" maxlength="80" value="${esc(D.t)}" oninput="hoDraft()" aria-label="Título do documento">
+    <textarea id="cp_ho_x" placeholder="Texto que os jogadores vão ler (opcional)" maxlength="4000" oninput="hoDraft()" aria-label="Texto do documento">${esc(D.x)}</textarea>
+    <div class="row"><label class="small" style="display:flex;gap:6px;align-items:center">Imagem (opcional) <input type="file" id="cp_ho_f" accept="image/*" onchange="hoPick(this)"></label>
+    ${D.img?`<span class="small">Imagem pronta (${Math.round(D.img.length*0.75/1024)} KB) <button onclick="hoDraft(1)">Tirar imagem</button></span>`:""}</div>
+    <div class="row"><button class="primary" onclick="hoSave(true)" ${HO.busy?"disabled":""}>Mostrar aos jogadores</button><button onclick="hoSave(false)" ${HO.busy?"disabled":""}>Guardar escondido</button></div>
+  </div>
+  ${L===null?`<p class="small">Carregando…</p>`:!L.length?`<p class="small">Nenhum documento ainda.</p>`:`<div class="ho-list">${L.map(h=>`<div class="ho-item"><div class="h"><b>${esc(h.d.titulo||"Sem título")}</b>
+    <span class="ho-vis ${h.d.visivel?"":"off"}">${h.d.visivel?"Jogadores veem":"Escondido"}</span>
+    <button onclick="hoVis('${esc(h.id)}',${!h.d.visivel})">${h.d.visivel?"Esconder":"Mostrar"}</button><button onclick="hoDel('${esc(h.id)}')">Apagar</button></div>
+    ${h.d.img?`<img src="${esc(h.d.img)}" alt="${esc(h.d.titulo||"Imagem do documento")}">`:""}${h.d.texto?`<div class="tx">${esc(h.d.texto)}</div>`:""}</div>`).join("")}</div>`}
+  </div>`;
+};
+window.hoDraft=function(clearImg){ const t=$$("cp_ho_t"), x=$$("cp_ho_x"); if(t) HO.draft.t=t.value; if(x) HO.draft.x=x.value; if(clearImg===1){ HO.draft.img=null; paintCampPub(); } };
+function shrink(file){ return new Promise((ok,no)=>{ const fr=new FileReader(); fr.onerror=no; fr.onload=()=>{ const im=new Image(); im.onerror=no; im.onload=()=>{
+  let w=im.width,h=im.height,max=1100; const c=document.createElement("canvas"), g=c.getContext("2d");
+  for(let k=0;k<8;k++){ const s=Math.min(1,max/Math.max(w,h)); c.width=Math.round(w*s); c.height=Math.round(h*s); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
+    for(const q of [.8,.65,.5]){ const u=c.toDataURL("image/jpeg",q); if(u.length<230000) return ok(u); } max=Math.round(max*.75); }
+  no(new Error("grande")); }; im.src=fr.result; }; fr.readAsDataURL(file); }); }
+window.hoPick=async function(inp){ const f=inp.files&&inp.files[0]; if(!f) return; hoDraft();
+  try{ HO.draft.img=await shrink(f); }catch(e){ toast("Não consegui usar essa imagem"); } paintCampPub(); };
+window.hoSave=async function(vis){ hoDraft(); const D=HO.draft, id=HO.gm.id; if(!id) return;
+  if(!D.t.trim()&&!D.x.trim()&&!D.img){ toast("Escreva um título, um texto ou escolha uma imagem"); return; }
+  HO.busy=true; paintCampPub();
+  try{ const did="d"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+    await AUTH.db.doc("campanhas/"+id+"/documentos/"+did).set({titulo:(D.t.trim()||"Documento").slice(0,80),texto:D.x.slice(0,4000),img:D.img||"",visivel:!!vis,em:Date.now(),por:AUTH.name||"Mestre"});
+    HO.draft={t:"",x:"",img:null}; toast(vis?"Documento mostrado aos jogadores":"Documento guardado");
+  }catch(e){ toast("Não consegui salvar o documento"); }
+  HO.busy=false; paintCampPub(); };
+window.hoVis=async function(did,vis){ try{ await AUTH.db.doc("campanhas/"+HO.gm.id+"/documentos/"+did).update({visivel:vis,em:Date.now()}); }catch(e){ toast("Não consegui alterar"); } };
+window.hoDel=function(did){ const h=(HO.gm.list||[]).find(x=>x.id===did);
+  ask(`Apagar o documento ${h&&h.d.titulo||""}? Os jogadores deixam de ver.`,"Apagar documento",async()=>{ try{ await AUTH.db.doc("campanhas/"+HO.gm.id+"/documentos/"+did).delete(); }catch(e){ toast("Não consegui apagar"); } }); };
+
+/* ---------- jogador ---------- */
+function plSub(id){
+  if(HO.pl.id===id) return; if(HO.pl.un){ try{HO.pl.un();}catch(e){} }
+  HO.pl={id,un:null,list:[]}; if(!id||!online()) return; let first=true;
+  HO.pl.un=AUTH.db.collection("campanhas/"+id+"/documentos").onSnapshot(s=>{
+    if(HO.pl.id!==id) return; HO.pl.list=sorted(s.docs).filter(h=>h.d.visivel);
+    const sn=seen(), fresh=HO.pl.list.filter(h=>(sn[h.id]||0)<(h.d.em||1));
+    if(!first&&fresh.length) toast(`📜 O mestre mostrou: ${fresh[0].d.titulo||"um documento"}`);
+    first=false; paintBtn(); if($$("ho_modal")&&!$$("ho_modal").classList.contains("hide")) paintModal();
+  },()=>{});
+}
+function unread(){ const sn=seen(); return HO.pl.list.filter(h=>(sn[h.id]||0)<(h.d.em||1)).length; }
+function btnHtml(){ const n=unread(); return `📜 Documentos${n?`<span class="ho-new">${n} novo${n>1?"s":""}</span>`:""}`; }
+function paintBtn(){ document.querySelectorAll(".ho-btn").forEach(b=>{ b.innerHTML=btnHtml(); b.style.display=HO.pl.list.length?"":"none"; }); }
+window.hoPlBtn=function(campId){ plSub(campId); return `<button class="ho-btn" onclick="hoOpen()" style="${HO.pl.list.length?"":"display:none"}">${btnHtml()}</button>`; };
+function paintModal(){ const m=$$("ho_modal"), L=HO.pl.list, sn=seen();
+  m.innerHTML=`<div class="box" role="dialog" aria-modal="true" aria-labelledby="ho_ttl"><div class="row" style="display:flex;align-items:center;gap:8px"><h2 id="ho_ttl" style="flex:1">📜 Documentos da campanha</h2><button onclick="hoClose()">Fechar</button></div>
+  ${!L.length?`<p class="small">O mestre ainda não mostrou nenhum documento.</p>`:`<div class="ho-list">${L.map(h=>`<div class="ho-item"><div class="h"><b>${esc(h.d.titulo||"Documento")}</b>${(sn[h.id]||0)<(h.d.em||1)?'<span class="ho-new">novo</span>':""}<span class="small">${esc(hm(h.d.em))}</span></div>
+  ${h.d.img?`<img src="${esc(h.d.img)}" alt="${esc(h.d.titulo||"Imagem do documento")}" title="Clique para ampliar" onclick="this.style.maxHeight=this.style.maxHeight==='none'?'':'none'">`:""}${h.d.texto?`<div class="tx">${esc(h.d.texto)}</div>`:""}</div>`).join("")}</div>`}</div>`;
+}
+window.hoOpen=function(){ let m=$$("ho_modal"); if(!m){ m=document.createElement("div"); m.id="ho_modal"; m.className="hide"; m.onclick=e=>{ if(e.target===m) hoClose(); }; document.body.appendChild(m); }
+  paintModal(); m.classList.remove("hide"); markSeen(HO.pl.list); paintBtn(); const b=m.querySelector("button"); if(b) b.focus(); };
+window.hoClose=function(){ const m=$$("ho_modal"); if(m) m.classList.add("hide"); };
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") hoClose(); });
+
+})();
+</script><!-- documentos:end -->
+
 <!-- prefs:start --><style id="prefs-css">
 #pf_btn{font-weight:700;letter-spacing:.02em}
 .pf-pop{position:fixed;top:58px;right:12px;z-index:70;background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:14px 16px;width:290px;max-width:calc(100vw - 24px);box-shadow:0 10px 30px rgba(0,0,0,.55)}
