@@ -5,6 +5,7 @@
    ficam só no IndexedDB deste navegador. Nada é enviado à conta, ao banco das campanhas ou à Mesa pública. */
 const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const DB="mesa-particular", ST="pacotes";
+const PL={monstros:"monstros",subclasses:"subclasses",classes:"classes",especies:"espécies",antecedentes:"antecedentes",talentos:"talentos",magias:"magias",itens:"itens"};
 const KINDS={monstros:"Monstro",subclasses:"Subclasse",classes:"Classe",especies:"Espécie",antecedentes:"Antecedente",talentos:"Talento",magias:"Magia",itens:"Item"};
 const P={pk:{}, ready:null};
 function idb(){ return new Promise((ok,no)=>{ if(!window.indexedDB){ no(new Error("sem IndexedDB")); return; }
@@ -23,7 +24,7 @@ P.painel=()=>{ const L=Object.values(P.pk);
   return `<div class="pt-box"><p class="small">Escolha a pasta <b>Livros/regras/particular</b> do seu computador. A Mesa lê os arquivos .json de cada livro e guarda uma cópia só neste navegador. Em outro aparelho, importe de novo.</p>
   <label class="pt-btn">📂 Importar pasta<input type="file" id="pt_dir" webkitdirectory multiple hidden onchange="ptImport(this.files)"></label>
   <label class="pt-btn">📄 Importar arquivos .json<input type="file" id="pt_files" accept=".json,application/json" multiple hidden onchange="ptImport(this.files)"></label>
-  ${L.length?`<ul class="pt-list">${L.map(p=>`<li><b>${E(p.meta.fonte)}</b> <span class="small">${E(Object.keys(p.kinds).filter(k=>KINDS[k]).map(k=>p.kinds[k].length+" "+KINDS[k].toLowerCase()+(p.kinds[k].length>1?"s":"")).join(", "))} · regras ${E(p.meta.regras||"")}</span> <button onclick="ptDel('${E(p.meta.sigla)}')" aria-label="Tirar ${E(p.meta.fonte)} deste aparelho">Tirar</button></li>`).join("")}</ul>`:`<p class="small">Nenhum livro importado neste aparelho.</p>`}</div>`; };
+  ${L.length?`<ul class="pt-list">${L.map(p=>`<li><b>${E(p.meta.fonte)}</b> <span class="small">${E(Object.keys(p.kinds).filter(k=>KINDS[k]).map(k=>p.kinds[k].length+" "+(p.kinds[k].length>1?PL[k]:KINDS[k].toLowerCase())).join(", "))} · regras ${E(p.meta.regras||"")}</span> <button onclick="ptDel('${E(p.meta.sigla)}')" aria-label="Tirar ${E(p.meta.fonte)} deste aparelho">Tirar</button></li>`).join("")}</ul>`:`<p class="small">Nenhum livro importado neste aparelho.</p>`}</div>`; };
 window.ptImport=files=>{ const fs=Array.from(files||[]).filter(f=>/\.json$/i.test(f.name)&&!/secoes\.json$/i.test(f.name));
   if(!fs.length){ toast("Nenhum arquivo .json nessa pasta"); return; }
   Promise.all(fs.map(f=>f.text().then(t=>{ let j; try{ j=JSON.parse(t); }catch(e){ return null; }
