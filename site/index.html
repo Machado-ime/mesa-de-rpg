@@ -3589,6 +3589,7 @@ ensureDom();
 const CELL=48, CHUNK=240000;
 const M={code:null,nome:"",gm:false,mestre:null,map:null,tok:{},unMap:null,unTok:null,z:null,sel:null,drag:null,q:{},imgVer:null,imgSrc:null,
   list:null,loading:false,slow:false,fichas:null,timer:null,pickPre:false};
+window.MP=M; /* lido pelo bloco mapa2 (régua, áreas, névoa) */
 const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
 const online=()=>!!(AUTH.in&&AUTH.db&&AUTH.id);
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
@@ -3779,6 +3780,7 @@ function subscribe(code){
       else M.tok[id]=Object.assign({},d);
       drawTok(id); });
     side();
+    if(window.mpAfterApply) try{ window.mpAfterApply(); }catch(e){ console.error("mapa2",e); }
   },()=>{ M.unTok=null; });
 }
 function dims(){ const m=M.map; if(!m) return null; const cols=clamp(+m.cols||24,4,80), rows=clamp(+m.rows||18,4,80); return {cols,rows}; }
@@ -3797,6 +3799,7 @@ function applyMap(){
   gl.style.backgroundSize=`${100/d.cols}% ${100/d.rows}%`;
   for(const id in M.tok) drawTok(id);
   side();
+  if(window.mpAfterApply) try{ window.mpAfterApply(); }catch(e){ console.error("mapa2",e); }
 }
 async function loadImg(f){
   const ver=String(f.ver||""); if(M.imgVer===ver&&M.imgSrc) return M.imgSrc;
@@ -5357,6 +5360,160 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 })();
 
 </script><!-- classes:end -->
+<!-- mapa2:start --><style id="mapa2-css">
+.mp-fx,.mp-fog{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.mp-fx{z-index:1}
+.mp-fog{z-index:1}
+.mp-fog.gm{z-index:1;opacity:.55}
+.mp-tok{z-index:2}
+.mp-catch{position:absolute;inset:0;z-index:6;cursor:crosshair;touch-action:none}
+.mp-tools{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 6px}
+.mp-tools button.on{background:var(--gold);color:#1a120a;border-color:var(--gold);font-weight:700}
+.mp-tools select,.mp-tools input{padding:4px 6px}
+.mp-tools .grp{display:flex;gap:4px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;padding:3px 6px;background:var(--panel)}
+.mp-tools .lbl{font-size:12px;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400}
+.mp-areas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
+.mp-areas span{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 4px 2px 8px;background:var(--panel2);display:inline-flex;gap:4px;align-items:center}
+.mp-areas span i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.mp-areas button{padding:0 6px;font-size:11px;min-height:0!important;min-width:0!important}
+</style>
+<script id="mapa2-js">
+(function(){
+"use strict";
+/* Ferramentas do mapa: régua (só sua), áreas de magia (todos veem) e névoa de guerra (o mestre controla).
+   Dados: campanhas/<C>/areas/<id> {tipo,x,y,ang,tam,cor,dono,donoNome,em}; campanhas/<C>/mapa/neblina {on,cols,rows,r}. */
+const $$=id=>document.getElementById(id);
+const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const CELL=48, M2=1.5; // 1 quadrado = 1,5 m
+const T={tool:null,areaTipo:"circulo",areaTam:6,cor:"#e0533f",fogMode:"rev",ruler:null,draft:null,areas:{},fog:null,code:null,unA:null,unF:null};
+window.MP2=T;
+const MP=()=>window.MP||{};
+const dims=()=>{ const m=MP().map; if(!m) return null; return {cols:clamp(+m.cols||24,4,80),rows:clamp(+m.rows||18,4,80)}; };
+const online=()=>!!(AUTH.in&&AUTH.db&&AUTH.id);
+const NOMES={circulo:"Círculo (raio)",cone:"Cone",linha:"Linha",cubo:"Cubo"};
+const CORES=["#e0533f","#5b8fc7","#5fa35a","#d4a64a","#a06bd0"];
+
+/* ---------- assinatura dos dados da campanha aberta ---------- */
+function sync(){
+  const code=MP().code&&MP().ready!==false?MP().code:null;
+  if(code===T.code) return;
+  if(T.unA){ try{T.unA();}catch(e){} T.unA=null; } if(T.unF){ try{T.unF();}catch(e){} T.unF=null; }
+  T.code=code; T.areas={}; T.fog=null; T.tool=null; T.ruler=null; T.draft=null;
+  if(!code||!online()) return;
+  T.unA=AUTH.db.collection(`campanhas/${code}/areas`).onSnapshot(s=>{ if(T.code!==code) return; const o={}; s.docs.forEach(d=>{ o[d.id]=d.data()||{}; }); T.areas=o; draw(); bar(); },()=>{ T.unA=null; });
+  T.unF=AUTH.db.doc(`campanhas/${code}/mapa/neblina`).onSnapshot(s=>{ if(T.code!==code) return; T.fog=s.exists?(s.data()||null):null; drawFog(); bar(); },()=>{ T.unF=null; });
+}
+
+/* ---------- névoa: bitset de quadrados revelados em base64 ---------- */
+function fogBits(){ const d=dims(); if(!d) return null; const n=d.cols*d.rows, f=T.fog;
+  const a=new Uint8Array(Math.ceil(n/8));
+  if(f&&f.r&&f.cols===d.cols&&f.rows===d.rows){ try{ const b=atob(f.r); for(let i=0;i<a.length&&i<b.length;i++) a[i]=b.charCodeAt(i); }catch(e){} }
+  return a; }
+const bitGet=(a,i)=>(a[i>>3]>>(i&7))&1;
+const bitSet=(a,i,v)=>{ if(v) a[i>>3]|=1<<(i&7); else a[i>>3]&=~(1<<(i&7)); };
+function fogSave(patch){ const d=dims(); if(!d||!T.code) return;
+  const cur=Object.assign({on:false,cols:d.cols,rows:d.rows,r:""},T.fog||{}, patch, {cols:d.cols,rows:d.rows,por:AUTH.name||"Mestre",em:Date.now()});
+  T.fog=cur; drawFog(); bar();
+  AUTH.db.doc(`campanhas/${T.code}/mapa/neblina`).set(cur).catch(()=>toast("Não consegui salvar a névoa")); }
+const b64=a=>{ let s=""; for(let i=0;i<a.length;i++) s+=String.fromCharCode(a[i]); return btoa(s); };
+window.mp2FogOn=v=>{ fogSave({on:!!v}); toast(v?"Névoa ligada: os jogadores só veem as áreas reveladas":"Névoa desligada"); };
+window.mp2FogAll=rev=>{ const d=dims(); if(!d) return; const a=new Uint8Array(Math.ceil(d.cols*d.rows/8)); if(rev) a.fill(255); fogSave({r:b64(a),on:true}); };
+function fogRect(x0,y0,x1,y1,rev){ const d=dims(), a=fogBits(); if(!d||!a) return;
+  const xa=clamp(Math.floor(Math.min(x0,x1)),0,d.cols-1), xb=clamp(Math.floor(Math.max(x0,x1)),0,d.cols-1), ya=clamp(Math.floor(Math.min(y0,y1)),0,d.rows-1), yb=clamp(Math.floor(Math.max(y0,y1)),0,d.rows-1);
+  for(let y=ya;y<=yb;y++) for(let x=xa;x<=xb;x++) bitSet(a,y*d.cols+x,rev);
+  fogSave({r:b64(a),on:true}); }
+
+/* ---------- desenho ---------- */
+function layers(){ const st=$$("mp_stage"), d=dims(); if(!st||!d||!$$("mp_bg")) return null;
+  let fx=$$("mp_fx"); if(!fx){ fx=document.createElement("canvas"); fx.id="mp_fx"; fx.className="mp-fx"; st.appendChild(fx); }
+  let fog=$$("mp_fog"); if(!fog){ fog=document.createElement("canvas"); fog.id="mp_fog"; fog.className="mp-fog"; st.appendChild(fog); }
+  [fx,fog].forEach(c=>{ if(c.width!==d.cols*CELL||c.height!==d.rows*CELL){ c.width=d.cols*CELL; c.height=d.rows*CELL; } });
+  fog.classList.toggle("gm",!!MP().gm);
+  return {fx,fog,d}; }
+function shape(g,a,ghost){
+  const x=a.x*CELL, y=a.y*CELL, L=(+a.tam||1.5)/M2*CELL, ang=+a.ang||0, col=a.cor||"#e0533f";
+  g.save(); g.fillStyle=col+(ghost?"55":"44"); g.strokeStyle=col; g.lineWidth=3; g.setLineDash(ghost?[8,6]:[]);
+  g.beginPath();
+  if(a.tipo==="circulo"){ g.arc(x,y,L,0,Math.PI*2); }
+  else if(a.tipo==="cubo"){ g.rect(x,y,L,L); }
+  else if(a.tipo==="cone"){ const h=Math.atan(.5); g.moveTo(x,y); g.lineTo(x+Math.cos(ang-h)*L/Math.cos(h),y+Math.sin(ang-h)*L/Math.cos(h)); g.lineTo(x+Math.cos(ang+h)*L/Math.cos(h),y+Math.sin(ang+h)*L/Math.cos(h)); g.closePath(); }
+  else if(a.tipo==="linha"){ const w=CELL/2, nx=-Math.sin(ang)*w, ny=Math.cos(ang)*w, ex=x+Math.cos(ang)*L, ey=y+Math.sin(ang)*L; g.moveTo(x+nx,y+ny); g.lineTo(ex+nx,ey+ny); g.lineTo(ex-nx,ey-ny); g.lineTo(x-nx,y-ny); g.closePath(); }
+  g.fill(); g.stroke(); g.restore();
+  if(a.donoNome&&!ghost){ g.save(); g.font="600 13px system-ui,sans-serif"; g.fillStyle="rgba(0,0,0,.7)"; const t=`${a.donoNome}: ${a.tam} m`; const w=g.measureText(t).width; g.fillRect(x-w/2-4,y-24,w+8,18); g.fillStyle="#fff"; g.fillText(t,x-w/2,y-10); g.restore(); }
+}
+function draw(){ const L=layers(); if(!L) return; const g=L.fx.getContext("2d"); g.clearRect(0,0,L.fx.width,L.fx.height);
+  Object.values(T.areas).forEach(a=>shape(g,a,false));
+  if(T.draft) shape(g,T.draft,true);
+  const r=T.ruler; if(r){ const ax=r.a.x*CELL, ay=r.a.y*CELL, bx=r.b.x*CELL, by=r.b.y*CELL;
+    const n=Math.max(Math.abs(Math.round(r.b.x-.5)-Math.round(r.a.x-.5)),Math.abs(Math.round(r.b.y-.5)-Math.round(r.a.y-.5)));
+    g.save(); g.strokeStyle="#ffd56b"; g.lineWidth=4; g.setLineDash([10,6]); g.beginPath(); g.moveTo(ax,ay); g.lineTo(bx,by); g.stroke();
+    g.setLineDash([]); g.fillStyle="#ffd56b"; [[ax,ay],[bx,by]].forEach(([px,py])=>{ g.beginPath(); g.arc(px,py,6,0,Math.PI*2); g.fill(); });
+    const t=`${(n*M2).toLocaleString("pt-BR")} m · ${n} quadrado${n===1?"":"s"}`; g.font="700 16px system-ui,sans-serif"; const w=g.measureText(t).width;
+    g.fillStyle="rgba(0,0,0,.8)"; g.fillRect(bx+10,by-28,w+12,24); g.fillStyle="#ffd56b"; g.fillText(t,bx+16,by-10); g.restore(); }
+  drawFog(); }
+function drawFog(){ const L=layers(); if(!L) return; const g=L.fog.getContext("2d"), d=L.d; g.clearRect(0,0,L.fog.width,L.fog.height);
+  const f=T.fog; if(!f||!f.on) return; const a=fogBits();
+  g.fillStyle=MP().gm?"#000":"#0b0907";
+  for(let y=0;y<d.rows;y++) for(let x=0;x<d.cols;x++) if(!bitGet(a,y*d.cols+x)) g.fillRect(x*CELL,y*CELL,CELL+.5,CELL+.5);
+  // jogadores: tokens de NPC escondidos sob a névoa
+  if(!MP().gm) document.querySelectorAll("#mp_stage .mp-tok").forEach(el=>{ const t=(MP().tok||{})[el.dataset.id]; if(!t) return;
+    const cx=Math.floor((+t.x||0)+.5), cy=Math.floor((+t.y||0)+.5); const hid=t.npc&&!bitGet(a,clamp(cy,0,d.rows-1)*d.cols+clamp(cx,0,d.cols-1)); el.style.visibility=hid?"hidden":""; });
+}
+
+/* ---------- interação ---------- */
+function pt(ev){ const st=$$("mp_stage"), r=st.getBoundingClientRect(), d=dims(); return {x:(ev.clientX-r.left)/r.width*d.cols,y:(ev.clientY-r.top)/r.height*d.rows}; }
+const snapC=p=>({x:Math.floor(p.x)+.5,y:Math.floor(p.y)+.5});
+const snapH=p=>({x:Math.round(p.x*2)/2,y:Math.round(p.y*2)/2});
+function catcher(){ const st=$$("mp_stage"); if(!st) return; let c=$$("mp_catch");
+  if(!T.tool){ if(c) c.remove(); return; }
+  if(!c){ c=document.createElement("div"); c.id="mp_catch"; c.className="mp-catch"; st.appendChild(c);
+    c.addEventListener("pointerdown",ev=>{ ev.preventDefault(); c.setPointerCapture(ev.pointerId); const p=pt(ev);
+      if(T.tool==="ruler"){ T.ruler={a:snapC(p),b:snapC(p)}; }
+      else if(T.tool==="area"){ const o=T.areaTipo==="cubo"?{x:Math.round(p.x),y:Math.round(p.y)}:snapH(p); T.draft={tipo:T.areaTipo,x:o.x,y:o.y,ang:0,tam:T.areaTam,cor:T.cor}; }
+      else if(T.tool==="fog"){ T.fogDrag={a:p,b:p}; }
+      c.dataset.down="1"; draw(); });
+    c.addEventListener("pointermove",ev=>{ if(!c.dataset.down) return; const p=pt(ev);
+      if(T.tool==="ruler"&&T.ruler){ T.ruler.b=snapC(p); draw(); }
+      else if(T.tool==="area"&&T.draft){ if(T.draft.tipo==="cone"||T.draft.tipo==="linha"){ T.draft.ang=Math.atan2(p.y-T.draft.y,p.x-T.draft.x); } else if(T.draft.tipo==="cubo"){ T.draft.x=Math.round(p.x); T.draft.y=Math.round(p.y); } else { const q=snapH(p); T.draft.x=q.x; T.draft.y=q.y; } draw(); }
+      else if(T.tool==="fog"&&T.fogDrag){ T.fogDrag.b=p; const L=layers(); if(L){ drawFog(); const g=L.fog.getContext("2d"), a=T.fogDrag.a, b=T.fogDrag.b; g.save(); g.strokeStyle=T.fogMode==="rev"?"#9fd49b":"#e0533f"; g.lineWidth=3; g.setLineDash([8,5]);
+        g.strokeRect(Math.floor(Math.min(a.x,b.x))*CELL,Math.floor(Math.min(a.y,b.y))*CELL,(Math.floor(Math.max(a.x,b.x))-Math.floor(Math.min(a.x,b.x))+1)*CELL,(Math.floor(Math.max(a.y,b.y))-Math.floor(Math.min(a.y,b.y))+1)*CELL); g.restore(); } } });
+    const up=()=>{ if(!c.dataset.down) return; delete c.dataset.down;
+      if(T.tool==="area"&&T.draft){ const a=Object.assign({},T.draft,{dono:AUTH.id,donoNome:AUTH.name||"Jogador",em:Date.now()}); T.draft=null;
+        const id="a"+Date.now().toString(36)+Math.random().toString(36).slice(2,5); T.areas[id]=a; draw(); bar();
+        AUTH.db.doc(`campanhas/${T.code}/areas/${id}`).set(a).catch(()=>{ delete T.areas[id]; draw(); bar(); toast("Não consegui colocar a área"); }); }
+      else if(T.tool==="fog"&&T.fogDrag){ const f=T.fogDrag; T.fogDrag=null; fogRect(f.a.x,f.a.y,f.b.x,f.b.y,T.fogMode==="rev"); } };
+    c.addEventListener("pointerup",up); c.addEventListener("pointercancel",up); }
+}
+window.mp2Tool=t=>{ T.tool=T.tool===t?null:t; if(T.tool!=="ruler") T.ruler=null; T.draft=null; catcher(); draw(); bar(); };
+window.mp2Set=(k,v)=>{ T[k]=v; bar(); };
+window.mp2Del=id=>{ const a=T.areas[id]; if(!a) return; if(!(MP().gm||a.dono===AUTH.id)){ toast("Só quem colocou a área ou o mestre pode tirar"); return; }
+  delete T.areas[id]; draw(); bar(); AUTH.db.doc(`campanhas/${T.code}/areas/${id}`).delete().catch(()=>{}); };
+window.mp2ClearAreas=()=>ask("Tirar todas as áreas de magia do mapa?","Tirar áreas",()=>{ Object.keys(T.areas).forEach(id=>AUTH.db.doc(`campanhas/${T.code}/areas/${id}`).delete().catch(()=>{})); T.areas={}; draw(); bar(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&T.tool&&UI.screen==="map"){ T.tool=null; T.ruler=null; T.draft=null; catcher(); draw(); bar(); } });
+
+/* ---------- barra de ferramentas (acima do mapa) ---------- */
+function bar(){
+  const view=$$("mp_view"); if(!view||!T.code) return; const d=dims();
+  let b=$$("mp2_bar"); if(!b){ b=document.createElement("div"); b.id="mp2_bar"; view.parentNode.insertBefore(b,view); }
+  if(!d){ b.innerHTML=""; return; }
+  const gm=!!MP().gm, fog=T.fog&&T.fog.on, A=Object.entries(T.areas);
+  b.innerHTML=`<div class="mp-tools">
+    <button class="${T.tool==="ruler"?"on":""}" onclick="mp2Tool('ruler')" title="Arraste para medir (1 quadrado = 1,5 m)">📏 Régua</button>
+    <span class="grp"><button class="${T.tool==="area"?"on":""}" onclick="mp2Tool('area')" title="Clique e arraste no mapa para colocar">🔥 Área de magia</button>
+      <select aria-label="Forma da área" onchange="mp2Set('areaTipo',this.value)">${Object.entries(NOMES).map(([k,n])=>`<option value="${k}" ${T.areaTipo===k?"selected":""}>${n}</option>`).join("")}</select>
+      <select aria-label="Tamanho em metros" onchange="mp2Set('areaTam',+this.value)">${[1.5,3,4.5,6,9,12,18,27,36].map(v=>`<option value="${v}" ${T.areaTam===v?"selected":""}>${v.toLocaleString("pt-BR")} m</option>`).join("")}</select>
+      ${CORES.map(c=>`<button aria-label="Cor" style="width:22px;height:22px;padding:0;border-radius:50%;background:${c};${T.cor===c?"outline:2px solid #fff;":""}min-height:0;min-width:0" onclick="mp2Set('cor','${c}')"></button>`).join("")}</span>
+    ${gm?`<span class="grp"><span class="lbl">Névoa</span><button class="${fog?"on":""}" onclick="mp2FogOn(${!fog})">${fog?"Ligada":"Desligada"}</button>
+      ${fog?`<button class="${T.tool==="fog"&&T.fogMode==="rev"?"on":""}" onclick="mp2Set('fogMode','rev');T_fog()" title="Arraste um retângulo para revelar">Revelar área</button><button class="${T.tool==="fog"&&T.fogMode==="hide"?"on":""}" onclick="mp2Set('fogMode','hide');T_fog()" title="Arraste um retângulo para cobrir">Cobrir área</button><button onclick="mp2FogAll(true)">Revelar tudo</button><button onclick="mp2FogAll(false)">Cobrir tudo</button>`:""}</span>`:""}
+    ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
+  </div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
+}
+window.T_fog=()=>{ T.tool="fog"; T.ruler=null; catcher(); draw(); bar(); };
+window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); };
+})();
+</script><!-- mapa2:end -->
+
 <!-- bestiario:start --><style id="bestiario-css">
 .bs-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 10px}
 .bs-top input[type=search]{flex:1;min-width:200px;padding:8px 10px;font-size:15px}

@@ -1,0 +1,54 @@
+// Mestre e jogador numa campanha com banco simulado (testes/mock-claude.js):
+// cria campanha, jogador entra, mapa com preset, tokens, NPC, rolagens e iniciativa.
+// Uso: node testes/campanha.js [url]
+const { chromium } = require('playwright');
+const path = require('path');
+const URL = process.argv[2] || 'http://localhost:8765/';
+(async () => {
+  const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
+  await ctx.addInitScript({ path: path.join(__dirname, 'mock-claude.js') });
+  const errs = []; const watch = (p, who) => { p.on('pageerror', e => errs.push(`[${who}] ${e.message}`)); p.on('console', m => { if (m.type() === 'error') errs.push(`[${who}] console: ${m.text()}`); }); };
+  const login = async (who) => { const p = await ctx.newPage(); watch(p, who); await p.goto(URL + '?u=' + who); await p.waitForSelector('#lg_go:visible', { timeout: 15000 }); await p.click('#lg_go'); await p.waitForTimeout(600); return p; };
+  const gm = await login('mestre');
+  await gm.evaluate(() => goto('camp')); await gm.waitForTimeout(400);
+  await gm.fill('#cp_newname', 'Teste da Mesa'); await gm.click('text=Criar campanha'); await gm.waitForTimeout(800);
+  const code = await gm.evaluate(() => [...window.__mockStore.keys()].find(k => /^campanhas\/[A-Z0-9]{6}$/.test(k)).split('/')[1]);
+  console.log('código', code);
+  const pl = await login('jogador');
+  await pl.evaluate(() => goto('camp')); await pl.waitForTimeout(400);
+  await pl.fill('#cp_code', code); await pl.evaluate(() => campJoin()); await pl.waitForTimeout(900);
+  console.log('jogador na campanha:', await pl.evaluate(() => S.camp && S.camp.id));
+  await gm.waitForTimeout(500);
+  console.log('mestre vê fichas:', await gm.evaluate(() => [...window.__mockStore.keys()].filter(k => k.includes('/fichas/')).length));
+  // mapa
+  await gm.evaluate(c => mpOpen(c), code); await gm.waitForTimeout(800);
+  const pre = await gm.$$('[onclick^="mpPreset"]'); if (pre.length) { await pre[0].click(); await gm.waitForTimeout(800); }
+  console.log('mapa:', await gm.evaluate(c => JSON.stringify(window.__mockStore.get(`campanhas/${c}/mapa/atual`) || null).slice(0, 120), code));
+  await pl.evaluate(c => mpOpen(c), code); await pl.waitForTimeout(1000);
+  const place = await pl.$$('[onclick^="mpPlace"]'); if (place.length) { await place[0].click(); await pl.waitForTimeout(800); }
+  console.log('tokens:', await gm.evaluate(c => [...window.__mockStore.keys()].filter(k => k.startsWith(`campanhas/${c}/tokens/`)).length, code));
+  // ferramentas do mapa: névoa, área de magia e régua
+  await gm.evaluate(() => mpZoom(0)); await gm.waitForTimeout(300);
+  await gm.evaluate(() => mp2FogOn(true)); await gm.waitForTimeout(300);
+  const box = await gm.$eval('#mp_stage', e => { const r = e.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; });
+  const at = (cx, cy, d) => ({ x: box.x + (cx + .5) * box.w / d.cols, y: box.y + (cy + .5) * box.h / d.rows });
+  const d = await gm.evaluate(() => ({ cols: MP.map.cols, rows: MP.map.rows })); await gm.evaluate(() => document.getElementById('mp_view').scrollIntoView());
+  await gm.evaluate(() => T_fog()); let a = at(1, 1, d), z = at(8, 6, d);
+  await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.move(z.x, z.y, { steps: 5 }); await gm.mouse.up(); await gm.waitForTimeout(300);
+  await gm.evaluate(() => mp2Tool('area')); a = at(4, 3, d); await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.up(); await gm.waitForTimeout(300);
+  await gm.evaluate(() => { mp2Set('areaTipo', 'cone'); mp2Tool('area'); mp2Tool('area'); }); a = at(10, 10, d); z = at(14, 10, d);
+  await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.move(z.x, z.y, { steps: 4 }); await gm.mouse.up(); await gm.waitForTimeout(300);
+  await gm.evaluate(() => mp2Tool('ruler')); a = at(2, 2, d); z = at(7, 4, d);
+  await gm.mouse.move(a.x, a.y); await gm.mouse.down(); await gm.mouse.move(z.x, z.y, { steps: 4 }); await gm.mouse.up(); await gm.waitForTimeout(300);
+  console.log('névoa/áreas:', await gm.evaluate(c => { const f = window.__mockStore.get(`campanhas/${c}/mapa/neblina`); return JSON.stringify({ on: f && f.on, areas: [...window.__mockStore.keys()].filter(k => k.includes('/areas/')).length }); }, code));
+  await pl.waitForTimeout(600);
+  await pl.evaluate(() => { mpZoom(0); document.getElementById('mp_view').scrollIntoView(); }); await pl.waitForTimeout(400); await pl.screenshot({ path: '/tmp/camp_pl_fog.png' });
+  console.log('jogador vê névoa:', await pl.evaluate(() => !!(MP2.fog && MP2.fog.on) + ' áreas ' + Object.keys(MP2.areas).length));
+  await gm.screenshot({ path: '/tmp/camp_gm_map.png' }); await pl.screenshot({ path: '/tmp/camp_pl_map.png' });
+  // rolagem do jogador aparece para o mestre
+  await pl.evaluate(() => { openChar(); setMode('use'); }); await pl.waitForTimeout(400);
+  await pl.evaluate(() => window.rlFree && rlFree('1d20+5', 'Teste do jogador')); await pl.waitForTimeout(800);
+  console.log('registro:', await gm.evaluate(c => [...window.__mockStore.keys()].filter(k => k.includes(c) && /rol|log|feed/i.test(k)).length, code));
+  console.log('\nERROS (' + errs.length + '):'); [...new Set(errs)].forEach(e => console.log(' - ' + e));
+  await b.close();
+})();
