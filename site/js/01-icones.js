@@ -1,5 +1,5 @@
 (function(){
-var T={"Bestiário":"dragon-head","Magias":"spell-book","Livros":"bookshelf","Itens":"knapsack","Fichas de personagem":"scroll-unfurled","Campanhas":"castle","Mapa de batalha":"treasure-map","Classes":"visored-helm","Espécies e raças":"elf-helmet","Itens mágicos":"gem-pendant","Talentos":"laurels","Novo personagem":"quill-ink"};
+var T={"Biblioteca":"book-cover","Bestiário":"dragon-head","Magias":"spell-book","Livros":"bookshelf","Itens":"knapsack","Fichas de personagem":"scroll-unfurled","Campanhas":"castle","Mapa de batalha":"treasure-map","Classes":"visored-helm","Espécies e raças":"elf-helmet","Itens mágicos":"gem-pendant","Talentos":"laurels","Novo personagem":"quill-ink"};
 var E={"⚡":"lightning-branches","🐉":"dragon-head","🪓":"battle-axe","🎻":"lyre","👁":"warlock-eye","✝":"holy-symbol","🌿":"oak-leaf","🔥":"fire-ray","⚔":"crossed-swords","🗡":"hood","📖":"pointy-hat","👊":"fist","🛡":"checked-shield","🏹":"pocket-bow","🏰":"castle","🗺":"treasure-map","🎲":"dice-twenty-faces-twenty","✨":"spell-book","📚":"bookshelf","🎒":"knapsack","📜":"scroll-unfurled","🧝":"elf-helmet","💎":"gem-pendant","🎖":"laurels"};
 var RE=/^\s*(\p{Extended_Pictographic})[\uFE0F\u200D\p{Extended_Pictographic}]*\s*/u;
 function svg(id,cls){return '<svg class="'+(cls||"vz-ic")+'" aria-hidden="true" focusable="false"><use href="#ic-'+id+'"/></svg>';}
