@@ -16,7 +16,8 @@ function descOf(o){ const r=RACES[o.race]||RACES.golias, sb=r.subs&&r.subs[o.sub
 function readIdx(){
   if(CH.key!==AUTH.lkey){ CH.key=AUTH.lkey; CH.list=null; CH.loaded=false; }
   if(!CH.list){ try{ CH.list=JSON.parse(localStorage.getItem(idxKey())||"[]"); }catch(e){ CH.list=[]; } }
-  if(!CH.list.find(x=>x.id==="ragnar")) CH.list.unshift({id:"ragnar",name:"Ragnar",desc:"Golias · Paladino 7 (Vingança)"});
+  if(!AUTH.legado) CH.list=CH.list.filter(x=>x.id!=="ragnar");
+  else if(!CH.list.find(x=>x.id==="ragnar")) CH.list.unshift({id:"ragnar",name:"Ragnar",desc:"Golias · Paladino 7 (Vingança)"});
   return CH.list;
 }
 function writeIdx(){
@@ -27,19 +28,19 @@ async function syncIdx(){
   if(CH.loaded||!AUTH.cloud||!AUTH.db) return; CH.loaded=true;
   try{ const s=await AUTH.db.doc(IDX_DOC()).get();
     if(s.exists){ const remote=(s.data()||{}).list||[]; if(remote.length){ CH.list=remote; readIdx(); try{ localStorage.setItem(idxKey(),JSON.stringify(CH.list)); }catch(e){} if(UI.screen==="chars") renderChars(); } }
-    else if(CH.list&&CH.list.length>1) writeIdx();
+    else if(CH.list&&CH.list.length) writeIdx();
   }catch(e){}
 }
 function touchIdx(){
-  readIdx(); const e=CH.list.find(x=>x.id===(UI.cid||"ragnar")); if(!e) return;
+  if(!UI.cid) return; readIdx(); const e=CH.list.find(x=>x.id===UI.cid); if(!e) return;
   const name=S.name||"Sem nome", desc=descOf(S);
   if(e.name!==name||e.desc!==desc){ e.name=name; e.desc=desc; writeIdx(); }
 }
 function renderChars(){
   readIdx(); touchIdx(); syncIdx();
-  $("mc_grid").innerHTML=CH.list.map(c=>`<div class="menu-card wz-char" role="button" tabindex="0" onclick="openChar('${c.id}')" onkeydown="if(event.key==='Enter')openChar('${c.id}')">
+  $("mc_grid").innerHTML=(CH.list.length?"":`<div class="wz-vazio" style="grid-column:1/-1"><b>Você ainda não tem personagens.</b> Crie o primeiro com a criação guiada, passo a passo, ou com a criação rápida.</div>`)+CH.list.map(c=>`<div class="menu-card wz-char" role="button" tabindex="0" onclick="openChar('${c.id}')" onkeydown="if(event.key==='Enter')openChar('${c.id}')">
       <div class="ic">${c.id==="ragnar"?"🛡️":"⚔️"}</div><div class="t">${escH(c.name)}</div><div class="d">${escH(c.desc||"")}</div>
-      ${c.id!=="ragnar"?`<button class="wz-del" title="Apagar personagem" onclick="event.stopPropagation();deleteChar('${c.id}')">🗑</button>`:""}</div>`).join("")
+      <button class="wz-del" title="Apagar personagem" onclick="event.stopPropagation();deleteChar('${c.id}')">🗑</button></div>`).join("")
     +`<button class="menu-card wz-new" onclick="wzCreate()"><div class="ic">✨</div><div class="t">Novo personagem</div><div class="d">Criação guiada, passo a passo</div></button>`;
 }
 async function loadChar(cid){
@@ -48,16 +49,19 @@ async function loadChar(cid){
   UI.cid=cid; let o=null;
   try{ o=JSON.parse(localStorage.getItem(charLKey())||"null"); }catch(e){}
   if(AUTH.cloud&&AUTH.db){ try{ const s=await Promise.race([AUTH.db.doc(DOC()).get(),new Promise((_,r)=>setTimeout(()=>r("t"),8000))]); if(s.exists) o=s.data(); }catch(e){} }
+  if(o&&o.deleted) o=null;
   loadFrom(o||(cid==="ragnar"?{}:blankChar()));
 }
 async function switchChar(cid){ toast("Abrindo ficha…"); await loadChar(cid); UI.screen="sheet"; renderAll(); window.scrollTo(0,0); }
 function deleteChar(id){
   const c=readIdx().find(x=>x.id===id); if(!c) return;
   ask(`Apagar ${c.name}? A ficha some deste aparelho e da sua conta. Isso não pode ser desfeito.`,"Apagar",async()=>{
+    if(UI.cid===id){ clearTimeout(AUTH.t); AUTH.t=null; UI.cid=""; }   // nada pendente pode regravar a ficha apagada
+    if(id==="ragnar") AUTH.legado=false;
     CH.list=CH.list.filter(x=>x.id!==id); writeIdx();
-    try{ localStorage.removeItem(AUTH.lkey+"::"+id); }catch(e){}
+    try{ localStorage.removeItem(id==="ragnar"?AUTH.lkey:AUTH.lkey+"::"+id); }catch(e){}
     if(AUTH.cloud&&AUTH.db){ try{ const r=AUTH.db.doc("data/users/"+AUTH.id+"/"+id); if(r.delete) await r.delete(); else await r.set({deleted:true}); }catch(e){} }
-    if(UI.cid===id) await loadChar("ragnar");
+    if(!UI.cid){ if(CH.list.length) await loadChar(CH.list[0].id); else loadFrom(blankChar()); }
     renderChars(); toast(`${c.name} apagado`);
   });
 }

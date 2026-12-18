@@ -7,6 +7,7 @@ const URL = process.argv[2] || 'http://localhost:8765/';
 (async () => {
   const b = await chromium.launch(); const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
   await ctx.addInitScript({ path: path.join(__dirname, 'mock-claude.js') });
+  await ctx.addInitScript({ path: path.join(__dirname, 'ragnar-salvo.js') });
   const errs = []; const watch = (p, who) => { p.on('pageerror', e => errs.push(`[${who}] ${e.message}`)); p.on('console', m => { if (m.type() === 'error') errs.push(`[${who}] console: ${m.text()}`); }); };
   const login = async (who) => { const p = await ctx.newPage(); watch(p, who); await p.goto(URL + '?u=' + who); await p.waitForSelector('#lg_go:visible', { timeout: 15000 }); await p.click('#lg_go'); await p.waitForTimeout(600); return p; };
   const gm = await login('mestre');

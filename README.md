@@ -2,7 +2,7 @@
 
 Mesa de D&D 5e em português, feita em uma única página HTML: fichas de personagem com criação guiada e subida de nível (regras 2014 e 2024, níveis 1 a 20), modo de edição e modo de uso na mesa, rolador de dados, condições, magias, itens, talentos, campanhas com modo mestre, mapa de batalha e catálogo de livros.
 
-O personagem de exemplo é o Ragnar, um Golias Paladino da Vingança.
+Contas novas começam sem personagem: a lista de fichas convida a criar o primeiro (criação guiada ou rápida). Quem já tinha a ficha do Ragnar (Golias Paladino da Vingança) salva continua com ela.
 
 ## Estrutura
 

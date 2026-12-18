@@ -9,7 +9,7 @@ const BOOKS=[
   files:["dd-5e-livro-do-jogador-fundo-branco-biblioteca-c3a9lfica.pdf","dd-5e-livro-do-jogador-fundo-branco-biblioteca-c3a9lfica.md"]},
  {id:"volo",t:"Guia do Volo para Monstros",o:"Volo's Guide to Monsters",ed:"2014",cat:"mon",y:"2016 (só em inglês)",pt:"en",ic:"🐉",
   d:"História e fichas de monstros clássicos e raças jogáveis extras, como Golias, Aasimar, Firbolg, Tabaxi e Kenku.",
-  use:"A espécie do Ragnar vem daqui: Golias (p. 112), com Atleta Natural, Resistência de Pedra e Construção Poderosa.",
+  use:"Traz o Golias (p. 112), com Atleta Natural, Resistência de Pedra e Construção Poderosa.",
   fan:"Não existe edição oficial em português; o arquivo da sua pasta é uma tradução de fãs. As raças foram revistas em Monstros do Multiverso, que saiu em português.",
   files:["dd-5e-guia-do-volo-para-monstros-v-alta-resolucao-biblioteca-elfica.pdf","dd-5e-guia-do-volo-para-monstros-v-alta-resolucao-biblioteca-elfica.md"]},
  {id:"dmg14",t:"Livro do Mestre",o:"Dungeon Master's Guide",ed:"2014",cat:"nucleo",y:"2020 (Galápagos) · 2022 (Wizards)",pt:"pt",ic:"📘",
@@ -60,7 +60,7 @@ const BOOKS=[
  {id:"mtof",t:"Tomo de Inimigos de Mordenkainen",o:"Mordenkainen's Tome of Foes",ed:"2014",cat:"mon",y:"2018 (só em inglês)",pt:"en",ic:"😈",
   d:"Guerra Sangrenta, elfos, anões, githyanki e seus inimigos; raças como tiefling variantes e gith. Revisto em Monstros do Multiverso."},
  {id:"bigby",t:"Bigby Apresenta: Glória dos Gigantes",o:"Bigby Presents: Glory of the Giants",ed:"2014",cat:"supl",y:"2023 (só em inglês)",pt:"en",ic:"🗿",
-  d:"Gigantes de todos os tipos, origens de gigante, talentos e monstros. Combina com um Golias como o Ragnar."},
+  d:"Gigantes de todos os tipos, origens de gigante, talentos e monstros. Combina com um personagem Golias."},
  {id:"bomt",t:"O Livro das Muitas Coisas",o:"The Book of Many Things",ed:"2014",cat:"supl",y:"2023 (só em inglês)",pt:"en",ic:"🃏",
   d:"Tudo sobre o Baralho das Muitas Coisas: lugares, personagens, magias, talentos e uma espécie nova."},
  {id:"hof",t:"Heróis de Faerûn",o:"Forgotten Realms: Heroes of Faerûn",ed:"2024",cat:"cen",y:"2025 (inglês; PT previsto)",pt:"en",ic:"🛡️",
@@ -235,7 +235,7 @@ function renderBooks(){
   const cu=list.filter(b=>b.custom), e24=list.filter(b=>b.ed==="2024"), e14=list.filter(b=>b.ed==="2014"), hb=list.filter(b=>b.cat==="home");
   let h=(cu.length?grp(cu):"")
     +(e24.length?`<div class="bk-ed">Edição 2024 (5.5)<small>regras revisadas; em português: Livro do Jogador, Livro do Mestre e Livro dos Monstros (Asmodee, 2026)</small></div>`+grp(e24):"")
-    +(e14.length?`<div class="bk-ed">Edição 2014<small>as regras que a ficha do Ragnar usa</small></div>`+grp(e14):"")
+    +(e14.length?`<div class="bk-ed">Edição 2014<small>as regras originais do Livro do Jogador</small></div>`+grp(e14):"")
     +(hb.length?`<div class="bk-ed">Homebrew e terceiros<small>material gratuito distribuído pelos próprios autores, com a licença de cada um</small></div>`+grp(hb):"");
   $("bk_list").innerHTML=h||`<p class="small">Nenhum livro encontrado.</p>`;
 }

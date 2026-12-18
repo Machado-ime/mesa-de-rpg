@@ -51,6 +51,7 @@ const mapaTeste = { formato: 1, livro: 'x:livro-de-teste', titulo: 'Livro de Tes
   } catch (e) { pdfSenha = null; }
 
   const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
+  await ctx.addInitScript({ path: path.join(__dirname, 'ragnar-salvo.js') });
   const p = await ctx.newPage();
   p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/Content Security Policy|ERR_|Failed to load resource/.test(m.text())) errs.push(m.text()); });
   const fora = []; const base = new globalThis.URL(URL);

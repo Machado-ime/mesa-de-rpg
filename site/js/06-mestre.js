@@ -91,7 +91,7 @@ document.addEventListener("focusout",()=>setTimeout(()=>{
 async function gmOpen(docId){
   const v=G.view, row=(G.players||[]).find(x=>x.id===docId); if(!v||!row||!row.d.ficha) return;
   if(AUTH.t){ clearTimeout(AUTH.t); pushCloud(); }
-  if(!UI.gm) G.prev={cid:UI.cid||"ragnar"};
+  if(!UI.gm) G.prev={cid:UI.cid||""};
   const path="campanhas/"+v.id+"/fichas/"+docId, d=row.d;
   UI.gm={path,camp:v.id,campNome:v.nome,dono:d.dono,donoNome:d.donoNome,cid:d.cid};
   UI.cid="__gm"; loadFrom(d.ficha); S.mode=S.mode||"use";
@@ -101,8 +101,8 @@ async function gmOpen(docId){
 async function gmExit(to){
   if(!UI.gm) return;
   if(AUTH.t){ clearTimeout(AUTH.t); AUTH.t=null; await pushGM(); }
-  UI.gm=null; const c=(G.prev&&G.prev.cid)||"ragnar"; G.prev=null;
-  try{ await loadChar(c); }catch(e){ UI.cid=c; }
+  UI.gm=null; const c=(G.prev&&G.prev.cid)||""; G.prev=null;
+  if(c){ try{ await loadChar(c); }catch(e){ UI.cid=c; } } else { UI.cid=""; loadFrom(blankChar()); }
   _goto(to||"camp");
 }
 const _goto=goto;
@@ -112,8 +112,7 @@ goto=function(sc){
 };
 const _lo=logout;
 logout=function(){
-  if(UI.gm){ if(AUTH.t){ clearTimeout(AUTH.t); AUTH.t=null; pushGM(); } UI.gm=null; G.prev=null; UI.cid="ragnar";
-    try{ loadFrom(JSON.parse(localStorage.getItem(KEY)||"{}")); }catch(e){ loadFrom({}); } }
+  if(UI.gm){ if(AUTH.t){ clearTimeout(AUTH.t); AUTH.t=null; pushGM(); } UI.gm=null; G.prev=null; UI.cid=""; loadFrom(blankChar()); }
   stopLists(); return _lo.apply(this,arguments);
 };
 
@@ -121,7 +120,7 @@ logout=function(){
 const _ti=touchIdx;
 touchIdx=function(){
   const r=_ti.apply(this,arguments); if(UI.gm||UI.cid==="__gm") return r;
-  const e=readIdx().find(x=>x.id===(UI.cid||"ragnar")); if(!e) return r;
+  if(!UI.cid) return r; const e=readIdx().find(x=>x.id===UI.cid); if(!e) return r;
   const c=S.camp?{id:S.camp.id,nome:S.camp.nome}:null;
   if(JSON.stringify(e.camp||null)!==JSON.stringify(c)){ e.camp=c; writeIdx(); }
   return r;

@@ -348,10 +348,12 @@ const ITEMS = (()=>{
 
 const IT={q:"",cat:"todos"};
 function wnum(w){ const m=String(w||"").match(/([\d.,]+)\s*kg/); return m?parseFloat(m[1].replace(".","").replace(",",".").replace(/^(\d+)$/,"$1")):0; }
+function semFicha(){ if(UI.cid) return false; toast("Crie ou abra um personagem primeiro (menu → Fichas de personagem)"); return true; }
 function addItem(idx,btn){
+  if(semFicha()) return;
   const it=ITEMS[idx]; S.inv=S.inv||[];
   const f=S.inv.find(x=>x.i===idx); if(f) f.q++; else S.inv.push({i:idx,q:1});
-  save(); toast(`${it.n} adicionado a ${S.name||"Ragnar"}`);
+  save(); toast(`${it.n} adicionado a ${S.name||"seu personagem"}`);
   if(btn){ btn.classList.add("done"); btn.textContent="✓"; setTimeout(()=>{btn.classList.remove("done");btn.textContent="+";},900); }
 }
 function invQty(idx,d){ const f=S.inv.find(x=>x.i===idx); if(!f) return; f.q+=d; if(f.q<=0) S.inv=S.inv.filter(x=>x.i!==idx); save(); renderAll(); }
@@ -407,7 +409,7 @@ function renderItems(){
     let last=null;
     g.forEach(i=>{
       if(i.s && i.s!==last){ h+=`<h4>${i.s}</h4>`; } last=i.s;
-      h+=`<div class="itrow"><span class="n">${i.n}</span><span class="p">${i.p||"–"}</span><span class="w">${i.w||"–"}</span><span class="d">${i.d||""}${i.note?`<small>${i.note}</small>`:""}</span>${(i.service||i.trade)?"<span></span>":`<button class="addit" title="Adicionar a ${S.name||"Ragnar"}" onclick="addItem(${ITEMS.indexOf(i)},this)">+</button>`}</div>`;
+      h+=`<div class="itrow"><span class="n">${i.n}</span><span class="p">${i.p||"–"}</span><span class="w">${i.w||"–"}</span><span class="d">${i.d||""}${i.note?`<small>${i.note}</small>`:""}</span>${(i.service||i.trade)?"<span></span>":`<button class="addit" title="Adicionar a ${S.name||"seu personagem"}" onclick="addItem(${ITEMS.indexOf(i)},this)">+</button>`}</div>`;
     });
     h+="</div>";
   });
@@ -454,7 +456,8 @@ function spellRow(name){ const k=nrm(name); return PHB_SPELLS.find(r=>nrm(r[0])=
 function mySpellKey(name){ const k=nrm(name); return Object.keys(SPELLS).find(x=>nrm(x)===k); }
 function hasSpell(name){ const k=nrm(name); return OATH_SPELLS.some(x=>nrm(x)===k)||(S.prepared||[]).some(x=>nrm(x)===k)||(S.cantrips||[]).some(x=>nrm(x)===k)||(S.extraSpells||[]).some(x=>nrm(x)===k); }
 function addSpell(i,btn){
-  const r=PHB_SPELLS[i]; const name=r[0]; const who=S.name||"Ragnar"; let msg;
+  if(semFicha()) return;
+  const r=PHB_SPELLS[i]; const name=r[0]; const who=S.name||"seu personagem"; let msg;
   const mk=mySpellKey(name);
   if(OATH_SPELLS.some(x=>nrm(x)===nrm(name))) msg=`${name} já é magia de juramento (sempre preparada).`;
   else if(hasSpell(name)) msg=`${name} já está na ficha de ${who}.`;
@@ -477,7 +480,7 @@ function renderSpellsScreen(){
     return `<div class="sprow"><span><span class="n">${r[0]}</span>${conc?' <span class="conc">C</span>':''}${r[3]?' <span class="tag">ritual</span>':''}<div class="sm">p. ${r[8]}</div>${mk?`<div class="sm">${SPELLS[mk][2]}</div>`:""}</span>
       <span>${r[1]?r[1]+"º nível":"Truque"}<div class="sm">${r[2]}</div></span><span>${r[4]}</span><span>${r[5]}</span>
       <span>${r[7]}<div class="sm">${r[6]}</div><div>${r[9].split("").map(c=>`<span class="ctag ${c}">${CLS_NAME[c]}</span>`).join("")}</div></span>
-      <button class="addit" title="Adicionar à ficha de ${S.name||"Ragnar"}" onclick="addSpell(${i},this)">+</button></div>`; }).join("");
+      <button class="addit" title="Adicionar à ficha de ${S.name||"seu personagem"}" onclick="addSpell(${i},this)">+</button></div>`; }).join("");
   $("sp_list").innerHTML=h;
 }
 
@@ -657,17 +660,20 @@ const DEFAULT = {
 const AUTH={in:false,user:null,db:null,dl:null,id:null,name:"",cloud:false,lkey:KEY,t:null};
 let S;
 try{ S = Object.assign(structuredClone(DEFAULT), JSON.parse(localStorage.getItem(KEY)||"{}")); }catch(e){ S = structuredClone(DEFAULT); }
-const UI = {adv:false,dis:false,crit:false,screen:"login",cid:"ragnar"};
-if(!S.name) S.name="Ragnar";
+/* UI.cid: personagem aberto. "" = nenhum (conta nova começa assim). "ragnar" é só a vaga antiga
+   (chave KEY / doc data/users/<id>/ragnar) de quem já tinha o Ragnar salvo; não é mais criada para ninguém. */
+const UI = {adv:false,dis:false,crit:false,screen:"login",cid:""};
+let NO_SAVE=false;
 seedInv();
 /* ===== conta e salvamento ===== */
 const DOC=()=>"data/users/"+AUTH.id+"/"+(UI.cid||"ragnar");
 const charLKey=()=>(!UI.cid||UI.cid==="ragnar")?AUTH.lkey:AUTH.lkey+"::"+UI.cid;
 function save(){
+  if(NO_SAVE||!UI.cid) return;
   try{localStorage.setItem(charLKey(), JSON.stringify(S));}catch(e){}
   if(AUTH.in&&AUTH.cloud){ clearTimeout(AUTH.t); AUTH.t=setTimeout(pushCloud,700); }
 }
-function pushCloud(){ AUTH.t=null; if(!AUTH.cloud) return; AUTH.db.doc(DOC()).set(JSON.parse(JSON.stringify(S))).catch(()=>{ AUTH.cloud=false; toast("Não consegui salvar na conta. Salvando só neste aparelho."); paintUser(); }); }
+function pushCloud(){ AUTH.t=null; if(!AUTH.cloud||!UI.cid) return; AUTH.db.doc(DOC()).set(JSON.parse(JSON.stringify(S))).catch(()=>{ AUTH.cloud=false; toast("Não consegui salvar na conta. Salvando só neste aparelho."); paintUser(); }); }
 const initial=n=>(n||"?").trim().charAt(0).toUpperCase()||"?";
 function paintUser(){
   $("ub_name").textContent=AUTH.name||"Jogador"; $("ub_av").textContent=initial(AUTH.name);
@@ -716,29 +722,50 @@ async function loginGoogle(){
   b.disabled=false;
 }
 async function trocarConta(){ try{ await window.MESA_BACKEND.sair(); }catch(e){} AUTH.id=null; AUTH.db=null; AUTH.cloud=false; paintGoogle(null); }
-function loadFrom(o){ try{ o=structuredClone(o); }catch(e){ o=JSON.parse(JSON.stringify(o)); } S=Object.assign(structuredClone(DEFAULT),o); if(!S.name) S.name="Ragnar"; syncLevel(); seedInv(); }
+function loadFrom(o){ try{ o=structuredClone(o); }catch(e){ o=JSON.parse(JSON.stringify(o)); } S=Object.assign(structuredClone(DEFAULT),o); syncLevel(); seedInv(); }
+/* A vaga antiga "ragnar" era gravada para toda conta nova com a ficha-exemplo. Ela só conta como personagem
+   do jogador se foi mexida: igual à ficha-exemplo intocada = nunca criada. */
+const sortJ=v=>Array.isArray(v)?v.map(sortJ):(v&&typeof v==="object")?Object.keys(v).sort().reduce((o,k)=>(o[k]=sortJ(v[k]),o),{}):v;
+function fichaSig(o){
+  const old=S; NO_SAVE=true;
+  try{ S=Object.assign(structuredClone(DEFAULT),JSON.parse(JSON.stringify(o||{}))); syncLevel(); seedInv();
+    try{ if(S.hp!=null&&+S.hp===hpMax()) S.hp=null; }catch(e){}            // só abrir a ficha grava PV cheios e campos vazios
+    const vazio=v=>v==null||v===""||(Array.isArray(v)&&!v.length)||(typeof v==="object"&&!Array.isArray(v)&&!Object.keys(v).length);
+    return JSON.stringify(sortJ(S),(k,v)=>["mode","_ts","_undo","player","invSeeded"].includes(k)||(k&&vazio(v))?undefined:v); }
+  finally{ S=old; NO_SAVE=false; try{ syncLevel(); }catch(e){} }
+}
+function fichaIntocada(o){ return fichaSig(o)===fichaSig({}); }
+function ragnarSalvo(o){ return !!o&&typeof o==="object"&&!o.deleted&&!fichaIntocada(o); }
 async function doLogin(local){
   const b=$("lg_go"); b.disabled=true; b.innerHTML='<span class="spin"></span>Entrando…';
-  AUTH.cloud=false; UI.cid="ragnar";
+  AUTH.cloud=false; UI.cid="ragnar"; CH.key=null; let leg=null, legNuvem=false;
   if(!local&&AUTH.user){
     try{
       AUTH.id=await AUTH.user.id(); AUTH.lkey=KEY+":"+AUTH.id;
-      const mine=localStorage.getItem(AUTH.lkey); if(mine) loadFrom(JSON.parse(mine));
+      const mine=localStorage.getItem(AUTH.lkey); if(mine) leg=JSON.parse(mine);
     }catch(e){}
     try{
       const db=await claude.use("db");
       if(db&&AUTH.id){
         AUTH.db=db;
         const snap=await Promise.race([db.doc(DOC()).get(), new Promise((_,r)=>setTimeout(()=>r("t"),10000))]);
-        if(snap.exists){ loadFrom(snap.data()); AUTH.cloud=true; }
-        else if(!(snap.metadata&&snap.metadata.fromCache)){ AUTH.cloud=true; pushCloud(); }
+        if(snap.exists){ leg=snap.data(); legNuvem=true; AUTH.cloud=true; }
+        else if(!(snap.metadata&&snap.metadata.fromCache)) AUTH.cloud=true;
       }
     }catch(e){}
     if(!AUTH.cloud) toast("Sem conexão com a conta: salvando só neste aparelho");
+  } else {
+    AUTH.lkey=KEY; try{ leg=JSON.parse(localStorage.getItem(KEY)||"null"); }catch(e){}
   }
+  AUTH.legado=ragnarSalvo(leg);
+  if(AUTH.legado){
+    loadFrom(leg); if(AUTH.cloud&&!legNuvem) pushCloud();
+    try{localStorage.setItem(AUTH.lkey, JSON.stringify(S));}catch(e){}
+  } else { UI.cid=""; loadFrom(blankChar()); }
+  readIdx(); try{ await syncIdx(); }catch(e){}
+  if(!UI.cid&&CH.list.length){ try{ await loadChar(CH.list[0].id); }catch(e){} }
   try{ AUTH.dl=window.claude&&await claude.use("downloads"); }catch(e){ AUTH.dl=null; }
   AUTH.in=true; b.disabled=false; b.textContent="Entrar";
-  try{localStorage.setItem(AUTH.lkey, JSON.stringify(S));}catch(e){}
   paintUser(); goto("menu");
 }
 function logout(){
@@ -1178,6 +1205,7 @@ function goto(sc){ if(!AUTH.in) sc="login"; UI.screen=sc; renderAll(); window.sc
 function openChar(cid){ if(cid&&cid!==UI.cid){ switchChar(cid); return; } UI.screen="sheet"; renderAll(); window.scrollTo(0,0); }
 function renderAll(){
   syncLevel();
+  if(UI.screen==="sheet"&&!UI.cid) UI.screen="chars";      // nenhum personagem aberto: vai para a lista
   const sc=UI.screen, sheet=sc==="sheet";
   $("loginScreen").classList.toggle("hide",sc!=="login");
   $("menuScreen").classList.toggle("hide",sc!=="menu"); $("itemsScreen").classList.toggle("hide",sc!=="items"); $("spellsScreen").classList.toggle("hide",sc!=="spells"); $("charsScreen").classList.toggle("hide",sc!=="chars"); $("booksScreen").classList.toggle("hide",sc!=="books");

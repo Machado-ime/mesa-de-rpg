@@ -1,5 +1,5 @@
 const { chromium } = require('playwright');
-(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1280, height: 900 } }); await p.addInitScript({ path: require('path').join(__dirname, 'ragnar-salvo.js') });
 const errs=[]; p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
 await p.goto('http://localhost:8765/'); await p.waitForTimeout(1200); await p.click('#lg_local'); await p.waitForTimeout(400);
 await p.evaluate(()=>goto('chars')); await p.waitForTimeout(400);

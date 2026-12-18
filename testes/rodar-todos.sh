@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."
 PORT=8765; URL="http://localhost:$PORT/"
 if ! curl -s -o /dev/null "$URL"; then (cd site && python3 -m http.server $PORT >/dev/null 2>&1 &) ; sleep 1; fi
 falhas=0
-for t in conformidade fumaca classes rapida campanha documentos biblioteca magicos homebrew carga duplicar particular importador; do
+for t in conformidade fumaca sem-padrao classes rapida campanha documentos biblioteca magicos homebrew carga duplicar particular importador; do
   [ -f "testes/$t.js" ] || continue
   out=$(node "testes/$t.js" "$URL" 2>&1); fim=$(echo "$out" | grep -E "ERROS \(|errs" | tail -1)
   echo "$t: ${fim:-sem resumo}"
