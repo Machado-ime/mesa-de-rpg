@@ -157,7 +157,8 @@ body.vow-on .paper.sheet{border-color:#c0392b;box-shadow:0 0 24px rgba(192,57,43
 .srow .o{width:11px;height:11px;border-radius:50%;border:1.5px solid #2b2620;flex:none}
 .srow .o.on{background:#2b2620}
 .srow .v{width:30px;border-bottom:1px solid #2b2620;text-align:center;font-weight:700;flex:none}
-.srow .k{color:#8a8173;font-size:10.5px}
+.srow .k{color:#665d50;font-size:10.5px}
+.paper .ce-spdet>summary{color:#5a5247}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
 .trio .bx{text-align:center;padding:4px}
 .trio .big{font:700 26px Georgia,serif;line-height:1.2}
@@ -495,7 +496,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     <div class="sub" id="hdrSub"></div>
   </div>
   <button id="btnMenu" onclick="goto(UI.screen==='sheet'?'chars':'menu')">☰ Menu</button>
-  <div class="modes" role="tablist" id="modesBar">
+  <div class="modes" role="group" aria-label="Modo da ficha" id="modesBar">
     <button id="btnEdit" onclick="setMode('edit')">✏️ Modo de edição</button>
     <button id="btnUse" onclick="setMode('use')">🎲 Modo de uso</button>
   </div>
@@ -551,7 +552,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     <div class="sub" style="text-align:center">Todas as magias do capítulo 11 do Livro do Jogador. A página indica onde está a descrição completa.</div>
     <div class="row" style="margin-bottom:10px">
       <input id="sp_q" placeholder="🔎 Buscar magia…" oninput="SP.q=this.value;renderSpellsScreen()" style="flex:1;min-width:200px;padding:8px 10px;font-size:15px">
-      <select id="sp_cls" onchange="SP.cls=this.value;renderSpellsScreen()" style="padding:7px">
+      <select id="sp_cls" aria-label="Classe" onchange="SP.cls=this.value;renderSpellsScreen()" style="padding:7px">
         <option value="">Todas as classes</option><option value="P">Paladino</option><option value="B">Bardo</option><option value="W">Bruxo</option><option value="C">Clérigo</option>
         <option value="D">Druida</option><option value="F">Feiticeiro</option><option value="M">Mago</option><option value="R">Patrulheiro</option>
       </select>
@@ -620,8 +621,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     <input type="file" id="bk_one" accept="application/pdf,.pdf" hidden onchange="bkLinkOne(this.files[0]);this.value=''">
     <div class="bk-top">
       <input id="bk_q" placeholder="🔎 Buscar livro…" oninput="BK.q=this.value;renderBooks()" style="flex:1;min-width:200px;padding:8px 10px;font-size:15px">
-      <select onchange="BK.ed=this.value;renderBooks()" style="padding:7px"><option value="">Todas as edições</option><option value="2024">Edição 2024 (5.5)</option><option value="2014">Edição 2014</option></select>
-      <select onchange="BK.own=this.value;renderBooks()" style="padding:7px"><option value="">Todos</option><option value="pdf">Com PDF neste aparelho</option><option value="tenho">Só os que tenho</option><option value="quero">Lista de desejos</option><option value="falta">Os que não tenho</option></select>
+      <select aria-label="Edição" onchange="BK.ed=this.value;renderBooks()" style="padding:7px"><option value="">Todas as edições</option><option value="2024">Edição 2024 (5.5)</option><option value="2014">Edição 2014</option></select>
+      <select aria-label="Filtrar por posse" onchange="BK.own=this.value;renderBooks()" style="padding:7px"><option value="">Todos</option><option value="pdf">Com PDF neste aparelho</option><option value="tenho">Só os que tenho</option><option value="quero">Lista de desejos</option><option value="falta">Os que não tenho</option></select>
       <label class="small"><input type="checkbox" onchange="BK.pt=this.checked;renderBooks()"> só com edição oficial em português</label>
       <span class="small" id="bk_count"></span>
     </div>
@@ -1116,7 +1117,7 @@ function renderBooks(){
               <label>PO<input type="number" id="c_gp" oninput="S.gp=+this.value||0;save()"></label>
               <label>PL<input type="number" id="c_pl" oninput="S.pl=+this.value||0;save()"></label>
             </div>
-            <textarea id="s_equip" oninput="S.equip=this.value;save()"></textarea>
+            <textarea id="s_equip" aria-label="Equipamento" oninput="S.equip=this.value;save()"></textarea>
           </div>
           <div class="inv"><div class="lbl" style="text-align:left;margin:0 0 4px">Inventário (itens do menu Itens)</div><div id="s_inv"></div></div>
           <div class="lbl">Equipamento</div>
@@ -2497,7 +2498,7 @@ function renderJournal(){
   const e=JUI.edit?J().find(y=>y.id===JUI.edit):null;
   card.innerHTML=`<h2>Diário de campanha <span class="small">(${J().length} entrada${J().length===1?"":"s"})</span></h2>
    <div class="jr-form">
-    <div class="row"><input type="date" id="jr_d" style="width:150px" value="${esc(e?e.d:today())}"><input id="jr_t" placeholder="Título (ex.: Sessão 4, a cripta)" style="flex:1" value="${esc(e?e.t:"")}"></div>
+    <div class="row"><input type="date" id="jr_d" aria-label="Data da sessão" style="width:150px" value="${esc(e?e.d:today())}"><input id="jr_t" placeholder="Título (ex.: Sessão 4, a cripta)" style="flex:1" value="${esc(e?e.t:"")}"></div>
     <textarea id="jr_x" placeholder="O que aconteceu, NPCs, pistas, saques, pendências…" style="min-height:90px">${esc(e?e.x:"")}</textarea>
     <div class="row"><button class="primary" onclick="jrSave()">${e?"Salvar alteração":"Adicionar ao diário"}</button>${e?`<button onclick="jrCancel()">Cancelar</button>`:`<button onclick="jrFromNotes()" title="Cria uma entrada com o texto de Anotações da sessão">Arquivar anotações da sessão</button>`}</div>
    </div>
@@ -5846,7 +5847,29 @@ function restore(kind){ let n=0; list().forEach(c=>{ if(c.used&&(c.rest==="short
 const _sr=shortRest; window.shortRest=shortRest=function(){ restore("short"); return _sr.apply(this,arguments); };
 const _lr=longRest; window.longRest=longRest=function(){ restore("long"); return _lr.apply(this,arguments); };
 
-const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); }catch(e){ console.error("prefs",e); } return r; };
+
+/* ---------- acessibilidade: dá nome a campos e botões que só têm contexto visual ---------- */
+function named(el){ if(el.getAttribute("aria-label")||el.getAttribute("aria-labelledby")||el.title) return true;
+  if(el.closest("label")) return true; if(el.id&&document.querySelector(`label[for="${CSS.escape(el.id)}"]`)) return true;
+  return /^(BUTTON)$/.test(el.tagName)&&el.textContent.trim().length>0; }
+const short=t=>String(t||"").replace(/\s+/g," ").trim().slice(0,60);
+function ctxText(el){
+  const td=el.closest("td"); if(td){ const tr=td.parentElement, tbl=td.closest("table"); const idx=[...tr.children].indexOf(td);
+    const row=short(tr.children[0]&&tr.children[0]!==td?tr.children[0].textContent:""); const th=tbl&&tbl.querySelector("tr th:nth-child("+(idx+1)+")"); return short((row?row+" ":"")+(th?th.textContent:"")); }
+  const cell=el.closest(".cell"); if(cell&&cell.nextElementSibling) return short(cell.nextElementSibling.textContent);
+  if(el.placeholder) return short(el.placeholder);
+  const prev=el.previousElementSibling; if(prev&&prev.textContent.trim().length<50&&prev.textContent.trim()) return short(prev.textContent);
+  const par=el.parentElement; if(par){ const own=[...par.childNodes].filter(n=>n.nodeType===3).map(n=>n.textContent).join(" "); if(short(own)) return short(own); const ph=par.previousElementSibling; if(ph&&ph.textContent.trim().length<50) return short(ph.textContent); }
+  return ""; }
+function a11yFix(){
+  const m=document.getElementById("modesBar"); if(m) m.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.classList.contains("on")?"true":"false"));
+  document.querySelectorAll("main input:not([type=hidden]):not([type=file]), main select, main textarea, #wzModal input:not([type=hidden]):not([type=file]), #wzModal select, #wzModal textarea").forEach(el=>{ if(named(el)) return; const t=ctxText(el); if(t) el.setAttribute("aria-label",t); });
+  document.querySelectorAll("main button").forEach(el=>{ if(named(el)) return; const par=el.parentElement; const grp=par?short(ctxText(par)||par.getAttribute("aria-label")||""):"";
+    const sib=par?[...par.children].filter(x=>x.tagName==="BUTTON"):[]; const t=(grp||"Marcar")+(sib.length>1?" "+(sib.indexOf(el)+1):""); el.setAttribute("aria-label",t); });
+}
+const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); a11yFix(); }catch(e){ console.error("prefs",e); } return r; };
+window.a11yFix=a11yFix;
+if(typeof wzRender==="function"){ const _wr=wzRender; window.wzRender=wzRender=function(){ const r=_wr.apply(this,arguments); try{ a11yFix(); }catch(e){} return r; }; }
 apply(); ensureBtn(); try{ if(typeof S!=="undefined"&&S) paintCtr(); }catch(e){}
 })();
 </script><!-- prefs:end -->
