@@ -49,6 +49,16 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await pl.evaluate(() => { openChar(); setMode('use'); }); await pl.waitForTimeout(400);
   await pl.evaluate(() => window.rlFree && rlFree('1d20+5', 'Teste do jogador')); await pl.waitForTimeout(800);
   console.log('registro:', await gm.evaluate(c => [...window.__mockStore.keys()].filter(k => k.includes(c) && /rol|log|feed/i.test(k)).length, code));
+  // bestiário → mapa e iniciativa da campanha
+  await gm.evaluate(() => { localStorage.setItem('mesa-encontro', JSON.stringify({ party: [3, 3, 3, 3], list: [{ id: '2024-goblin-warrior', q: 3 }], hp: {} })); BS.enc = JSON.parse(localStorage.getItem('mesa-encontro')); goto('bestiary'); });
+  await gm.waitForTimeout(1500); await gm.evaluate(() => bsToMap()); await gm.waitForTimeout(800); await gm.evaluate(() => bsToIni()); await gm.waitForTimeout(600);
+  console.log('monstros no mapa:', await gm.evaluate(c => [...window.__mockStore.entries()].filter(([k, v]) => k.startsWith(`campanhas/${c}/tokens/`) && v.hpMax).length, code),
+    'iniciativa:', await gm.evaluate(c => [...window.__mockStore.keys()].filter(k => k.startsWith(`campanhas/${c}/iniciativa/`)).length, code));
+  await gm.evaluate(c => mpOpen(c), code); await gm.waitForTimeout(900);
+  await gm.evaluate(() => { const id = Object.keys(MP.tok).find(k => MP.tok[k].hpMax); mpSel(id); }); await gm.waitForTimeout(200);
+  await gm.fill('#mp2_hp', '4'); await gm.click('text=Dano'); await gm.waitForTimeout(300);
+  console.log('PV depois do dano:', await gm.evaluate(() => { const t = MP.tok[MP.sel]; return t.hp + '/' + t.hpMax; }));
+  await gm.evaluate(() => { mpZoom(0); document.getElementById('mp_view').scrollIntoView(); }); await gm.waitForTimeout(300); await gm.screenshot({ path: '/tmp/camp_gm_hp.png' });
   console.log('\nERROS (' + errs.length + '):'); [...new Set(errs)].forEach(e => console.log(' - ' + e));
   await b.close();
 })();

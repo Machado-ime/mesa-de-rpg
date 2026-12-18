@@ -3851,7 +3851,7 @@ document.addEventListener("keydown",e=>{
   const t=M.tok[M.sel]; if(!canMove(t)) return; const k={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key]; if(!k) return;
   e.preventDefault(); const d=dims(), tam=clamp(+t.tam||1,1,4); t.x=clamp(Math.round(+t.x||0)+k[0],0,d.cols-tam); t.y=clamp(Math.round(+t.y||0)+k[1],0,d.rows-tam); drawTok(M.sel); pushPos(M.sel,t.x,t.y);
 });
-function select(id){ const prev=M.sel; M.sel=id; if(prev&&prev!==id) drawTok(prev); if(id) drawTok(id); side(); }
+function select(id){ const prev=M.sel; M.sel=id; if(prev&&prev!==id) drawTok(prev); if(id) drawTok(id); side(); if(window.mpAfterApply) try{ window.mpAfterApply(); }catch(e){} }
 
 /* ---------- imagens ---------- */
 function readImage(file){ return new Promise((res,rej)=>{ const u=URL.createObjectURL(file), im=new Image(); im.onload=()=>{ URL.revokeObjectURL(u); res(im); }; im.onerror=()=>{ URL.revokeObjectURL(u); rej(); }; im.src=u; }); }
@@ -5375,6 +5375,10 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 .mp-areas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
 .mp-areas span{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 4px 2px 8px;background:var(--panel2);display:inline-flex;gap:4px;align-items:center}
 .mp-areas span i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.mp-tok .hpb{position:absolute;left:8%;right:8%;bottom:-7px;height:5px;background:rgba(0,0,0,.7);border-radius:3px;overflow:hidden;pointer-events:none}
+.mp-tok .hpb i{display:block;height:100%}
+.mp-tok.down{filter:grayscale(1) brightness(.6)}
+.mp-tok.down::after{content:"✖";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ff6b5b;font-size:150%;pointer-events:none}
 .mp-areas button{padding:0 6px;font-size:11px;min-height:0!important;min-width:0!important}
 </style>
 <script id="mapa2-js">
@@ -5507,10 +5511,23 @@ function bar(){
     ${gm?`<span class="grp"><span class="lbl">Névoa</span><button class="${fog?"on":""}" onclick="mp2FogOn(${!fog})">${fog?"Ligada":"Desligada"}</button>
       ${fog?`<button class="${T.tool==="fog"&&T.fogMode==="rev"?"on":""}" onclick="mp2Set('fogMode','rev');T_fog()" title="Arraste um retângulo para revelar">Revelar área</button><button class="${T.tool==="fog"&&T.fogMode==="hide"?"on":""}" onclick="mp2Set('fogMode','hide');T_fog()" title="Arraste um retângulo para cobrir">Cobrir área</button><button onclick="mp2FogAll(true)">Revelar tudo</button><button onclick="mp2FogAll(false)">Cobrir tudo</button>`:""}</span>`:""}
     ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
-  </div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
+  ${hpCtl()}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
 }
+/* PV de tokens de monstro (hp/hpMax no token): barra para o mestre, controle no token selecionado */
+function hpBars(){ const gm=!!MP().gm, tok=MP().tok||{};
+  document.querySelectorAll("#mp_stage .mp-tok").forEach(el=>{ const t=tok[el.dataset.id]; if(!t) return; const has=t.hpMax>0;
+    let b=el.querySelector(".hpb"); if(!has){ if(b) b.remove(); el.classList.remove("down"); return; }
+    el.classList.toggle("down",+t.hp<=0);
+    if(!gm){ if(b) b.remove(); return; }
+    if(!b){ b=document.createElement("span"); b.className="hpb"; b.innerHTML="<i></i>"; el.appendChild(b); }
+    const pc=clamp(+t.hp/(+t.hpMax),0,1); b.firstChild.style.width=pc*100+"%"; b.firstChild.style.background=pc>.5?"#5fa35a":pc>.25?"#d4a64a":"#c0392b"; }); }
+function hpCtl(){ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!MP().gm||!t||!(t.hpMax>0)) return "";
+  return `<span class="grp"><span class="lbl">${E(t.nome)}${t.ca?` · CA ${E(t.ca)}`:""}</span><b>${+t.hp}/${+t.hpMax} PV</b><input id="mp2_hp" type="number" min="1" style="width:64px" placeholder="valor" aria-label="Valor de dano ou cura"><button onclick="mp2Hp(-1)">Dano</button><button onclick="mp2Hp(1)">Curar</button></span>`; }
+window.mp2Hp=k=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; const v=Math.abs(parseInt(($$("mp2_hp")||{}).value,10)); if(!t||!v) return;
+  const hp=clamp((+t.hp||0)+k*v,0,+t.hpMax); t.hp=hp; hpBars(); bar(); if(hp===0) toast(`${t.nome} caiu`);
+  AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({hp,em:Date.now()}).catch(()=>toast("Não consegui salvar os PV")); };
 window.T_fog=()=>{ T.tool="fog"; T.ruler=null; catcher(); draw(); bar(); };
-window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); };
+window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); };
 })();
 </script><!-- mapa2:end -->
 
@@ -5659,8 +5676,32 @@ function encView(){
      <button onclick="bsQty('${E(m.id)}',-1)" aria-label="Menos um">−</button><b>${x.q}</b><button onclick="bsQty('${E(m.id)}',1)" aria-label="Mais um">+</button></div>
      <div class="hp">${Array.from({length:x.q},(_,i)=>{ const cur=hp[i]==null?max:hp[i]; if(B.edit===m.id+":"+i) return `<input id="bs_hpin" type="text" inputmode="numeric" style="width:120px" placeholder="dano ou +cura" aria-label="Dano (ex.: 7) ou cura (ex.: +5)" onkeydown="if(event.key==='Enter')bsHPApply('${E(m.id)}',${i},this.value);if(event.key==='Escape'){BS.edit=null;bsPaint()}" onblur="bsHPApply('${E(m.id)}',${i},this.value)">`;
       return `<span class="${cur<=0?"dead":cur<max?"hurt":""}" title="Clique e digite o dano (7) ou a cura (+5)" onclick="bsHP('${E(m.id)}',${i})">#${i+1} ${cur}/${max}</span>`; }).join("")}</div></div>`; });
+  if(ms.length&&online()) h+=camps();
   if(ms.length) h+=`<div class="row2"><button onclick="bsIni()">🎲 Rolar iniciativa</button><button onclick="bsHealAll()">Restaurar PV</button><button class="danger" onclick="bsClear()">Limpar</button></div>`;
   return h+`</div>`; }
+const online=()=>!!(typeof AUTH!=="undefined"&&AUTH.in&&AUTH.db&&AUTH.id);
+function camps(){
+  if(B.camps===undefined){ B.camps=null; AUTH.db.collection("campanhas").where("mestre","==",AUTH.id).get().then(s=>{ B.camps=s.docs.map(d=>({id:d.id,nome:(d.data()||{}).nome||d.id})); if(!B.camp&&B.camps[0]) B.camp=B.camps[0].id; bsPaint(); }).catch(()=>{ B.camps=[]; bsPaint(); }); }
+  if(!B.camps) return `<p class="small">Procurando suas campanhas…</p>`;
+  if(!B.camps.length) return `<p class="small">Crie uma campanha (como mestre) para levar o encontro ao mapa e à iniciativa.</p>`;
+  return `<div class="row2" style="align-items:center"><select aria-label="Campanha" onchange="BS.camp=this.value">${B.camps.map(c=>`<option value="${E(c.id)}" ${B.camp===c.id?"selected":""}>${E(c.nome)}</option>`).join("")}</select>
+    <button onclick="bsToMap()" title="Cria um token para cada criatura, com os PV">🗺️ Pôr no mapa</button><button onclick="bsToIni()" title="Rola e coloca cada grupo na iniciativa da campanha">⚔ Pôr na iniciativa</button></div>`; }
+const TAM={tiny:1,small:1,medium:1,large:2,huge:3,gargantuan:4};
+const tamOf=m=>{ const w=(String(m.t).match(/^(\w+)/)||[])[1]; return TAM[String(w).toLowerCase()]||1; };
+window.bsToMap=async()=>{ const c=B.camp; if(!c) return; let n=0, i=0;
+  try{ const ms=encMons();
+    for(const x of ms){ const m=x.m, tam=tamOf(m), max=avgHP(m), hp=B.enc.hp[x.id]||[];
+      for(let k=0;k<x.q;k++,i++){ const id="npc-"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+        await AUTH.db.doc(`campanhas/${c}/tokens/${id}`).set({dono:AUTH.id,donoNome:(AUTH.name||"Mestre")+" (mestre)",nome:x.q>1?`${m.n} ${k+1}`:m.n,img:"",cor:"#7a1d12",tam,
+          x:1+(i%6)*(tam+1),y:1+Math.floor(i/6)*(tam+1),npc:true,hp:hp[k]==null?max:hp[k],hpMax:max,mon:m.id,ca:m.ca,por:AUTH.name||"Mestre",em:Date.now()}); n++; } }
+    toast(`${n} token${n===1?"":"s"} no mapa. Abra o Mapa de batalha da campanha para posicionar.`);
+  }catch(e){ toast("Não consegui pôr os monstros no mapa"); } };
+window.bsToIni=async()=>{ const c=B.camp; if(!c) return; let n=0;
+  try{ for(const x of encMons()){ const m=x.m, b=mod(m.a[1]); const r=1+Math.floor(Math.random()*20), v=r+b;
+      await AUTH.db.doc(`campanhas/${c}/iniciativa/mon-${m.id.replace(/[^A-Za-z0-9_-]/g,"_")}`).set({nome:(x.q>1?`${m.n} ×${x.q}`:m.n).slice(0,40),ini:v,des:m.a[1],dono:AUTH.id,donoNome:(AUTH.name||"Mestre")+" (mestre)",npc:true,em:Date.now()});
+      if(window.rlFree) rlFree(`${r}${b>=0?"+":"-"}${Math.abs(b)}`,`${m.n} — iniciativa`); n++; }
+    toast(`${n} grupo${n===1?"":"s"} na iniciativa da campanha`);
+  }catch(e){ toast("Não consegui pôr na iniciativa"); } };
 window.bsParty=(n,l)=>{ const P=party(); if(n){ n=Math.max(1,Math.min(10,n)); while(P.length<n) P.push(P[0]||1); P.length=n; } if(l){ l=Math.max(1,Math.min(20,l)); P.fill(l); } saveEnc(); bsPaint(); };
 window.bsAdd=id=>{ const x=B.enc.list.find(y=>y.id===id); if(x) x.q++; else B.enc.list.push({id,q:1}); saveEnc(); bsPaint(); const m=B.data.itens.find(y=>y.id===id); toast(`${m?m.n:"Monstro"} no encontro`); };
 window.bsQty=(id,d)=>{ const x=B.enc.list.find(y=>y.id===id); if(!x) return; x.q+=d; if(x.q<=0){ B.enc.list=B.enc.list.filter(y=>y!==x); delete B.enc.hp[id]; } else if(B.enc.hp[id]) B.enc.hp[id].length=Math.min(B.enc.hp[id].length,x.q); saveEnc(); bsPaint(); };
