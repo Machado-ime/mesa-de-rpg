@@ -58,6 +58,12 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await gm.evaluate(() => { const id = Object.keys(MP.tok).find(k => MP.tok[k].hpMax); mpSel(id); }); await gm.waitForTimeout(200);
   await gm.fill('#mp2_hp', '4'); await gm.click('text=Dano'); await gm.waitForTimeout(300);
   console.log('PV depois do dano:', await gm.evaluate(() => { const t = MP.tok[MP.sel]; return t.hp + '/' + t.hpMax; }));
+  // condições no token: mestre marca, jogador vê
+  await gm.selectOption('select[aria-label="Adicionar condição"]', 'caido'); await gm.waitForTimeout(300);
+  await gm.selectOption('select[aria-label="Adicionar condição"]', 'envenenado'); await gm.waitForTimeout(500);
+  await pl.evaluate(c => mpOpen(c), code); await pl.waitForTimeout(1000);
+  console.log('condições no token:', await pl.evaluate(() => { const t = Object.values(MP.tok).find(x => x.cond && x.cond.length); const el = t && document.querySelector('#mp_stage .tcnd'); return t ? t.cond.join(',') + ' badge ' + !!el : 'nenhuma'; }));
+  { const el = await gm.$('#mp_stage .tcnd'); if (el) { const tk = await el.evaluateHandle(e => e.parentElement); await tk.scrollIntoViewIfNeeded(); await gm.evaluate(() => window.scrollBy(0, -120)); const bb = await tk.boundingBox(); await gm.screenshot({ path: '/tmp/camp_cond.png', clip: { x: bb.x - 60, y: bb.y - 30, width: bb.width + 220, height: bb.height + 70 } }); } }
   await gm.evaluate(() => { mpZoom(0); document.getElementById('mp_view').scrollIntoView(); }); await gm.waitForTimeout(300); await gm.screenshot({ path: '/tmp/camp_gm_hp.png' });
   console.log('\nERROS (' + errs.length + '):'); [...new Set(errs)].forEach(e => console.log(' - ' + e));
   await b.close();

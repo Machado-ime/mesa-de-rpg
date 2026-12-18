@@ -5382,6 +5382,11 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 
 </script><!-- classes:end -->
 <!-- mapa2:start --><style id="mapa2-css">
+.mp-tok .tcnd{position:absolute;top:-8px;right:-8px;display:flex;gap:1px;background:rgba(20,16,12,.85);border-radius:9px;padding:1px 3px;z-index:3;pointer-events:none}
+.mp-tok .tcnd i{font-style:normal;font-size:11px;line-height:14px}
+.tcc .chip{display:inline-flex;align-items:center;gap:3px;background:rgba(201,162,39,.18);border:1px solid rgba(201,162,39,.4);border-radius:10px;padding:0 6px;font-size:12px}
+.tcc .chip button{min-height:0!important;min-width:0!important;padding:0 3px!important;background:transparent;border:0;color:inherit;cursor:pointer}
+
 .mp-fx,.mp-fog{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .mp-fx{z-index:1}
 .mp-fog{z-index:1}
@@ -5532,7 +5537,7 @@ function bar(){
     ${gm?`<span class="grp"><span class="lbl">Névoa</span><button class="${fog?"on":""}" onclick="mp2FogOn(${!fog})">${fog?"Ligada":"Desligada"}</button>
       ${fog?`<button class="${T.tool==="fog"&&T.fogMode==="rev"?"on":""}" onclick="mp2Set('fogMode','rev');T_fog()" title="Arraste um retângulo para revelar">Revelar área</button><button class="${T.tool==="fog"&&T.fogMode==="hide"?"on":""}" onclick="mp2Set('fogMode','hide');T_fog()" title="Arraste um retângulo para cobrir">Cobrir área</button><button onclick="mp2FogAll(true)">Revelar tudo</button><button onclick="mp2FogAll(false)">Cobrir tudo</button>`:""}</span>`:""}
     ${T.tool?`<span class="lbl">${T.tool==="ruler"?"Arraste no mapa para medir.":T.tool==="area"?(T.areaTipo==="cone"||T.areaTipo==="linha"?"Clique na origem e arraste para a direção.":"Clique e arraste para posicionar."):"Arraste um retângulo no mapa."} Esc para sair.</span>`:""}
-  ${hpCtl()}${window.hoPlBtn?hoPlBtn(T.code):""}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
+  ${hpCtl()}${condCtl()}${window.hoPlBtn?hoPlBtn(T.code):""}</div>${A.length?`<div class="mp-areas">${A.map(([id,a])=>`<span><i style="background:${E(a.cor)}"></i>${E(NOMES[a.tipo]||a.tipo)} ${E(a.tam)} m · ${E(a.donoNome||"")}${gm||a.dono===AUTH.id?`<button onclick="mp2Del('${E(id)}')" aria-label="Tirar área">✕</button>`:""}</span>`).join("")}${gm?`<button onclick="mp2ClearAreas()">Tirar todas</button>`:""}</div>`:""}`;
 }
 /* PV de tokens de monstro (hp/hpMax no token): barra para o mestre, controle no token selecionado */
 function hpBars(){ const gm=!!MP().gm, tok=MP().tok||{};
@@ -5547,8 +5552,24 @@ function hpCtl(){ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!MP().gm||!
 window.mp2Hp=k=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; const v=Math.abs(parseInt(($$("mp2_hp")||{}).value,10)); if(!t||!v) return;
   const hp=clamp((+t.hp||0)+k*v,0,+t.hpMax); t.hp=hp; hpBars(); bar(); if(hp===0) toast(`${t.nome} caiu`);
   AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({hp,em:Date.now()}).catch(()=>toast("Não consegui salvar os PV")); };
+/* Condições nos tokens (campo cond: lista de ids), visíveis para todos; mestre ou dono do token alteram */
+const TCOND=[["agarrado","Agarrado","✊"],["amedrontado","Amedrontado","😱"],["atordoado","Atordoado","💫"],["caido","Caído","⤵"],["cego","Cego","🙈"],["enfeiticado","Enfeitiçado","💗"],["envenenado","Envenenado","🤢"],["impedido","Impedido","⛓"],["incapacitado","Incapacitado","😵"],["inconsciente","Inconsciente","💤"],["invisivel","Invisível","👻"],["paralisado","Paralisado","🧊"],["petrificado","Petrificado","🗿"],["surdo","Surdo","🔇"],["concentrando","Concentrando","🔮"],["marcado","Marcado","🎯"]];
+const TC=Object.fromEntries(TCOND.map(c=>[c[0],c]));
+function condBadges(){ const tok=MP().tok||{};
+  document.querySelectorAll("#mp_stage .mp-tok").forEach(el=>{ const t=tok[el.dataset.id]; if(!t) return; const L=(Array.isArray(t.cond)?t.cond:[]).filter(k=>TC[k]);
+    let b=el.querySelector(".tcnd"); if(!L.length){ if(b) b.remove(); return; }
+    if(!b){ b=document.createElement("span"); b.className="tcnd"; el.appendChild(b); }
+    const h=L.slice(0,4).map(k=>`<i title="${E(TC[k][1])}">${TC[k][2]}</i>`).join("")+(L.length>4?`<i>+${L.length-4}</i>`:"");
+    if(b.innerHTML!==h) b.innerHTML=h; b.setAttribute("aria-label",L.map(k=>TC[k][1]).join(", ")); b.setAttribute("role","img"); }); }
+function condCtl(){ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!t) return ""; const can=!!MP().gm||t.dono===AUTH.id; const L=(Array.isArray(t.cond)?t.cond:[]).filter(k=>TC[k]);
+  if(!can&&!L.length) return "";
+  return `<span class="grp tcc"><span class="lbl">Condições${MP().gm&&!(t.hpMax>0)?" de "+E(t.nome||""):""}</span>${L.map(k=>`<span class="chip">${TC[k][2]} ${E(TC[k][1])}${can?`<button onclick="mp2Cond('${k}',false)" aria-label="Tirar ${E(TC[k][1])}">✕</button>`:""}</span>`).join("")}
+    ${can?`<select aria-label="Adicionar condição" onchange="if(this.value)mp2Cond(this.value,true)"><option value="">+ condição</option>${TCOND.filter(c=>!L.includes(c[0])).map(c=>`<option value="${c[0]}">${c[2]} ${c[1]}</option>`).join("")}</select>`:""}</span>`; }
+window.mp2Cond=(k,on)=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!t||!TC[k]) return; if(!(MP().gm||t.dono===AUTH.id)) return;
+  const L=(Array.isArray(t.cond)?t.cond:[]).filter(x=>x!==k); if(on) L.push(k); t.cond=L; condBadges(); bar();
+  AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({cond:L,em:Date.now()}).catch(()=>toast("Não consegui salvar a condição")); };
 window.T_fog=()=>{ T.tool="fog"; T.ruler=null; catcher(); draw(); bar(); };
-window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); };
+window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); condBadges(); };
 })();
 </script><!-- mapa2:end -->
 
