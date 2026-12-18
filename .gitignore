@@ -14,3 +14,4 @@ desktop.ini
 .vscode/
 *.tmp
 node_modules
+*-debug.log
