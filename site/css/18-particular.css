@@ -1,0 +1,6 @@
+.pt-box{margin:12px auto;max-width:760px;padding:12px 14px;border:1px dashed var(--line,#999);border-radius:10px}
+.pt-btn{display:inline-block;margin:4px 6px 4px 0;padding:8px 12px;border-radius:8px;border:1px solid var(--line,#999);cursor:pointer;font-weight:600}
+.pt-btn:focus-within{outline:2px solid currentColor;outline-offset:2px}
+.pt-list{list-style:none;padding:0;margin:10px 0 0}
+.pt-list li{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 0;border-top:1px solid var(--line,#ddd)}
+.pt-list li button{margin-left:auto}
