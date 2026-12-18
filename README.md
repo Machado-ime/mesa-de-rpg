@@ -12,6 +12,8 @@ site/              a Mesa de RPG como está publicada
   css/, js/        estilos e scripts, um arquivo por bloco (NN-nome), na ordem em que rodam
   regras/          dados que a página carrega (magias, classes, espécies, itens, talentos)
                    e motor-classes.js, fonte do motor de classes embutido na página
+  vendor/          Firebase empacotado (gerado por scripts/firebase/gerar-sdk.sh)
+firebase/          regras de segurança do banco (Firestore) e passo a passo do login com Google
 fichas/            versões anteriores e a ficha original do Ragnar
 regras/            regras extraídas dos PDFs, um livro por pasta (json/ + md/); veja regras/LEIA-ME.md
 scripts/           scripts Python que extraíram os PDFs (PyMuPDF)
@@ -27,11 +29,14 @@ cd site
 python -m http.server 8000
 ```
 
-e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("Entrar neste aparelho") e guarda as fichas no `localStorage` do navegador. Login por conta, banco compartilhado das campanhas e geração de PDF dependem do ambiente de Artifacts do Claude.
+e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("Entrar neste aparelho") e guarda as fichas no `localStorage` do navegador. Login por conta e banco compartilhado das campanhas funcionam de dois jeitos, com o mesmo código (`site/js/00-backend.js`):
+
+- dentro do Claude (artifact), com a conta do Claude;
+- como site próprio (GitHub Pages), com **login pelo Google** e banco Firebase, depois de preencher `site/js/firebase-config.js`. Veja [firebase/LEIA-ME.md](firebase/LEIA-ME.md).
 
 ## Testes
 
-`testes/rodar-todos.sh` serve a pasta `site/` e roda os testes de navegador (Playwright): todas as telas, as 12 classes do nível 1 ao 20, criação rápida, campanha com mestre e jogador (banco simulado em `testes/mock-claude.js`), documentos, biblioteca, itens mágicos e bestiário. Passe o caminho do `axe.min.js` (pacote axe-core) para incluir o teste de acessibilidade.
+`testes/rodar-todos.sh` serve a pasta `site/` e roda os testes de navegador (Playwright): todas as telas, as 12 classes do nível 1 ao 20, criação rápida, campanha com mestre e jogador (banco simulado em `testes/mock-claude.js`), documentos, biblioteca, itens mágicos e bestiário. Com o emulador do Firebase ligado, roda também `testes/firebase-regras.js` e `testes/firebase-site.js`. Passe o caminho do `axe.min.js` (pacote axe-core) para incluir o teste de acessibilidade.
 
 ## Scripts de extração
 

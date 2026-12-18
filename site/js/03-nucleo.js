@@ -675,7 +675,8 @@ function paintUser(){
 }
 function showLocal(why){ $("lg_wait").classList.add("hide"); $("lg_local").classList.remove("hide"); if(why) $("lg_note").textContent=why; }
 async function initAuth(){
-  const c=window.claude;
+  const c=window.claude, BE=window.MESA_BACKEND||{};
+  if(BE.tipo==="firebase") return initAuthGoogle();
   if(!c||!c.use){ showLocal("Abrindo fora do Claude: a ficha fica salva só neste navegador."); return; }
   const slow=setTimeout(()=>showLocal(""),9000);
   try{
@@ -686,6 +687,35 @@ async function initAuth(){
     $("lg_wait").classList.add("hide"); $("lg_local").classList.add("hide"); $("lg_acc").classList.remove("hide"); $("lg_go").focus();
   }catch(e){ clearTimeout(slow); showLocal("Não consegui identificar sua conta. A ficha fica salva só neste navegador."); }
 }
+/* login com Google (site próprio no GitHub Pages; ver js/00-backend.js) */
+async function initAuthGoogle(){
+  const BE=window.MESA_BACKEND, slow=setTimeout(()=>showLocal("O login está demorando. Você pode entrar só neste aparelho."),12000);
+  let u=null; try{ u=await BE.pronto(); }catch(e){}
+  clearTimeout(slow); paintGoogle(u);
+}
+function paintGoogle(u){
+  $("lg_wait").classList.add("hide");
+  if(u){
+    AUTH.name=u.displayName||(u.email||"").split("@")[0]||"";
+    $("lg_name").textContent=AUTH.name||"Jogador"; $("lg_av").textContent=initial(AUTH.name);
+    $("lg_google").classList.add("hide"); $("lg_local").classList.add("hide");
+    $("lg_acc").classList.remove("hide"); $("lg_trocar").classList.remove("hide");
+    $("lg_note").textContent="Sua ficha fica salva na sua conta Google: cada jogador vê só as próprias fichas, em qualquer aparelho.";
+    claude.use("user").then(x=>{ AUTH.user=x; }); $("lg_go").focus();
+  } else {
+    AUTH.user=null; $("lg_acc").classList.add("hide"); $("lg_trocar").classList.add("hide");
+    $("lg_google").classList.remove("hide"); $("lg_local").classList.remove("hide");
+    $("lg_note").textContent="Entre com sua conta Google (Gmail) para guardar as fichas na nuvem e jogar em campanha. Sem conta, a ficha fica só neste navegador.";
+    $("lg_google").focus();
+  }
+}
+async function loginGoogle(){
+  const b=$("lg_google"); b.disabled=true;
+  try{ const u=await window.MESA_BACKEND.entrar(); if(u){ paintGoogle(u); AUTH.user=await claude.use("user"); doLogin(); } }
+  catch(e){ const c=e&&e.code||""; toast(c==="auth/popup-closed-by-user"||c==="auth/cancelled-popup-request"?"Login cancelado":c==="auth/unauthorized-domain"?"Este endereço ainda não foi autorizado no Firebase":"Não consegui entrar com o Google"); }
+  b.disabled=false;
+}
+async function trocarConta(){ try{ await window.MESA_BACKEND.sair(); }catch(e){} AUTH.id=null; AUTH.db=null; AUTH.cloud=false; paintGoogle(null); }
 function loadFrom(o){ try{ o=structuredClone(o); }catch(e){ o=JSON.parse(JSON.stringify(o)); } S=Object.assign(structuredClone(DEFAULT),o); if(!S.name) S.name="Ragnar"; syncLevel(); seedInv(); }
 async function doLogin(local){
   const b=$("lg_go"); b.disabled=true; b.innerHTML='<span class="spin"></span>Entrando…';
