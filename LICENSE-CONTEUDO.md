@@ -26,7 +26,7 @@ Os ícones vêm de [game-icons.net](https://game-icons.net) (repositório [game-
 
 | Autor | Ícones | Licença |
 |---|---|---|
-| Lorc (https://lorcblog.blogspot.com) | battle-axe, castle, dragon-head, checked-shield, crossed-swords, fire-ray, fist, gem-pendant, holy-symbol, hood, knapsack, laurels, lyre, pocket-bow, pointy-hat, quill-ink, scroll-unfurled, treasure-map, visored-helm | game-icons.net, CC BY 3.0 |
+| Lorc (https://lorcblog.blogspot.com) | battle-axe, castle, dragon-head, lightning-branches, checked-shield, crossed-swords, fire-ray, fist, gem-pendant, holy-symbol, hood, knapsack, laurels, lyre, pocket-bow, pointy-hat, quill-ink, scroll-unfurled, treasure-map, visored-helm | game-icons.net, CC BY 3.0 |
 | Delapouite (https://delapouite.com) | bookshelf, dice-twenty-faces-twenty, oak-leaf, spell-book, warlock-eye | game-icons.net, CC BY 3.0 |
 | Kier Heyl | elf-helmet | game-icons.net, CC BY 3.0 |
 
