@@ -80,6 +80,14 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await gm.selectOption('select[aria-label="Adicionar condição"]', 'envenenado'); await gm.waitForTimeout(500);
   await pl.evaluate(c => mpOpen(c), code); await pl.waitForTimeout(1000);
   console.log('condições no token:', await pl.evaluate(() => { const t = Object.values(MP.tok).find(x => x.cond && x.cond.length); const el = t && document.querySelector('#mp_stage .tcnd'); return t ? t.cond.join(',') + ' badge ' + !!el : 'nenhuma'; }));
+  // condição com duração: some quando a rodada indicada começa
+  await gm.evaluate(() => rlStart()); await gm.waitForTimeout(500);
+  await gm.evaluate(() => { MP2.condDur = 1; }); await gm.evaluate(() => mpAfterApply()); await gm.waitForTimeout(200);
+  await gm.evaluate(() => mp2Cond('atordoado', true)); await gm.waitForTimeout(400);
+  const ate = await gm.evaluate(() => JSON.stringify(MP.tok[MP.sel].condAte || {}));
+  for (let k = 0; k < 6; k++) { await gm.evaluate(() => rlNext()); await gm.waitForTimeout(300); }
+  await gm.waitForTimeout(600);
+  console.log('condição com duração:', ate, '→ depois da rodada:', await gm.evaluate(() => (MP.tok[MP.sel].cond || []).join(',')));
   { const el = await gm.$('#mp_stage .tcnd'); if (el) { const tk = await el.evaluateHandle(e => e.parentElement); await tk.scrollIntoViewIfNeeded(); await gm.evaluate(() => window.scrollBy(0, -120)); const bb = await tk.boundingBox(); await gm.screenshot({ path: '/tmp/camp_cond.png', clip: { x: bb.x - 60, y: bb.y - 30, width: bb.width + 220, height: bb.height + 70 } }); } }
   await gm.evaluate(() => { mpZoom(0); document.getElementById('mp_view').scrollIntoView(); }); await gm.waitForTimeout(300); await gm.screenshot({ path: '/tmp/camp_gm_hp.png' });
   console.log('\nERROS (' + errs.length + '):'); [...new Set(errs)].forEach(e => console.log(' - ' + e));

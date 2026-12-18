@@ -230,11 +230,13 @@ window.rlStart=async function(){
   await setCmb(c,{ativo:true,rodada:1,vez:L[0][0]});
   post(c,{txt:`⚔️ <b>Combate começou</b> · rodada 1 · vez de <b>${esc(L[0][1].nome)}</b>`,total:"⚔️",tipo:"turno"},true);
 };
+window.rlRound=function(c){ const cm=cmbOn(); return cm&&(!c||R.code===c)?(+cm.rodada||1):0; };
 window.rlNext=async function(){
   const c=R.code, cm=cmbOn(); if(!cm||!canTurn(c)) return; const L=order(); if(!L.length) return;
   const i=L.findIndex(([k])=>k===cm.vez); let j=i+1, rd=+cm.rodada||1;
   if(i<0) j=0; else if(j>=L.length){ j=0; rd++; }
   await setCmb(c,{ativo:true,rodada:rd,vez:L[j][0]});
+  if(j===0&&i>=0) try{ window.dispatchEvent(new CustomEvent("mesa:rodada",{detail:{code:c,rodada:rd}})); }catch(e){}
   post(c,{txt:`${j===0&&i>=0?`🔁 <b>Rodada ${rd}</b> · `:""}vez de <b>${esc(L[j][1].nome)}</b>`,total:"▶",tipo:"turno"},true);
 };
 window.rlEnd=function(){

@@ -167,11 +167,20 @@ function condBadges(){ const tok=MP().tok||{};
     if(b.innerHTML!==h) b.innerHTML=h; b.setAttribute("aria-label",L.map(k=>TC[k][1]).join(", ")); b.setAttribute("role","img"); }); }
 function condCtl(){ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!t) return ""; const can=!!MP().gm||t.dono===AUTH.id; const L=(Array.isArray(t.cond)?t.cond:[]).filter(k=>TC[k]);
   if(!can&&!L.length) return "";
-  return `<span class="grp tcc"><span class="lbl">Condições${MP().gm&&!(t.hpMax>0)?" de "+E(t.nome||""):""}</span>${L.map(k=>`<span class="chip">${TC[k][2]} ${E(TC[k][1])}${can?`<button onclick="mp2Cond('${k}',false)" aria-label="Tirar ${E(TC[k][1])}">✕</button>`:""}</span>`).join("")}
-    ${can?`<select aria-label="Adicionar condição" onchange="if(this.value)mp2Cond(this.value,true)"><option value="">+ condição</option>${TCOND.filter(c=>!L.includes(c[0])).map(c=>`<option value="${c[0]}">${c[2]} ${c[1]}</option>`).join("")}</select>`:""}</span>`; }
+  const ate=t.condAte||{}, rd=window.rlRound?rlRound(T.code):0;
+  return `<span class="grp tcc"><span class="lbl">Condições${MP().gm&&!(t.hpMax>0)?" de "+E(t.nome||""):""}</span>${L.map(k=>`<span class="chip">${TC[k][2]} ${E(TC[k][1])}${ate[k]?` <small title="Sai no começo da rodada ${+ate[k]}">até R${+ate[k]}</small>`:""}${can?`<button onclick="mp2Cond('${k}',false)" aria-label="Tirar ${E(TC[k][1])}">✕</button>`:""}</span>`).join("")}
+    ${can?`<select aria-label="Adicionar condição" onchange="if(this.value)mp2Cond(this.value,true)"><option value="">+ condição</option>${TCOND.filter(c=>!L.includes(c[0])).map(c=>`<option value="${c[0]}">${c[2]} ${c[1]}</option>`).join("")}</select>
+    ${rd?`<select aria-label="Duração da condição" onchange="MP2.condDur=+this.value">${[[0,"até tirar"],[1,"1 rodada"],[2,"2 rodadas"],[3,"3 rodadas"],[10,"1 minuto (10)"]].map(([v,l])=>`<option value="${v}" ${(+T.condDur||0)===v?"selected":""}>${l}</option>`).join("")}</select>`:""}`:""}</span>`; }
 window.mp2Cond=(k,on)=>{ const sel=MP().sel, t=sel&&(MP().tok||{})[sel]; if(!t||!TC[k]) return; if(!(MP().gm||t.dono===AUTH.id)) return;
-  const L=(Array.isArray(t.cond)?t.cond:[]).filter(x=>x!==k); if(on) L.push(k); t.cond=L; condBadges(); bar();
-  AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({cond:L,em:Date.now()}).catch(()=>toast("Não consegui salvar a condição")); };
+  const L=(Array.isArray(t.cond)?t.cond:[]).filter(x=>x!==k); if(on) L.push(k); t.cond=L;
+  const ate=Object.assign({},t.condAte||{}); delete ate[k]; const rd=window.rlRound?rlRound(T.code):0; if(on&&rd&&+T.condDur>0) ate[k]=rd+(+T.condDur); t.condAte=ate; condBadges(); bar();
+  AUTH.db.doc(`campanhas/${T.code}/tokens/${sel}`).update({cond:L,condAte:ate,em:Date.now()}).catch(()=>toast("Não consegui salvar a condição")); };
+/* condições com duração: saem sozinhas quando a rodada indicada começa (quem passa a vez faz a limpeza) */
+window.addEventListener("mesa:rodada",ev=>{ const c=ev.detail&&ev.detail.code, rd=+(ev.detail&&ev.detail.rodada)||0; if(!c||!rd||!online()) return;
+  AUTH.db.collection(`campanhas/${c}/tokens`).get().then(s=>s.docs.forEach(d=>{ const t=d.data()||{}, ate=t.condAte||{}; const fim=Object.keys(ate).filter(k=>+ate[k]<=rd); if(!fim.length) return;
+    const cond=(t.cond||[]).filter(k=>!fim.includes(k)), na=Object.assign({},ate); fim.forEach(k=>delete na[k]);
+    AUTH.db.doc(`campanhas/${c}/tokens/${d.id}`).update({cond,condAte:na,em:Date.now()}).catch(()=>{});
+    toast(`${t.nome||"Token"}: ${fim.map(k=>TC[k]?TC[k][1].toLowerCase():k).join(", ")} terminou`); })).catch(()=>{}); });
 window.T_fog=()=>{ T.tool="fog"; T.ruler=null; catcher(); draw(); bar(); };
 window.mpAfterApply=function(){ sync(); draw(); catcher(); bar(); hpBars(); condBadges(); drawPins(); };
 })();
