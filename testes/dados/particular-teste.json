@@ -1,0 +1,2 @@
+{"meta":{"fonte":"Livro de Teste","sigla":"tst","editora":"Mesa","uso":"PARTICULAR: teste","regras":"2024"},
+ "itens":[{"id":"tst-lobo-de-vidro","n":"Lobo de Vidro","en":"Glass Wolf","t":"Medium Beast, Unaligned","ca":"13","pv":"11 (2d8 + 2)","ds":"40 ft.","a":[12,15,12,3,12,6],"nd":"1/4","xp":50,"g":"","tx":"***Bite.*** Melee Attack Roll: +4, reach 5 ft. Hit: 5 (1d6 + 2) Piercing damage.","p":7}]}

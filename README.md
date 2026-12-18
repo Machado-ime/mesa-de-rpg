@@ -37,6 +37,10 @@ e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("
 
 Precisam de Python 3 e `pip install pymupdf`. Os PDFs não estão no repositório: baixe-os das fontes oficiais (SRD em https://www.dndbeyond.com/srd, Black Flag em koboldpress.com) e passe o caminho como argumento. Ordem usada: `tomd.py` (PDF → seções), depois `build52.py` / `build51.py` / `buildgen.py` para gerar `json/` e `md/`; `classtab.py`, `equip52.py`, `tab2014.py` e `addequip.py` ajudam com tabelas. `monstros_site.py` e `biblioteca_site.py` geram parte de `site/regras/*.json`; os scripts das outras listas não foram guardados.
 
+## Livros particulares
+
+A Biblioteca tem a seção 🔒 Livros particulares: a pessoa importa ali os JSON dos livros pagos que tem (gerados por `scripts/particular/`). Eles ficam só no IndexedDB do navegador (`mesa-particular`), aparecem na busca da Biblioteca e os monstros entram no bestiário com a fonte. Nada disso é enviado à conta, às campanhas ou publicado, e o conteúdo desses livros não está neste repositório.
+
 ## Licenças
 
 Veja [LICENSE-CONTEUDO.md](LICENSE-CONTEUDO.md). O texto do SRD e do Black Flag é CC-BY-4.0 e exige a atribuição que está lá. O Basic Rules 2018 e os livros comerciais não estão aqui: só resumos próprios com o número da página.

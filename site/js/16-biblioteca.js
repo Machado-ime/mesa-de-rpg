@@ -33,6 +33,8 @@ const CAT=[
   L:d=>d.itens.map(x=>({n:x.n,en:"",s:String(x.tr||"").replace(/,/g,", ")+(x.at?" · sintonização":""),tx:x.t,lic:x.ed==="2014"?"a":"b",open:()=>{ if(window.RG) RG.q=x.n; goto("rmagic"); }}))},
  {k:"equip24",f:"equip24",t:"Equipamento 2024 (SRD)",ic:"⚔️",d:"Armas com maestria, armaduras, propriedades e equipamento de aventura das regras 2024",view:"equip24",
   L:d=>d.itens.map(x=>({n:x.n,en:"",s:x.s+(x.p?" · p. "+x.p:""),tx:x.t,lic:"b"}))},
+ {k:"particular",f:null,t:"Livros particulares",ic:"🔒",d:"Conteúdo dos seus livros pagos, importado só neste aparelho",view:"particular",
+  L:()=>window.PART?PART.lista():[]},
  {k:"equip",f:null,t:"Equipamento",ic:"🎒",d:"Armas, armaduras, ferramentas, montarias e serviços (resumo do Livro do Jogador)",go:"items",
   L:()=>(typeof ITEMS!=="undefined"?ITEMS:[]).map(i=>({n:i.n,en:"",s:[i.s||i.c,i.p,i.w].filter(v=>v&&v!=="–").join(" · "),r:i.d||"",tx:"",lic:"",open:()=>{ if(typeof IT!=="undefined") IT.q=i.n; const e=document.getElementById("it_q"); if(e) e.value=i.n; goto("items"); }}))}
 ];
@@ -42,7 +44,7 @@ window.bbBack=()=>{ if(BB.view){ BB.view=""; paint(); window.scrollTo(0,0); } el
 const RES={};
 window.bbOpen=(k,i)=>{ const r=(RES[k]||[])[i]; if(r&&r.open) r.open(); };
 function rowHtml(c,r,i){ return `<details class="bb-row"><summary><b>${E(r.n)}</b>${r.en&&r.en!==r.n?` <span class="sm">(${E(r.en)})</span>`:""} <span class="sm">· ${E(r.s||"")}</span>${r.r?`<div class="sm">${E(r.r)}</div>`:""}</summary>
-  ${r.tx?`<div class="tx">${E(r.tx)}</div><div class="bb-src">${E(LIC[r.lic]||"")}</div>`:""}${r.open||c.go?`<button onclick="bbOpen('${c.k}',${i})">Abrir em ${E(c.t)}</button>`:""}</details>`; }
+  ${r.tx?`<div class="tx">${E(r.tx)}</div><div class="bb-src">${E(r.src||LIC[r.lic]||"")}</div>`:""}${r.open||c.go?`<button onclick="bbOpen('${c.k}',${i})">Abrir em ${E(c.t)}</button>`:""}</details>`; }
 function allLoaded(){ return Promise.all(CAT.map(c=>c.f?load(c.f).then(d=>[c.k,d]).catch(()=>[c.k,null]):Promise.resolve([c.k,c.L?{itens:[]}:null]))); }
 function search(){ const q=nk(BB.q); const box=$$("bb_res"); if(!box) return;
   if(q.length<2){ box.innerHTML=""; return; }
@@ -55,7 +57,7 @@ function search(){ const q=nk(BB.q); const box=$$("bb_res"); if(!box) return;
     box.innerHTML=tot||miss.length?h:`<p class="small">Nada encontrado para “${E(BB.q)}”. Busque em português ou em inglês.</p>`; });
 }
 function listView(k){ const c=CAT.find(x=>x.k===k); const body=$$("bb_body");
-  load(c.f).then(d=>{ if(BB.view!==c.view) return; const all=c.L(d); RES[k]=all; const q=nk(BB.q); const L=all.filter(r=>!q||nk(r.n+" "+(r.en||"")+" "+(r.s||"")).includes(q));
+  (c.f?load(c.f):Promise.resolve({itens:[]})).then(d=>{ if(BB.view!==c.view) return; const all=c.L(d); RES[k]=all; const q=nk(BB.q); const L=all.filter(r=>!q||nk(r.n+" "+(r.en||"")+" "+(r.s||"")).includes(q));
     const res=$$("bb_res"); const h=L.map(r=>rowHtml(c,r,all.indexOf(r))).join("")||`<p class="small">Nada encontrado.</p>`;
     if(res) res.innerHTML=h;
   }).catch(()=>{ const res=$$("bb_res"); if(res) res.innerHTML=`<p class="small">Não consegui carregar agora.</p>`; }); }
@@ -63,7 +65,8 @@ function paint(onlyRes){ const body=$$("bb_body"); if(!body) return;
   if(BB.view){ const c=CAT.find(x=>x.view===BB.view);
     if(!onlyRes) body.innerHTML=`<h1 style="text-align:center">${c.ic} ${E(c.t)}</h1><div class="sub" style="text-align:center">${E(c.d)}</div>
       <div class="bb-q"><input id="bb_q" value="${E(BB.q)}" placeholder="🔎 Filtrar…" aria-label="Filtrar ${E(c.t)}" oninput="bbQ(this.value)"></div><div id="bb_res"><p class="small">Carregando…</p></div>
-      <div class="bb-src" style="margin-top:12px">${E(c.k==="blackflag"?LIC.bf:LIC.b+" · "+LIC.a)}. Texto oficial em inglês.</div>`;
+      <div class="bb-src" style="margin-top:12px">${c.k==="particular"?"Fica só no navegador deste aparelho. Nada disso é publicado.":E(c.k==="blackflag"?LIC.bf:LIC.b+" · "+LIC.a)+". Texto oficial em inglês."}</div>`;
+    if(!onlyRes&&c.k==="particular"&&window.PART) body.querySelector(".sub").insertAdjacentHTML("afterend",PART.painel());
     listView(c.k); return; }
   if(!onlyRes) body.innerHTML=`<h1 style="text-align:center">📚 Biblioteca</h1><div class="sub" style="text-align:center">Classes, espécies, antecedentes, talentos, magias, monstros e itens. Busque tudo de uma vez ou escolha uma seção.</div>
     <div class="bb-q"><input id="bb_q" value="${E(BB.q)}" placeholder="🔎 Buscar em toda a biblioteca (ex.: dragão, fireball, acólito)" aria-label="Buscar em toda a biblioteca" oninput="bbQ(this.value)"></div>
