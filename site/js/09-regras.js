@@ -77,7 +77,7 @@ function ensureDom(){
 window.rgBack=function(){ if(UI.screen==="rclasses"&&RG.cls!=null){ RG.cls=null; paint(); window.scrollTo(0,0); return; } goto("menu"); };
 window.rgSet=function(k,v){ RG[k]=v; paint(); };
 function wait(name){ $$("rg_body").innerHTML=`<p class="small">Carregando…</p>`;
-  load(name).then(()=>{ if(SCR[UI.screen]) paint(); }).catch(()=>{ $$("rg_body").innerHTML=`<p class="small">Não consegui carregar estes dados agora. Tente de novo mais tarde.</p>`; }); }
+  load(name).then(()=>{ if(SCR[UI.screen]) paint(); }).catch(()=>{ $$("rg_body").innerHTML=`<p class="small">Não consegui carregar estes dados agora. Verifique a conexão.</p><button onclick="rgPaint()">Tentar de novo</button>`; }); }
 function paint(){ const sc=UI.screen, body=$$("rg_body"); if(!body) return;
   if(sc==="rclasses"){ const d=RG.data.classes; if(!d) return wait("classes"); body.innerHTML=RG.cls==null?classList(d):classView(d); }
   else if(sc==="rraces"){ const d=RG.data.especies; if(!d) return wait("especies"); body.innerHTML=races(d); }

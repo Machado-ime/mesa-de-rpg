@@ -47,11 +47,12 @@ function allLoaded(){ return Promise.all(CAT.map(c=>c.f?load(c.f).then(d=>[c.k,d
 function search(){ const q=nk(BB.q); const box=$$("bb_res"); if(!box) return;
   if(q.length<2){ box.innerHTML=""; return; }
   box.innerHTML=`<p class="small">Procurando…</p>`;
-  allLoaded().then(list=>{ if(nk(BB.q)!==q) return; let h="", tot=0;
+  allLoaded().then(list=>{ if(nk(BB.q)!==q) return; let h="", tot=0; const miss=list.filter(([k,d])=>!d&&CAT.find(x=>x.k===k).f).map(([k])=>CAT.find(x=>x.k===k).t);
     list.forEach(([k,d])=>{ const c=CAT.find(x=>x.k===k); if(!d) return; const all=c.L(d); const hit=all.filter(r=>nk(r.n+" "+(r.en||"")).includes(q));
       RES[k]=all; if(!hit.length) return; tot+=hit.length;
       h+=`<div class="bb-h">${c.ic} ${E(c.t)} (${hit.length})</div>`+hit.slice(0,25).map(r=>rowHtml(c,r,all.indexOf(r))).join("")+(hit.length>25?`<p class="small">Mais ${hit.length-25}: abra ${E(c.t)} para ver todos.</p>`:""); });
-    box.innerHTML=tot?h:`<p class="small">Nada encontrado para “${E(BB.q)}”. Busque em português ou em inglês.</p>`; });
+    if(miss.length) h=`<p class="small" role="status">⚠️ Não consegui carregar ${E(miss.join(", "))}. Verifique a conexão e <button onclick="bbPaint(true)">busque de novo</button>.</p>`+h;
+    box.innerHTML=tot||miss.length?h:`<p class="small">Nada encontrado para “${E(BB.q)}”. Busque em português ou em inglês.</p>`; });
 }
 function listView(k){ const c=CAT.find(x=>x.k===k); const body=$$("bb_body");
   load(c.f).then(d=>{ if(BB.view!==c.view) return; const all=c.L(d); RES[k]=all; const q=nk(BB.q); const L=all.filter(r=>!q||nk(r.n+" "+(r.en||"")+" "+(r.s||"")).includes(q));

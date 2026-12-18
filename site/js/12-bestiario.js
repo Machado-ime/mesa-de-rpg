@@ -192,7 +192,7 @@ window.bsSaveHome=()=>{ const v=id=>($$(id)||{}).value||""; const n=v("hf_n").tr
   B.form=null; B.ed="casa"; B.open=id; bsPaint(); toast(`${n} salvo`); };
 window.bsDelHome=id=>{ const m=homeList().find(x=>x.id===id); if(!m) return; ask(`Apagar o monstro ${m.n}?`,"Apagar",()=>{ saveHome(homeList().filter(x=>x.id!==id)); B.enc.list=B.enc.list.filter(x=>x.id!==id); saveEnc(); B.open=null; bsPaint(); }); };
 window.bsPaint=function(keepFocus){ const b=$$("bs_body"); if(!b||UI.screen!=="bestiary") return;
-  if(!B.data){ b.innerHTML=`<p class="small">Carregando o bestiário…</p>`; load().then(()=>bsPaint()).catch(()=>{ b.innerHTML=`<p class="small">Não consegui carregar o bestiário agora. Tente de novo mais tarde.</p>`; }); return; }
+  if(!B.data){ b.innerHTML=`<p class="small">Carregando o bestiário…</p>`; load().then(()=>bsPaint()).catch(()=>{ b.innerHTML=`<p class="small">Não consegui carregar o bestiário agora. Verifique a conexão.</p><button onclick="bsPaint()">Tentar de novo</button>`; }); return; }
   b.innerHTML=view(); if(keepFocus){ const i=$$("bs_q"); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } } };
 
 function ensureDom(){
