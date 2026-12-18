@@ -5904,6 +5904,26 @@ body.pf-hc .paper{color:#000}body.pf-hc .paper label,body.pf-hc .paper .small{co
 .ctr .pip.used{background:transparent}
 .ctr .num{min-width:54px;text-align:center;font-weight:700}
 .ctr button.x{padding:2px 7px;font-size:12px}
+/* celular: cabeçalho compacto que rola junto, e barra de atalhos no modo de uso */
+@media(max-width:600px){
+  header{position:relative;padding:8px 10px;gap:6px}
+  header .title{flex:1 1 calc(100% - 60px);min-width:0}
+  header .title h1{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header .title .sub{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header>button,header .modes button{padding:6px 9px;font-size:13px;min-height:38px}
+  header .modes{flex:1 1 auto}
+  header .modes button{flex:1}
+}
+.mq{display:none}
+@media(max-width:800px){
+  body.mq-on .mq{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:6px;align-items:center;padding:6px 8px calc(6px + env(safe-area-inset-bottom));background:rgba(21,18,15,.97);border-top:1px solid var(--gold2);overflow-x:auto;scrollbar-width:none}
+  body.mq-on .mq::-webkit-scrollbar{display:none}
+  body.mq-on #rl_fab{bottom:66px!important}
+  body.mq-on main{padding-bottom:130px}
+  .mq .hp{flex:none;font:700 15px Georgia,serif;color:var(--ink);padding:0 6px;white-space:nowrap}
+  .mq .hp small{display:block;font:400 10px system-ui,sans-serif;color:var(--muted)}
+  .mq button{flex:none;padding:8px 10px;font-size:13px;min-height:40px;border-radius:18px;white-space:nowrap}
+}
 .ctr-add{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
 .ctr-add input[type=text]{flex:1;min-width:120px}
 @media(max-width:600px){.ctr .pip{width:26px;height:26px}}
@@ -5985,7 +6005,15 @@ function a11yFix(){
   document.querySelectorAll("main button").forEach(el=>{ if(named(el)) return; const par=el.parentElement; const grp=par?short(ctxText(par)||par.getAttribute("aria-label")||""):"";
     const sib=par?[...par.children].filter(x=>x.tagName==="BUTTON"):[]; const t=(grp||"Marcar")+(sib.length>1?" "+(sib.indexOf(el)+1):""); el.setAttribute("aria-label",t); });
 }
-const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); a11yFix(); }catch(e){ console.error("prefs",e); } return r; };
+const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); a11yFix(); mqPaint(); }catch(e){ console.error("prefs",e); } return r; };
+/* ---------- barra de atalhos do modo de uso (celular) ---------- */
+const MQ=[["s_hpCur","❤️ PV"],["s_atk","⚔️ Ataques"],["s_skills","🎯 Perícias"],["u_res","✨ Recursos"],["u_spells","📖 Magias"],["u_log","🎲 Dados"],["s_equip","🎒 Itens"],["u_notes","📝 Notas"]];
+function mqPaint(){ const on=typeof UI!=="undefined"&&UI.screen==="sheet"&&S&&S.mode==="use"; document.body.classList.toggle("mq-on",!!on);
+  let b=document.getElementById("mq_bar"); if(!on){ return; }
+  if(!b){ b=document.createElement("nav"); b.id="mq_bar"; b.className="mq"; b.setAttribute("aria-label","Atalhos da ficha"); document.body.appendChild(b); }
+  let hp="", mx=""; try{ hp=S.hp==null?hpMax():S.hp; mx=hpMax(); }catch(e){}
+  b.innerHTML=`<span class="hp">${hp}/${mx}<small>PV${S.temp?` +${S.temp} temp.`:""}</small></span>`+MQ.filter(([id])=>document.getElementById(id)).map(([id,t])=>`<button onclick="mqGo('${id}')">${t}</button>`).join(""); }
+window.mqGo=id=>{ const e=document.getElementById(id); if(!e) return; const box=e.closest(".paper,.box,.card")||e; box.scrollIntoView({behavior:"smooth",block:"start"}); };
 window.a11yFix=a11yFix;
 if(typeof wzRender==="function"){ const _wr=wzRender; window.wzRender=wzRender=function(){ const r=_wr.apply(this,arguments); try{ a11yFix(); }catch(e){} return r; }; }
 apply(); ensureBtn(); try{ if(typeof S!=="undefined"&&S) paintCtr(); }catch(e){}
