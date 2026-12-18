@@ -1,0 +1,33 @@
+/* Importador local de PDF (site/js/20-importador.js) */
+.imp-modal{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:75;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 10px}
+.imp-modal.hide{display:none}
+.imp-box{background:var(--panel,#1f1a14);color:var(--ink,#eee);border:1px solid var(--line,#5a4a33);border-radius:12px;max-width:720px;width:100%;padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.imp-box h2{margin:0 0 6px}
+.imp-box h3{margin:16px 0 6px;font-size:15px}
+.imp-form{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.imp-form label{display:flex;flex-direction:column;gap:4px;font-size:14px}
+.imp-acts{display:flex;gap:8px;flex-wrap:wrap}
+.imp-btn{display:inline-flex;align-items:center;gap:6px;cursor:pointer;padding:7px 12px;border-radius:8px;border:1px solid var(--line,#5a4a33);background:var(--btn,#2b241b);color:inherit;font:inherit}
+.imp-btn.primary{background:var(--gold,#c9a14a);color:#1b150f;border-color:transparent;font-weight:700}
+.imp-btn:focus-within{outline:2px solid var(--gold,#c9a14a);outline-offset:2px}
+.imp-senha{display:flex;gap:8px;align-items:flex-end;flex-wrap:wrap}
+.imp-prog{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0;font-size:14px}
+.imp-prog progress{width:180px}
+.imp-lista .imp-item{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line,#5a4a33)}
+.imp-texto p{margin:6px 0;line-height:1.45}
+.imp-texto .imp-sub{margin-top:10px}
+.imp-src{opacity:.85;margin:6px 0}
+.imp-busca{margin-top:12px}
+.imp-busca .row{display:flex;gap:6px;margin:8px 0}
+.imp-busca input{flex:1}
+.imp-rodape{display:flex;justify-content:space-between;gap:8px;margin-top:16px;flex-wrap:wrap}
+.imp-feat{border-top:1px dashed var(--line,#5a4a33);margin-top:6px;padding-top:6px}
+.imp-feat .imp-texto{max-height:340px;overflow:auto}
+.imp-nota{display:flex;flex-direction:column;gap:3px;margin-top:6px}
+.imp-nota textarea{width:100%;resize:vertical;font:inherit}
+.imp-banner{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:8px 0;padding:8px 10px;border:1px solid var(--line,#5a4a33);border-radius:8px;font-size:14px}
+.imp-painel{margin:10px 0}
+.paper .imp-feat,.paper .imp-texto{color:inherit}
+.imp-decl{flex-direction:row!important;align-items:flex-start;gap:8px!important}
+.imp-btn.off{opacity:.45;pointer-events:none}
+.imp-bts{display:flex;gap:6px;flex-shrink:0}

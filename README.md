@@ -12,13 +12,19 @@ site/              a Mesa de RPG como está publicada
   css/, js/        estilos e scripts, um arquivo por bloco (NN-nome), na ordem em que rodam
   regras/          dados que a página carrega (magias, classes, espécies, itens, talentos)
                    e motor-classes.js, fonte do motor de classes embutido na página
-  vendor/          Firebase empacotado (gerado por scripts/firebase/gerar-sdk.sh)
+  mapas/           mapas de seções dos livros (só títulos e páginas); veja site/mapas/LEIA-ME.md
+  vendor/          Firebase empacotado (gerado por scripts/firebase/gerar-sdk.sh) e pdf.js
+docs/              conteudo-licenciado.md: como o texto dos livros pagos entra só pelo PDF do jogador
 firebase/          regras de segurança do banco (Firestore) e passo a passo do login com Google
 fichas/            versões anteriores e a ficha original do Ragnar
 regras/            regras extraídas dos PDFs, um livro por pasta (json/ + md/); veja regras/LEIA-ME.md
 scripts/           scripts Python que extraíram os PDFs (PyMuPDF)
 notas/             anotações de pesquisa
 ```
+
+## Livros licenciados
+
+O site só traz texto do SRD 5.1/5.2.1 e do Black Flag (CC-BY, com atribuição) e homebrew nosso. Dos livros pagos ficam só metadados (nome, livro, página, nível e números). O texto deles aparece quando o próprio jogador carrega o PDF dele em **Livros → Importar texto de um PDF**. A leitura é feita no navegador com pdf.js e o texto fica só no IndexedDB do aparelho. Detalhes, pontos de vazamento e limitações: [docs/conteudo-licenciado.md](docs/conteudo-licenciado.md).
 
 ## Como usar
 
@@ -36,7 +42,7 @@ e acesse http://localhost:8000. Fora do Claude, a página entra no modo local ("
 
 ## Testes
 
-`testes/rodar-todos.sh` serve a pasta `site/` e roda os testes de navegador (Playwright): todas as telas, as 12 classes do nível 1 ao 20, criação rápida, campanha com mestre e jogador (banco simulado em `testes/mock-claude.js`), documentos, biblioteca, itens mágicos e bestiário. Com o emulador do Firebase ligado, roda também `testes/firebase-regras.js` e `testes/firebase-site.js`. Passe o caminho do `axe.min.js` (pacote axe-core) para incluir o teste de acessibilidade.
+`testes/rodar-todos.sh` serve a pasta `site/` e roda os testes de navegador (Playwright): todas as telas, as 12 classes do nível 1 ao 20, criação rápida, campanha com mestre e jogador (banco simulado em `testes/mock-claude.js`), documentos, biblioteca, itens mágicos e bestiário. `testes/importador.js` gera um livro falso em PDF e testa o importador; `testes/conformidade.js` confere mapas e metadados. Com o emulador do Firebase ligado, roda também `testes/firebase-regras.js` e `testes/firebase-site.js`. Passe o caminho do `axe.min.js` (pacote axe-core) para incluir o teste de acessibilidade.
 
 ## Scripts de extração
 

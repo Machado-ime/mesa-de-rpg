@@ -1,0 +1,1 @@
+pdf.js 3.11.174 (pdfjs-dist, Mozilla, Apache-2.0). Copiado de https://registry.npmjs.org/pdfjs-dist/-/pdfjs-dist-3.11.174.tgz (build/). Fica junto do site para nenhum PDF depender de servidor de terceiros.

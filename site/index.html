@@ -2,6 +2,18 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<!-- csp:start -->
+<script>
+/* Site próprio (GitHub Pages / servidor local): uma política de segurança só deixa a página falar com o próprio site e com o Google/Firebase (login e banco).
+   Assim nenhum código, nem de terceiros, consegue mandar o PDF ou o texto importado para outro lugar. Dentro do Claude (window.claude já existe) não muda nada. */
+(function(){ if(window.claude||!/^https?:$/.test(location.protocol)) return;
+  var m=document.createElement("meta"); m.httpEquiv="Content-Security-Policy";
+  m.content="default-src 'self'; script-src 'self' 'unsafe-inline' https://apis.google.com https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.googleusercontent.com; font-src 'self' data:; "+
+    "connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com http://127.0.0.1:* http://localhost:*; "+
+    "frame-src https://*.firebaseapp.com https://accounts.google.com https://apis.google.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'";
+  document.head.appendChild(m); window.MESA_CSP=m.content; })();
+</script>
+<!-- csp:end -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mesa de RPG</title>
 <meta name="claude:search" content="Mesa de RPG de D&amp;D 5e em português: cada jogador entra com a própria conta e abre suas fichas de personagem, com criação guiada (regras 2014 ou 2024) e subida de nível do 1º ao 20º. Tem ficha de paladino com modo de edição e de uso para rolar dados, catálogos de itens e magias, estante de livros em PDF, campanhas com modo mestre e um mapa de batalha com grid e tokens que se movem ao vivo. Visual escuro de pergaminho e dourado.">
@@ -476,6 +488,8 @@
 <script src="js/18-menu.js"></script><!-- menu:end -->
 <!-- particular:start --><link rel="stylesheet" href="css/18-particular.css">
 <script src="js/19-particular.js"></script><!-- particular:end -->
+<!-- importador:start --><link rel="stylesheet" href="css/19-importador.css">
+<script src="js/20-importador.js"></script><!-- importador:end -->
 
 </body>
 </html>

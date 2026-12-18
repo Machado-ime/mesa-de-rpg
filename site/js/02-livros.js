@@ -164,7 +164,7 @@ function bkInfo(id){ const b=bkAll().find(x=>x.id===id); if(!b) return; const ha
   $("bk_modal").innerHTML=`<div class="bk-info">${h}</div>`; $("bk_modal").classList.remove("hide"); }
 function bkCloseInfo(){ $("bk_modal").classList.add("hide"); }
 /* ---------- leitor de PDF (pdf.js 3.11.174, no próprio navegador) ---------- */
-const PDFJS_CDN="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+const PDFJS_CDN="vendor/pdfjs/"; /* pdf.js fica junto do site: ler PDF não depende de servidor de terceiros */
 const PV={id:null,doc:null,page:1,zoom:1,tok:0,sid:0};
 function bkScript(src){ return new Promise((res,rej)=>{ const s=document.createElement("script"); s.src=src; s.onload=res; s.onerror=()=>rej(new Error("script")); document.head.appendChild(s); }); }
 async function pvLib(){ if(!window.pdfjsLib) await bkScript(PDFJS_CDN+"pdf.min.js"); if(!window.pdfjsWorker) await bkScript(PDFJS_CDN+"pdf.worker.min.js"); return window.pdfjsLib; }
