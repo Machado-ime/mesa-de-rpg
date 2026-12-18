@@ -6081,6 +6081,20 @@ renderInv=function(){ const r=_ri.apply(this,arguments);
     el.appendChild(d);
   }catch(e){ console.error("carga",e); }
   return r; };
+/* Condições da ficha vão sozinhas para o token do personagem no mapa da campanha */
+const SHEETC=["agarrado","amedrontado","atordoado","caido","cego","enfeiticado","envenenado","impedido","incapacitado","inconsciente","invisivel","paralisado","petrificado","surdo","concentrando"];
+let lastC=null, cT=null;
+function sheetConds(){ const c=(S.conds&&typeof S.conds==="object")?S.conds:{}; const L=SHEETC.filter(k=>k!=="concentrando"&&(!!c[k]||(k==="inconsciente"&&S.hp!=null&&S.hp<=0))); if(S.conc) L.push("concentrando"); return L; }
+function pushConds(){ try{
+  if(!S||!S.camp||!S.camp.id||!(AUTH.in&&AUTH.db&&AUTH.id)||UI.gm) return;
+  const L=sheetConds(), key=S.camp.id+"|"+(UI.cid||"ragnar")+"|"+L.join(","); if(key===lastC) return; lastC=key;
+  const ref=AUTH.db.doc(`campanhas/${S.camp.id}/tokens/${AUTH.id}~${UI.cid||"ragnar"}`);
+  ref.get().then(d=>{ if(!d.exists) return; const cur=(d.data()||{}).cond||[]; const keep=(Array.isArray(cur)?cur:[]).filter(k=>!SHEETC.includes(k));
+    const nv=keep.concat(L); if(JSON.stringify(nv)!==JSON.stringify(cur)) return ref.update({cond:nv,em:Date.now()}); }).catch(()=>{ lastC=null; });
+}catch(e){} }
+const _sv=save;
+save=function(){ const r=_sv.apply(this,arguments); clearTimeout(cT); cT=setTimeout(pushConds,400); return r; };
+window.save=save;
 /* Duplicar personagem: copia a ficha inteira para um novo personagem (sem a campanha) */
 const _rc=renderChars;
 renderChars=function(){ const r=_rc.apply(this,arguments);

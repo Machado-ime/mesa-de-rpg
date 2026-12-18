@@ -58,6 +58,12 @@ const URL = process.argv[2] || 'http://localhost:8765/';
   await gm.evaluate(() => { const id = Object.keys(MP.tok).find(k => MP.tok[k].hpMax); mpSel(id); }); await gm.waitForTimeout(200);
   await gm.fill('#mp2_hp', '4'); await gm.click('text=Dano'); await gm.waitForTimeout(300);
   console.log('PV depois do dano:', await gm.evaluate(() => { const t = MP.tok[MP.sel]; return t.hp + '/' + t.hpMax; }));
+  // condição marcada na ficha do jogador vai para o token dele
+  await pl.evaluate(() => { openChar(); setMode('use'); }); await pl.waitForTimeout(300);
+  await pl.evaluate(() => { cxToggle('envenenado'); S.conc = 'Bênção'; save(); }); await pl.waitForTimeout(1200);
+  console.log('token do jogador:', await gm.evaluate(c => { const e = [...window.__mockStore.entries()].find(([k]) => k.startsWith(`campanhas/${c}/tokens/`) && k.includes('~')); return e ? JSON.stringify(e[1].cond || []) : 'sem token'; }, code));
+  await pl.evaluate(() => { cxToggle('envenenado'); S.conc = null; save(); }); await pl.waitForTimeout(1200);
+  console.log('depois de tirar:', await gm.evaluate(c => { const e = [...window.__mockStore.entries()].find(([k]) => k.startsWith(`campanhas/${c}/tokens/`) && k.includes('~')); return e ? JSON.stringify(e[1].cond || []) : 'sem token'; }, code));
   // condições no token: mestre marca, jogador vê
   await gm.selectOption('select[aria-label="Adicionar condição"]', 'caido'); await gm.waitForTimeout(300);
   await gm.selectOption('select[aria-label="Adicionar condição"]', 'envenenado'); await gm.waitForTimeout(500);
