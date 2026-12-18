@@ -34,6 +34,8 @@ for ed, path in (("2024", "regras/srd-5.2.1-en/json/monstros.json"), ("2014", "r
             ab = [int(v) for v in m.groups()] if m else [10] * 6
         desl = x.get("deslocamento") or first(r"Speed ([^\n]+?)(?:\n|$)", tx)
         desl = re.split(r"\s+(?=MOD SAVE|STR)", desl)[0]
+        desl = re.sub(r"\s*<!--.*?-->\s*", " ", desl).strip()
+        tx = re.sub(r"[ \t]*<!--.*?-->[ \t]*", " ", tx, flags=re.S)
         # corpo: tira a linha do tipo em itálico do começo
         body = re.sub(r"^\*[^*\n]+\*\s*\n+", "", tx)
         en, pt = nome_pt(x["nome"])

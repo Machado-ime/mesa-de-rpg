@@ -5398,6 +5398,7 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 .mp-tools select,.mp-tools input{padding:4px 6px}
 .mp-tools .grp{display:flex;gap:4px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;padding:3px 6px;background:var(--panel)}
 .mp-tools .lbl{font-size:12px;color:var(--muted);text-transform:none;letter-spacing:0;font-weight:400}
+@media(max-width:600px){.mp-tools{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}.mp-tools>*{flex:0 0 auto}.mp-tools .grp{flex-wrap:nowrap}}
 .mp-areas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 6px}
 .mp-areas span{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:2px 4px 2px 8px;background:var(--panel2);display:inline-flex;gap:4px;align-items:center}
 .mp-areas span i{width:10px;height:10px;border-radius:50%;display:inline-block}
