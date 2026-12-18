@@ -428,8 +428,8 @@ header .title h1{font-weight:700;letter-spacing:.03em}
 </style>
 <script>
 (function(){
-var T={"Magias":"spell-book","Livros":"bookshelf","Itens":"knapsack","Fichas de personagem":"scroll-unfurled","Campanhas":"castle","Mapa de batalha":"treasure-map","Classes":"visored-helm","Espécies e raças":"elf-helmet","Itens mágicos":"gem-pendant","Talentos":"laurels","Novo personagem":"quill-ink"};
-var E={"🪓":"battle-axe","🎻":"lyre","👁":"warlock-eye","✝":"holy-symbol","🌿":"oak-leaf","🔥":"fire-ray","⚔":"crossed-swords","🗡":"hood","📖":"pointy-hat","👊":"fist","🛡":"checked-shield","🏹":"pocket-bow","🏰":"castle","🗺":"treasure-map","🎲":"dice-twenty-faces-twenty","✨":"spell-book","📚":"bookshelf","🎒":"knapsack","📜":"scroll-unfurled","🧝":"elf-helmet","💎":"gem-pendant","🎖":"laurels"};
+var T={"Bestiário":"dragon-head","Magias":"spell-book","Livros":"bookshelf","Itens":"knapsack","Fichas de personagem":"scroll-unfurled","Campanhas":"castle","Mapa de batalha":"treasure-map","Classes":"visored-helm","Espécies e raças":"elf-helmet","Itens mágicos":"gem-pendant","Talentos":"laurels","Novo personagem":"quill-ink"};
+var E={"🐉":"dragon-head","🪓":"battle-axe","🎻":"lyre","👁":"warlock-eye","✝":"holy-symbol","🌿":"oak-leaf","🔥":"fire-ray","⚔":"crossed-swords","🗡":"hood","📖":"pointy-hat","👊":"fist","🛡":"checked-shield","🏹":"pocket-bow","🏰":"castle","🗺":"treasure-map","🎲":"dice-twenty-faces-twenty","✨":"spell-book","📚":"bookshelf","🎒":"knapsack","📜":"scroll-unfurled","🧝":"elf-helmet","💎":"gem-pendant","🎖":"laurels"};
 var RE=/^\s*(\p{Extended_Pictographic})[\uFE0F\u200D\p{Extended_Pictographic}]*\s*/u;
 function svg(id,cls){return '<svg class="'+(cls||"vz-ic")+'" aria-hidden="true" focusable="false"><use href="#ic-'+id+'"/></svg>';}
 function emo(s){var m=RE.exec(s||"");return m?{e:m[1],rest:s.slice(m[0].length)}:null;}
@@ -464,7 +464,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
 <symbol id="ic-battle-axe" viewBox="0 0 512 512"><path d="M240.1 19.6c-56.7 .4-110.9 29.1-151.6 72.3-53.4 56.8-81.9 137.9-61 210.1 16.3-8.8 32.8-16 48.9-21.4-6.3-123.2 89.2-210.9 200-210.3 4.3-13.4 10.3-27.3 18.1-41.9-16.3-5.4-32.7-8.4-49-8.8-1.8 0-3.7-.1-5.5-.1zM271.3 89C173.7 90.7 91.4 166.1 94.9 275.3c11-2.7 21.8-4.6 32.3-5.4 14.6-1.2 28.7-.5 41.8 2.4L278.3 162.9c-5.3-12.1-8.5-25-9.3-38.8-.7-11.3 .1-23 2.6-35.2-.1 0-.2 0-.3 0zm60.8 60.7l-16.9 16.9L345.8 197l16.8-16.8-30.4-30.5zm-37.1 23L175.6 292.1l44.6 44.6 119.3-119.3L295 172.7zm189.9 46.1c-14.5 7.8-28.3 13.8-41.6 18.1 .8 111-87.2 206.8-210.7 200.3-5.4 16.1-12.6 32.5-21.3 48.7 72.2 20.9 153.3-7.6 210.1-61 57-53.6 88.5-130.7 63.5-206zm-136 15.7L240.7 342.6c3.2 13.6 4.1 28.2 2.8 43.5-.9 10.6-2.8 21.5-5.5 32.6 109.6 3.7 185.1-79 186.6-176.9-12.3 2.5-24.2 3.4-35.5 2.7-14.3-.9-27.7-4.3-40.2-10zM169.5 312.3L20.1 461.7V494H48.8l151.2-151.2-30.4-30.5z"/></symbol>
 <symbol id="ic-bookshelf" viewBox="0 0 512 512"><path d="M169 57v430h78V57h-78zM25 105v190h46V105H25zm158 23h18v320h-18V128zm128.7 7.7l-45.3 8.1 61.8 344.5 45.3-8.1-61.8-344.5zM89 153v270h62V153H89zm281.5 28.7l-27.6 11.8 5.5 12.9 27.6-11.8-5.5-12.9zm12.6 29.4l-27.6 11.8 5.5 12.9 27.6-11.8-5.5-12.9zm12.6 29.4l-27.6 11.8 99.7 233.6 27.6-11.8-99.7-233.6zM25 313v30h46v-30H25zm190 7h18v128h-18V320zM25 361v126h46V361H25zm64 80v46h62v-46H89z"/></symbol>
-<symbol id="ic-castle" viewBox="0 0 512 512"><path d="M254.2 15.3c-132.5 0-240.2 107.6-240.2 240.2 0 132.5 107.7 240.2 240.2 240.2 132.5 0 240.2-107.7 240.2-240.2 0-132.5-107.6-240.2-240.2-240.2zm0 18.7c122.4 0 221.5 99 221.5 221.5 0 65.7-28.5 124.6-73.8 165.1V238.8l14-22.8h-7.6L364 101.5l-43.8 114.5h-8.2l14.6 22.8v33.9h-36.8v-88.2l14.6-22.8h-7.6l-44.4-114.5-44.4 114.5h-7.6l14 22.8v123.2h-37.4v-18.1l14.6-22.8h-8.2l-43.8-114.5L95.3 266.8H87.8l14 22.8V416.2C59.2 375.9 32.8 318.8 32.8 255.5c0-122.4 99.1-221.5 221.5-221.5zm1.1 160.5h18.7v36.3h-18.7v-36.3zm110.2 88h18.7v36.3H365.5V282.5zm-246.7 22h18.7v36.3h-18.7v-36.3zm50.9 29.4h18.7v36.3H169.7V334zm170.8 30.5h18.7v36.3h-18.7V364.5z"/></symbol>
+<symbol id="ic-dragon-head" viewBox="0 0 512 512"><path d="M200.947 18.686c-6.98.087-14.64.774-22.85 1.9 27.57 20.468 51.098 45.25 67.594 70.527 1.66 0 3.312.012 4.958.047 18.066.39 35.487 2.906 53.217 7.2-15.695-28.457-29.935-50.19-47.45-63.22-13.817-10.278-30.063-16.168-52.52-16.454-.967-.013-1.95-.013-2.948 0zm-91.66 22.96c-.73-.002-1.46.006-2.195.022-14.045.31-29.36 3.92-46.86 11.13 56.18 18.807 106.985 50.468 133.907 83.585 18.377-5.13 29.44-14.72 36.454-28.817C195.84 78.18 168.118 56.19 140.65 46.96c-10.168-3.418-20.433-5.306-31.363-5.315zm-.203 52.786c-39.42 6.758-74.73 31.854-87.822 74.19v322.345h212.73C100.352 442.58 61.19 206.49 187.115 230.104c5.838-14.164 9.92-28.027 11.018-41.465l18.627 1.522c-1.684 20.592-8.828 40.49-18.033 59.943-.732 2.035-1.472 4.12-2.186 6.063 32.842 85.24 113.77 160.69 169.495 168.197.915.033 1.905-.002 2.953-.09 17.016 1.035 35.86-4.222 52.21-22.304l7.984-8.83-10.473-5.658c-6.507-3.515-14.29-7.094-18.167-10.925-1.938-1.916-2.793-3.47-3.074-5.194-.282-1.725-.13-4.227 2.23-8.578l10.673-19.656-21.484 6.222c-6.304 1.825-17.305-3.032-23.224-10.71-2.96-3.84-4.408-7.907-4.387-10.843.02-2.938.72-5.125 4.747-8.05l19.453-14.125-23.884-2.72c-9.974-1.137-16.37-6.658-19.17-12.294-2.802-5.634-2.312-10.084 1.375-13.31l12.204-10.677-15.358-5.205c-6.717-2.276-10.296-7.555-10.357-10.633-.028-1.373.238-2.666 1.843-4.476 10.93-2.39 21.258-.45 28.088 6.374 6.154 6.146 8.35 15.128 6.977 24.832 8.55-2.254 16.985-1.616 24.112 2.494 9.34 5.387 14.647 15.692 15.67 27.965 15.212-10.132 32.152-12.725 45.262-5.164 15.467 8.92 21.36 29.513 16.805 51.75 23.992-33.355 34.588-75.717 5.617-120.43-46.726-4.442-81.693-30.676-93.293-67.64-5.026-16.016-21.284-28.67-42-37.904l-.08.217c-29.74-10.823-55.575-17.35-82.604-18.733l.08.155c-2.294-.093-4.56-.16-6.762-.172-9.537 22.874-28.662 39.9-57.436 46.054l-5.906 1.262-3.576-4.864c-14.216-19.33-41.23-40.452-74.002-58.074zm156.215 65.26c27.927-.073 44.874 11.617 42.09 44.45-35.844 3.39-51.933-16.683-63.074-42.632 7.507-1.155 14.538-1.8 20.983-1.817zm48.407 66.363c3.708.07 7.14.994 10.014 2.812-1.51 1.102-2.898 2.28-4.16 3.543-5.246 5.24-8.087 12.122-7.956 18.742.183 9.322 5.27 17.184 12.68 22.56-3.14 8.103-2.452 17.455 1.407 25.22 3.813 7.668 10.54 14.273 19.302 18.398-1.445 3.366-2.375 6.862-2.4 10.33-.062 8.407 3.38 16.042 8.273 22.39 6.792 8.81 16.862 15.936 28.026 17.91-.183 2.18-.204 4.333.133 6.407 1.05 6.444 4.515 11.66 8.38 15.48 3.41 3.37 7.19 5.892 10.798 7.993-6.345 4.792-12.414 7.056-18.618 7.79-6.515-7.937-9.71-19.084-9.41-31.454-11.767 6.177-24.21 7.156-34.12 1.44-14.668-8.46-19.393-29.036-13.187-50.33-11.336 2.77-22.13.92-29.187-6.132-8.875-8.865-9.535-23.626-3.094-37.95-3.676-.615-6.963-2.166-9.525-4.725-8.808-8.798-5.773-26.09 6.776-38.626 7.843-7.835 17.546-11.957 25.87-11.8z"/></symbol><symbol id="ic-castle" viewBox="0 0 512 512"><path d="M254.2 15.3c-132.5 0-240.2 107.6-240.2 240.2 0 132.5 107.7 240.2 240.2 240.2 132.5 0 240.2-107.7 240.2-240.2 0-132.5-107.6-240.2-240.2-240.2zm0 18.7c122.4 0 221.5 99 221.5 221.5 0 65.7-28.5 124.6-73.8 165.1V238.8l14-22.8h-7.6L364 101.5l-43.8 114.5h-8.2l14.6 22.8v33.9h-36.8v-88.2l14.6-22.8h-7.6l-44.4-114.5-44.4 114.5h-7.6l14 22.8v123.2h-37.4v-18.1l14.6-22.8h-8.2l-43.8-114.5L95.3 266.8H87.8l14 22.8V416.2C59.2 375.9 32.8 318.8 32.8 255.5c0-122.4 99.1-221.5 221.5-221.5zm1.1 160.5h18.7v36.3h-18.7v-36.3zm110.2 88h18.7v36.3H365.5V282.5zm-246.7 22h18.7v36.3h-18.7v-36.3zm50.9 29.4h18.7v36.3H169.7V334zm170.8 30.5h18.7v36.3h-18.7V364.5z"/></symbol>
 <symbol id="ic-checked-shield" viewBox="0 0 512 512"><path d="M48.9 19.7v10.8c0 103.2 10.5 206.1 41.3 289.5 30.8 83.5 82.8 148.1 164.5 170.6l2.2 .6 2.2-.5c89.7-19.1 142.3-84 171.2-168.3 28.9-84.3 35.4-188.7 35.4-291.9v-10.8l-10.7 1.5C323.3 40 191.5 40 59.6 21.2l-10.7-1.5zM67.8 41c63.2 8.5 126.5 12.8 189.8 12.8v184.5h174.8c-4.9 27.6-11.3 53.7-19.6 77.9-27.3 79.9-73.8 137.3-155.2 155.6 0 0 0 0 0 0v-233.5H86.5c-12.9-61-18.3-128.8-18.8-197.3z"/></symbol>
 <symbol id="ic-crossed-swords" viewBox="0 0 512 512"><path d="M19.8 14.4c59.5 112.3 142.5 202.3 232.3 292.7l3.6 3.8 .1-.1c21.8 21.9 44 43.9 66.4 66.2-18.9 14.8-39 28.2-59.9 40.3l28.5 28.5 68.7-68.7c42.3 27.6 76.3 63.6 104.1 105.8l28.1-28.1c-42.5-27.5-79.7-60.2-106-103.9l68.9-68.9-28.5-28.5c-11.1 21.9-24.4 42-39.5 60.6-43.9-43.8-86.5-85.8-130.1-125.5-.2-.2-.4-.4-.7-.6C183.6 122.8 108.5 63.9 19.8 14.4zm471.9 0c-83 46.3-154.1 100.8-222 161.2l22.8 21.6 56.8-56.8 13.2 13.2-56.4 56.4 24.6 23.2c61.8-66.9 117.6-136.9 161-218.7zm-329.5 125.9l200.6 200.5c-4.4 4.4-8.8 8.8-13.4 13L148.9 153.5l13.2-13.2zm-76.7 113.3l-28.5 28.5 68.9 68.9c-26.3 43.7-63.5 76.4-106 103.9l28.1 28.1c27.8-42.2 61.8-78.2 104.1-105.8l68.7 68.7 28.5-28.5c-21-12.1-41.1-25.5-59.9-40.3 17.9-17.8 35.6-35.4 53.2-53l-24.8-25.7-55.5 55.5c-4.6-4.2-9-8.6-13.4-13.1l55.8-55.8-24.5-25.4c-18.3 17.9-36.6 36.1-55.2 54.6-15.1-18.6-28.4-38.8-39.5-60.6z"/></symbol>
 <symbol id="ic-dice-twenty-faces-twenty" viewBox="0 0 512 512"><path d="M248 20.3L72.3 132.6 248 128.8zm16 0v108.5l175.7 3.8zm51.4 58.9c6.1 3.5 8.2 7.2 15.1 4.2 10.7 .8 22.3 5.8 27.6 15.7 4.7 4.5 1.5 12.6-5.2 12.6-9.7 .1-19.7-6.1-14.6-8.3 4.7-2 14.7 .9 10-5.5-3.6-4.5-11-7.8-16.3-5.9-1.6 6.8-9.4 4-12-.7-2.3-5.8-9.1-8.2-15-7.9-6.1 2.7 1.6 8.8 5.3 9.9 7.9 2.2 .2 7.5-4.1 5.1-4.2-2.4-15-9.6-13.5-18.3 5.8-7.4 15.8-4.6 22.7-.9zm-108.5-3.5c5.5 .5 12.3 3 10.2 9.9-4.3 7-9.8 13.1-18.1 14.8-6.5 3.4-14.9 4.4-21.6 1.9-3.7-2.3-13.5-9.3-14.9-3.4-2.1 14.8 .7 13.1-11.1 17.8V92.3c9.9-3.9 21.1-4.5 30.3 1.3 8 4.2 19.4 1.5 24.2-5.7 1.4-6.5-8.1-4.6-12.2-3.4-2.7-8.2 7.9-7.5 13.2-8.8zm35 69.2L55.4 149l71.2 192.9zm28.2 0l115.3 197L456.6 149zm-14.1 7.5L138.9 352.6h234.2zm133.3 21.1c13.9 8.3 21.5 26.2 22.1 43-1.3 13.6-.7 19.8-15.2 21.4-14.5 1.6-23.9-19.2-29.7-32.6-3.4-9.9-5.8-24 1.7-31.3 6.1-4.8 15-4.1 21.1-.5zm-223.7 16.1c2.1 4-.5 11.4-4.8 12.1-4.9 .7-3.8-9.3-9.4-11.6-6.9-2.3-13.6 5.6-15 11.6 10.4-4 20.3 7.1 20.3 17-.4 11.7-7.9 24.8-19.7 28.1h-5.6c-12.7-.7-18.3-15.8-14.2-26.6 4.4-15.8 10.8-33.9 27.2-40.6 8.5-3.9 19 3.2 21.2 10zm213.9-8.4c-7.1-.1-4.4 10-3.3 14.5 3.5 11.5 7.3 26.6 18.9 30 6.8-1.2 4.4-12.8 3.7-16.5-4.7-10.9-7.1-23.3-19.3-28zM52 186v173.2l61.9-5.7zm408 0l-61.9 167.5 61.9 5.7zm-117.9 .7l28.5 63.5-10 4.4-20-43.3c-6.1 3-13 8.9-14.6-1.4-1.3-3.9 8.5-5.1 8.1-11.9-.3-6.9 2.2-12.2 8-11.3zm-212 27.4c-2.4 5.1-4.1 10.3-2.7 15.9 1.7 8.8 13.5 6.4 15.6-.8 2.7-5 3.9-11.7-.5-15.7-4.1-3.4-8.9-2.8-12.4 .6zm328.4 41.6c-.1 18.6 1.1 39.2-9.7 55.3-.9 1.2-2.2 1.9-3.7 2.5-5.8-4.1-3-11.3 1.2-15.5 1 7.3 5.5-2.9 6.6-5.6 1.3-3.2 3.6-17.7-1-10.2 .7 4-6.8 13.1-9.3 8.1-5-14.4 0-30.5 7-43.5 5.7-6.2 9.9 4.4 8.9 8.9zM59.9 245.5c.6 .1 1.3 1 2.5 3.6v61.1c-7.3-7-4.5-18-4.5-26.4 0-8.4 1.6-16.3-1.3-23.2-4.6-1.7-5.8-17-3.2-12.7 4.4 4.8 4.7-2.7 6.4-2.4zm178.8 7.6c8.1 4.5 13.8 14.4 10.8 23.6-2.1 15.2-27 21.1-30.4 29.7-1.2 3 25.4 1.6 30.2 1.6 .5 4 1.5 10.7-3.8 11.7-14.5-1.2-29.9-.6-45.1-.6 .4-11.2 7.4-21.3 17-26.8 6.9-4.9 15.4-9.3 18.1-17.9 1.8-4.5-.6-9.3-4.6-11.5-4.2-2.9-11-2.3-13.2 2.7-2 3.8-4.4 9.1-8.7 9.6-2.9 .4-9 .5-7.2-4.9 1.4-5.6 3.4-11.5 8.2-15.2 8.8-6.3 19.9-6.7 28.7-2zm53.3-1.4c6.8 2.2 12 7.9 14.3 14.6 6.1 14.7 5.5 33.1-4.4 45.9-4.5 4.8-10.2 9.1-17 9.1-12.5-.1-22.4-11.1-24.8-22.8-3.1-13.4-1.8-28.7 6.9-39.8 6.8-7.6 16-10.3 25-7zm156.1 8.1c-1.6 5.9-3.3 13.4-.7 19.3 5.1-2 5.4-9.6 6.6-14.5 .9-6.1-3.5-12.6-5.9-4.8zm-176.2 21.1c.6 10.5 1.7 22.8 9.7 28.2 4.9 1.8 9.7-2.2 11.1-6.7 1.9-6.3 2.3-12.9 2.4-19.4-.2-7.1-1.5-15-6.7-20.1-12.2-4.4-15.3 10.9-16.5 18zM434 266.8V328l-4.4 6.7v-42.3c-4.6 7.5-9.1 9.1-6.1-.9 6.1-7.1 4.8-17.4 10.5-24.7zM83.8 279c.8 3.6 5.1 17.8 2 14.8-2-1.3-3.6-4.9-3.4-6.1-1.6-3-3-6.1-4.2-9.2-3 4-4 8.3-3.1 13.4 .2-1.6 1.2-2.3 3.4-.7 7.8 12.6 12.2 29.1 7.3 43.5l-2.2 1.1c-10.4-5.8-11.4-19.4-13.4-30-1.6-12.3-.8-24.7 2.3-36.7 5.2-3.8 9.2 5.4 11.4 9.9zm-7 20.2c-4.1 4.7-2.3 12.8-.4 18.4 1.1 5.5 6.9 10.2 6.1 1.6 .7-11.1-2.3-12.7-5.7-20zm66.4 69.4L256 491.7l112.8-123.1zm-21.4 .3l-53.8 4.9 64.2 41.1c-2.6-2.7-4.9-5.7-7.1-8.8-5.2-6.9-10.5-13.6-18.9-16.6-8.8-6.5-4.2-5.3 2.9-2.6-1-1.8-.7-2.6 .1-2.6 2.2-.2 8.4 4.2 9.8 6.3l24.7 31.6 65.1 41.7zm268.4 0l-42.4 46.3c6.4-3.1 11.3-8.5 17-12.4 2.4-1.4 3.7-1.9 4.3-1.9 2.1 0-5.4 7.1-7.7 10.3-9.4 9.8-16 23-28.6 29.1l18.9-24.5c-2.3 1.3-6 3.2-8.2 4.1l-40.3 44 74.5-47.6c5.4-6.7 1.9-5.6-5.7-.9l-11.4 6c11.4-13.7 30.8-28.3 40-35.6 9.2-7.3 15.9-9.8 8.2-1.5l-12.6 16c10-7.6 .9 3.9-4.5 5.5-.7 1-1.4 2-2.2 2.9l54.5-34.9zM236 385.8v43.4h-13.4v-30c-5-1.4-10.4 1.7-15.3-.3-3.8-2.9 1-6.8 4.5-5.9 3.3-.1 7.6 .2 9.3-3.2 4.4-4.5 9.6-4.4 14.9-4zm29 .5c12.1 1.2 24.2 .6 36.6 .6 1.5 3 .8 7.8-3.3 7.9-7.7 .3-21-1.6-25.9 .6-8.2 10.5 5.7 3.8 11.4 5.2 7 1.1 15 2.9 19.1 9.2 2.1 3.1 2.7 7.3 .7 10.7-5.8 6.8-17 11.5-25.3 10.9-7.3-.6-15.6-1.1-20.6-7.1-6.4-10.6 10.5-6.7 12.2-3.2 6 5.3 20.3 1.9 20.7-4.7 .6-4.2-2.1-6.3-6.9-7.8-4.8-1.5-12.6 1-17.3 1.8-4.7 .8-9.6 .5-9-4.4 .8-4.2 2.7-8.1 2.7-12.5 .1-3 1.7-7 4.9-7.2zm133.5 5c-.2-.2-7 5.8-9.9 8.1l-15.8 13.1c10.6-6.5 19.3-12 25.7-21.2zm-247 14.2c2.4 0 7.5 4.6 9.4 7l26.1 31.1c-7.7-2.1-13.3-7.1-17.6-13.7-6.5-7.3-11.3-16.6-21.2-19.6-9-5-5.2-6.4 2.1-2.2-.3-1.9 .2-2.6 1.2-2.6z"/></symbol>
@@ -4200,6 +4200,10 @@ function freeRoll(expr){
 }
 window.rlRoll=function(){ const e=q("rl_expr"); freeRoll(e&&e.value); };
 window.rlQuick=function(f){ freeRoll("1d"+f); };
+/* rolagem vinda de outras telas (ex.: bestiário): rola, registra e devolve o resultado */
+window.rlFree=function(expr,lab){ const r=roll(expr,R.mode); if(!r) return null;
+  let tag=""; if(r.d20===20) tag=' <span class="crit">CRÍTICO!</span>'; else if(r.d20===1) tag=' <span class="fumble">falha crítica</span>';
+  const c=R.code; post(c,{txt:`<b>${esc(String(lab||expr).slice(0,80))}</b>: ${r.det} = <b>${r.total}</b>${tag}`,total:r.total,tipo:"livre",pers:persFor(c)}); return r; };
 window.rlMode=function(m){ R.mode=m; paintModes(); };
 window.rlSecret=function(v){ R.secret=!!v; paintModes(); };
 window.rlToggle=function(v){ R.open=v==null?!R.open:!!v; if(R.open) R.unread=0; place(); if(R.open){ const e=q("rl_expr"); if(e&&window.innerWidth>600) e.focus(); } };
@@ -5353,6 +5357,212 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 })();
 
 </script><!-- classes:end -->
+<!-- bestiario:start --><style id="bestiario-css">
+.bs-top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 10px}
+.bs-top input[type=search]{flex:1;min-width:200px;padding:8px 10px;font-size:15px}
+.bs-top select{padding:7px}
+.bs-lay{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;align-items:start}
+@media(max-width:980px){.bs-lay{grid-template-columns:minmax(0,1fr)}}
+.bs-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);margin-bottom:6px}
+.bs-row .n{font-weight:700;font-size:15px;cursor:pointer}
+.bs-row .n:hover{color:var(--gold)}
+.bs-row .sm{font-size:12px;color:var(--muted)}
+.bs-row .nd{font:700 13px Georgia,serif;color:var(--gold);text-align:center;min-width:54px}
+.bs-row .nd small{display:block;font:400 11px system-ui,sans-serif;color:var(--muted)}
+.bs-row button{min-width:40px;min-height:36px}
+.bs-row .ed{font-size:10px;padding:0 5px;border-radius:8px;border:1px solid var(--line);color:var(--muted);margin-left:4px}
+.bs-more{text-align:center;margin:10px 0}
+.sb{background:linear-gradient(180deg,#2a211a,#211a14);border:1px solid var(--gold2);border-top:4px solid #9b3a24;border-bottom:4px solid #9b3a24;border-radius:6px;padding:12px 14px;margin:4px 0 10px;grid-column:1/-1}
+.sb h2{font:700 22px var(--vz-title,Georgia),serif;color:#e8b860;letter-spacing:.02em;text-transform:none;margin:0}
+.sb .ty{font-style:italic;color:var(--muted);font-size:13px;margin-bottom:6px}
+.sb .rule{height:2px;background:linear-gradient(90deg,#9b3a24,transparent);margin:7px 0}
+.sb .kv{font-size:13.5px;margin:2px 0}.sb .kv b{color:#e8b860}
+.sb .ab{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;text-align:center;margin:4px 0}
+.sb .ab button{padding:4px 0;font-size:12px;line-height:1.25;background:transparent;border-color:transparent}
+.sb .ab button:hover{border-color:var(--gold)}
+.sb .ab b{display:block;color:#e8b860;font-size:11px;letter-spacing:.06em}
+.sb .tx{font-size:13.5px;line-height:1.5}
+.sb .tx p{margin:0 0 7px}
+.sb .tx h5{font:700 15px Georgia,serif;color:#e8b860;border-bottom:1px solid #9b3a24;margin:10px 0 5px;padding-bottom:2px}
+.sb .rl{display:inline;padding:0 5px;margin:0 1px;border-radius:5px;font-weight:700;background:rgba(212,166,74,.14);border:1px solid var(--gold2);color:#f0d28c;font-size:inherit;line-height:1.3}
+.sb .rl:hover{background:var(--gold);color:#1a120a}
+.sb .rl,.sb .ab button{min-height:0!important;min-width:0!important}
+.sb .src{font-size:11px;color:var(--muted);margin-top:8px}
+.sb .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.enc{position:sticky;top:92px;background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:12px}
+@media(max-width:980px){.enc{position:static}}
+.enc h3{margin:0 0 6px;font-size:16px}
+.enc .pt{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:13px}
+.enc .pt input{width:56px}
+.enc .bar{height:10px;border-radius:6px;background:var(--panel2);border:1px solid var(--line);overflow:hidden;margin:8px 0 3px;position:relative}
+.enc .bar i{display:block;height:100%;background:linear-gradient(90deg,#5fa35a,#d4a64a,#c0392b)}
+.enc .dif{font:700 15px Georgia,serif}
+.enc .mon{border-top:1px solid var(--line);padding:6px 0}
+.enc .mon .top{display:flex;gap:6px;align-items:center}
+.enc .mon .top .nm{flex:1;font-weight:600;font-size:13.5px;cursor:pointer}
+.enc .hp{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.enc .hp span{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 5px;cursor:pointer;background:var(--panel2)}
+.enc .hp span.dead{opacity:.45;text-decoration:line-through}
+.enc .hp span.hurt{border-color:#c0392b}
+.enc .row2{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.bs-empty{color:var(--muted);font-size:13px;padding:6px 0}
+</style>
+<script id="bestiario-js">
+(function(){
+"use strict";
+const $$=id=>document.getElementById(id);
+const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const nk=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const EK="mesa-encontro";
+const B={data:null,loading:null,q:"",ed:"2024",type:"",ndMin:"",ndMax:"",sort:"nd",open:null,lim:60,
+  enc:Object.assign({party:[],list:[],hp:{}},(()=>{ try{ return JSON.parse(localStorage.getItem(EK)||"{}"); }catch(e){ return {}; } })())};
+window.BS=B;
+const saveEnc=()=>{ try{ localStorage.setItem(EK,JSON.stringify(B.enc)); }catch(e){} };
+function load(){ if(B.data) return Promise.resolve(B.data);
+  if(!B.loading) B.loading=fetch("regras/monstros.json").then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(j=>{ j.itens.forEach(m=>{ m.ndv=ndVal(m.nd); m.ty=tipoPT(m.t); m.k=nk(m.n+" "+m.en+" "+m.g); }); B.data=j; return j; }).catch(e=>{ B.loading=null; throw e; });
+  return B.loading; }
+const ndVal=nd=>nd==null?-1:nd==="1/8"?.125:nd==="1/4"?.25:nd==="1/2"?.5:+nd;
+const ND_LIST=["0","1/8","1/4","1/2",...Array.from({length:30},(_,i)=>String(i+1))];
+const W={tiny:"Miúdo",small:"Pequeno",medium:"Médio",large:"Grande",huge:"Enorme",gargantuan:"Imenso",or:"ou",smaller:"menor",
+  aberration:"aberração",beast:"fera",celestial:"celestial",construct:"constructo",dragon:"dragão",elemental:"elemental",fey:"fada",fiend:"corruptor",giant:"gigante",humanoid:"humanoide",monstrosity:"monstruosidade",ooze:"limo",plant:"planta",undead:"morto-vivo",swarm:"enxame",
+  lawful:"leal",chaotic:"caótico",neutral:"neutro",good:"bom",evil:"mau",unaligned:"sem tendência",any:"qualquer",alignment:"tendência",typically:"geralmente"};
+function tipoPT(t){ return String(t||"").replace(/[A-Za-z]+/g,w=>{ const x=W[w.toLowerCase()]; return x?x:w; }).replace(/^./,c=>c.toUpperCase()); }
+const TYPES=[["aberration","Aberração"],["beast","Fera"],["celestial","Celestial"],["construct","Constructo"],["dragon","Dragão"],["elemental","Elemental"],["fey","Fada"],["fiend","Corruptor"],["giant","Gigante"],["humanoid","Humanoide"],["monstrosity","Monstruosidade"],["ooze","Limo"],["plant","Planta"],["undead","Morto-vivo"]];
+const XP_ND={"0":10,"1/8":25,"1/4":50,"1/2":100,"1":200,"2":450,"3":700,"4":1100,"5":1800,"6":2300,"7":2900,"8":3900,"9":5000,"10":5900,"11":7200,"12":8400,"13":10000,"14":11500,"15":13000,"16":15000,"17":18000,"18":20000,"19":22000,"20":25000,"21":33000,"22":41000,"23":50000,"24":62000,"25":75000,"26":90000,"27":105000,"28":120000,"29":135000,"30":155000};
+const xpOf=m=>m.xp!=null?m.xp:(XP_ND[m.nd]||0);
+const mod=v=>Math.floor((v-10)/2), sg=n=>(n>=0?"+":"−")+Math.abs(n);
+const ftm=s=>String(s||"").replace(/(\d+)\s*ft\.?/g,(x,n)=>{ const v=+n*0.3; return (Number.isInteger(v)?v:v.toFixed(1).replace(".",","))+" m"; }).replace(/\bClimb\b/gi,"escalar").replace(/\bFly\b/gi,"voo").replace(/\bSwim\b/gi,"natação").replace(/\bBurrow\b/gi,"escavar").replace(/\(hover\)/gi,"(pairar)");
+const avgHP=m=>{ const x=parseInt(String(m.pv),10); return x>0?x:1; };
+
+/* ---------- rolagem pelo registro de dados (ou local, se o rolador não existir) ---------- */
+function rollIt(expr,lab){
+  expr=String(expr).replace(/−/g,"-").replace(/\s+/g,"");
+  let r=null; if(window.rlFree) r=window.rlFree(expr,lab);
+  if(!r){ let t=0; const det=[]; expr.match(/[+-]?[^+-]+/g).forEach(p=>{ const s=p[0]==="-"?-1:1, b=p.replace(/^[+-]/,""), m=b.match(/^(\d*)d(\d+)$/); if(m){ const n=+(m[1]||1), f=+m[2]; for(let i=0;i<n;i++){ const v=1+Math.floor(Math.random()*f); det.push(v); t+=s*v; } } else t+=s*(+b||0); }); r={total:t}; }
+  toast(`${lab}: ${r.total}${r.d20===20?" (CRÍTICO!)":r.d20===1?" (falha crítica)":""}`);
+}
+window.bsRoll=(btn)=>rollIt(btn.dataset.e,btn.dataset.l);
+
+/* ---------- texto do bloco de estatísticas com dados clicáveis ---------- */
+function inl(s){ return E(s).replace(/\*\*\*(.+?)\*\*\*/g,"<b><i>$1</i></b>").replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*(.+?)\*/g,"<i>$1</i>"); }
+function clickable(html,who,act){
+  const lab=E(who+(act?" — "+act:""));
+  html=html.replace(/([+−-]\d{1,2})(?=(?: to hit|,\s*(?:reach|range)))/g,(m,b)=>`<button class="rl" data-e="1d20${b.replace("−","-")}" data-l="${lab} (ataque)" onclick="bsRoll(this)" title="Rolar ataque">${m}</button>`);
+  html=html.replace(/(\d+) \((\d+d\d+(?:\s*[+−-]\s*\d+)?)\)/g,(m,a,f)=>`<button class="rl" data-e="${f}" data-l="${lab} (dano)" onclick="bsRoll(this)" title="Rolar ${f}">${m}</button>`);
+  return html; }
+function body(m){
+  const paras=[]; String(m.tx||"").replace(/<!--[\s\S]*?-->/g,"").split(/\n{2,}/).map(p=>p.trim()).filter(Boolean).forEach(p=>{
+    const h=p.match(/^(Legendary Actions|Bonus Actions|Reactions|Lair Actions|Mythic Actions|Actions|Traits)\s+(?=[A-Z*])(.+)$/s); if(h){ paras.push(h[1]); paras.push(h[2]); } else paras.push(p); });
+  return paras.map(p=>{
+    if(/^(Actions|Bonus Actions|Reactions|Legendary Actions|Traits|Lair Actions|Mythic Actions)$/i.test(p)) return `<h5>${({actions:"Ações","bonus actions":"Ações bônus",reactions:"Reações","legendary actions":"Ações lendárias",traits:"Traços","lair actions":"Ações de covil","mythic actions":"Ações míticas"})[p.toLowerCase()]} <span class="small">(${E(p)})</span></h5>`;
+    if(/^(MOD SAVE|STR\s*DEX|STRDEX)/.test(p)) return "";
+    if(/^(AC|Armor Class|Hit Points|Speed)\b/.test(p)&&p.length<220) return "";
+    if(/^\d+ \([+−-]\d+\) \d+/.test(p)) return "";
+    const act=(p.match(/^\*\*\*(.+?)\.?\*\*\*/)||[])[1]||"";
+    return `<p>${clickable(inl(p).replace(/\n/g," "),m.n,act)}</p>`; }).join(""); }
+function statBlock(m){
+  const ab=["FOR","DES","CON","INT","SAB","CAR"];
+  const ini=mod(m.a[1]);
+  return `<div class="sb" id="sb_${E(m.id)}"><h2>${E(m.n)}</h2><div class="ty">${E(m.en)} · ${E(m.ty)}</div><div class="rule"></div>
+   <div class="kv"><b>Classe de Armadura</b> ${E(m.ca)} &nbsp; <b>Iniciativa</b> <button class="rl" data-e="1d20${ini>=0?"+":"-"}${Math.abs(ini)}" data-l="${E(m.n)} (iniciativa)" onclick="bsRoll(this)">${sg(ini)}</button></div>
+   <div class="kv"><b>Pontos de Vida</b> ${clickable(E(m.pv),m.n,"PV")}</div>
+   <div class="kv"><b>Deslocamento</b> ${E(ftm(m.ds))}</div><div class="rule"></div>
+   <div class="ab">${m.a.map((v,i)=>`<button data-e="1d20${mod(v)>=0?"+":"-"}${Math.abs(mod(v))}" data-l="${E(m.n)} (${ab[i]})" onclick="bsRoll(this)" title="Rolar teste de ${ab[i]}"><b>${ab[i]}</b>${v} (${sg(mod(v))})</button>`).join("")}</div><div class="rule"></div>
+   <div class="kv"><b>Nível de desafio</b> ${m.nd==null?"—":E(m.nd)} (${xpOf(m).toLocaleString("pt-BR")} XP)${m.g?` · <b>Grupo</b> ${E(m.g)}`:""}</div>
+   <div class="tx">${body(m)}</div>
+   <div class="acts"><button class="primary" onclick="bsAdd('${E(m.id)}')">+ Adicionar ao encontro</button><button onclick="BS.open=null;bsPaint()">Fechar</button></div>
+   <div class="src">Texto oficial em inglês do ${m.ed==="2024"?"SRD 5.2.1 (regras 2024)":"SRD 5.1 (regras 2014)"}, Wizards of the Coast, licença CC BY 4.0. Nome em português traduzido por nós. Clique nos números destacados para rolar.</div></div>`; }
+
+/* ---------- encontro ---------- */
+const BUD24=[[50,75,100],[100,150,200],[150,225,400],[250,375,500],[500,750,1100],[600,1000,1400],[750,1300,1700],[1000,1700,2100],[1300,2000,2600],[1600,2300,3100],[1900,2900,4100],[2200,3700,4700],[2600,4200,5400],[2900,4900,6200],[3300,5400,7800],[3800,6100,9800],[4500,7200,11700],[5000,8700,14200],[5500,10700,17200],[6400,13200,22000]];
+const BUD14=[[25,50,75,100],[50,100,150,200],[75,150,225,400],[125,250,375,500],[250,500,750,1100],[300,600,900,1400],[350,750,1100,1700],[450,900,1400,2100],[550,1100,1600,2400],[600,1200,1900,2800],[800,1600,2400,3600],[1000,2000,3000,4500],[1100,2200,3400,5100],[1250,2500,3800,5700],[1400,2800,4300,6400],[1600,3200,4800,7200],[2000,3900,5900,8800],[2100,4200,6300,9500],[2400,4900,7300,10900],[2800,5700,8500,12700]];
+const mult14=n=>n<=1?1:n===2?1.5:n<=6?2:n<=10?2.5:n<=14?3:4;
+function party(){ if(!B.enc.party.length){ const L=typeof LEVEL!=="undefined"?LEVEL:1; B.enc.party=[L,L,L,L]; } return B.enc.party; }
+function encMons(){ const by={}; (B.data?B.data.itens:[]).forEach(m=>by[m.id]=m); return B.enc.list.map(x=>({m:by[x.id],q:x.q,id:x.id})).filter(x=>x.m); }
+function difficulty(){
+  const P=party(), ms=encMons(), xp=ms.reduce((s,x)=>s+xpOf(x.m)*x.q,0), n=ms.reduce((s,x)=>s+x.q,0);
+  const rules=(B.ed==="2014"||(B.ed===""&&typeof S!=="undefined"&&S&&S.rules!=="2024"))?"2014":"2024";
+  if(rules==="2024"){ const b=[0,1,2].map(i=>P.reduce((s,l)=>s+BUD24[Math.min(19,Math.max(0,l-1))][i],0));
+    const lab=xp===0?"—":xp<=b[0]?"Baixa":xp<=b[1]?"Moderada":xp<=b[2]?"Alta":"Acima de Alta (muito perigosa)";
+    return {rules,xp,adj:xp,b,labels:["Baixa","Moderada","Alta"],lab,max:b[2]}; }
+  const b=[0,1,2,3].map(i=>P.reduce((s,l)=>s+BUD14[Math.min(19,Math.max(0,l-1))][i],0)); const adj=Math.round(xp*mult14(n));
+  const lab=adj===0?"—":adj<b[0]?"Trivial":adj<b[1]?"Fácil":adj<b[2]?"Média":adj<b[3]?"Difícil":"Mortal";
+  return {rules,xp,adj,b,labels:["Fácil","Média","Difícil","Mortal"],lab,max:b[3],mult:mult14(n)}; }
+function encView(){
+  const P=party(), ms=encMons(), d=difficulty();
+  const pct=Math.min(100,Math.round(100*d.adj/Math.max(1,d.max)));
+  let h=`<div class="enc"><h3>⚔ Encontro</h3>
+   <div class="pt">Grupo: <input type="number" min="1" max="10" value="${P.length}" aria-label="Número de personagens" onchange="bsParty(+this.value,null)"> personagens de nível <input type="number" min="1" max="20" value="${P[0]}" aria-label="Nível do grupo" onchange="bsParty(null,+this.value)"></div>
+   <div class="bar" title="${pct}% do limite mais alto"><i style="width:${pct}%"></i></div>
+   <div><span class="dif">${d.lab}</span> <span class="small">· ${d.xp.toLocaleString("pt-BR")} XP${d.rules==="2014"&&d.mult?` × ${d.mult} = ${d.adj.toLocaleString("pt-BR")} XP ajustado`:""}</span></div>
+   <div class="small">${d.labels.map((l,i)=>`${l} ${d.b[i].toLocaleString("pt-BR")}`).join(" · ")} (regras ${d.rules}${d.rules==="2024"?", SRD 5.2.1":", Livro do Mestre 2014"})</div>`;
+  if(!ms.length) h+=`<p class="bs-empty">Adicione monstros pelo botão + da lista. A dificuldade e os PV de cada criatura aparecem aqui.</p>`;
+  ms.forEach(x=>{ const m=x.m, max=avgHP(m), hp=B.enc.hp[x.id]||[];
+    h+=`<div class="mon"><div class="top"><span class="nm" onclick="bsOpen('${E(m.id)}')">${E(m.n)}</span><span class="small">ND ${m.nd==null?"—":E(m.nd)}</span>
+     <button onclick="bsQty('${E(m.id)}',-1)" aria-label="Menos um">−</button><b>${x.q}</b><button onclick="bsQty('${E(m.id)}',1)" aria-label="Mais um">+</button></div>
+     <div class="hp">${Array.from({length:x.q},(_,i)=>{ const cur=hp[i]==null?max:hp[i]; if(B.edit===m.id+":"+i) return `<input id="bs_hpin" type="text" inputmode="numeric" style="width:120px" placeholder="dano ou +cura" aria-label="Dano (ex.: 7) ou cura (ex.: +5)" onkeydown="if(event.key==='Enter')bsHPApply('${E(m.id)}',${i},this.value);if(event.key==='Escape'){BS.edit=null;bsPaint()}" onblur="bsHPApply('${E(m.id)}',${i},this.value)">`;
+      return `<span class="${cur<=0?"dead":cur<max?"hurt":""}" title="Clique e digite o dano (7) ou a cura (+5)" onclick="bsHP('${E(m.id)}',${i})">#${i+1} ${cur}/${max}</span>`; }).join("")}</div></div>`; });
+  if(ms.length) h+=`<div class="row2"><button onclick="bsIni()">🎲 Rolar iniciativa</button><button onclick="bsHealAll()">Restaurar PV</button><button class="danger" onclick="bsClear()">Limpar</button></div>`;
+  return h+`</div>`; }
+window.bsParty=(n,l)=>{ const P=party(); if(n){ n=Math.max(1,Math.min(10,n)); while(P.length<n) P.push(P[0]||1); P.length=n; } if(l){ l=Math.max(1,Math.min(20,l)); P.fill(l); } saveEnc(); bsPaint(); };
+window.bsAdd=id=>{ const x=B.enc.list.find(y=>y.id===id); if(x) x.q++; else B.enc.list.push({id,q:1}); saveEnc(); bsPaint(); const m=B.data.itens.find(y=>y.id===id); toast(`${m?m.n:"Monstro"} no encontro`); };
+window.bsQty=(id,d)=>{ const x=B.enc.list.find(y=>y.id===id); if(!x) return; x.q+=d; if(x.q<=0){ B.enc.list=B.enc.list.filter(y=>y!==x); delete B.enc.hp[id]; } else if(B.enc.hp[id]) B.enc.hp[id].length=Math.min(B.enc.hp[id].length,x.q); saveEnc(); bsPaint(); };
+window.bsHP=(id,i)=>{ B.edit=id+":"+i; bsPaint(); const e=$$("bs_hpin"); if(e) e.focus(); };
+window.bsHPApply=(id,i,v)=>{ if(B.edit!==id+":"+i) return; B.edit=null; const m=B.data.itens.find(y=>y.id===id); const s=String(v||"").trim(); if(!m||!s){ bsPaint(); return; }
+  const max=avgHP(m), a=B.enc.hp[id]=B.enc.hp[id]||[]; const cur=a[i]==null?max:a[i]; const n=parseInt(s.replace("+",""),10); if(isNaN(n)){ bsPaint(); return; }
+  a[i]=Math.max(0,Math.min(max,s.startsWith("+")?cur+n:cur-Math.abs(n))); saveEnc(); bsPaint(); if(a[i]===0) toast(`${m.n} #${i+1} caiu`); };
+window.bsHealAll=()=>{ B.enc.hp={}; saveEnc(); bsPaint(); };
+window.bsClear=()=>ask("Tirar todos os monstros do encontro?","Limpar",()=>{ B.enc.list=[]; B.enc.hp={}; saveEnc(); bsPaint(); });
+window.bsIni=()=>{ encMons().forEach(x=>{ const b=mod(x.m.a[1]); rollIt(`1d20${b>=0?"+":"-"}${Math.abs(b)}`,`${x.m.n}${x.q>1?` (×${x.q})`:""} — iniciativa`); }); };
+window.bsOpen=id=>{ B.open=id; const m=B.data.itens.find(y=>y.id===id); if(m&&B.ed&&m.ed!==B.ed) B.ed=""; bsPaint(); setTimeout(()=>{ const e=$$("sb_"+id); if(e) e.scrollIntoView({behavior:"smooth",block:"start"}); },30); };
+
+/* ---------- lista ---------- */
+function filtered(){ const q=nk(B.q).trim(), lo=B.ndMin===""?-2:ndVal(B.ndMin), hi=B.ndMax===""?99:ndVal(B.ndMax);
+  let L=B.data.itens.filter(m=>(!B.ed||m.ed===B.ed)&&(!q||m.k.includes(q))&&(!B.type||new RegExp("\\b"+B.type+"\\b","i").test(m.t))&&m.ndv>=lo&&m.ndv<=hi);
+  L.sort(B.sort==="nd"?(a,b)=>a.ndv-b.ndv||a.n.localeCompare(b.n,"pt"):(a,b)=>a.n.localeCompare(b.n,"pt")); return L; }
+function view(){
+  const L=filtered(), shown=L.slice(0,B.lim);
+  const nd=sel=>`<option value="">${sel}</option>`+ND_LIST.map(v=>`<option ${v===(sel==="ND mín."?B.ndMin:B.ndMax)?"selected":""}>${v}</option>`).join("");
+  return `<h1 style="text-align:center">Bestiário</h1><div class="sub" style="text-align:center">${B.data.itens.filter(m=>!B.ed||m.ed===B.ed).length} criaturas do SRD com ficha completa. Clique no nome para abrir; os números destacados rolam no registro de dados.</div>
+  <div class="bs-top"><input type="search" id="bs_q" placeholder="🔎 Buscar (português ou inglês)…" value="${E(B.q)}" oninput="BS.q=this.value;BS.lim=60;bsPaint(true)">
+   <select aria-label="Regras" onchange="BS.ed=this.value;bsPaint()"><option value="2024" ${B.ed==="2024"?"selected":""}>Regras 2024 (SRD 5.2.1)</option><option value="2014" ${B.ed==="2014"?"selected":""}>Regras 2014 (SRD 5.1)</option><option value="" ${B.ed===""?"selected":""}>As duas</option></select>
+   <select aria-label="Tipo" onchange="BS.type=this.value;bsPaint()"><option value="">Todos os tipos</option>${TYPES.map(([k,t])=>`<option value="${k}" ${B.type===k?"selected":""}>${t}</option>`).join("")}</select>
+   <select aria-label="ND mínimo" onchange="BS.ndMin=this.value;bsPaint()">${nd("ND mín.")}</select><select aria-label="ND máximo" onchange="BS.ndMax=this.value;bsPaint()">${nd("ND máx.")}</select>
+   <select aria-label="Ordem" onchange="BS.sort=this.value;bsPaint()"><option value="nd" ${B.sort==="nd"?"selected":""}>Ordenar por ND</option><option value="n" ${B.sort==="n"?"selected":""}>Ordenar por nome</option></select>
+   <span class="small">${L.length} criaturas</span></div>
+  <div class="bs-lay"><div>${shown.map(m=>`${B.open===m.id?statBlock(m):`<div class="bs-row"><div><span class="n" onclick="bsOpen('${E(m.id)}')">${E(m.n)}</span>${B.ed?"":`<span class="ed">${m.ed}</span>`}<div class="sm">${E(m.en)} · ${E(m.ty)}</div><div class="sm">CA ${E(m.ca)} · PV ${E(String(m.pv).split(" (")[0])} · ${E(ftm(m.ds).slice(0,48))}</div></div>
+    <div class="nd">ND ${m.nd==null?"—":E(m.nd)}<small>${xpOf(m).toLocaleString("pt-BR")} XP</small></div><button title="Adicionar ao encontro" aria-label="Adicionar ${E(m.n)} ao encontro" onclick="bsAdd('${E(m.id)}')">+</button></div>`}`).join("")||`<p class="bs-empty">Nenhuma criatura com esses filtros.</p>`}
+   ${L.length>B.lim?`<div class="bs-more"><button onclick="BS.lim+=80;bsPaint()">Mostrar mais (${L.length-B.lim} restantes)</button></div>`:""}</div>
+   <div>${encView()}</div></div>
+  <div class="rg-note" style="margin-top:12px">Fichas de monstro: System Reference Document 5.1 e 5.2.1, Wizards of the Coast LLC, licença CC BY 4.0 (texto em inglês). Tabelas de dificuldade: SRD 5.2.1 (2024) e Livro do Mestre 2014.</div>`; }
+window.bsPaint=function(keepFocus){ const b=$$("bs_body"); if(!b||UI.screen!=="bestiary") return;
+  if(!B.data){ b.innerHTML=`<p class="small">Carregando o bestiário…</p>`; load().then(()=>bsPaint()).catch(()=>{ b.innerHTML=`<p class="small">Não consegui carregar o bestiário agora. Tente de novo mais tarde.</p>`; }); return; }
+  b.innerHTML=view(); if(keepFocus){ const i=$$("bs_q"); if(i){ i.focus(); i.setSelectionRange(i.value.length,i.value.length); } } };
+
+function ensureDom(){
+  if(!$$("bsScreen")){ const sec=document.createElement("section"); sec.id="bsScreen"; sec.className="hide";
+    sec.innerHTML=`<div class="menu-wrap" style="max-width:1250px;text-align:left"><button class="back" onclick="goto('menu')">← Voltar ao menu</button><div id="bs_body"></div></div>`;
+    const ref=$$("editMode"); if(ref) ref.parentNode.insertBefore(sec,ref); else document.querySelector("main").appendChild(sec); }
+  const grid=document.querySelector("#menuScreen .menu-grid");
+  if(grid&&!$$("mc_bestiary")){ const b=document.createElement("button"); b.id="mc_bestiary"; b.className="menu-card"; b.onclick=()=>goto("bestiary");
+    b.innerHTML=`<div class="ic">🐉</div><div class="t">Bestiário</div><div class="d">Monstros do SRD com ficha completa, rolagem por clique e montagem de encontros com dificuldade e PV</div>`; grid.appendChild(b); }
+}
+const _ra=renderAll;
+window.renderAll=renderAll=function(){
+  ensureDom(); let r;
+  if(UI.screen==="bestiary"){
+    if(typeof AUTH!=="undefined"&&!AUTH.in){ UI.screen="login"; r=_ra.apply(this,arguments); $$("bsScreen").classList.add("hide"); return r; }
+    UI.screen="chars"; try{ r=_ra.apply(this,arguments); } finally{ UI.screen="bestiary"; }
+    ["charsScreen","campScreen","mapScreen","rgScreen"].forEach(id=>{ const e=$$(id); if(e) e.classList.add("hide"); });
+    $$("bsScreen").classList.remove("hide");
+    $$("hdrName").textContent="Bestiário"; $$("hdrSub").textContent="SRD 5.1 e 5.2.1 · encontros"; $$("btnMenu").textContent="☰ Menu";
+    bsPaint();
+  } else { r=_ra.apply(this,arguments); const e=$$("bsScreen"); if(e) e.classList.add("hide"); }
+  return r; };
+ensureDom();
+})();
+</script><!-- bestiario:end -->
+
 <!-- prefs:start --><style id="prefs-css">
 #pf_btn{font-weight:700;letter-spacing:.02em}
 .pf-pop{position:fixed;top:58px;right:12px;z-index:70;background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:14px 16px;width:290px;max-width:calc(100vw - 24px);box-shadow:0 10px 30px rgba(0,0,0,.55)}
