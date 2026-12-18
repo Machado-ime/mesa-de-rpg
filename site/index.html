@@ -4624,7 +4624,7 @@ function magic(d){ const q=nk(RG.q);
   return `<h1 style="text-align:center">Itens mágicos</h1><div class="sub" style="text-align:center">Do SRD 5.2.1 (texto oficial em inglês, aberto). Os do Livro do Mestre não estão aqui.</div>
    <div class="row" style="margin-bottom:8px"><input id="rg_q" value="${E(RG.q)}" placeholder="🔎 Buscar item (nome em inglês)…" oninput="rgQ(this.value)" style="flex:1;min-width:200px;padding:8px 10px;font-size:15px"><span class="small">${L.length} itens</span></div>
    <div class="rg-tabs">${RAR.map(([k,n])=>`<button class="${RG.rar===k?"on":""}" onclick="rgSet('rar','${k}')">${n}</button>`).join("")}</div>`+
-   L.map(([x,i])=>`<details class="rg-det rg-row" data-i="${i}"><summary><span class="n">${E(x.n)}</span> <span class="sm">· ${E(x.tr.replace(/,/g,", ").replace(/RequiresAttunement/,"Requires Attunement"))}${x.at?" · sintonização":""}</span></summary></details>`).join(""); }
+   L.map(([x,i])=>`<div class="rg-mrow"><details class="rg-det rg-row" data-i="${i}"><summary><span class="n">${E(x.n)}</span> <span class="sm">· ${E(x.tr.replace(/,/g,", ").replace(/RequiresAttunement/,"Requires Attunement"))}${x.at?" · sintonização":""}</span></summary></details><button class="addit" title="Adicionar à ficha de ${E(S.name||"personagem")}" aria-label="Adicionar ${E(x.n)} à ficha" onclick="mgAdd(${i})">+</button></div>`).join(""); }
 
 /* ---------------- TALENTOS ---------------- */
 RG.fq=""; RG.fsrc="";
@@ -6052,6 +6052,14 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape") hoClose(); });
 <!-- extras:start --><style id="extras-css">
 .wz-dup{position:absolute;top:8px;right:44px;background:transparent;border:1px solid rgba(201,162,39,.35);border-radius:8px;color:inherit;cursor:pointer;font-size:14px;padding:2px 7px;line-height:20px}
 .wz-char:not(:has(.wz-del)) .wz-dup{right:8px}
+.rg-mrow{display:flex;gap:6px;align-items:flex-start}.rg-mrow>details{flex:1;min-width:0}.rg-mrow>.addit{margin-top:4px}
+#s_inv .mg-box{margin-top:10px;border-top:1px solid rgba(0,0,0,.15);padding-top:6px}
+#s_inv .mg-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+#s_inv .mg-it{display:grid;grid-template-columns:minmax(0,1fr) auto 90px auto;gap:6px;align-items:center;padding:3px 0}
+#s_inv .mg-it .nm{min-width:0;overflow-wrap:anywhere;font-size:13px}
+#s_inv .mg-it input{width:100%;min-width:0;box-sizing:border-box}
+#s_inv .mg-it button{padding:3px 8px;font-size:12px}
+
 #xp_offer{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;z-index:55;background:#1d1813;color:#efe3d0;border:1px solid #c9a227;border-radius:12px;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 6px 24px rgba(0,0,0,.5);max-width:calc(100vw - 24px)}
 #xp_offer .small{color:#cdbb9c}
 
@@ -6122,6 +6130,25 @@ window.xpTake=function(id,add){ const x=XPW.list.find(y=>y.id===id); if(!x) retu
 const _raX=renderAll;
 renderAll=function(){ const r=_raX.apply(this,arguments); try{ if(UI.screen==="sheet"&&S&&S.camp&&S.camp.id) xpSub(S.camp.id); xpPaint(); }catch(e){ console.error("xp",e); } return r; };
 window.renderAll=renderAll;
+/* Itens mágicos na ficha (S.magic: [{n,at,s,c,ob}]), com limite de 3 em sintonia */
+window.mgAdd=function(i){ const d=RG&&RG.data&&RG.data.itens; const x=d&&d.itens[i]; if(!x) return; S.magic=S.magic||[];
+  S.magic.push({n:x.n,at:!!x.at,s:false,c:"",ob:"",tr:String(x.tr||"").slice(0,90)}); save(); toast(`${x.n} na ficha de ${S.name||"personagem"}`); };
+const mgMax=()=>3;
+window.mgSint=function(k){ const m=(S.magic||[])[k]; if(!m) return; if(!m.s&&(S.magic.filter(x=>x.s).length>=mgMax())){ toast(`Já são ${mgMax()} itens em sintonia. Desfaça a sintonia de um antes.`); return; }
+  m.s=!m.s; if(typeof addLog==="function") addLog(`${m.s?"✨ Em sintonia com":"Desfez a sintonia com"} <b>${escH(m.n)}</b>`,"✨"); save(); renderAll(); };
+window.mgDel=function(k){ const m=(S.magic||[])[k]; if(!m) return; ask(`Tirar ${m.n} da ficha?`,"Tirar",()=>{ S.magic.splice(k,1); save(); renderAll(); }); };
+window.mgSet=function(k,f,v){ const m=(S.magic||[])[k]; if(!m) return; m[f]=String(v).slice(0,80); save(); };
+const _riM=renderInv;
+renderInv=function(){ const r=_riM.apply(this,arguments);
+  try{ const el=document.getElementById("s_inv"); const L=S.magic||[]; if(!el||!L.length) return r;
+    const n=L.filter(x=>x.s).length; const d=document.createElement("div"); d.className="mg-box";
+    d.innerHTML=`<div class="mg-h"><b>Itens mágicos</b> <span class="small">Sintonia ${n}/${mgMax()}</span></div>`+L.map((m,k)=>`<div class="mg-it"><span class="nm">${escH(m.n)}</span>
+      ${m.at?`<button class="${m.s?"primary":""}" onclick="mgSint(${k})" aria-pressed="${m.s}">${m.s?"Em sintonia":"Sintonizar"}</button>`:"<span></span>"}
+      <input value="${escH(m.c||"")}" placeholder="cargas/notas" aria-label="Cargas ou notas de ${escH(m.n)}" onchange="mgSet(${k},'c',this.value)">
+      <button onclick="mgDel(${k})" aria-label="Tirar ${escH(m.n)}">✕</button></div>`).join("")+`<div class="small">Itens do SRD 5.2.1 (menu Regras, Itens mágicos). Um item que pede sintonia só funciona em sintonia.</div>`;
+    el.appendChild(d);
+  }catch(e){ console.error("magicos",e); }
+  return r; };
 /* Duplicar personagem: copia a ficha inteira para um novo personagem (sem a campanha) */
 const _rc=renderChars;
 renderChars=function(){ const r=_rc.apply(this,arguments);
