@@ -6228,6 +6228,8 @@ const strip=t=>String(t||"").replace(/\*\*\*?|#{1,6}\s*/g,"");
 const CAT=[
  {k:"classes",f:"classes",t:"Classes",ic:"🛡️",d:"12 classes, tabela por nível, características e subclasses do SRD",go:"rclasses",
   L:d=>d.itens.map((c,i)=>({n:c.n,en:c.en,s:"Livro do Jogador p. "+c.p,r:c.r,tx:c.a?strip(c.a.tb):"",lic:"a",open:()=>{ RG.cls=i; RG.clsSrc="a"; goto("rclasses"); }}))},
+ {k:"subclasses",f:"subclasses",t:"Subclasses",ic:"🗝️",d:"A subclasse de cada classe que o SRD abre (2014 e 2024), com texto completo",view:"subclasses",
+  L:d=>d.itens.map(x=>({n:x.n,en:"",s:x.c+" · regras "+x.ed+(x.p?" · p. "+x.p:""),tx:x.t,lic:x.ed==="2014"?"a":"b",open:()=>{ const C=(window.RG&&RG.data.classes)?RG.data.classes.itens:[]; const i=C.findIndex(c=>c.en===x.ce); if(i>=0){ RG.cls=i; RG.clsSrc=x.ed==="2014"?"a":"b"; } goto("rclasses"); }}))},
  {k:"especies",f:"especies",t:"Espécies e raças",ic:"🧝",d:"Raças 2014, espécies 2024 e linhagens",go:"rraces",
   L:d=>d.itens.map(x=>({n:x.n,en:x.en,s:x.p?"p. "+x.p:"",r:x.r,tx:strip(x.b||x.a||""),lic:x.b?"b":"a"}))},
  {k:"antecedentes",f:"antecedentes",t:"Antecedentes",ic:"📜",d:"Antecedentes do SRD 5.2.1 e 5.1, com atributos, talento e equipamento",view:"antecedentes",

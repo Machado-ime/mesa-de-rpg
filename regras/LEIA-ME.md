@@ -30,4 +30,4 @@ As ilustrações dos livros não foram extraídas: a licença CC-BY cobre o text
 
 ## Biblioteca do site
 
-`scripts/biblioteca_site.py` gera `site/regras/antecedentes.json`, `site/regras/blackflag.json` (só magias do Black Flag que não existem no SRD nem no Livro do Jogador) e acrescenta os itens mágicos do SRD 5.1 a `site/regras/itens.json`. A tela Biblioteca da Mesa junta tudo com busca geral.
+`scripts/biblioteca_site.py` gera `site/regras/antecedentes.json`, `site/regras/blackflag.json` (só magias do Black Flag que não existem no SRD nem no Livro do Jogador) e acrescenta os itens mágicos do SRD 5.1 a `site/regras/itens.json` e gera `site/regras/subclasses.json` (2024 de classes.json, 2014 do Markdown do SRD 5.1). A tela Biblioteca da Mesa junta tudo com busca geral.
