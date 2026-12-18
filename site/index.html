@@ -5353,5 +5353,95 @@ try{ if(typeof S!=="undefined"&&S) { syncLevel(); renderAll(); } }catch(e){ cons
 })();
 
 </script><!-- classes:end -->
+<!-- prefs:start --><style id="prefs-css">
+#pf_btn{font-weight:700;letter-spacing:.02em}
+.pf-pop{position:fixed;top:58px;right:12px;z-index:70;background:var(--panel);border:1px solid var(--gold2);border-radius:12px;padding:14px 16px;width:290px;max-width:calc(100vw - 24px);box-shadow:0 10px 30px rgba(0,0,0,.55)}
+.pf-pop h3{margin:0 0 8px;font-size:15px}
+.pf-pop .pf-l{font-size:12px;color:var(--muted);margin:10px 0 4px}
+.pf-seg{display:flex;flex-wrap:wrap;gap:6px}
+.pf-seg button{flex:1;min-width:56px;padding:7px 6px}
+.pf-seg button.on{background:var(--gold);color:#1a120a;border-color:var(--gold);font-weight:700}
+/* ficha escura: inverte o papel claro mantendo matizes, desfaz em imagens */
+body.pf-night .paper{filter:invert(.9) hue-rotate(180deg) saturate(.85)}
+body.pf-night .paper img,body.pf-night .paper canvas,body.pf-night .paper .pf-keep{filter:invert(1) hue-rotate(180deg)}
+/* alto contraste */
+body.pf-hc{--ink:#fff;--muted:#ddd2bf;--line:#8a7656;--panel:#1b1612;--panel2:#2a221a}
+body.pf-hc .small,body.pf-hc label{color:#e6dccb}
+body.pf-hc .paper{color:#000}body.pf-hc .paper label,body.pf-hc .paper .small{color:#2b2620}
+/* contadores personalizados */
+.ctr{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:5px 0;border-bottom:1px solid #ddd5c7}
+.ctr .nm{flex:1;min-width:110px;font-weight:600}
+.ctr .rs{display:block;font-weight:400;font-size:11px;color:#6b6255}
+.ctr .pips{display:flex;gap:4px;flex-wrap:wrap}
+.ctr .pip{width:16px;height:16px;border-radius:50%;border:2px solid #2b2620;background:#2b2620;cursor:pointer;padding:0}
+.ctr .pip.used{background:transparent}
+.ctr .num{min-width:54px;text-align:center;font-weight:700}
+.ctr button.x{padding:2px 7px;font-size:12px}
+.ctr-add{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.ctr-add input[type=text]{flex:1;min-width:120px}
+@media(max-width:600px){.ctr .pip{width:26px;height:26px}}
+</style>
+<script id="prefs-js">
+(function(){
+"use strict";
+const PK="mesa-pref";
+const P=Object.assign({size:100,theme:"dark"},(()=>{ try{ return JSON.parse(localStorage.getItem(PK)||"{}"); }catch(e){ return {}; } })());
+const $$=id=>document.getElementById(id);
+function apply(){
+  document.documentElement.style.zoom=P.size===100?"":String(P.size/100);
+  document.body.classList.toggle("pf-night",P.theme==="night");
+  document.body.classList.toggle("pf-hc",P.theme==="hc");
+}
+function savePref(){ try{ localStorage.setItem(PK,JSON.stringify(P)); }catch(e){} apply(); paintPop(); }
+function paintPop(){
+  const p=$$("pf_pop"); if(!p) return;
+  const seg=(k,opts)=>`<div class="pf-seg">${opts.map(([v,t])=>`<button class="${P[k]===v?"on":""}" onclick="pfSet('${k}',${typeof v==="number"?v:`'${v}'`})">${t}</button>`).join("")}</div>`;
+  p.innerHTML=`<h3>Aparência</h3>
+  <div class="pf-l">Tamanho da letra</div>${seg("size",[[100,"100%"],[115,"115%"],[130,"130%"],[150,"150%"]])}
+  <div class="pf-l">Tema</div>${seg("theme",[["dark","Padrão"],["night","Ficha escura"],["hc","Alto contraste"]])}
+  <p class="small" style="margin:10px 0 0">"Ficha escura" escurece a folha de papel do modo de uso, para jogar numa sala com pouca luz. Fica guardado neste aparelho.</p>`;
+}
+window.pfSet=(k,v)=>{ P[k]=v; savePref(); };
+window.pfToggle=v=>{ let p=$$("pf_pop"); const open=v==null?!p:v;
+  if(!open){ if(p) p.remove(); return; }
+  if(!p){ p=document.createElement("div"); p.id="pf_pop"; p.className="pf-pop"; p.setAttribute("role","dialog"); p.setAttribute("aria-label","Aparência"); document.body.appendChild(p); }
+  paintPop(); const b=p.querySelector("button"); if(b) b.focus(); };
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") pfToggle(false); });
+document.addEventListener("click",e=>{ const p=$$("pf_pop"); if(p&&!e.composedPath().includes(p)&&e.target.id!=="pf_btn") pfToggle(false); });
+function ensureBtn(){
+  if($$("pf_btn")) return; const m=$$("btnMenu"); if(!m) return;
+  const b=document.createElement("button"); b.id="pf_btn"; b.textContent="Aa"; b.title="Aparência: tamanho da letra e tema"; b.setAttribute("aria-label","Aparência");
+  b.onclick=e=>{ e.stopPropagation(); pfToggle(); }; m.parentNode.insertBefore(b,m);
+}
+
+/* ---------- contadores personalizados (S.counters) ---------- */
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const REST={short:"volta no descanso curto",long:"volta no descanso longo",none:"não volta sozinho"};
+function list(){ if(!Array.isArray(S.counters)) S.counters=[]; return S.counters; }
+function paintCtr(){
+  const res=$$("u_res"); if(!res||typeof S==="undefined"||!S) return;
+  let box=$$("u_ctr"); if(!box){ box=document.createElement("div"); box.id="u_ctr"; res.parentNode.insertBefore(box,res.nextSibling); }
+  const L=list();
+  box.innerHTML=`<h3 style="margin:12px 0 4px;color:#2b2620;font-size:13px">Contadores</h3>`+
+   (L.length?"":`<p class="small" style="margin:2px 0">Marque usos de qualquer coisa: kit de curandeiro, cargas de varinha, flechas, rações…</p>`)+
+   L.map((c,i)=>{ const left=Math.max(0,c.max-c.used);
+     const ctl=c.max<=12?`<span class="pips">${Array.from({length:c.max},(_,k)=>`<button class="pip ${k<left?"":"used"}" aria-label="${esc(c.n)}: ${k<left?"gastar":"recuperar"} 1" onclick="ctrPip(${i},${k<left?1:-1})"></button>`).join("")}</span>`
+       :`<button onclick="ctrPip(${i},1)" aria-label="Gastar 1">−</button><span class="num">${left}/${c.max}</span><button onclick="ctrPip(${i},-1)" aria-label="Recuperar 1">+</button>`;
+     return `<div class="ctr"><span class="nm">${esc(c.n)} <span class="rs">${left}/${c.max} · ${REST[c.rest]||""}</span></span>${ctl}<button class="x" title="Remover contador" onclick="ctrDel(${i})">✕</button></div>`; }).join("")+
+   `<div class="ctr-add"><input type="text" id="ctr_n" placeholder="Novo contador" maxlength="40" onkeydown="if(event.key==='Enter')ctrAdd()"><input type="number" id="ctr_m" min="1" max="999" value="3" style="width:58px" aria-label="Máximo"><select id="ctr_r" aria-label="Quando volta"><option value="long">desc. longo</option><option value="short">desc. curto</option><option value="none">manual</option></select><button onclick="ctrAdd()">+ Adicionar</button></div>`;
+}
+window.ctrAdd=()=>{ const n=($$("ctr_n").value||"").trim(); const m=Math.max(1,Math.min(999,parseInt($$("ctr_m").value,10)||1)); if(!n){ toast("Dê um nome ao contador"); $$("ctr_n").focus(); return; }
+  list().push({n,max:m,used:0,rest:$$("ctr_r").value}); save(); paintCtr(); toast(`Contador "${n}" criado`); };
+window.ctrPip=(i,d)=>{ const c=list()[i]; if(!c) return; c.used=Math.max(0,Math.min(c.max,c.used+d)); save(); paintCtr(); };
+window.ctrDel=i=>{ const c=list()[i]; if(!c) return; ask(`Remover o contador "${c.n}"?`,"Remover",()=>{ list().splice(i,1); save(); paintCtr(); }); };
+function restore(kind){ let n=0; list().forEach(c=>{ if(c.used&&(c.rest==="short"&&true||c.rest==="long"&&kind==="long")){ c.used=0; n++; } }); return n; }
+const _sr=shortRest; window.shortRest=shortRest=function(){ restore("short"); return _sr.apply(this,arguments); };
+const _lr=longRest; window.longRest=longRest=function(){ restore("long"); return _lr.apply(this,arguments); };
+
+const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); }catch(e){ console.error("prefs",e); } return r; };
+apply(); ensureBtn(); try{ if(typeof S!=="undefined"&&S) paintCtr(); }catch(e){}
+})();
+</script><!-- prefs:end -->
+
 </body>
 </html>
