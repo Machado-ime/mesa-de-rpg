@@ -345,6 +345,18 @@ const CLS=o=>{ const c=(o||S||{}).cls; return c&&CL[c]?c:"paladino"; };
 const D0=o=>{ o=o||S||{}; const c=CLS(o); if(c==="paladino") return null; return (o.rules==="2024"&&CL24[c])||CL[c]; };
 /* subclasses extras (resumos próprios). Fonte: Caldeirão de Tudo da Tasha (não temos o PDF; sem página) */
 const PBL=L=>Math.ceil(L/4)+1;
+const runesKnown=L=>L>=15?5:L>=10?4:L>=7?3:L>=3?2:0;
+const RUNES=[
+ {id:"colina",n:"da Colina",g:"Haug",a:"Ação bônus",t:"Passivo: vantagem em resistências contra ficar envenenado e resistência a dano de veneno. Invocar (ação bônus): resistência a dano contundente, cortante e perfurante por 1 minuto."},
+ {id:"fogo",n:"do Fogo",g:"Ild",a:"Automática",t:"Passivo: proficiência dobrada em testes que usam ferramentas com que você tem proficiência. Invocar (ao acertar um ataque com arma): o alvo faz resistência de Força CD __CD__ ou fica impedido por grilhões de fogo por 1 minuto, sofrendo 2d6 de fogo no início de cada turno dele; repete a resistência no fim de cada turno."},
+ {id:"gelo",n:"do Gelo",g:"Ise",a:"Ação bônus",t:"Passivo: vantagem em Adestrar Animais e Intimidação. Invocar (ação bônus): Força +2 por 10 minutos (pode passar de 20, até 30)."},
+ {id:"nuvem",n:"da Nuvem",g:"Skye",a:"Reação",t:"Passivo: vantagem em Prestidigitação e Enganação. Invocar (reação, quando você ou alguém que você vê a até 9 m é atingido por um ataque): o ataque passa para outra criatura a até 9 m de você (não o atacante), com a mesma jogada."},
+ {id:"pedra",n:"da Pedra",g:"Stein",a:"Reação",t:"Passivo: vantagem em Intuição e visão no escuro de 18 m (ou +9 m se já tiver). Invocar (reação, quando uma criatura que você vê termina o turno a até 9 m): resistência de Sabedoria CD __CD__ ou fica enfeitiçada por 1 minuto, com deslocamento 0 e incapacitada; acaba se ela sofrer dano ou alguém usar uma ação para despertá-la."},
+ {id:"tempestade",n:"da Tempestade",g:"Uvar",a:"Ação bônus",t:"Passivo: vantagem em Arcanismo e não pode ser surpreendido enquanto não estiver incapacitado. Invocar (ação bônus): estado profético por 1 minuto; nesse tempo, quando você ou alguém que você vê a até 18 m faz ataque, resistência ou teste, você pode usar a reação para dar vantagem ou desvantagem."}];
+window.CE_RUNES=RUNES;
+window.ceToggleRune=function(id){ const a=S.runes=(S.runes||[]).slice(), i=a.indexOf(id), lim=runesKnown(LEVEL);
+  if(i>=0) a.splice(i,1); else { if(a.length>=lim){ toast(`No nível ${LEVEL} você conhece ${lim} runas. Desmarque uma antes.`); renderAll(); return; } a.push(id); }
+  save(); renderAll(); };
 const SUBS={clerigo:[{id:"paz",n:"Domínio da Paz",src:"Caldeirão de Tudo da Tasha",
   drop:/Domínio da Vida|Preservar a Vida|Curador Abençoado|Cura Suprema/,
   always:[[1,["Heroísmo","Santuário"]],[3,["Ajuda","Vínculo Protetor"]],[5,["Sinal de Esperança","Enviar Mensagem"]],[7,["Aura de Pureza","Esfera Resiliente de Otiluke"]],[9,["Restauração Maior","Ligação Telepática de Rary"]]],
@@ -354,14 +366,27 @@ const SUBS={clerigo:[{id:"paz",n:"Domínio da Paz",src:"Caldeirão de Tudo da Ta
    [2,"Canalizar Divindade: Bálsamo da Paz","Ação: você se move até seu deslocamento sem provocar ataques de oportunidade. Cada criatura de quem você passar a até 1,5 m pode recuperar 2d6 + SAB PV (cada uma só uma vez por uso).","Ação"],
    [6,"Elo Protetor","Quando uma criatura do Elo Encorajador vai sofrer dano, outra criatura ligada a até 9 m pode usar a reação para se teleportar para perto dela e sofrer todo o dano no lugar.","Reação"],
    [8,"Conjuração Potente","Soma SAB ao dano dos truques de clérigo."],
-   [17,"Elo Expansivo","O Elo Encorajador e o Elo Protetor passam a valer a até 18 m, e quem usa o Elo Protetor tem resistência ao dano que recebe."]]}]};
+   [17,"Elo Expansivo","O Elo Encorajador e o Elo Protetor passam a valer a até 18 m, e quem usa o Elo Protetor tem resistência ao dano que recebe."]]}],
+ /* Guerreiro Rúnico (Rune Knight): Unearthed Arcana "Fighter, Ranger, and Rogue" (2019). Resumos próprios; a versão final do Tasha é diferente. */
+ guerreiro:[{id:"runico",n:"Guerreiro Rúnico",src:"Unearthed Arcana 2019",
+  drop:/Campeão|Atleta Notável|Estilo de Luta Adicional|Guerreiro Heroico|Crítico Superior|Sobrevivente/,
+  res:[["gmight","Poder dos Gigantes",L=>L>=3?2:0,"long"]].concat(RUNES.map(r=>["rn_"+r.id,"Runa "+r.n,L=>L>=3&&(S.runes||[]).includes(r.id)?(L>=15?2:1):0,"short"])),
+  fx:L=>{ const cd=8+PROF+M("int"), mine=RUNES.filter(r=>(S.runes||[]).includes(r.id));
+    return [[3,"Magia Rúnica (Guerreiro Rúnico)",`Conhece ${runesKnown(L)} runas (escolha no modo de edição, ao lado da subclasse). Ao fim de um descanso longo, grava cada runa num objeto diferente: arma, armadura ou escudo (uma runa por objeto, dura até o próximo descanso longo). Cada runa dá um efeito passivo enquanto você veste ou carrega o objeto e pode ser invocada ${L>=15?"2 vezes":"1 vez"} por descanso curto. CD das runas: ${cd} (8 + proficiência + INT). Ao subir de nível, pode trocar uma runa.`]]
+     .concat(mine.map(r=>[3,`Runa ${r.n} (${r.g})`,r.t.replace("__CD__",cd),r.a])); },
+  f:[[3,"Proficiências Adicionais","Proficiência com ferramentas de ferreiro; fala, lê e escreve Gigante."],
+   [3,"Poder dos Gigantes","Ação bônus, 1 minuto: você fica Grande (se tiver espaço), tem vantagem em testes e resistências de Força e seus ataques com arma causam +__GM__ de dano. 2 usos por descanso longo.","Ação bônus"],
+   [7,"Runas Defensivas","Reação quando outra criatura que você vê a até 18 m é atingida por um ataque: ela soma 1 + INT (mínimo +2) à CA contra esse ataque. Também aprende a 3ª runa.","Reação"],
+   [10,"Grande Estatura","Você cresce 3d4 × 2,5 cm de uma vez. O dano extra do Poder dos Gigantes vira 1d8. Aprende a 4ª runa."],
+   [15,"Maestria Rúnica","Cada runa pode ser invocada 2 vezes por descanso curto. Aprende a 5ª runa."],
+   [18,"Bênção do Pai de Todos","Ao usar Poder dos Gigantes, uma criatura voluntária que você vê a até 18 m também recebe os benefícios."]]}]};
 window.CE_SUBS=SUBS;
 const SUBC={};
 function mkSub(d,s){ const sl=d.sub[1], n=Object.assign({},d);
   n.sub=[s.n,sl]; n.subSrc=s.src; n.arm=(d.arm||"").replace(/ \(pesadas pelo Domínio da Vida\)/,"");
   n.f=d.f.filter(f=>!s.drop.test(f[1])).concat(s.f.map(f=>[Math.max(f[0],sl)].concat(f.slice(1))));
   if(d.cast) n.cast=Object.assign({},d.cast,{always:s.always.map(([l,a])=>[Math.max(l,sl),a])});
-  n.res=(d.res||[]).concat(s.res||[]); return n; }
+  n.res=(d.res||[]).concat(s.res||[]); if(s.fx) n.fx=s.fx; return n; }
 const subOf=o=>{ o=o||S||{}; return o.sub?(SUBS[CLS(o)]||[]).find(x=>x.id===o.sub):null; };
 const D=o=>{ o=o||S||{}; const d=D0(o); if(!d) return null; const s=subOf(o); if(!s) return d;
   const k=CLS(o)+(o.rules==="2024"?"24":"")+s.id; return SUBC[k]||(SUBC[k]=mkSub(d,s)); };
@@ -382,9 +407,9 @@ function fill(s,d,L){
    .replace("__XA__",up(L,[[5,2],[11,3],[20,4]])).replace("__SNEAK__",Math.ceil(L/2)+"d6").replace("__MA__","1d"+up(L,[[1,4],[5,6],[11,8],[17,10]]))
    .replace("__KI__",L).replace("__BDIE24__","d"+up(L,[[1,6],[5,8],[10,10],[15,12]])).replace("__INV24__",A("1,3,3,3,5,5,6,6,7,7,7,8,8,8,9,9,9,10,10,10")[L-1])
    .replace("__WS24__",up(L,[[2,"1/4, sem voo"],[4,"1/2, sem voo"],[8,"1"]])).replace("__META24__",up(L,[[2,2],[10,4],[17,6]])).replace("__MA24__","1d"+up(L,[[1,6],[5,8],[11,10],[17,12]]))
-   .replace("__WMN__",WM(d.wmT?d.wmT[L-1]:2)).replace("__UM__",String(up(L,[[2,3],[6,4.5],[10,6],[14,7.5],[18,9]])).replace(".",","));
+   .replace("__GM__","1d"+(L>=10?8:6)).replace("__WMN__",WM(d.wmT?d.wmT[L-1]:2)).replace("__UM__",String(up(L,[[2,3],[6,4.5],[10,6],[14,7.5],[18,9]])).replace(".",","));
 }
-function feats(d,L){ return d.f.filter(f=>f[0]<=L).map(f=>[f[1],f[2]==="__STYLE__"?"__STYLE__":fill(f[2],d,L),f[0]]); }
+function feats(d,L){ return d.f.concat(d.fx?d.fx(L):[]).filter(f=>f[0]<=L).map(f=>[f[1],f[2]==="__STYLE__"?"__STYLE__":fill(f[2],d,L),f[0]]); }
 /* ---------- troca de dados no syncLevel ---------- */
 const _sync=syncLevel;
 window.syncLevel=syncLevel=function(){
@@ -399,7 +424,7 @@ window.syncLevel=syncLevel=function(){
   ASI_LEVELS.splice(0,ASI_LEVELS.length,...d.asi);
   const sl={}; for(let L=1;L<=20;L++) sl[L]=slotsOf(d,L); sw(PAL_SLOTS,sl);
   CLASS_FEATS.splice(0,CLASS_FEATS.length,...feats(d,LEVEL));
-  d.f.forEach(f=>{ if(f[3]) ACTIVE[f[1]]=f[3]; });
+  d.f.concat(d.fx?d.fx(LEVEL):[]).forEach(f=>{ if(f[3]) ACTIVE[f[1]]=f[3]; });
   return res;
 };
 /* ---------- regras por classe ---------- */
@@ -558,7 +583,7 @@ const _ru2=function(){ const r=_ru.apply(this,arguments); const d=D(); document.
     if(c==="barbaro") notes.push(`Fúria: +${LEVEL>=16?4:LEVEL>=9?3:2} de dano corpo a corpo com Força.`);
     if(c==="ladino") notes.push(`Ataque Furtivo: +${Math.ceil(LEVEL/2)}d6 (1 vez por turno).`);
     if(c==="monge") notes.push(`Artes Marciais: dano 1d${S.rules==="2024"?up(LEVEL,[[1,6],[5,8],[11,10],[17,12]]):up(LEVEL,[[1,4],[5,6],[11,8],[17,10]])}.`);
-    if(c==="guerreiro"&&LEVEL>=3) notes.push(`Crítico com ${LEVEL>=15?"18–20":"19–20"}.`);
+    if(c==="guerreiro"&&LEVEL>=3&&!S.sub) notes.push(`Crítico com ${LEVEL>=15?"18–20":"19–20"}.`);
     if(d.cast) notes.push(`Magias: CD ${spellDC()}, ataque ${sgn(PROF+M(d.cast.ab))}.`);
     $("s_atkNotes").innerHTML=notes.join(" ");
     const sm=$("u_smiteLvl"); if(sm){ const row=sm.closest(".row")||sm.parentElement; if(row) row.classList.add("hide"); }
@@ -597,6 +622,8 @@ window.renderEdit=renderEdit=function(){ const r=_re.apply(this,arguments); cons
     let box=$("ce_clsSel"); if(!box){ const n=$("e_clsNote"); if(n){ box=document.createElement("label"); box.id="ce_clsSel"; box.className="small"; box.style.display="block"; n.parentNode.insertBefore(box,n); } }
     if(box) box.innerHTML=`Classe ${classSelect(CLS(),"ceSetClass")}`;
     if(box&&SUBS[CLS()]){ const d0=D0(), cs=S.sub||""; box.innerHTML+=` &nbsp; Subclasse <select onchange="ceSetSub(this.value)"><option value="" ${cs?"":"selected"}>${d0.sub[0]}</option>${SUBS[CLS()].map(x=>`<option value="${x.id}" ${cs===x.id?"selected":""}>${x.n} (${x.src})</option>`).join("")}</select>`; }
+    if(box&&CLS()==="guerreiro"&&S.sub==="runico"&&LEVEL>=3){ const mine=S.runes||[], lim=runesKnown(LEVEL);
+      box.innerHTML+=`<div class="small" style="margin-top:6px">Runas (${mine.length}/${lim}): ${RUNES.map(r=>`<label style="white-space:nowrap;margin-right:8px"><input type="checkbox" ${mine.includes(r.id)?"checked":""} onchange="ceToggleRune('${r.id}')"> ${r.n.replace(/^d[aeo] /,"")} (${r.g})</label>`).join("")}</div>`; }
     try{ const hr=$("e_hpRolls"); if(hr){ let tb=$("ce_hpTotBox"); if(!tb){ tb=document.createElement("div"); tb.id="ce_hpTotBox"; tb.className="small"; tb.style.margin="6px 0"; hr.insertAdjacentElement("afterend",tb); }
         const hd=d?d.hd:10; const ml=document.querySelector('input[name=hpm][value=manual]'); if(ml&&ml.parentElement) ml.parentElement.lastChild.textContent=` Rolados: soma dos d${hd} dos níveis acima do 1º (sem CON)`;
         if(document.activeElement&&document.activeElement.id==="ce_hpTotal"){} else tb.innerHTML=`Ou digite o PV máximo total que quer na ficha: <input type="number" id="ce_hpTotal" style="width:80px" value="${hpMax()}" onchange="ceSetHpTotal(this.value)"> <span class="small">(a ficha ajusta a soma dos dados sozinha)</span>`; } }catch(e){ console.error(e); }
