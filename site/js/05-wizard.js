@@ -194,8 +194,9 @@ function stBg(){
   const d=WZ.d;
   return calc(d,()=>{
     const b=BGS[d.bg], r=raceObj();
-    let h=`<p class="wz-lead">O antecedente conta de onde o personagem veio e dá 2 perícias, ferramentas ou idiomas e uma característica.</p>
-    <label>Antecedente <select onchange="WZ.d.bg=this.value;WZ.d.bgSwap={};WZ.d.bgAbil=WZ.d.rules==='2024'?defaultBgAbil(this.value):null;wzRender()">${Object.entries(BGS).map(([k,x])=>`<option value="${k}" ${k===d.bg?"selected":""}>${x[0]}</option>`).join("")}</select></label>
+    let h=`<p class="wz-lead">Escolha o antecedente: ele conta de onde o personagem veio e dá 2 perícias, ferramentas ou idiomas e ${d.rules==="2024"?"um talento de origem e os atributos que você pode aumentar":"uma característica"}. Clique em um cartão para trocar.</p>
+    <div class="wz-cards wz-bgs" role="radiogroup" aria-label="Antecedente">${Object.entries(BGS).map(([k,x])=>`<button class="wz-opt ${k===d.bg?"on":""}" role="radio" aria-checked="${k===d.bg}" data-bg="${k}" onclick="wzSetBg('${k}')"><b>${x[0]}</b><span>${x[1].join(", ")}</span></button>`).join("")}</div>
+    <h3>${b[0]}</h3>
     <div class="small" style="margin:6px 0"><b>Perícias:</b> ${b[1].join(", ")} · <b>Outras:</b> ${b[2]} · <b>Característica:</b> ${b[3]}</div>
     <div class="small">${BG_FEATURE[d.bg]||""}</div>`;
     if(d.rules==="2024") h+=bgAbilUI(d,"WZ.d")+`<p class="small">Equipamento do antecedente: o pacote do livro ou 50 po (anote na ficha).</p>`;
@@ -209,6 +210,10 @@ function stBg(){
     return h;
   });
 }
+function wzSetBg(k){ if(!BGS[k]) return; WZ.d.bg=k; WZ.d.bgSwap={}; WZ.d.bgAbil=null;
+  if(WZ.d.rules==='2024'){ WZ.d.bgAbil=defaultBgAbil(k); /* outras classes: +2/+1 pela prioridade da classe, não a do paladino */
+    const c=WZ.d.cls?((window.CE_CLASSES24||{})[WZ.d.cls]||(window.CE_CLASSES||{})[WZ.d.cls]):null, ab=(BGS24[k]||[])[4]||[]; if(c&&c.prio){ const o=c.prio.filter(x=>ab.includes(x)); if(o.length>=2) WZ.d.bgAbil={[o[0]]:2,[o[1]]:1}; } }
+  wzRender(); }
 function wzPick(field,arr){ WZ.d[field]=arr[Math.floor(Math.random()*arr.length)]; wzRender(); }
 function stPers(){
   const d=WZ.d, T=BG_TABLES[d.bg], b=BGS[d.bg];
