@@ -2,8 +2,9 @@ rules_version = '2';
 // Regras do banco da Mesa de RPG (Firestore). Valem no servidor: a página não consegue passar por cima.
 // Resumo:
 //  - data/users/<uid>/...           só o dono lê e grava (fichas, índice, livros marcados, monstros caseiros).
-//  - campanhas/<CODIGO>             qualquer pessoa logada abre pelo código; só o mestre muda ou apaga.
-//  - campanhas/<CODIGO>/<coisa>/<id> quem tem o código lê; cada coisa tem sua regra de gravação abaixo.
+//  - campanhas/<CODIGO>             qualquer pessoa logada abre pelo código (para poder entrar); só o mestre muda ou apaga.
+//  - campanhas/<CODIGO>/membros/<uid> contas dos jogadores: cada um entra sozinho com o código; o mestre tira.
+//  - campanhas/<CODIGO>/<coisa>/<id> só o mestre e os jogadores (membros) leem; cada coisa tem sua regra de gravação abaixo.
 service cloud.firestore {
   match /databases/{database}/documents {
     function logado() { return request.auth != null; }
@@ -11,6 +12,8 @@ service cloud.firestore {
     function campanha(c) { return /databases/$(database)/documents/campanhas/$(c); }
     function existe(c) { return exists(campanha(c)); }
     function mestre(c) { return logado() && existe(c) && get(campanha(c)).data.mestre == eu(); }
+    function membro(c) { return logado() && exists(/databases/$(database)/documents/campanhas/$(c)/membros/$(eu())); }
+    function dentro(c) { return membro(c) || mestre(c); }   // mestre ou jogador da campanha
     function novo() { return request.resource.data; }
     function velho() { return resource.data; }
     function so(campos) { return novo().diff(velho()).affectedKeys().hasOnly(campos); }
@@ -30,15 +33,25 @@ service cloud.firestore {
       allow update: if logado() && velho().mestre == eu() && novo().mestre == eu() && texto(novo().nome, 80);
       allow delete: if logado() && velho().mestre == eu();
 
-      // quem tem o código lê tudo da campanha (o código de 6 letras funciona como convite)
+      // só quem está na campanha (mestre ou jogador) lê o que tem dentro
       match /{coisa}/{id} {
-        allow read: if logado() && existe(c);
+        allow read: if dentro(c);
+      }
+
+      // jogadores: a conta entra sozinha com o código (o código de 6 letras é o convite); o mestre também pode
+      // registrar (campanhas antigas). Ninguém vira mestre por aqui; o próprio jogador ou o mestre tiram.
+      match /membros/{uid} {
+        function valido() { return novo().uid == uid && novo().papel == 'jogador' && texto(novo().nome, 80); }
+        allow get: if logado() && eu() == uid;
+        allow create: if logado() && existe(c) && (eu() == uid || mestre(c)) && get(campanha(c)).data.mestre != uid && valido();
+        allow update: if logado() && eu() == uid && valido();
+        allow delete: if logado() && (eu() == uid || mestre(c));
       }
 
       // fichas ligadas: id = <uid do dono>~<id do personagem>. O dono e o mestre gravam; o dono nunca muda.
       match /fichas/{fid} {
         function donoDoId() { return fid.split('~')[0]; }
-        allow create, update: if logado() && existe(c) && novo().dono == donoDoId()
+        allow create, update: if dentro(c) && novo().dono == donoDoId()
                               && (eu() == donoDoId() || mestre(c));
         allow delete: if logado() && (eu() == donoDoId() || mestre(c));
       }
@@ -46,11 +59,11 @@ service cloud.firestore {
       // tokens do mapa: o mestre cria e tira qualquer um; o jogador põe, move e tira só o do próprio personagem
       // (id = <uid>~<personagem>); qualquer jogador pode só limpar condições vencidas (quem passa a rodada faz a limpeza)
       match /tokens/{id} {
-        allow create: if mestre(c) || (logado() && existe(c) && novo().dono == eu() && id.split('~')[0] == eu());
+        allow create: if mestre(c) || (dentro(c) && novo().dono == eu() && id.split('~')[0] == eu());
         allow delete: if mestre(c) || (logado() && velho().dono == eu() && id.split('~')[0] == eu());
         allow update: if mestre(c)
                       || (logado() && velho().dono == eu() && novo().dono == eu())
-                      || (logado() && existe(c) && so(['cond', 'condAte', 'em']));
+                      || (dentro(c) && so(['cond', 'condAte', 'em']));
       }
 
       // mapa atual, imagem em pedaços e névoa: só o mestre
@@ -60,31 +73,31 @@ service cloud.firestore {
 
       // áreas de magia e marcadores: cada um põe os seus; marcador secreto só o mestre; o mestre tira qualquer um
       match /areas/{id} {
-        allow create: if logado() && existe(c) && novo().dono == eu();
+        allow create: if dentro(c) && novo().dono == eu();
         allow update, delete: if mestre(c) || (logado() && velho().dono == eu());
       }
       match /marcas/{id} {
-        allow create: if logado() && existe(c) && novo().dono == eu() && (novo().get('secreto', false) != true || mestre(c));
+        allow create: if dentro(c) && novo().dono == eu() && (novo().get('secreto', false) != true || mestre(c));
         allow update: if mestre(c) || (logado() && velho().dono == eu() && novo().dono == eu() && novo().get('secreto', false) != true);
         allow delete: if mestre(c) || (logado() && velho().dono == eu());
       }
 
       // registro de rolagens: id = <uid>_<n> (fila circular de cada um); cada um grava só as suas; o mestre limpa
       match /rolagens/{id} {
-        allow create, update: if logado() && existe(c) && novo().uid == eu() && id.split('_')[0] == eu();
+        allow create, update: if dentro(c) && novo().uid == eu() && id.split('_')[0] == eu();
         allow delete: if mestre(c) || (logado() && id.split('_')[0] == eu());
       }
 
       // iniciativa: o jogador põe e muda a própria; o mestre mexe em todas
       match /iniciativa/{id} {
-        allow create: if mestre(c) || (logado() && existe(c) && novo().dono == eu());
+        allow create: if mestre(c) || (dentro(c) && novo().dono == eu());
         allow update: if mestre(c) || (logado() && velho().dono == eu() && novo().dono == eu());
         allow delete: if mestre(c) || (logado() && velho().dono == eu());
       }
 
       // combate (rodada e vez): qualquer jogador da mesa pode passar a vez
       match /combate/{id} {
-        allow write: if logado() && existe(c);
+        allow write: if dentro(c);
       }
 
       // documentos (handouts) e XP dado: só o mestre

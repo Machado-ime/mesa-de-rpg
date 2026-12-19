@@ -17,3 +17,6 @@
 #campBanner.gm{background:#3a1f1a;border:1px solid #a0523f;color:#f3d6c8}
 #campBanner.pl{background:#24301f;border:1px solid #4c6a3c;color:#d8ecc9}
 #campBanner .sp{flex:1}
+.cp-pers{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}
+.cp-pers a{color:var(--gold);font-weight:700}
+.cp-pers .t{font:700 15px Georgia,serif;color:var(--ink)}

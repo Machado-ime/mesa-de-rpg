@@ -56,6 +56,21 @@ const zerar = (u) => fetch(u, { method: 'DELETE' });
   await pl.fill('#cp_code', code); await pl.evaluate(() => campJoin()); await pl.waitForTimeout(1500);
   ver('beto na campanha', await pl.evaluate(() => S.camp && S.camp.id));
   ver('fichas ligadas', (await listar(`campanhas/${code}/fichas`)).map(d => d.name.split('/').pop().replace(uidB, 'beto')).join(','));
+  ver('beto é jogador (membro)', !!(await rest(`campanhas/${code}/membros/${uidB}`)));
+  // carla entra só com a conta, sem personagem; aparece para o mestre; o mestre tira e ela perde o acesso
+  const cl = await novo('carla'); await entrar(cl); const uidC = await cl.evaluate(() => AUTH.id);
+  await cl.evaluate(() => goto('camp')); await cl.waitForTimeout(600);
+  await cl.fill('#cp_code', code); await cl.evaluate(() => campJoin()); await cl.waitForTimeout(1500);
+  ver('carla na lista "em que eu jogo"', await cl.evaluate(() => (campMinhas() || []).map(c => c.id).join(',')));
+  await gm.evaluate(() => goto('camp')); await gm.waitForTimeout(800);
+  await gm.evaluate(c => campOpen(c), code); await gm.waitForTimeout(1500);
+  ver('mestre vê jogadores', await gm.evaluate(() => [...document.querySelectorAll('#campScreen [data-uid] > .t')].map(e => e.textContent.replace('👤 ', '')).join(',')));
+  await gm.screenshot({ path: '/tmp/cp_mestre.png', fullPage: true }); await cl.screenshot({ path: '/tmp/cp_carla.png', fullPage: true });
+  await gm.evaluate(u => campRemove(u), uidC); await gm.waitForTimeout(200); await gm.click('#dlg_ok'); await gm.waitForTimeout(1500);
+  ver('carla saiu do banco', !(await rest(`campanhas/${code}/membros/${uidC}`)));
+  const lido = await cl.evaluate(async c => { try { await AUTH.db.collection(`campanhas/${c}/fichas`).get(); return 'LEU'; } catch (e) { return e.code; } }, code);
+  ver('carla tirada tenta ler as fichas (esperado: invalid_argument)', lido);
+  await cl.close();
   // o mestre abre a ficha do jogador, muda os PV, e o jogador recebe ao vivo
   await gm.evaluate(() => goto('camp')); await gm.waitForTimeout(1500);
   const fid = uidB + '~' + cidB;

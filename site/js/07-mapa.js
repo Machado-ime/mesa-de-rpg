@@ -164,6 +164,9 @@ async function loadList(){
   const out=[];
   try{ const s=await AUTH.db.collection("campanhas").where("mestre","==",AUTH.id).get(); s.docs.forEach(d=>{ const v=d.data()||{}; out.push({id:d.id,nome:v.nome||"Campanha",gm:true}); }); }catch(e){}
   readIdx().forEach(c=>{ if(c.camp&&!out.some(o=>o.id===c.camp.id)) out.push({id:c.camp.id,nome:c.camp.nome||"Campanha",gm:false,ch:c.name}); else if(c.camp){ const o=out.find(o=>o.id===c.camp.id); if(o&&!o.gm) o.ch=(o.ch?o.ch+", ":"")+c.name; } });
+  // campanhas em que a conta joga mesmo sem personagem ligado (lista da tela Campanhas)
+  try{ const J=(window.campMinhas&&campMinhas())||((await AUTH.db.doc("data/users/"+AUTH.id+"/_campanhas").get()).data()||{}).list||[];
+    J.forEach(c=>{ if(c&&c.id&&!out.some(o=>o.id===c.id)) out.push({id:c.id,nome:c.nome||"Campanha",gm:false,ch:""}); }); }catch(e){}
   clearTimeout(t); M.list=out; M.loading=false; paint();
 }
 function home(){
@@ -172,7 +175,7 @@ function home(){
   return `<h1>🗺️ Mapa de batalha</h1><div class="sub">Escolha a campanha. O mestre monta o mapa e cada jogador move o seu personagem.</div>
   <div class="cp-box">${L===null?`<p class="small">${M.slow?"Não consegui carregar as campanhas ainda. Verifique a conexão.":'<span class="spin"></span>Carregando…'}</p>`
    :!L.length?`<p class="small">Você ainda não está em nenhuma campanha. Crie uma ou entre com o código do mestre em <a href="#" onclick="goto('camp');return false" style="color:var(--gold)">Campanhas</a>.</p>`
-   :`<div class="cp-grid">${L.map(c=>`<div class="cp-card click" onclick="mpOpen('${esc(c.id)}')"><div class="t">${esc(c.nome)}</div><div class="d">${c.gm?"Você é o mestre":"Personagem: "+esc(c.ch||"")}</div><span class="cp-badge">${c.gm?"🎲 Mestre":"🏰 Jogador"}</span></div>`).join("")}</div>`}</div>`;
+   :`<div class="cp-grid">${L.map(c=>`<div class="cp-card click" onclick="mpOpen('${esc(c.id)}')"><div class="t">${esc(c.nome)}</div><div class="d">${c.gm?"Você é o mestre":c.ch?"Personagem: "+esc(c.ch):"Ainda sem personagem"}</div><span class="cp-badge">${c.gm?"🎲 Mestre":"🏰 Jogador"}</span></div>`).join("")}</div>`}</div>`;
 }
 async function openCode(code){
   stopMap(); M.code=code; M.nome=""; M.gm=false; M.ready=false; M.subCode=code; paint();

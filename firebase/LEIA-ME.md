@@ -40,11 +40,18 @@ Pronto: em até 1 ou 2 minutos depois do commit na `main`, o botão **Entrar com
 - Token: o jogador põe, move e tira só o do próprio personagem. Rolagens: cada um só grava as suas.
   Iniciativa: o jogador mexe só na própria. Marcador secreto: só o mestre põe.
 
-**Limites que continuam:** quem tem o código de 6 letras da campanha consegue ler tudo dela
-(o código funciona como convite). Por isso o que é "secreto" (marcador secreto, documento escondido,
-rolagem oculta do mestre) a página esconde, mas um jogador que saiba usar o console do navegador
-conseguiria ver. Retirar um jogador apaga a ficha dele da campanha, mas não impede que ele leia
-pelo código. Dá para fechar isso depois com uma lista de membros por campanha.
+- Campanha tem membros: o mestre (quem criou) e as contas dos jogadores (`campanhas/<código>/membros/<uid>`).
+  O jogador entra sozinho digitando o código; ninguém vira mestre por ali. Só o mestre e os jogadores
+  leem o que tem dentro da campanha (fichas, mapa, rolagens, documentos...). O mestre tira um jogador
+  e ele perde o acesso na hora.
+
+**Limites que continuam:** o código de 6 letras funciona como convite: quem souber o código consegue
+entrar de novo, mesmo depois de ser tirado (o mestre pode criar outra campanha se precisar). E o que
+é "secreto" (marcador secreto, documento escondido, rolagem oculta do mestre) a página esconde dos
+jogadores, mas um jogador da campanha que saiba usar o console do navegador conseguiria ver.
+
+**Quando estas regras mudarem**, cole de novo todo o `firestore.rules` no Firestore, aba **Regras**, e
+clique em **Publicar**. Sem isso o site novo não consegue gravar o que as regras antigas não conhecem.
 
 ## Custos (plano Spark, grátis)
 

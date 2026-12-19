@@ -38,6 +38,24 @@ setLogLevel('silent');
   await nao('mestre passa a campanha para outro', updateDoc(doc(M, 'campanhas/' + C), { mestre: 'ana' }));
   await nao('código fora do padrão', setDoc(doc(A, 'campanhas/abc'), { nome: 'x', mestre: 'ana' }));
 
+  // membros (contas dos jogadores)
+  const mb = u => `campanhas/${C}/membros/${u}`;
+  await nao('ana lê as fichas antes de entrar', getDocs(collection(A, `campanhas/${C}/fichas`)));
+  await nao('ana liga ficha antes de entrar', setDoc(doc(A, `campanhas/${C}/fichas/ana~ragnar`), { dono: 'ana', nome: 'Ragnar' }));
+  await nao('ana registra o beto como jogador', setDoc(doc(A, mb('beto')), { uid: 'beto', nome: 'Beto', papel: 'jogador' }));
+  await nao('ana entra como mestre', setDoc(doc(A, mb('ana')), { uid: 'ana', nome: 'Ana', papel: 'mestre' }));
+  await nao('mestre entra como jogador da própria campanha', setDoc(doc(M, mb('mestre')), { uid: 'mestre', nome: 'M', papel: 'jogador' }));
+  await nao('entrar em campanha que não existe', setDoc(doc(A, 'campanhas/ZZZ999/membros/ana'), { uid: 'ana', nome: 'Ana', papel: 'jogador' }));
+  await ok('ana entra com o código', setDoc(doc(A, mb('ana')), { uid: 'ana', nome: 'Ana', papel: 'jogador', entrou: 1 }));
+  await ok('ana vê o próprio registro', getDoc(doc(A, mb('ana'))));
+  await nao('beto (fora) vê os membros', getDocs(collection(B, `campanhas/${C}/membros`)));
+  await nao('ana vira mestre mudando o papel', updateDoc(doc(A, mb('ana')), { papel: 'mestre' }));
+  await ok('ana muda o nome dela', updateDoc(doc(A, mb('ana')), { nome: 'Ana Souza' }));
+  await ok('mestre lista os jogadores', getDocs(collection(M, `campanhas/${C}/membros`)));
+  await ok('mestre registra o beto (campanha antiga)', setDoc(doc(M, mb('beto')), { uid: 'beto', nome: 'Beto', papel: 'jogador' }));
+  await nao('ana tira o beto', deleteDoc(doc(A, mb('beto'))));
+  await ok('ana lista os jogadores (é membro)', getDocs(collection(A, `campanhas/${C}/membros`)));
+
   // fichas ligadas
   const fa = `campanhas/${C}/fichas/ana~ragnar`;
   await ok('ana liga a ficha dela', setDoc(doc(A, fa), { dono: 'ana', nome: 'Ragnar', ficha: { hp: 10 } }));
@@ -46,7 +64,7 @@ setLogLevel('silent');
   await nao('beto edita a ficha da ana', setDoc(doc(B, fa), { dono: 'ana', nome: 'Hack' }));
   await ok('mestre edita a ficha da ana', setDoc(doc(M, fa), { dono: 'ana', nome: 'Ragnar', ficha: { hp: 5 } }));
   await nao('mestre troca o dono da ficha', setDoc(doc(M, fa), { dono: 'mestre', nome: 'x' }));
-  await ok('beto lê as fichas da campanha (tem o código)', getDocs(collection(B, `campanhas/${C}/fichas`)));
+  await ok('beto lê as fichas da campanha (é jogador)', getDocs(collection(B, `campanhas/${C}/fichas`)));
   await nao('ficha em campanha que não existe', setDoc(doc(A, 'campanhas/ZZZ999/fichas/ana~r'), { dono: 'ana' }));
 
   // tokens
@@ -99,9 +117,21 @@ setLogLevel('silent');
   await ok('mestre dá XP', setDoc(doc(M, `campanhas/${C}/premios/p1`), { xp: 300 }));
   await nao('coleção desconhecida', setDoc(doc(A, `campanhas/${C}/outra/x`), { a: 1 }));
 
+  // jogador tirado perde o acesso
+  const Z = env.authenticatedContext('zeca').firestore();
+  await ok('zeca entra', setDoc(doc(Z, mb('zeca')), { uid: 'zeca', nome: 'Zeca', papel: 'jogador' }));
+  await ok('zeca põe marcador', setDoc(doc(Z, `campanhas/${C}/marcas/z1`), { dono: 'zeca', txt: 'oi' }));
+  await ok('mestre tira o zeca', deleteDoc(doc(M, mb('zeca'))));
+  await nao('zeca tirado lê o mapa', getDoc(doc(Z, `campanhas/${C}/mapa/atual`)));
+  await nao('zeca tirado rola dados', setDoc(doc(Z, `campanhas/${C}/rolagens/zeca_1`), { uid: 'zeca', total: '3' }));
+  await nao('zeca tirado passa a vez', setDoc(doc(Z, `campanhas/${C}/combate/atual`), { ativo: false }));
+  await ok('zeca ainda abre a campanha pelo código (para voltar)', getDoc(doc(Z, 'campanhas/' + C)));
+
   // apagar campanha
   await nao('ana apaga a campanha', deleteDoc(doc(A, 'campanhas/' + C)));
-  await ok('ana sai (apaga a própria ficha ligada)', deleteDoc(doc(A, fa)));
+  await ok('ana tira a própria ficha ligada', deleteDoc(doc(A, fa)));
+  await ok('ana deixa a campanha', deleteDoc(doc(A, mb('ana'))));
+  await nao('ana lê depois de sair', getDocs(collection(A, `campanhas/${C}/fichas`)));
   await ok('mestre apaga a campanha', deleteDoc(doc(M, 'campanhas/' + C)));
 
   await env.cleanup();
