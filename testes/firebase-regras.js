@@ -117,6 +117,11 @@ setLogLevel('silent');
   await ok('mestre dá XP', setDoc(doc(M, `campanhas/${C}/premios/p1`), { xp: 300 }));
   await nao('coleção desconhecida', setDoc(doc(A, `campanhas/${C}/outra/x`), { a: 1 }));
 
+  // sessão
+  await nao('ana liga a sessão', setDoc(doc(A, `campanhas/${C}/sessao/atual`), { ativa: true }));
+  await ok('mestre liga a sessão', setDoc(doc(M, `campanhas/${C}/sessao/atual`), { ativa: true, inicio: 1 }));
+  await ok('ana vê a sessão', getDoc(doc(A, `campanhas/${C}/sessao/atual`)));
+
   // jogador tirado perde o acesso
   const Z = env.authenticatedContext('zeca').firestore();
   await ok('zeca entra', setDoc(doc(Z, mb('zeca')), { uid: 'zeca', nome: 'Zeca', papel: 'jogador' }));

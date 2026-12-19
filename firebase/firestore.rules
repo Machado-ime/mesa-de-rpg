@@ -100,6 +100,11 @@ service cloud.firestore {
         allow write: if dentro(c);
       }
 
+      // sessão (ligada/desligada): só o mestre
+      match /sessao/{id} {
+        allow write: if mestre(c);
+      }
+
       // documentos (handouts) e XP dado: só o mestre
       match /documentos/{id} {
         allow write: if mestre(c);

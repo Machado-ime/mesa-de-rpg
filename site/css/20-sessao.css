@@ -1,0 +1,29 @@
+/* modo sessão: faixa global, faixa da sessão e coluna do mestre */
+#ss_bar{position:sticky;top:0;z-index:40;display:flex;flex-direction:column;gap:4px;padding:6px 12px;background:#2a1d10;border-bottom:1px solid var(--gold)}
+#ss_bar.hide{display:none}
+.ss-bar-it{display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:1240px;margin:0 auto;width:100%;color:var(--ink)}
+.ss-bar-it .sp,#ss_top .sp{flex:1}
+.ss-dot{width:10px;height:10px;border-radius:50%;background:#e0443a;box-shadow:0 0 0 0 rgba(224,68,58,.7);animation:ssPulse 1.6s infinite;flex:none}
+@keyframes ssPulse{0%{box-shadow:0 0 0 0 rgba(224,68,58,.7)}70%{box-shadow:0 0 0 8px rgba(224,68,58,0)}100%{box-shadow:0 0 0 0 rgba(224,68,58,0)}}
+@media (prefers-reduced-motion:reduce){.ss-dot{animation:none}}
+#ss_top{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--panel);border:1px dashed var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px}
+#ss_top.on{border:1px solid #a0523f;background:linear-gradient(90deg,#3a1f1a,var(--panel))}
+#mapScreen.ss-on .menu-wrap{max-width:1680px}
+.ss-grid{display:grid;grid-template-columns:270px minmax(0,1fr);gap:12px;align-items:start}
+.ss-grid>.back,.ss-grid>#ss_top{grid-column:1/-1;justify-self:stretch}
+.ss-grid>.back{justify-self:start}
+#ss_left{position:sticky;top:8px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;max-height:calc(100vh - 24px);overflow:auto}
+#ss_left h2{font:700 16px Georgia,serif;color:var(--gold);margin:0 0 8px}
+.ss-tabs{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}
+.ss-tabs button{padding:3px 9px;font-size:13px}
+.ss-tabs button.on{background:var(--gold);color:#1a120a;border-color:var(--gold)}
+.ss-pc{border:1px solid var(--line);border-radius:8px;padding:8px;margin:0 0 8px;background:var(--panel2)}
+.ss-pc .t{font:700 15px Georgia,serif;color:var(--gold)}
+.ss-pc .st{display:flex;gap:10px;font-size:13px;margin:4px 0}
+.ss-pc .st b{color:var(--gold)}
+.ss-hp{height:6px;background:#3a2a22;border-radius:3px;overflow:hidden;margin-top:5px}
+.ss-hp i{display:block;height:100%;background:#4f9a4a}
+.ss-hp i.mid{background:#c9a13b}
+.ss-hp i.low{background:#c0443a}
+#ss_notes{width:100%;min-height:260px;box-sizing:border-box;resize:vertical}
+@media(max-width:1100px){.ss-grid{grid-template-columns:minmax(0,1fr)}#ss_left{position:static;max-height:none}}
