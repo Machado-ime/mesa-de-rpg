@@ -89,7 +89,7 @@ function wzCreate(){
   wzRender();
 }
 function wzClose(){ WZ.open=false; wzRender(); }
-const CSTEPS=[["Conceito","stConcept"],["Espécie","stRace"],["Atributos","stAttrs"],["Antecedente e perícias","stBg"],["Personalidade","stPers"],["Equipamento","stEquip"],["Evolução","stLevels"],["Revisão","stReview"]];
+const CSTEPS=[["Conceito","stConcept"],["Espécie","stRace"],["Antecedente e perícias","stBg"],["Atributos","stAttrs"],["Personalidade","stPers"],["Equipamento","stEquip"],["Evolução","stLevels"],["Revisão","stReview"]];
 function wzGo(i){ WZ.step=Math.max(0,Math.min(CSTEPS.length-1,i)); wzRender(); const m=document.querySelector("#wzModal .modal-bg"); if(m) m.scrollTop=0; }
 function wzSet(k,v,rr){ WZ.d[k]=v; if(rr!==false) wzRender(); }
 function wzToggle(key,val,max){ const a=WZ.d[key]=WZ.d[key]||[]; const i=a.indexOf(val); if(i>=0) a.splice(i,1); else if(a.length<max) a.push(val); wzRender(); }
@@ -169,7 +169,7 @@ function stAttrs(){
   const d=WZ.d, m=d.method;
   return calc(d,()=>{
     const rb=raceBonus();
-    let h=`<p class="wz-lead">Escolha como gerar os atributos. ${d.rules==="2024"?"Nas regras de 2024 o bônus vem do antecedente (próximo passo).":"O bônus da espécie entra sozinho."}</p>
+    let h=`<p class="wz-lead">Escolha como gerar os atributos. ${d.rules==="2024"?"Nas regras de 2024 o bônus vem do antecedente (passo anterior).":"O bônus da espécie entra sozinho."}</p>
     <div class="chips"><button class="${m==="array"?"on":""}" onclick="WZ.d.method='array';WZ.d.base={for:15,des:10,con:13,int:8,sab:12,car:14};wzRender()">Matriz padrão</button>
     <button class="${m==="pointbuy"?"on":""}" onclick="WZ.d.method='pointbuy';WZ.d.base={for:8,des:8,con:8,int:8,sab:8,car:8};wzRender()">Compra de pontos</button>
     <button class="${m==="free"?"on":""}" onclick="WZ.d.method='free';wzRender()">Rolar 4d6</button></div>`;
