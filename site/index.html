@@ -303,148 +303,126 @@
 </section>
 
 <!-- ======================= MODO DE USO ======================= -->
-<section id="useMode" class="hide">
-  <div class="paper sheet" id="sheet">
-    <div class="sh-head">
-      <div class="sh-name">
-        <div class="banner">⚔ Dungeons &amp; Dragons</div>
-        <div class="bx"><input id="s_name" placeholder="Nome do personagem" oninput="S.name=this.value;save();renderHeader()"></div>
-        <div class="lbl" style="text-align:left">Nome do personagem</div>
+<section id="useMode" class="hide fs">
+  <div class="fs-grid">
+  <div class="fs-main" id="sheet">
+    <nav class="fs-nav" id="fs_nav" aria-label="Partes da ficha">
+      <button data-go="fs_top">Topo</button><button data-go="fs_acoes">Ações</button><button data-go="fs_magias">Magias</button><button data-go="fs_carac">Características</button><button data-go="fs_equip">Equipamento</button><button data-go="fs_tracos">Traços</button><button data-go="fs_diario">Diário</button>
+    </nav>
+
+    <div class="fs-head" id="fs_top">
+      <button class="fs-tok" id="fs_tok" onclick="fsRetrato()" aria-label="Retrato do personagem"></button>
+      <div class="fs-id">
+        <input id="s_name" class="fs-name" placeholder="Nome do personagem" aria-label="Nome do personagem" oninput="S.name=this.value;save();renderHeader()">
+        <div class="fs-l1"><span id="s_race"></span> · <span id="s_bg"></span> · <span id="s_align"></span></div>
+        <div class="fs-l1"><b id="s_class"></b> <label class="fs-xp">XP <input type="number" id="s_xp" min="0" step="100" oninput="S.xp=+this.value||0;save();renderXP()"></label> <span id="s_xpNote" class="small"></span></div>
       </div>
-      <div class="bx sh-info">
-        <div><div class="cell" id="s_class"></div><div class="lbl">Classe e nível</div></div>
-        <div><div class="cell" id="s_bg"></div><div class="lbl">Antecedente</div></div>
-        <div><div class="cell"><input id="s_player" oninput="S.player=this.value;save()"></div><div class="lbl">Nome do jogador</div></div>
-        <div><div class="cell" id="s_race"></div><div class="lbl">Raça</div></div>
-        <div><div class="cell" id="s_align"></div><div class="lbl">Tendência</div></div>
-        <div><div class="cell"><input type="number" id="s_xp" min="0" step="100" oninput="S.xp=+this.value||0;save();renderXP()"></div><div class="lbl">Pontos de experiência <span id="s_xpNote"></span></div></div>
+      <div class="fs-side">
+        <label>Jogador <input id="s_player" oninput="S.player=this.value;save()"></label>
+        <div class="fs-insp"><button class="circv" id="s_insp" title="Inspiração" aria-label="Inspiração" onclick="S.insp=!S.insp;save();renderUse()"></button><span>Inspiração</span></div>
       </div>
     </div>
 
-    <div class="sh-body">
-      <!-- coluna 1 -->
-      <div class="col">
-        <div class="c1grid">
-          <div class="s-attrs" id="s_attrs"></div>
-          <div class="col" style="gap:8px">
-            <div class="pill"><button class="circv" id="s_insp" title="Inspiração" onclick="S.insp=!S.insp;save();renderUse()"></button><span>Inspiração</span></div>
-            <div class="pill"><b class="circv">+3</b><span>Bônus de proficiência</span></div>
-            <div class="bx"><div id="s_saves"></div><div class="small" id="s_auraNote" style="font-size:10.5px;margin-top:2px"></div><div class="lbl">Testes de resistência</div></div>
-            <div class="bx"><div id="s_skills"></div><div class="lbl">Perícias</div></div>
-          </div>
-        </div>
-        <div class="pill"><b class="circv" id="s_passive"></b><span>Sabedoria passiva (Percepção)</span></div>
-        <div class="bx"><div id="s_profs" style="font-size:12.5px"></div><div class="lbl">Outras proficiências e idiomas</div></div>
+    <div class="fs-leather">
+      <div id="cx_bar" class="cx-bar hide"></div>
+      <div class="paper fs-p fs-strip">
+        <div class="fs-c"><h3>CA</h3><div class="big" id="s_ac"></div><div class="small" id="s_acNote"></div></div>
+        <button class="fs-c" onclick="rollD20('Iniciativa',M('des'))" title="Rolar iniciativa"><h3>Iniciativa</h3><div class="big" id="s_init"></div><div class="small">rolar</div></button>
+        <div class="fs-c"><h3>Dados de vida</h3><div class="big" id="s_hd"></div><div class="small"><span id="s_hdTotal"></span> <button class="fs-mini" onclick="spendHD()">Gastar</button></div></div>
+        <div class="fs-c fs-pv"><h3>Pontos de vida</h3><div class="big"><span id="s_hpCur"></span> <i>/</i> <span id="s_hpMax"></span></div><div class="hpbar"><i id="s_hpBar"></i></div></div>
+        <div class="fs-c"><h3>PV temp.</h3><div class="big" id="s_temp"></div><button class="fs-mini" id="fs_tempz" onclick="S.temp=0;save();renderUse()">Zerar</button></div>
+        <div class="fs-c"><h3>Descanso</h3><button class="fs-mini" onclick="shortRest()">Curto</button><button class="fs-mini" onclick="longRest()">Longo</button></div>
       </div>
 
-      <!-- coluna 2 -->
-      <div class="col">
-        <div class="bx grey">
-          <div class="trio">
-            <div class="shield"><div><div class="big" id="s_ac"></div><div class="lbl" style="margin:0">Classe de armadura</div><div class="small" id="s_acNote" style="font-size:10px"></div></div></div>
-            <button class="bx" style="border-radius:10px" onclick="rollD20('Iniciativa',M('des'))"><div class="big" id="s_init"></div><div class="lbl" style="margin:0">Iniciativa</div></button>
-            <div class="bx"><div class="big" id="s_speed"></div><div class="lbl" style="margin:0">Deslocamento</div></div>
-          </div>
-          <div class="bx">
-            <div class="hpline"><span>Pontos de vida máximos</span><b id="s_hpMax"></b></div>
-            <div class="hpcur" id="s_hpCur"></div>
-            <div class="hpbar"><i id="s_hpBar"></i></div>
-            <div class="row" style="justify-content:center;margin-top:6px">
-              <input type="number" id="u_hpAmt" min="0" placeholder="0" style="width:60px;text-align:center">
-              <button class="danger" onclick="takeDamage()">Dano</button>
-              <button onclick="heal()">Curar</button>
-            </div>
-            <div id="s_stone"></div>
-            <div id="s_conc"></div>
-            <div class="lbl">Pontos de vida atuais</div>
-          </div>
-          <div class="bx" style="margin-top:8px">
-            <div class="row" style="justify-content:center"><span class="hpcur" style="font-size:26px" id="s_temp"></span><button onclick="setTemp()" title="Usa o valor digitado acima">Definir</button><button onclick="S.temp=0;save();renderUse()">Zerar</button></div>
-            <div class="lbl">Pontos de vida temporários</div>
-          </div>
-          <div class="duo">
-            <div class="bx">
-              <div class="hpline"><span>Total</span><b id="s_hdTotal">7d10</b></div>
-              <div class="row" style="justify-content:center"><b style="font:700 22px Georgia,serif" id="s_hd"></b><button onclick="spendHD()">Gastar</button></div>
-              <div class="lbl">Dados de vida</div>
-            </div>
-            <div class="bx">
-              <div class="ds">Sucessos <span id="s_dsS"></span></div>
-              <div class="ds">Falhas <span id="s_dsF"></span></div>
-              <div style="text-align:center;margin-top:3px"><button onclick="deathSave()" style="font-size:12px;padding:1px 8px">Rolar</button></div>
-              <div class="lbl">Testes contra a morte</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="bx">
-          <table class="atk"><thead><tr><th>Nome</th><th>Bônus</th><th>Dano / Tipo</th></tr></thead><tbody id="s_atk"></tbody></table>
-          <div class="row small" style="margin:4px 0">
-            <label><input type="checkbox" id="u_adv" onchange="UI.adv=this.checked"> Vantagem</label>
-            <label><input type="checkbox" id="u_dis" onchange="UI.dis=this.checked"> Desvantagem</label>
-            <label><input type="checkbox" id="u_crit" onchange="UI.crit=this.checked"> Próximo dano é crítico</label>
-          </div>
-          <div class="row small">
-            Destruição Divina:
-            <select id="u_smiteLvl"><option value="1">1º (2d8)</option><option value="2">2º (3d8)</option></select>
-            <label><input type="checkbox" id="u_smiteFiend"> corruptor/morto-vivo</label>
-            <button class="primary" onclick="smite()">Destruir</button>
-          </div>
-          <div class="small" id="s_atkNotes" style="margin-top:4px;font-size:12px"></div>
-          <div class="lbl">Ataques e magias</div>
-        </div>
-
-        <div class="bx">
-          <div class="coins">
-            <div class="cc">
-              <label>PC<input type="number" id="c_cp" oninput="S.cp=+this.value||0;save()"></label>
-              <label>PP<input type="number" id="c_sp" oninput="S.sp=+this.value||0;save()"></label>
-              <label>PE<input type="number" id="c_ep" oninput="S.ep=+this.value||0;save()"></label>
-              <label>PO<input type="number" id="c_gp" oninput="S.gp=+this.value||0;save()"></label>
-              <label>PL<input type="number" id="c_pl" oninput="S.pl=+this.value||0;save()"></label>
-            </div>
-            <textarea id="s_equip" aria-label="Equipamento" oninput="S.equip=this.value;save()"></textarea>
-          </div>
-          <div class="inv"><div class="lbl" style="text-align:left;margin:0 0 4px">Inventário (itens do menu Itens)</div><div id="s_inv"></div></div>
-          <div class="lbl">Equipamento</div>
-        </div>
+      <div class="paper fs-p fs-dmg">
+        <div class="row"><input type="number" id="u_hpAmt" min="0" placeholder="PV" aria-label="Valor de dano, cura ou PV temporários">
+          <button class="danger" onclick="takeDamage()">Dano</button><button class="fs-heal" onclick="heal()">Curar</button><button onclick="setTemp()">PV temporários</button></div>
+        <div id="s_stone"></div>
+        <div id="s_conc"></div>
+        <div id="fs_death" class="fs-death"><b>Testes contra a morte</b><span class="ds">Sucessos <span id="s_dsS"></span></span><span class="ds">Falhas <span id="s_dsF"></span></span><button onclick="deathSave()">Rolar</button></div>
       </div>
 
-      <!-- coluna 3 -->
-      <div class="col">
-        <div class="bx grey pers">
-          <div class="bx"><textarea id="s_traits" oninput="S.traits=this.value;save()"></textarea><div class="lbl">Traços de personalidade</div></div>
-          <div class="bx"><textarea id="s_ideals" oninput="S.ideals=this.value;save()"></textarea><div class="lbl">Ideais</div></div>
-          <div class="bx"><textarea id="s_bonds" oninput="S.bonds=this.value;save()"></textarea><div class="lbl">Vínculos</div></div>
-          <div class="bx" style="margin-bottom:0"><textarea id="s_flaws" oninput="S.flaws=this.value;save()"></textarea><div class="lbl">Defeitos</div></div>
+      <div class="paper fs-p fs-info">
+        <div><b>Tamanho</b> <span id="fs_size"></span></div><div><b>Bônus de proficiência</b> <span id="fs_prof"></span></div>
+        <div><b>Deslocamento</b> <span id="s_speed"></span></div><div><b>Passiva:</b> Percepção <span id="s_passive"></span> | Intuição <span id="fs_pint"></span> | Investigação <span id="fs_pinv"></span></div>
+      </div>
+
+      <div class="s-attrs" id="s_attrs"></div>
+
+      <div class="paper fs-p"><h2>Testes de resistência</h2><div id="s_saves" class="fs-saves"></div><div class="small fs-ctr" id="s_auraNote"></div></div>
+      <div class="paper fs-p"><h2>Perícias</h2><div id="s_skills" class="fs-skills"></div></div>
+      <div class="paper fs-p"><div id="s_profs"></div></div>
+
+      <div class="paper fs-p" id="fs_acoes">
+        <h2>Ações e recursos</h2>
+        <table class="fs-t" id="fs_act"></table>
+        <div id="u_res"></div>
+        <div class="paper vow"><h3>Voto de Inimizade</h3><div id="u_vow"></div></div>
+      </div>
+
+      <div class="paper fs-p" id="cx_card"></div>
+
+      <div class="paper fs-p" id="fs_armas">
+        <h2>Armas e armaduras <span class="small" id="fs_natk"></span></h2>
+        <div class="row fs-mods">
+          <label><input type="checkbox" id="u_adv" onchange="UI.adv=this.checked"> Vantagem</label>
+          <label><input type="checkbox" id="u_dis" onchange="UI.dis=this.checked"> Desvantagem</label>
+          <label><input type="checkbox" id="u_crit" onchange="UI.crit=this.checked"> Próximo dano é crítico</label>
         </div>
-        <div class="bx" style="flex:1"><div id="s_feats"></div><div class="lbl">Características e habilidades</div></div>
+        <table class="fs-t fs-atk"><thead><tr><th>Arma</th><th>Alcance</th><th>Acerto</th><th>Dano</th><th>Notas</th></tr></thead><tbody id="fs_atk"></tbody></table>
+        <table class="hide"><tbody id="s_atk"></tbody></table>
+        <div class="row small fs-smite">
+          Destruição Divina:
+          <select id="u_smiteLvl" aria-label="Espaço da Destruição Divina"><option value="1">1º (2d8)</option><option value="2">2º (3d8)</option></select>
+          <label><input type="checkbox" id="u_smiteFiend"> corruptor/morto-vivo</label>
+          <button class="primary" onclick="smite()">Destruir</button>
+        </div>
+        <div id="fs_arm" class="fs-arm"></div>
+        <div class="small" id="s_atkNotes"></div>
+      </div>
+
+      <div class="paper fs-p" id="fs_magias"><h2>Magias <span class="small" id="u_spellHdr"></span></h2>
+        <button class="fs-wide" onclick="UI.spellModal=true;renderSpellModal()">📖 Escolher magias e truques</button>
+        <div id="u_spells"></div></div>
+
+      <div class="paper fs-p" id="fs_carac"><h2>Características e habilidades</h2><div id="s_feats"></div></div>
+
+      <div class="paper fs-p" id="fs_equip"><h2>Equipamento</h2>
+        <div class="fs-coins">
+          <label>PC<input type="number" id="c_cp" oninput="S.cp=+this.value||0;save()"></label>
+          <label>PP<input type="number" id="c_sp" oninput="S.sp=+this.value||0;save()"></label>
+          <label>PE<input type="number" id="c_ep" oninput="S.ep=+this.value||0;save()"></label>
+          <label>PO<input type="number" id="c_gp" oninput="S.gp=+this.value||0;save()"></label>
+          <label>PL<input type="number" id="c_pl" oninput="S.pl=+this.value||0;save()"></label>
+          <button onclick="goto('items')">+ Adicionar item</button>
+        </div>
+        <div id="s_inv" class="inv"></div>
+        <label class="fs-ta">Outros equipamentos<textarea id="s_equip" oninput="S.equip=this.value;save()"></textarea></label>
+      </div>
+
+      <div class="mesa fs-rest" id="fs_tracos">
+        <div class="paper fs-p pers"><h2>Personalidade</h2>
+          <div class="bx"><h3>Traços de personalidade</h3><textarea id="s_traits" aria-label="Traços de personalidade" oninput="S.traits=this.value;save()"></textarea></div>
+          <div class="bx"><h3>Ideais</h3><textarea id="s_ideals" aria-label="Ideais" oninput="S.ideals=this.value;save()"></textarea></div>
+          <div class="bx"><h3>Vínculos</h3><textarea id="s_bonds" aria-label="Vínculos" oninput="S.bonds=this.value;save()"></textarea></div>
+          <div class="bx"><h3>Defeitos</h3><textarea id="s_flaws" aria-label="Defeitos" oninput="S.flaws=this.value;save()"></textarea></div>
+        </div>
+        <div class="paper fs-p" id="pt_card"></div>
+        <div class="paper fs-p" id="fs_diario"><h2>Anotações da sessão</h2><textarea id="u_notes" aria-label="Anotações da sessão" style="min-height:130px" oninput="S.notes=this.value;save()"></textarea></div>
+        <div class="paper fs-p" id="jr_card"></div>
       </div>
     </div>
   </div>
 
-  <h2 class="mesa-title">Painel de mesa</h2>
-  <div class="mesa">
-    <div class="paper vow"><h2>Voto de Inimizade</h2><div id="u_vow"></div></div>
-    <div class="paper"><h2>Recursos</h2><div id="u_res"></div>
-      <div class="row" style="margin-top:8px"><button onclick="shortRest()">☕ Descanso curto</button><button onclick="longRest()">🌙 Descanso longo</button></div></div>
-    <div class="paper"><h2>Magias <span class="small" id="u_spellHdr"></span></h2>
-      <button class="primary" style="width:100%;margin-bottom:6px" onclick="UI.spellModal=true;renderSpellModal()">📖 Escolher magias e truques</button>
-      <div id="u_spells"></div></div>
-    <div class="paper"><h2>Dados</h2>
-      <div class="lastroll" id="u_last">—</div>
-      <div class="row">
-        <button onclick="rollExpr('1d4')">d4</button><button onclick="rollExpr('1d6')">d6</button><button onclick="rollExpr('1d8')">d8</button>
-        <button onclick="rollExpr('1d10')">d10</button><button onclick="rollExpr('1d12')">d12</button><button onclick="rollD20('d20',0)">d20</button><button onclick="rollExpr('1d100')">d100</button>
-      </div>
-      <div class="row" style="margin-top:6px">
-        <input id="u_expr" placeholder="ex.: 2d6+3" style="flex:1" onkeydown="if(event.key==='Enter')rollExpr(this.value)">
-        <button onclick="rollExpr(document.getElementById('u_expr').value)">Rolar</button>
-      </div>
-      <div class="log" id="u_log"></div>
-      <button class="small" style="margin-top:4px" onclick="S.log=[];save();renderLog()">Limpar histórico</button>
+  <aside class="paper fs-log" id="fs_log" aria-label="Registro de rolagens">
+    <div class="fs-lh"><h2>Registro</h2><button class="fs-mini" onclick="S.log=[];save();renderLog()">Limpar</button></div>
+    <div class="lastroll" id="u_last">—</div>
+    <div class="log" id="u_log"></div>
+    <div class="fs-dice">
+      <div class="row"><button onclick="rollExpr('1d4')">d4</button><button onclick="rollExpr('1d6')">d6</button><button onclick="rollExpr('1d8')">d8</button><button onclick="rollExpr('1d10')">d10</button><button onclick="rollExpr('1d12')">d12</button><button onclick="rollD20('d20',0)">d20</button><button onclick="rollExpr('1d100')">d100</button></div>
+      <div class="row"><input id="u_expr" placeholder="ex.: 2d6+3" aria-label="Expressão de dados" onkeydown="if(event.key==='Enter')rollExpr(this.value)"><button class="primary" onclick="rollExpr(document.getElementById('u_expr').value)">Rolar</button></div>
     </div>
-    <div class="paper"><h2>Anotações da sessão</h2><textarea id="u_notes" style="min-height:160px" oninput="S.notes=this.value;save()"></textarea></div>
+  </aside>
   </div>
 </section>
 </main>
@@ -492,6 +470,8 @@
 <script src="js/20-importador.js"></script><!-- importador:end -->
 <!-- sessao:start --><link rel="stylesheet" href="css/20-sessao.css">
 <script src="js/21-sessao.js"></script><!-- sessao:end -->
+<!-- ficha:start --><link rel="stylesheet" href="css/21-ficha.css">
+<script src="js/22-ficha.js"></script><!-- ficha:end -->
 
 </body>
 </html>

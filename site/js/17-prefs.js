@@ -3,9 +3,10 @@
 const PK="mesa-pref";
 const P=Object.assign({size:100,theme:"dark"},(()=>{ try{ return JSON.parse(localStorage.getItem(PK)||"{}"); }catch(e){ return {}; } })());
 const $$=id=>document.getElementById(id);
+if(P.theme==="night") P.theme="dark";   // nome antigo da ficha escura, que virou o padrão
 function apply(){
   document.documentElement.style.zoom=P.size===100?"":String(P.size/100);
-  document.body.classList.toggle("pf-night",P.theme==="night");
+  document.body.classList.toggle("pf-night",P.theme!=="paper"&&P.theme!=="hc"); document.body.classList.toggle("pf-paper",P.theme==="paper");
   document.body.classList.toggle("pf-hc",P.theme==="hc");
 }
 function savePref(){ try{ localStorage.setItem(PK,JSON.stringify(P)); }catch(e){} apply(); paintPop(); }
@@ -14,8 +15,8 @@ function paintPop(){
   const seg=(k,opts)=>`<div class="pf-seg">${opts.map(([v,t])=>`<button class="${P[k]===v?"on":""}" onclick="pfSet('${k}',${typeof v==="number"?v:`'${v}'`})">${t}</button>`).join("")}</div>`;
   p.innerHTML=`<h3>Aparência</h3>
   <div class="pf-l">Tamanho da letra</div>${seg("size",[[100,"100%"],[115,"115%"],[130,"130%"],[150,"150%"]])}
-  <div class="pf-l">Tema</div>${seg("theme",[["dark","Padrão"],["night","Ficha escura"],["hc","Alto contraste"]])}
-  <p class="small" style="margin:10px 0 0">"Ficha escura" escurece a folha de papel do modo de uso, para jogar numa sala com pouca luz. Fica guardado neste aparelho.</p>`;
+  <div class="pf-l">Tema</div>${seg("theme",[["dark","Ficha escura"],["paper","Ficha clara"],["hc","Alto contraste"]])}
+  <p class="small" style="margin:10px 0 0">"Ficha clara" deixa os quadros do modo de uso com fundo de papel. Fica guardado neste aparelho.</p>`;
 }
 window.pfSet=(k,v)=>{ P[k]=v; savePref(); };
 window.pfToggle=v=>{ let p=$$("pf_pop"); const open=v==null?!p:v;
@@ -76,7 +77,7 @@ function a11yFix(){
 }
 const _ra=renderAll; window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); try{ ensureBtn(); paintCtr(); a11yFix(); mqPaint(); }catch(e){ console.error("prefs",e); } return r; };
 /* ---------- barra de atalhos do modo de uso (celular) ---------- */
-const MQ=[["s_hpCur","❤️ PV"],["s_atk","⚔️ Ataques"],["s_skills","🎯 Perícias"],["u_res","✨ Recursos"],["u_spells","📖 Magias"],["u_log","🎲 Dados"],["s_equip","🎒 Itens"],["u_notes","📝 Notas"]];
+const MQ=[["s_hpCur","❤️ PV"],["fs_atk","⚔️ Ataques"],["s_skills","🎯 Perícias"],["u_res","✨ Recursos"],["u_spells","📖 Magias"],["u_log","🎲 Dados"],["s_equip","🎒 Itens"],["u_notes","📝 Notas"]];
 function mqPaint(){ const on=typeof UI!=="undefined"&&UI.screen==="sheet"&&S&&S.mode==="use"; document.body.classList.toggle("mq-on",!!on);
   let b=document.getElementById("mq_bar"); if(!on){ return; }
   if(!b){ b=document.createElement("nav"); b.id="mq_bar"; b.className="mq"; b.setAttribute("aria-label","Atalhos da ficha"); document.body.appendChild(b); }
