@@ -67,7 +67,7 @@ function applyRemote(d){
   toast(`Ficha atualizada por ${d.porNome||"outra pessoa"}`);
 }
 function watch(){
-  const want=UI.gm?UI.gm.path:(UI.screen==="sheet"&&online()?myPath():null);
+  const want=UI.gm?UI.gm.path:((UI.screen==="sheet"||UI.lado)&&online()?myPath():null);
   if(want===G.watchPath) return;
   if(G.unsub){ try{ G.unsub(); }catch(e){} G.unsub=null; }
   G.watchPath=want; G.pending=null; if(!want) return;
@@ -130,7 +130,7 @@ logout=function(){
 const _ti=touchIdx;
 touchIdx=function(){
   const r=_ti.apply(this,arguments); if(UI.gm||UI.cid==="__gm") return r;
-  if(!UI.cid) return r; const e=readIdx().find(x=>x.id===UI.cid); if(!e) return r;
+  if(!UI.cid||CH.busy===UI.cid) return r; const e=readIdx().find(x=>x.id===UI.cid); if(!e) return r;
   const c=S.camp?{id:S.camp.id,nome:S.camp.nome}:null;
   if(JSON.stringify(e.camp||null)!==JSON.stringify(c)){ e.camp=c; writeIdx(); }
   return r;

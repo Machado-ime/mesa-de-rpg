@@ -60,13 +60,15 @@ function plSub(id){
     if(HO.pl.id!==id) return; HO.pl.list=sorted(s.docs).filter(h=>h.d.visivel);
     const sn=seen(), fresh=HO.pl.list.filter(h=>(sn[h.id]||0)<(h.d.em||1));
     if(!first&&fresh.length) toast(`📜 O mestre mostrou: ${fresh[0].d.titulo||"um documento"}`);
-    first=false; paintBtn(); if($$("ho_modal")&&!$$("ho_modal").classList.contains("hide")) paintModal();
+    first=false; paintBtn(); if(window.ldPaint) ldPaint(); if($$("ho_modal")&&!$$("ho_modal").classList.contains("hide")) paintModal();
   },()=>{});
 }
 function unread(){ const sn=seen(); return HO.pl.list.filter(h=>(sn[h.id]||0)<(h.d.em||1)).length; }
 function btnHtml(){ const n=unread(); return `📜 Documentos${n?`<span class="ho-new">${n} novo${n>1?"s":""}</span>`:""}`; }
 function paintBtn(){ document.querySelectorAll(".ho-btn").forEach(b=>{ b.innerHTML=btnHtml(); b.style.display=HO.pl.list.length?"":"none"; }); }
 window.hoPlBtn=function(campId){ plSub(campId); return `<button class="ho-btn" onclick="hoOpen()" style="${HO.pl.list.length?"":"display:none"}">${btnHtml()}</button>`; };
+/* usado pelo bloco lado: imagens que o mestre mostrou */
+window.hoImgs={sub:plSub,list:()=>HO.pl.list.filter(h=>h.d.img),novo:h=>(seen()[h.id]||0)<(h.d.em||1),visto:h=>{ markSeen([h]); paintBtn(); }};
 function paintModal(){ const m=$$("ho_modal"), L=HO.pl.list, sn=seen();
   m.innerHTML=`<div class="box" role="dialog" aria-modal="true" aria-labelledby="ho_ttl"><div class="row" style="display:flex;align-items:center;gap:8px"><h2 id="ho_ttl" style="flex:1">📜 Documentos da campanha</h2><button onclick="hoClose()">Fechar</button></div>
   ${!L.length?`<p class="small">O mestre ainda não mostrou nenhum documento.</p>`:`<div class="ho-list">${L.map(h=>`<div class="ho-item"><div class="h"><b>${esc(h.d.titulo||"Documento")}</b>${(sn[h.id]||0)<(h.d.em||1)?'<span class="ho-new">novo</span>':""}<span class="small">${esc(hm(h.d.em))}</span></div>

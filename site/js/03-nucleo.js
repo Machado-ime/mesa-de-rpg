@@ -669,7 +669,7 @@ seedInv();
 const DOC=()=>"data/users/"+AUTH.id+"/"+(UI.cid||"ragnar");
 const charLKey=()=>(!UI.cid||UI.cid==="ragnar")?AUTH.lkey:AUTH.lkey+"::"+UI.cid;
 function save(){
-  if(NO_SAVE||!UI.cid) return;
+  if(NO_SAVE||!UI.cid||(typeof CH!=="undefined"&&CH.busy===UI.cid)) return;   // ficha ainda carregando: S é da anterior
   try{localStorage.setItem(charLKey(), JSON.stringify(S));}catch(e){}
   if(AUTH.in&&AUTH.cloud){ clearTimeout(AUTH.t); AUTH.t=setTimeout(pushCloud,700); }
 }
@@ -1202,7 +1202,7 @@ function importJSON(inp){ const f=inp.files[0]; if(!f) return; f.text().then(t=>
 function resetAll(){ ask("Apagar a ficha e voltar ao padrão? Isso não pode ser desfeito.","Apagar ficha",()=>{ S=structuredClone(DEFAULT); seedInv(); save(); renderAll(); }); }
 
 function goto(sc){ if(!AUTH.in) sc="login"; UI.screen=sc; renderAll(); window.scrollTo(0,0); }
-function openChar(cid){ if(cid&&cid!==UI.cid){ switchChar(cid); return; } UI.screen="sheet"; renderAll(); window.scrollTo(0,0); }
+function openChar(cid){ if(cid&&(cid!==UI.cid||CH.busy===cid)){ switchChar(cid); return; } UI.screen="sheet"; renderAll(); window.scrollTo(0,0); }
 function renderAll(){
   syncLevel();
   if(UI.screen==="sheet"&&!UI.cid) UI.screen="chars";      // nenhum personagem aberto: vai para a lista

@@ -1,5 +1,5 @@
 /* =================== ASSISTENTE: vários personagens, criação guiada e subida de nível =================== */
-const CH={list:null,loaded:false,key:null};
+const CH={list:null,loaded:false,key:null,busy:null};   // busy: personagem que ainda está carregando (S ainda é o anterior)
 const WZ={open:false};
 const escH=t=>String(t==null?"":t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const ZERO_ATTRS=()=>({for:0,des:0,con:0,int:0,sab:0,car:0});
@@ -32,7 +32,7 @@ async function syncIdx(){
   }catch(e){}
 }
 function touchIdx(){
-  if(!UI.cid) return; readIdx(); const e=CH.list.find(x=>x.id===UI.cid); if(!e) return;
+  if(!UI.cid||CH.busy===UI.cid) return; readIdx(); const e=CH.list.find(x=>x.id===UI.cid); if(!e) return;
   const name=S.name||"Sem nome", desc=descOf(S);
   if(e.name!==name||e.desc!==desc){ e.name=name; e.desc=desc; writeIdx(); }
 }
@@ -46,9 +46,11 @@ function renderChars(){
 async function loadChar(cid){
   touchIdx();
   if(AUTH.t){ clearTimeout(AUTH.t); pushCloud(); }
-  UI.cid=cid; let o=null;
+  UI.cid=cid; CH.busy=cid; let o=null;
   try{ o=JSON.parse(localStorage.getItem(charLKey())||"null"); }catch(e){}
   if(AUTH.cloud&&AUTH.db){ try{ const s=await Promise.race([AUTH.db.doc(DOC()).get(),new Promise((_,r)=>setTimeout(()=>r("t"),8000))]); if(s.exists) o=s.data(); }catch(e){} }
+  if(UI.cid!==cid){ if(CH.busy===cid) CH.busy=null; return; }   // outra ficha foi aberta enquanto esta carregava
+  CH.busy=null;
   if(o&&o.deleted) o=null;
   loadFrom(o||(cid==="ragnar"?{}:blankChar()));
 }

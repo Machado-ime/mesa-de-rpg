@@ -1,0 +1,34 @@
+/* ficha à esquerda, mapa ou imagem à direita; em tela estreita, o mapa em cima e a ficha embaixo */
+#ld_box:empty{display:none}
+.ld-bar{display:flex;gap:6px;overflow-x:auto;margin:0 0 8px;padding-bottom:4px;scrollbar-width:thin}
+.ld-bar button{flex:none;display:flex;gap:6px;align-items:center;max-width:220px;min-height:40px;padding:3px 10px}
+.ld-bar button.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold);color:var(--gold)}
+.ld-bar img{width:32px;height:32px;object-fit:cover;border-radius:5px;flex:none}
+.ld-bar button>span:not(.ho-new){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ld-fig{margin:0 0 12px;background:#0c0a08;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-align:center}
+.ld-fig img{display:block;margin:0 auto;max-width:100%;max-height:72vh;object-fit:contain}
+.ld-fig figcaption{padding:10px 14px;text-align:left;white-space:pre-wrap;color:var(--ink);background:var(--panel)}
+#mapScreen.ld-im .mp-wrap>div:first-child{display:none}
+@media(min-width:1001px){
+  body.lado main{display:grid;grid-template-columns:minmax(0,9fr) minmax(0,11fr);grid-template-rows:minmax(0,1fr);gap:14px;max-width:none;padding:10px 14px;height:calc(100vh / var(--ld-z,1) - var(--ld-top,80px))}
+  body.lado #useMode,body.lado #mapScreen{grid-row:1;min-width:0;height:100%;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+  body.lado #useMode{grid-column:1;--fs-top:0px!important;container:lado/inline-size}
+  body.lado #mapScreen{grid-column:2}
+  body.lado #mapScreen .menu-wrap{max-width:none;margin:0}
+  body.lado .mp-view{height:62vh}
+  body.lado .mp-wrap{grid-template-columns:minmax(0,1fr)}
+  body.lado .rl-col{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:12px;align-items:start}
+  body.lado .fs-grid{grid-template-columns:minmax(0,1fr);max-width:none}
+  body.lado #useMode.fs .fs-log{position:static;height:auto}
+  body.lado #useMode.fs .log{max-height:320px}
+  body.lado .fs-dice{padding-bottom:0}
+}
+@container lado (max-width:720px){
+  .fs-head{flex-wrap:wrap}
+  .fs-strip{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 0}
+  #useMode.fs .fs-strip .fs-c:nth-child(4){border-left:0}
+  #useMode .s-attrs{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fs-skills{grid-template-rows:repeat(9,auto)}
+  #useMode.fs .fs-skills .srow:nth-child(n+10):nth-child(even){background:none!important}
+  #useMode.fs .fs-skills .srow:nth-child(n+10):nth-child(odd){background:var(--p2)!important}
+}

@@ -111,6 +111,6 @@ window.renderUse=renderUse=function(){ const r=_ru.apply(this,arguments);
   for(const f of [carac,acoes,armas,resto]) try{ f(); }catch(e){ console.error("ficha",e); }
   return r; };
 const _ra=renderAll;
-window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); if(UI.screen==="sheet"&&S.mode==="use") try{ conds(); medir(); }catch(e){ console.error("ficha",e); } return r; };
+window.renderAll=renderAll=function(){ const r=_ra.apply(this,arguments); if(UI.lado||(UI.screen==="sheet"&&S.mode==="use")) try{ conds(); medir(); }catch(e){ console.error("ficha",e); } return r; };
 try{ if(UI.screen==="sheet"&&S.mode==="use") renderAll(); }catch(e){}
 })();

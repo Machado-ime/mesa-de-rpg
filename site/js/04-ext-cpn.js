@@ -407,7 +407,7 @@ function ensureHeaderBtn(){
 function renderExt(){
   ensureHeaderBtn();
   const sheet=UI.screen==="sheet"; const b=$("btnPDF"); if(b) b.classList.toggle("hide",!sheet);
-  if(!sheet||S.mode!=="use") return;
+  if(!UI.lado&&(!sheet||S.mode!=="use")) return;
   renderConds(); renderPortrait(); renderJournal();
 }
 if(typeof renderAll==="function"){

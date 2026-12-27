@@ -394,6 +394,7 @@ function mapView(){
   return `<div class="mp-bar"><b style="font:700 18px Georgia,serif;color:var(--gold)">🗺️ ${esc(M.nome||M.code)}</b><span class="mp-role ${M.gm?"gm":"pl"}">${M.gm?"Mestre":"Jogador · mestre: "+esc(M.mestreNome||"")}</span>${tools}</div>
   ${pre}
   <div id="mp_note" class="hide"></div>
+  <div id="ld_box"></div>
   <div class="mp-wrap"><div><div class="mp-bar" style="margin-bottom:6px"><button onclick="mpZoom(1/1.25)" aria-label="Diminuir zoom">−</button><button onclick="mpZoom(1.25)" aria-label="Aumentar zoom">+</button><button onclick="mpZoom(0)">Ajustar à tela</button><span class="small">Arraste os tokens. Role a área para ver o resto do mapa.</span></div>
     <div class="mp-view" id="mp_view"><div id="mp_empty" class="${d?"hide":""}" style="padding:40px;text-align:center;color:var(--muted)">${M.gm?"Escolha um mapa padrão ou envie uma imagem acima.":"O mestre ainda não escolheu o mapa."}</div><div class="mp-stage" id="mp_stage"></div></div></div>
     <div class="mp-side" id="mp_side"></div></div>`;
@@ -401,10 +402,11 @@ function mapView(){
 window.M_pick=v=>{ M.pickPre=v; paint(); };
 function paint(){
   if(UI.screen!=="map") return; const box=$("mp_body"); if(!box) return;
-  if(!M.code){ box.innerHTML=home(); if(M.list===null) loadList(); return; }
+  if(!M.code){ box.innerHTML=home(); if(M.list===null) loadList(); if(window.ldPaint) ldPaint(); return; }
   const v=$("mp_view"), sx=v?v.scrollLeft:0, sy=v?v.scrollTop:0;
   box.innerHTML=mapView(); const nv=$("mp_view"); if(nv){ nv.scrollLeft=sx; nv.scrollTop=sy; }
   applyMap(); for(const id in M.tok) drawTok(id); side(); loadFichas();
+  if(window.ldPaint) ldPaint();
 }
 window.mpOpen=function(code){ code=String(code||"").toUpperCase().replace(/[^A-Z0-9]/g,""); if(code.length!==6) return; M.pendingCode=code; goto("map"); };
 window.mpBack=function(){ if(M.code){ stopMap(); M.code=null; M.list=null; paint(); window.scrollTo(0,0); } else goto("menu"); };
